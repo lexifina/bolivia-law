@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En cumplimiento de lo dispuesto en la Ley Nº 2627, la Ley de Organización del Poder Ejecutivo y, en el marco de la política de austeridad del Gobierno Nacional, el Viceministro de Cooperativas del Ministerio de Trabajo, a través de la Dirección General de Cooperativas, a partir de la fecha, asumirá todas las competencias del ex - Instituto Nacional de Cooperativas - INALCO, en el marco de la Ley General de Sociedades Cooperativas.
