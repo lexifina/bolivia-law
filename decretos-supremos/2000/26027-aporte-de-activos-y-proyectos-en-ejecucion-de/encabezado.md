@@ -1,0 +1,15 @@
+# Encabezado
+HUGO BANZER SUAREZ
+PRESIDENTE DE LA REPUBLICA
+CONSIDERANDO:
+- Que por disposición del artículo 2 del Decreto Supremo Nº 24209 de 6 de enero de 1996, se determina que la Empresa Nacional de Electricidad S. A.(ENDE) aportará al capital de la empresa Servicios Eléctricos Tarija S. A.(SETAR) los activos que componen sus plantas de generación eléctrica instaladas en el Departamento de Tarija, a su valor en libros al 31 de diciembre de 1995 y los proyectos en ejecución a su valor en libros al 31 de marzo de 1996, con excepción de su participación en el componente hidroeléctrico de San Jacinto, para la conformación de una empresa eléctrica integrada de generación, transmisión y distribución en el Departamento de Tarija. Esta empresa integrada se adecuará a la Ley Nº 1604 de 21 de diciembre de 1994 (Ley de Electricidad).
+- Que el artículo 4 del referido decreto supremo dispone la transferencia de la participación accionaría de ENDE y de la Prefectura del Departamento de Tarija en SETAR sin costo alguno, al Ex - Ministerio sin Cartera Responsable de Capitalización.
+- Que el artículo 8 del referido decreto supremo dispone que los recursos provenientes de la venta de las acciones de SETAR serán distribuidos por el Ex - Ministerio sin Cartera Responsable de Capitalización entre las entidades que eran propietarias de las acciones, en forma proporcional a su participación accionaría, descontando de los mismos los pasivos tributarios que se reflejen en el balance auditado al 31 de diciembre de 1995 de SETAR, debiendo dichos pasivos ser pagados por el Ex - Ministerio sin Cartera Responsable de Capitalización.
+- Que la Ley Nº 1788 de fecha 16 de septiembre de 1997, establece entre las atribuciones del Ministerio de Comercio Exterior e Inversión, la de ejecutar las actividades correspondientes a los procesos de privatización y capitalización de las empresas del sector público.
+- Que por Decreto Supremo Nº 24855 de fecha 22 de septiembre de 1997, se reglamenta la Ley Nº 1788 y se encarga al Ministerio de Comercio Exterior e Inversión, las funciones de formular y ejecutar las políticas y normas de privatización de las empresas del sector público en coordinación con los Ministerios Sectoriales.
+- Que por Decreto Supremo Nº 25635 de fecha 7 de enero del año 2000, se dispone que las acciones del Ex - Ministerio sin Cartera Responsable de Capitalización en SETAR y en Servicios Eléctricos Potosí S. A.(SEPSA) quedan transferidas al Ministerio de Comercio Exterior e Inversión sin costo.
+- Que el artículo 3 del precitado decreto supremo dispone que los recursos netos obtenidos en el proceso de reordenamiento de SETAR y SEPSA serán destinados a proyectos de inversión e infraestructura económica y social en los departamentos donde se encuentran ubicadas las empresas, conforme establece el artículo 7 de la Ley Nº 1330.
+- Que se ha efectuado el aporte de capital dictado por el Decreto Supremo Nº 24209, considerando pasivos y activos adicionales, no contemplados en la mencionada norma legal.
+- Que corresponde respaldar el aporte de ENDE a SETAR relativo a activos adicionales y pasivos.
+EN CONSEJO DE MINISTROS,
+DECRETA:
