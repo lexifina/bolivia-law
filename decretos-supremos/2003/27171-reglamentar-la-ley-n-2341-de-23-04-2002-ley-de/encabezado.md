@@ -1,0 +1,14 @@
+# Encabezado
+CARLOS D. MESA GISBERT
+PRESIDENTE CONSTITUCIONAL INTERINO DE LA REPUBLICA
+CONSIDERANDO:
+- Que el Numeral I del Artículo 96 de la Constitución Política del Estado, establece que es atribución del Presidente de la República ejecutar y hacer cumplir las leyes, expidiendo los Decretos y órdenes convenientes, sin definir privativamente derechos, alterar los definidos por ley, ni contrariar sus disposiciones, guardando las restricciones consignadas en la citada norma.
+- Que la Constitución Política del Estado en su Artículo 136, establece que son bienes de dominio originario del Estado las riquezas naturales, asimismo, que la Ley establecerá las condiciones de dicho dominio, así como las de su concesión y adjudicación a los particulares; por su parte, el Artículo 170 del mismo cuerpo legal dispone que el Estado regulará el régimen de explotación de los recursos naturales renovables, precautelando su conservación e incremento.
+- Que el Artículo 21 de la Ley Forestal Nº 1700 de 12 de julio de 1996, crea el Sistema de Regulación de Recursos Naturales Renovables SIRENARE, con el objetivo de regular, controlar y supervisar la utilización sostenible de los recursos naturales de la Nación.
+- Que por su parte, el Artículo 24 de la Ley Nº 1715 de 18 de octubre de 1996, del Servicio Nacional de Reforma Agraria, crea a la Superintendencia Agraria, integrada al SIRENARE.
+- Que mediante Decreto Supremo Nº 26389 de 8 de noviembre de 2001, se aprobó el Reglamento de Procedimientos Administrativos del SIRENARE, que contempla el Marco Institucional, funciones y atribuciones de la Superintendencia General y sus Superintendencias Sectoriales, Estructura Organizacional y el Régimen Económico de la Superintendencia General del SIRENARE; además, de regular los procedimientos administrativos aplicables al sistema.
+- Que mediante Ley Nº 2341 de 23 de abril de 2002, se promulgó la Ley de Procedimiento Administrativo, cuyo objeto es establecer las normas que regulan la actividad administrativa y el Procedimiento administrativo del sector publico, estableciendo que la misma es aplicable a la administración nacional, las administraciones departamentales, las entidades descentralizadas o desconcentradas y los Sistemas de Regulación SIRESE, SIREFI y SIRENARE.
+- Que la Disposición Transitoria Segunda de la Ley Nº 2341 de 23 de abril de 2002, dispone expresamente que las disposiciones dictadas con anterioridad a la entrada en vigencia de la referida norma, conservarán su vigencia en todo aquella que no sea contrario a ella.
+- Que la Ley Nº 2341 incorpora nuevas figuras jurídicas que no se encuentran contempladas en el Decreto Supremo Nº 26389, por lo que es necesario complementar y modificar parcialmente el citado Reglamento, para mejor aplicación de las normas citadas.
+EN CONSEJO DE GABINETE,
+DECRETA:
