@@ -1,0 +1,10 @@
+# Estructura
+Título 1: Del Retiro  [Artículo 1]
+  Capítulo 1: Disposiciones generales  [Artículo 1]
+  Capítulo 2: Escala de Pensiones de Retiro  [Artículo 21]
+Título 2: De la invalidez  [Artículo 23]
+  Capítulo 1: Disposiciones Generales  [Artículo 23]
+  Capítulo 2: Escala de Pensiones de Invalidez  [Artículo 30]
+Título 3: Pensiones á deudos de militares  [Artículo 33]
+  Capítulo 1: Disposiciones Generales  [Artículo 33]
+  Capítulo 2: Escala de Pensiones  [Artículo 41]
