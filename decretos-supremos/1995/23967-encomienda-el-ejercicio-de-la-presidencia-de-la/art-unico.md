@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se encomienda el ejercicio de la Presidencia de la República, al señor Vicepresidente LIC. VICTOR HUGO CARDENAS CONDE, mientras dure la ausencia temporal del señor Presidente Constitucional de la República, LIC. GONZALO SANCHEZ DE LOZADA. Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veintitrés días del mes de febrero de mil novecientos noventa y cinco años.
