@@ -1,0 +1,2 @@
+# Título: Disposiciones abrogatorias y derogatorias, Artículo único
+Artículo Único.- Se deroga el Artículo 8° de la Ley Nº 1702, de 17 de julio de 1996, modificatorio del Artículo 23° de la Ley Nº 1551, de 20 de abril de 1994. Se derogan los Artículos 107° y 108° y los Artículos 4° y 5° de las Disposiciones Finales y Transitorias de la Ley Nº 2028, de 28 de octubre de 1999, de Municipalidades. Quedan abrogadas y derogadas todas las disposiciones contrarias a la presente Ley.
