@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al artículo 59, Atribución 12a de la Constitución Política del Estado, se aprueba y ratifica el Convenio entre el Gobierno de la República de Bolivia y la Commonwealth Development Corporation (CDC) Agencia Bilateral para Financiarniento de Desarrollo del Gobierno del Reino Unido de Gran Bretaña sobre las condiciones de Operaciones de la Commonwealth Development Corporation de la República de Bolivia, suscrito en La Paz, el 20 de mayo de 1997.
