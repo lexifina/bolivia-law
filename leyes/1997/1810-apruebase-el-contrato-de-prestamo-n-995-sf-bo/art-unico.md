@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atribución 5ta. de la Constitución Política del Estado, apruébase el Contrato de Prestamo No. 995/SF-BO, suscrito entre la República de Bolivia y el Banco Interamericano de Desarrollo (BID), el 1 de septiembre de 1997, en la ciudad de Washington D.C. Estados Unidos de Norte América, por la suma de hasta VEINTE MILLONES 00/100 DOLARES AMERICANOS ($us. 20.000.000.-), destinados a financiar el PROGRAMA DE ATENCIÓN INTEGRAL AL MENOR DE SEIS AÑOS, a ser ejecutado por el Fondo de Inversión Social.
