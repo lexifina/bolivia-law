@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- (Descuento excepcional a los maestros urbanos del Distrito de Santa Cruz) Autorízase con carácter de excepción al Ministerio de Educación, Cultura y Deportes, proceda al descuento voluntario del 2% por única vez a los maestros urbanos del distrito de Santa Cruz, en la planilla del mes de enero del presente año; los mismos, que serán destinados a cubrir los gastos de refacción de su sede sindical.
