@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba el Protocolo suscrito por el representante de Bolivia, doctor Alberto Cortadellas, en la ciudad de Ginebra, en fecha 14 de septiembre de 1929, relativo a la aceptación del Estatuto de la Corte Permanente de Justicia Internacional, adoptado por la Sociedad de las Naciones el 16 de diciembre de 1920, que igualmente queda aprobado, así como la disposición facultativa anexa al Estatuto.
