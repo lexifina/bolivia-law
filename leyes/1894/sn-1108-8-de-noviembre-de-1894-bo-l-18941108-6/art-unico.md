@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase al colejio de abogados de la ciudad de La Paz, para que compile las leyes del procedimiento criminal, variando los capítulos y la numeración de los artículos que contiene, intercalando las reformas sancionadas con posterioridad á la ley de 8 de febrero de 1858, y manteniendo la autenticidad del texto de las disposiciones legales, cuya publicidad se hará mediante la revisión previa del fiscal jeneral de la república y la correspondiente aprobación del poder ejecutivo.
