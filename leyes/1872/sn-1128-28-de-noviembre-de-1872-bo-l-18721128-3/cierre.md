@@ -1,0 +1,5 @@
+# Cierre
+Comuníquese al Poder Ejecutivo para su ejecucion y cumplimiento.- Sala de Sesiones.- La Paz, Noviembre 28 de 1872.
+Juan de Dios Bosque, PRESIDENTE.- José Manuel Guachalla, SECRETARIO.- Benjamín Blanco, SECRETARIO.
+Palacio del Supremo Gobierno.- La Paz, Noviembre 28 de 1872.
+Ejecútese.- TOMAS FRIAS.- El MINISTRO DE GOBIERNO Y RELACIONES EXTERIORES, Casimiro Corral.
