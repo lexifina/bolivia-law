@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase a la Municipalidad de Tarija para ceder gratuitamente al Centro de Acción Católica de dicha ciudad, un lote de terreno en el antiguo local del Hospital de San Juan de Dios, bajo las condiciones de edificar un Salón de Actos Públicos cuya fachada guarde armonía con los chalets municipales circunvecinos y reversión a la Comuna del terreno, caso de disolverse la entidad beneficiaria.
