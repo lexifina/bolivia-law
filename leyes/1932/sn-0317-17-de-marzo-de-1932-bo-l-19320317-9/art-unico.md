@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Para la creación de un puerto sobre el río Yapacaní, que establezca la comunicación fluvial entre los Departamentos de Santa Cruz y el Beni, y para la construcción de un camino carretero en dicho puerto al pueblo de Buenavista, capital de la provincia Ichilo, pasando por San Carlos, se destina la suma de cinco mil bolivianos, que deberá consignarse en una partida del Presupuesto Nacional de la presente gestión económica.
