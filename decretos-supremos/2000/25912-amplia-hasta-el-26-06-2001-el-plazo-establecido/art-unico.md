@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se amplía hasta el 26 de junio de 2001 el plazo establecido en el artículo 1 del Decreto Supremo Nº 25809 de 8 de junio de 2000. Las empresas e instituciones que sean notificadas hasta el 30 de noviembre de 2000, pagarán sus aportes devengados y actualizados hasta el 26 de diciembre de 2000, de acuerdo a instructivo. Las empresas e instituciones que sean notificadas a partir del 1 de diciembre de 2000 hasta el 30 de mayo de 2001, pagarán sus aportes devengados y actualizados de acuerdo a instructivo hasta el 26 de junio de 2001.
