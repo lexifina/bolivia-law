@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a Yacimientos Petrolíferos Fiscales Bolivianos (YPFB) a ceder y transferir los derechos y obligaciones del contrato de construcción del oleoducto Carrasco-Valle Hermoso, No.146/96, suscrito entre YPFB y la Sociedad Accidental Protexa, Serpetbol, Petrosur e ICE Ingenieros, en favor de TRANSREDES-Transporte de Hidrocarburos Sociedad de Economía Mixta (Transredes S.A. M.), en los mismos términos y condiciones técnicas y económicas señalados en dicho contrato.
