@@ -1,0 +1,2 @@
+# Capítulo VI: Articulos transitorios, Artículo 3
+Artículo 3°.- El listado de Secciones de Provincia y su población al que hace referencia el artículo 1° del presente Decreto es preliminar y solo válido para la distribución de recursos de la coparticipación tributaria para la presente gestión de 1994. Este deberá ser verificado y revisado por el Instituto Nacional de Estadística, el Instituto Geográfico Militar y el Ministerio de Desarrollo Sostenible y Medio Ambiente a través de la Secretaría Nacional de Participación Popular, para la gestión 1995.

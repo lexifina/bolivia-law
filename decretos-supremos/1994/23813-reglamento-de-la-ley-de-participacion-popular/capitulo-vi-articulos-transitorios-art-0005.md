@@ -1,0 +1,2 @@
+# Capítulo VI: Articulos transitorios, Artículo 5
+Artículo 5°.- Se conformará una Comisión entre la Secretaría Nacional de Hacienda y los Gobiernos Municipales que pretendan, con cargo a deudas del Tesoro General de la Nación, la transferencia de bienes inmuebles de propiedad del Gobierno Central, para la conciliación de obligaciones y el avalúo de estos bienes, con el fin de preparar los instrumentos legales respectivos.

@@ -1,0 +1,2 @@
+# Capítulo VI: Articulos transitorios, Artículo 6
+Artículo 6°.- La transferencia de los hospitales señalados en el inciso a) del artículo 13 de la Ley Nº 1551 y los artículos 20 y 24 del presente Decreto, se formalizará mediante la firma de convenios generales o especiales entre los Gobiernos Municipales y la Secretaría Nacional de Salud. Estos convenios deberán estar firmados en un plazo no mayor al 30 de septiembre de 1994.
