@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase a la Secretaría Nacional de Transporte Comunicación y Aeronáutica Civil para que otorgue y renueve, previo cumplimiento de los correspondientes requisitos legales, permisos de explotación de servicios de transporte aéreo regular y no regular, nacional e internacional, de pasajeros, carga y material postal. Esta atribución se mantendrá vigente mientras se promulgue las disposiciones reglamentarias, que permitan el pleno cumplimiento de la Ley Nº 1600 y se constituyan efectivamente la superintendencia a que ésta se refiere.
