@@ -1,0 +1,12 @@
+# Estructura
+Capítulo I: Ambito de aplicación  [Artículo 1]
+Capítulo II: De los contratos de rendimiento  [Artículo 4]
+Capítulo III: De la definicion de privatizacion de sus objetivos y de la valoracion de las empresas pÚblicas  [Artículo 7]
+Capítulo IV: De los mecanismos de transferencia de empresas estatales  [Artículo 11]
+Capítulo V: La baja o venta de activos, bienes y elementos especificos de las empresas publicas  [Artículo 14]
+Capítulo II: De la disolucion y liquidacion de empresas publicas  [Artículo 15]
+Capítulo VII: De las sociedades anoninas de economia mixta  [Artículo 17]
+Capítulo VIII: De la privatizacion, disolucion y liquidacion de las empresas de las corporaciones regionales de desarrollo  [Artículo 20]
+Del procedimiento de privatizacion, disolucion y liquidacion de las empresas de las corporaciones regionales de desarrollo  [Artículo 21]
+Capítulo IX: De la unidad ejecutora de la comision de evaluacion de la empresas publica  [Artículo 29]
+Capítulo X: Del control gubernamental para el proceso de reordenamiento de las empresas publicas  [Artículo 33]
