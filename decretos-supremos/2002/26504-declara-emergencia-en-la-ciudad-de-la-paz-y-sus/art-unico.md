@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se declara Emergencia en la ciudad de La Paz y sus alrededores, por causa de los desastres naturales ocurridos el día 19 de febrero de 2002, que ocasionaron damnificados en la población y originaron cuantiosos daños y pérdidas en la infraestructura de la ciudad y sus alrededores.
+II. Ante la declaración de emergencia en la ciudad de La Paz y sus alrededores, de acuerdo a lo establecido en el Artículo 148 de la Constitución Política del Estado y el Artículo 26 de la Ley Nº 2140, se autoriza al Ministerio de Hacienda gestionar recursos y realizar las transferencias necesarias para atender dicha emergencia, en coordinación con los Gobiernos Municipales de la ciudad de La Paz y sus alrededores, tomando en consideración las recomendaciones emanadas por el CONARADE.
