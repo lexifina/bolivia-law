@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a lo establecido por el Artículo 59°, atribución 7º, de la Constitución Política del Estado, se autoriza al Poder Ejecutivo, a través del Ministerio de Hacienda, transferir a titulo gratuito, en favor del Ministerio Público, representado por la Fiscalía General de la República, el Edificio denominado Ex Oficina Central del Ex Banco BIDESA en Liquidación, ubicado en la Avenida Monseñor Rivero U.V 1, de la ciudad de Santa Cruz de la Sierra.
