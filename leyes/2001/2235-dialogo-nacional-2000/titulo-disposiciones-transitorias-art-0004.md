@@ -1,0 +1,2 @@
+# Título: Disposiciones transitorias, Artículo 4
+Artículo 4°.- El Poder Ejecutivo, a través del Ministerio de Hacienda, queda facultado a realizar las modificaciones presupuestarias requeridas para hacer efectivas las transferencias de los recursos de la Cuenta Especial Diálogo 2000 a las Municipalidades y las transferencias del fondo Solidario Municipal para la Educación Escolar y Salud Pública, según los alcances previstos en la presente Ley.

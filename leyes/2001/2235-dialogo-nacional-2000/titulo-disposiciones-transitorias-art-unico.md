@@ -1,0 +1,2 @@
+# Título: Disposiciones transitorias, Artículo único
+Artículo Único.- (Disposiciones derogatorias) Artículo 150 parágrafo II de la Ley Nº 2028, de 28 de octubre de 199, de Municipalidades. Artículo 158 parágrafos IV y V de la Ley Nº 2028, de 28 de octubre de 199, de Municipalidades. Artículo 10 inciso a) de la Ley Nº 1551, de 20 de abril de 1994, Ley de Participación Popular. Artículo 15 del Decreto Reglamentario Nº 24447, de 20 de diciembre de 1996, de los Comités de Vigilancia. Quedan derogadas todas las disposiciones contrarias a la presente Ley.
