@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase al Poder ejecutivo, transferir con carácter gratuito, el inmueble de propiedad del Banco Minero de Bolivia, ubicado en la Plaza Independencia (esquina formada por la Calle “Bolívar” y la avenida “Gualberto Villarroel”) de la ciudad de Tupiza, capital de la provincia Sud Chichas del departamento de Potosí, a favor de la Universidad Autónoma Tomás Frías, con destino al funcionamiento de la Sub-Sede de la Carrera de Contabilidad, dependiente de la Facultad de Ciencias Económicas de esa Casa Superior de Estudios.
