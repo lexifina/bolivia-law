@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atribución 5º, de la Constitución Política del Estado, apruébase el Contrato de Crédito y de Proyecto, suscritos entre la República de Bolivia y la Asociación Internacional de Fomento el día 5 de abril de 1994, en el Distrito de Columbia, Estados Unidos de América, por la suma de TREINTA MILLONES CIEN MIL 00/100 DERECHOS ESPECIALES DE GIRO (DEG. 30.100.000.00), destinados a financiar el Proyecto de Desarrollo del Sector Municipal.
