@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En ejercicio de la atribución 12a del artículo 58 de la Constitución Política del Estado, se concede amnistía por el delito de heridas graves y sus consecuencias, en favor de Eloy Martínez y Adolfo Castaño, en la denuncia interpuesta por Osvaldo Antelo, a raíz de los hechos de origen político ocurridos en la localidad de San Lorenzo capital de la Provincia Méndez, del Departamento de Tarija a horas 20 del día 10 de marzo de 1946.
