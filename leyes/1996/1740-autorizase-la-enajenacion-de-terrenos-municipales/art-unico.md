@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase la enajenación de terrenos municipales en las condiciones, superficies, listas de beneficiarios, precios y otros, que señala la Ordenanza Municipal Nº 931/91 de 19 de marzo de 1991 de la H. Alcaldía Municipal de la ciudad capital de Cochabamba, cuyos términos se homologan en ejercicio de la atribución 7º., del artículo 59° de la Constitución Política del Estado.
