@@ -1,0 +1,4 @@
+# Cierre
+Los Señores Ministros de Estado, en los despachos de Planeamiento y Coordinación, Asuntos Campesinos y Agropecuarios, Energía e Hidrocarburos y Asuntos Urbanos, quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los trece días del mes de septiembre de mil novecientos ochenta y ocho años.
+FDO. VICTOR PAZ ESTENSSORO, Jorge Gumucio Granier Min. R.R.E.E. a.i., Juan Carlos Durán Saucedo, Alfonso Revollo Thenier, Ramiro Cabezas Masses, Gonzalo Sanchez de Lozada, Enrique Ipiña Melgar, Fernando Moscoso Salmón, Alfredo Franco Guachalla, Jaime Villalobos Sanjinéz, José G. Justiniano Sandoval, Andres Petricevic Raznatovic Min. Energía e Hidrocarburos a.i., Franklin Anaya Vasquez, Herman Antelo Laughlin, Walter H. Zuleta Roncal, Jaime Zegada Hurtado.
