@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El producto de los impuestos fiscales que corresponden a las testamentarias de los que fueron señores Ignacio Claure, Rene Chávez, David y Moisés Vanucí, sobre las propiedades fincadas a su fallecimiento, en la jurisdicción de la Provincia Cordillera del Departamento de Santa Cruz, se destinan a la reparación del templo parroquial de Lagunillas capital de la Provincia Cordillera
