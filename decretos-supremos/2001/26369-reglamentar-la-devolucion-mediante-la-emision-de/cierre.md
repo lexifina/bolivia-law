@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en las Carteras de Hacienda y Desarrollo Económico quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los vienticuatro días del mes de octubre del año dos mil uno.
+Fdo. JORGE QUIROGA RAMIREZ, Alberto Zelada Castedo MINISTRO INTERINO DE RR. EE. Y CULTO, José Luís Lupo Flores, Leopoldo Fernández Ferreira, Oscar Guilarte Lujan, Jacques Trigo Loubiere, Mario Serrate Ruíz, José Abel Martínez Mrden MINISTRO INTERINO DE DESARROLLO ECONOMICO, Amalia Anaya Jaldín, Enrique Paz Argandoña, Jorge Pacheco Franco, Walter Núñez Rodríguez, Hernán Cabrera F. MINISTRO INTERINO DE DESARROLLO SOSTENIBLE Y PLANIFICACION, Claudio Mansilla Peña, Xavier Nogales Iturri, Hernán Terrazas Ergueta MINISTRO INTERINO SIN CARTERA RESPONSABLE DE LA INFORMACION GUBERNAMENTAL, Wigberto Rivero Pinto.
