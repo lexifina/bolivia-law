@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59°, atribución 5ta. de la Constitución Política del Estado, apruébase el Convenio Financiero, suscrito entre la República de Bolivia y la República de Italia en fecha 2 de junio de 1992, por la suma de VEINTE MILLONES DE LIRAS ITALIANAS (Lit. 20.000.000.000.-), destinados a financiar el Proyecto Aeropuerto Cochabamba - 2da, Fase, a ser ejecutado por la Administración de Aeropuertos y Servicios Auxiliares a la Navegación Aérea (AASANA).
