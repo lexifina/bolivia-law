@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Educación y Cultura así como de Transportes y Comunicaciones quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los catorce días del mes de diciembre de mil novecientos ochenta y nueve anos.
+Fdo. JAIME PAZ ZAMORA, Javier Murillo de la Rocha Min. Relaciones Exteriores y Culto a. i., Guillermo Capobianco Ribera, Gustavo Fernandez Saavedra, Héctor Ormachea Peñaranda, David Blanco Zabala, Enrique García Rodríguez, Mariano Baptista Gumucio, Willy Vargas Vacaflor, Guido Céspedes Argandoña, Oscar Zamora Medinacelli, Mario Paz Zamora, Wálter Soriano Lea Plaza, Mauro Bertero Gutiérrez, Angel Zannier Claros, Elena Velasco de Urresti, Manfredo Kempff Suárez, Luis Gonzales Quintanilla, Guillermo Fortún Suárez.
