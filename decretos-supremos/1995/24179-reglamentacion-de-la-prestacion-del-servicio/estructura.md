@@ -1,0 +1,11 @@
+# Estructura
+Capítulo I: Disposiciones generales  [Artículo 1]
+Capítulo II.: Organización institucional  [Artículo 4]
+Capítulo III.: Condiciones para la prestación del servicio público ferroviario  [Artículo 7]
+Capítulo IV.: Régimen de tarifas  [Artículo 16]
+Capítulo V.: Régimen de compensaciones  [Artículo 21]
+Capítulo VI.: De las concesiones  [Artículo 24]
+Capítulo VII: De las licencias  [Artículo 39]
+Capítulo VIII: Intervención preventiva  [Artículo 52]
+Capítulo IX: Infracciones y sanciones  [Artículo 57]
+Capítulo X: De la capitalización de ENFE  [Artículo 68]
