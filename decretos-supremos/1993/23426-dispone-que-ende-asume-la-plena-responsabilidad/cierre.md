@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estados en los Despachos de Energía e Hidrocarburos, de Finanzas y de Planeamiento y Coordinación, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en Palacio de Gobierno de la ciudad de La Paz, a los dieciséis días del mes de marzo de mil novecientos noventa y tres años.
+Fdo. JAIME PAZ ZAMORA, Ronald MacLean Abaroa, Carlos A. Saavedra Bruno, Gustavo Fernández Saavedra, Alberto Saenz Klinski, Roberto Peña Rodriguez, Samuel Doria Medina Auza, Pablo Zegarra Arana, Olga Saavedra de Querejazu, Carlos Aponte Pinto, Roberto Camacho Sevillano, Min. Exportaciones y Competitividad Económica a. i., Eusebio Gironda Cabrera, Guillermo Cuentas Yáñez, Min. Previsión Social a. i., Alvaro Rejas Villarroel, Oswaldo Antezana Vaca Diez, Herbert Muller Costas, Fernando Kieffer Guzmán, José Luis Lupo Flores.
