@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al artículo 59°, atribución 12 de la Constitución Política del Estado, se aprueba Convenio - Marco, relativo a la Ejecución de la Ayuda Financiera y Técnica de la Cooperación Económica en la República de Bolivia en virtud del reglamento “ALA”, suscrito entre el Gobierno de Bolivia y la Comunidad Europea, en la ciudad de La Paz, en fecha 25 de febrero de 1999.
