@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase el contrato de préstamo Nº Bol/6/82, suscrito entre el Gobierno Nacional y el Fondo Financiero para el Desarrollo de la Cuenca del Plata, por el que se acuerda a nuestro país un préstamo de $us. 1.000.000 (un millón de Dólares Americanos), con destino a la ejecución de los estudios de factibilidad y diseño final de la carretera Padcaya-Bermejo del Departamento de Tarija, aprobado por Decreto Supremo Nº 19570, de 27 de mayo de 1983, a cuyo efecto dicho Decreto Supremo queda elevado a rango de Ley.
