@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Con carácter urgente se vota la suma de dos mil bolivianos, sobre fondos generales de la presente gestión, para contratar un médico especialista y comprar las drogas necesarias para combatir las epidemias declaradas con carácteres alarmantes en Pojo y sus campiñas. Dichos fondos serán invertidos por la Junta Municipal, el Párroco y el representante del Ministerio Público de dicho pueblo, con cargo de cuenta documentada.
