@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministro de Desarrollo Económico, a suscribir con la Corporación Andina de Fomento - CAF, en nombre del Gobierno de la República de Bolivia, el correspondiente Contrato de Préstamo, por un monto de hasta $us.55.000.000.- (CINCUENTA Y CINCO MILLONES 00/100 DE DOLARES AMERICANOS), Programa de Infraestructura Periurbana y Rural, Gas y Protección Social.
