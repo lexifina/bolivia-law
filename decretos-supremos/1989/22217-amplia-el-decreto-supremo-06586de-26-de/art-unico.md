@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Amplíase el Decreto Supremo Nº 06586 de 26 de septiembre de 1963, disponiendo la extensión del grado académico de bachiller Técnico Industrial, Comercial y Agropecuario en favor de los egresados de las diferentes unidades educactivas dependientes del Servicio Nacional de Educación Técnica SENET, bajo las mismas condiciones que las señaladas para los de la Escuela Industrial Superior “Pedro Domingo Murillo”.
