@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se crea una Junta Municipal en Morochata, compuesta de cinco vocales, cuya atención comprenderá los vicecantones: Chichiri, Punacachi, Pucarani y Yayani y la mitad oriental del cantón Cocapata; correspondiendo la mitad oriental del dicho cantón y las circunscripciones restantes de la provincia de Ayopaya á la comprehensión de Independencia. El Ejecutivo reglamentará la presente ley.
