@@ -1,0 +1,12 @@
+# Encabezado
+JAIME PAZ ZAMORA
+PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+CONSIDERANDO:
+- Que los pasaportes en actual uso no cumplen los requisitos de seguridad recomendados por la Interpol y otras agencias internacionales de seguridad, siendo necesarios otros que reunan todos los elementos de seguridad integrados en el documento, concordantes con los avances tecnológicos en la materia, para evitar toda falsificación o alteración;
+- Que habiendo realizado los ministerios de Finanzas, Interior Migración Justicia y Defensa Social asi como Relaciones Exteriores y Culto, un detenido y profundo estudio sobre las especificaciones técnicas, seguridad y utilización de los pasaportes bolivianos, se estableció la necesidad de contar con un documento con mejores condiciones de seguridad y controles adecuados para su emisión;
+- Que los gobiernos de Bolivia y España han suscrito el 20 de septiembre de 1991 un acuerdo bilateral de cooperación, dentro el cual la Fábrica Nacional de Moneda y Timbre de España ofrece al Gobierno de Bolivia la donación de 50.000 pasaportes, impresos con las normas y reglas de máxima seguridad, legibles por máquinas, semejantes a los que varios países avanzados en la materia han adoptado;
+- Que se ha convenido dentro el citado acuerdo que la República de Bolivia, encargará a la Fábrica Nacional de Moneda y Timbre de España, mediante el Ministerio de Finanzas, la impresión de 350.000 pasaportes de diferentes clases, al costo de $us.2.25 por unidad, a ser entregados en forma inmediata;
+- Que los 50.000 pasaportes donados de diferentes clases serán vendidos al público, destinándose la suma de $us.3.00 de la venta de cada uno para su utilización en una fundación a conformarse mediante un fondo especial destinado a obras de desarrollo y restauración de la Casa de la Moneda de Potosí y/o las ruinas arqueológicas de Tiahuanacu y/o programas de necesidad nacional, en coordinación con la Embajada de España en Bolivia, de conformidad con el acuerdo firmado por ambos países;
+- Que los dineros que genere la venta al público de los 50.000 pasaportes donados serán utilizados para pagar el costo total de la impresión de los 350.000 pasaportes que el Ministerio de Finanzas encargará a la Fábrica Nacional de Moneda y Timbres de España, significando o determinando que esta adquisición se autofinancie sin costo adicional para el Estado boliviano.
+EN CONSEJO DE MINISTROS,
+DECRETA:
