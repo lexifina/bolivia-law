@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el inciso 12 del artículo 59 de la Constitución Política del Estado, se aprueban los siguientes convenios internacionales suscritos con la República Socialista Federativa de Yugoslavia: Convenio Comercial, firmado el 2 de octubre de 1963 en Cochabamba; Convenio sobre Colaboración Financiera y Técnica, firmado el 2 de octubre de 1963 en Cochabamba; y Convenio sobre Supresión de Visas, firmado el 11 de abril de 1983 en La Paz.
