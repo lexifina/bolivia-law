@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con la atribución conferida por el Artículo 59, numeral 12), de la Constitución Política del Estado, apruébase el Contrato de Préstamo Nº 1999 65 666, suscrito entre la República de Bolivia y la República Federal de Alemania, el 9 de enero de 2002, por la suma de hasta DIEZ MILLONES 00/100 DE MARCOS ALEMANES (DM 10.000.000.- EN EURO 5.112.918,81), destinados a financiar el Proyecto de Financiamiento a la Micro y Pequeña Empresa II.
