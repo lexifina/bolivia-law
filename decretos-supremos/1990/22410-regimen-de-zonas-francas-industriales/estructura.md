@@ -1,0 +1,11 @@
+# Estructura
+  Capítulo I: Del regimen de zonas francas industriales  [Artículo 2]
+  Capítulo II: Del regimen de zonas francas comerciales y terminales de deposito  [Artículo 19]
+  Capítulo III: Del regimen de internacion temporal y maquila  [Artículo 35]
+Título I: Del regimen de internacion temporal  [Artículo 35]
+Título II: Del Programa de Internacion Temporal  [Artículo 40]
+Título III: De la importacion temporal de los bienes  [Artículo 44]
+Título IV: De la reexportacion de las mercancias  [Artículo 49]
+  Capítulo IV: De la simplificacion del tramite de exportacion  [Artículo 57]
+  Capítulo V: Del transporte aereo de carga  [Artículo 60]
+  Capítulo VI: Del despacho aduanero de mercaderias  [Artículo 61]
