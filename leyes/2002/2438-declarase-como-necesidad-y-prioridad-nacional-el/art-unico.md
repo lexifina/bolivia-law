@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Declárase como necesidad y prioridad nacional, el ensanchamiento y mejoramiento del tramo vial Chuspipata -- Yolosa, con la construcción de Puentes y Terminales de Paso, que conecte el desarrollo económico social del Norte Paceño y los hermanos Departamentales del Norte y encárguese que este proyecto en su viabilización, gestión y financiamiento interno y externo, se coordine y comparta con la Prefectura del Departamento.
