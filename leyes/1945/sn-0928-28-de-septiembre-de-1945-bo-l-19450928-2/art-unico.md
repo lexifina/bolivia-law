@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Modificándose el artículo 3o. de la ley de 11 de diciembre de 1944, en el renglón que asigna la suma de un millón quinientos mil bolivianos (Bs. 1.500.000.-- ) para los estudios e iniciación de los trabajos de alcantarillado de la ciudad de Trinidad, se destina a la Cooperativa Eléctrica de la misma ciudad, siempre que la Cooperativa llegue a funcionar. Caso contrario quedarán como fondos acumulativos para incrementar los ya destinados a este servicio eléctrico.
