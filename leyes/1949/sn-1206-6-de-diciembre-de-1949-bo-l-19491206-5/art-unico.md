@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se modifica el artículo 61 de la Ley General del Trabajo, en la siguiente forma: "Artículo 61.-- Las mujeres embarazadas descansarán 30 días antes hasta 30 días después del alumbramiento, o hasta un tiempo mayor si como consecuencia sobrevinieren casos de enfermedad. Conservarán su derecho al cargo y percibirán el 100% de sus sueldos o salarios. Durante la lactancia tendrán pequeños períodos de descanso al día, no inferiores en total a una hora.
