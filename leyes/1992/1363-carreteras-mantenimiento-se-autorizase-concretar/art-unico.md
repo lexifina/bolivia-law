@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59°, atribución 5º. de la Constitución Política del Estado, apruébase el Convenio de Crédito, suscrito entre la República de Bolivia y la Asociación Internacional de Fomento (AIF) el día 15 de julio de 1992, en el Distrito de Columbia, Estados Unidos de América, por la suma de hasta CINCUENTA Y OCHO MILLONES SEISCIENTOS MIL 00/100 DERECHOS ESPECIALES DE GIRO (DEG. 58.600.00.-) destinados a financiar el Segundo Proyecto de Mantenimiento de Carreteras a ser ejecutados por el Servicio Nacional de Caminos (SENAC).
