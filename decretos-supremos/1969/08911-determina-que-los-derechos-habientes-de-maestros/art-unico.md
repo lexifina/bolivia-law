@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Los derecho-habientes de maestros activos o pasivos, fallecidos antes del 1° de enero de 1967, que figuraban en las planillas IBM de bonos pagados por el Tesoro Nacional, percibirán las rentas o pagos globales que los correspondan de acuerdo a los porcentajes establecidos en el Código de Seguridad Social, sobre la base del bono que los otorgaba el Tesoro Nacional. Se derogan todas las disposiciones contrarias al presente Decreto.
