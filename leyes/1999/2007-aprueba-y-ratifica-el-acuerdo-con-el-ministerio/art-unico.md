@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59°, atribución 12º. de la Constitución Política del Estado, se aprueba y ratifica el Acuerdo entre el Ministerio del Interior de la República de Chile y el Ministerio de Gobierno de la República de Bolivia sobre Cooperación Mutua para la Prevención y Control del Desvío de Precursores y Sustancias Químicas Esenciales que se utilizan en la Elaboración Ilícita de Estupefacientes y Sustancias Sicotrópicas, suscrito en la ciudad de Santa Cruz, el 19 de junio de 1998.
