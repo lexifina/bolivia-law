@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de la Presidencia, Desarrollo Económico, Asuntos Campesinos y Agropecuarios y, Responsable de Participación Popular quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los dos días del mes de septiembre del año dos mil cuatro.
+Fdo. CARLOS D. MESA GISBERT, Juan Ignacio Siles del Valle, José Antonio Galindo Neder, Saúl Lara Torrico, Luis Adolfo Guillén Tejada Ministro Interino de Defensa Nacional, Javier Gonzalo Cuevas Argote, Gustavo Pedraza Mérida, Horst Grebe López, José V. Barragán Bauer Ministro Interino de Servicios y Obras Públicas, Guillermo Torres Orias, Maria Soledad Quiroga Trigo, Fernando Antezana Aranibar, Luis Fernández Fagalde, Diego Montenegro Ernst, Roberto Barbery Anaya, Ricardo Calla Ortega.
