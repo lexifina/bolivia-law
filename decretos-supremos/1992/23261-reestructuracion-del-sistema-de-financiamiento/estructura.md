@@ -1,0 +1,13 @@
+# Estructura
+Título I: Del sistema de financiamiento para la vivienda  [Artículo 1]
+  Capítulo I: Tuicion y normas del sistema  [Artículo 1]
+  Capítulo II: De las entidades de financiamiento para la vivienda  [Artículo 3]
+  Capítulo III: Del Fondo Nacional de Vivienda Social  [Artículo 6]
+  Capítulo IV: Procedimiento operativo para el financiamiento  [Artículo 19]
+Título II: De las atribuciones de las mutuales, sociedades anonimas y cooperativas de ahorro y credito para la vivienda  [Artículo 20]
+  Capítulo I: Disposiciones generales  [Artículo 20]
+  Capítulo II: De las asociaciones mutuales de ahorro y prestamo para la vivienda  [Artículo 29]
+  Capítulo III: De las cooperativas de ahorro y credito para la vivienda  [Artículo 38]
+  Capítulo IV: De las sociedades mercantiles de ahorro y prestamo para la vivienda  [Artículo 41]
+  Capítulo V: De la Caja Central de Ahorro y Prestamo para la Vivienda  [Artículo 46]
+  Capítulo VI: Derogaciones  [Artículo 47]
