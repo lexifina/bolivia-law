@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Instruyese a Yacimientos Petrolíferos Fiscales Bolivianos (YPFB) a proporcionar al Ministerio sin Cartera Responsable de Capitalización toda la información que se encuentre en su poder, relacionada con el proyecto de exportación de gas al Brasil, para análisis y revisión por parte de los proponentes del proceso de capitalización de YPFB, de conformidad a las reglas establecidas en los Términos de Referencia de la Licitación Pública Internacional para la Capitalización de dicha empresa.
