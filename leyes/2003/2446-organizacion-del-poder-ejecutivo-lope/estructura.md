@@ -1,0 +1,12 @@
+# Estructura
+Título I: Objetivo  [Artículo 1]
+  Capítulo Único: Objetivo  [Artículo 1]
+Título II: Ministros de Estado y Órganos de Coordinación  [Artículo 2]
+  Capítulo I: Ministros de Estado  [Artículo 2]
+  Capítulo II: Órganos de Coordinación  [Artículo 5]
+Título III: Instituciones y servicios del Poder Ejecutivo  [Artículo 6]
+  Capítulo Único: Instituciones, empresas públicas y servicios nacionales  [Artículo 6]
+Título IV: Jerarquía Normativa, disposiciones transitorias y finales  [Artículo 8]
+  Capítulo I: Jerarquía Normativa del Poder Ejecutivo  [Artículo 8]
+  Capítulo II: Disposiciones transitorias  [Artículo 9]
+  Capítulo III: Disposiciones finales  [Artículo 12]
