@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Planeamiento y Coordinación asi como Finanzas quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veintisiete días del mes de abril de mil novecientos noventa y tres años.
+Fdo. JAIME PAZ ZAMORA, Ronald MacLean Abaroa, Carlos Saavedra Bruno., Lauro Ocampo Carrasco Min. Presidencia de la República a. i., Alberto Saenz Klinsky, Roberto Peña Rodriguez, Flavio Escóbar Llanos Min. Planeamiento y Coordinación a. i., Pablo Zegarra, Emma Navajas de Alandia, Carlos Aponte Pinto, Luís F. Campero Prudencio, Eusebio Gironda Cabrera, Carlos Dabdoub Arrien, Alvaro Rejas V., Francisco Zannier V. Min. de Asuntos Campesinos a. i., Herbert Muller Costas, Germán Velasco Cortés, José Luis Lupo Flores.
