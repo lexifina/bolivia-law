@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- La suma de bolivianos Trescientos sesenta mil novecientos ochenta con noventa y cinco centavos (Bs. 360.980.95 ), provenientes de economías efectuadas en la Policía de Seguridad de Sucre, en 1946 y primer trimestre de 1947, por concepto de socorros y alimentación de tropa, se destina a gastos de reparaciones del edificio y adquisición de instrumentos de banda de música, de la institución poli ciaría de la capital.
