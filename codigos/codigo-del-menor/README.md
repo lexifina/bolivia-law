@@ -4,9 +4,9 @@ Promulgación: 1992-12-18. En vigor (fecha del registro): 1992-12-18 (promulgati
 
 CODIGO DEL MENOR
 
-Texto tal como fue promulgado, de LexiVox: https://www.lexivox.org/norms/BO-COD-CODMEN.html
+Texto tal como fue promulgado, de LexiVox: https://www.lexivox.org/norms/BO-L-1403.html
 
-Gaceta / origen según LexiVox: http://gacetaoficialdebolivia.gob.bo/normas/descargar/57003
+Gaceta / origen según LexiVox: http://www.vicepresidencia.gob.bo/Inicio/tabid/36/ctl/wsqverbusqueda/mid/435/Default.aspx?id_base=2&id_busca=1403
 
 | Archivo | Disposición |
 | --- | --- |
@@ -334,11 +334,11 @@ Gaceta / origen según LexiVox: http://gacetaoficialdebolivia.gob.bo/normas/desc
 | [art-0322.md](art-0322.md) | Artículo 322 |
 | [art-0323.md](art-0323.md) | Artículo 323 |
 | [art-0324.md](art-0324.md) | Artículo 324 |
-| [titulo-v-disposiciones-transitorias-art-0001.md](titulo-v-disposiciones-transitorias-art-0001.md) | Título V: disposiciones transitorias, Artículo 1 |
-| [titulo-v-disposiciones-transitorias-art-0002.md](titulo-v-disposiciones-transitorias-art-0002.md) | Título V: disposiciones transitorias, Artículo 2 |
-| [titulo-v-disposiciones-transitorias-art-0003.md](titulo-v-disposiciones-transitorias-art-0003.md) | Título V: disposiciones transitorias, Artículo 3 |
-| [titulo-v-disposiciones-transitorias-art-0004.md](titulo-v-disposiciones-transitorias-art-0004.md) | Título V: disposiciones transitorias, Artículo 4 |
-| [titulo-v-disposiciones-transitorias-art-0005.md](titulo-v-disposiciones-transitorias-art-0005.md) | Título V: disposiciones transitorias, Artículo 5 |
-| [titulo-v-disposiciones-transitorias-art-0006.md](titulo-v-disposiciones-transitorias-art-0006.md) | Título V: disposiciones transitorias, Artículo 6 |
+| [titulo-v-disposiciones-transitorias-art-0001.md](titulo-v-disposiciones-transitorias-art-0001.md) | Título V: Disposiciones transitorias, Artículo 1 |
+| [titulo-v-disposiciones-transitorias-art-0002.md](titulo-v-disposiciones-transitorias-art-0002.md) | Título V: Disposiciones transitorias, Artículo 2 |
+| [titulo-v-disposiciones-transitorias-art-0003.md](titulo-v-disposiciones-transitorias-art-0003.md) | Título V: Disposiciones transitorias, Artículo 3 |
+| [titulo-v-disposiciones-transitorias-art-0004.md](titulo-v-disposiciones-transitorias-art-0004.md) | Título V: Disposiciones transitorias, Artículo 4 |
+| [titulo-v-disposiciones-transitorias-art-0005.md](titulo-v-disposiciones-transitorias-art-0005.md) | Título V: Disposiciones transitorias, Artículo 5 |
+| [titulo-v-disposiciones-transitorias-art-0006.md](titulo-v-disposiciones-transitorias-art-0006.md) | Título V: Disposiciones transitorias, Artículo 6 |
 | [cierre.md](cierre.md) | Cierre |
 | [estructura.md](estructura.md) | Estructura |
