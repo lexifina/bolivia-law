@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a lo establecido por el Artículo 59°, atribución 5º, de la Constitución Política del Estado, aprobar el Contrato de Crédito Nº 3786, suscrito entre la República de Bolivia y la Asociación Internacional de Fomento (Banco Mundial), en fecha 23 de junio de 2003, por la suma de hasta DEG 18.000.000 (DIECIOCHO MILLONES DE DERECHOS ESPECIALES DE GIRO) destinados al financiamiento del programa de Ajuste Estructural para la Descentralización en su Fase II.
