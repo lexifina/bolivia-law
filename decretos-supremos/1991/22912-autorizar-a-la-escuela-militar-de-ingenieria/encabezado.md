@@ -1,0 +1,11 @@
+# Encabezado
+JAIME PAZ ZAMORA
+PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+CONSIDERANDO:
+- Que la Escuela Militar de Ingeniería “Mariscal Antonio José de Sucre” creada mediante Decreto Supremo Nº 2226 de 26 de octubre de 1,950, elevado a rango de Ley en 10 de noviembre de 1,950, complementada por el Decreto Supremo Nº 2397 de 13 de febrero de 1,951, constituye una institución de educación superior universitaria, de acuerdo al artículo 186 de la Constitución Política del Estado y desarrolla sus actividades en el campo de las carreras de ingeniería, graduando profesionales en las diferentes especialidades;
+- Que el desempeño de las actividades académicas, culturales y deportivas de la Escuela Militar de Ingeniería requieren de una infraestructura que el permita el desarrollo pleno y acorde a las exigencias de la ciencia y el país;
+- Que el Ministerio de Defensa Nacional, Comando General del Ejercito y la Escuela Militar de Ingeniería han acordado dotar a ésta ú1tima de una infraestructura universitaria, para lo que el Ministerio de Defensa Nacional el transferirá su propiedad e instalaciones del Complejo Deportivo ubicado en la zona de Alto Irpavi y un inmueble en la calle Ballivián de la ciudad de La Paz, debiendo la Escuela Militar de Ingeniería, a su vez, transferir al Ministerio de Defensa Nacional su actual edificio, para lo cual se conciliaran cuentas entre ambas instituciones;
+- Que la nueva infraestructura de la Escuela Militar de Ingeniería en Alto Irpavi de la ciudad de La Paz, permitirá incrementar su cuerpo estudiantil asi como sus ingresos económicos;
+- Que mediante resolución 056/91 de 13 de junio de 1,991, el Consejo Nacional de Economía y Planeamiento, ha emitido dictamen favorable para que mediante decreto supremo se autorice a la Escuela Militar de Ingeniería acceder al sistema financiero nacional, estatal y/o privado para lograr un crédito hasta $us.800.000.-, con garantías propias, destinado a la construcción de la nueva Escuela Militar de Ingeniería.
+EN CONSEJO DE MINISTROS,
+DECRETA:
