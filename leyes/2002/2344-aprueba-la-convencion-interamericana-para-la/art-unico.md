@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con la atribución conferida por el Artículo 59º, numeral 12), de la Constitución Política del Estado, se aprueba la “CONVENCION INTERAMERICANA PARA LA ELIMINACION DE TODAS LAS FORMAS DE DISCRIMINACION CONTRA LAS PERSONAS CON DISCAPACIDAD”, suscrita por Bolivia el 7 de junio de 1999, en ocasión del Vigésimo Noveno Período Ordinario de Sesiones de la Asamblea General de la Organización de los Estados Americanos.
