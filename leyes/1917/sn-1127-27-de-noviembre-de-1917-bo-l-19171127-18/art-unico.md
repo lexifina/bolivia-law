@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Vistos en Consejo de Gabinete: apruébase el anterior acuerdo suscrito por los señores Plácido Sánchez, Ministro de Relaciones Exteriores y Felipe de Osma, Enviado Extraordinario y Ministro Plenipotenciario del Perú, extendiendo el régimen establecido por la Convención de 21 de enero último, al tráfico de importación para Santiago de Huata y de exportación procedente de este puerto.
