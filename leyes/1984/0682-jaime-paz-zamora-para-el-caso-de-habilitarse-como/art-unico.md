@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- No habiendo cumplido con su mandato constitucional el Vicepresidente de la República, Lic. Jaime Paz Zamora, no está comprendido en la prohibición que establece el artículo 87 de la Constitución Política del Estado. Para el caso de habilitarse como candidato, deberá renunciar al cargo que desempeña seis meses antes del día de la elección, en concordancia con el artículo 89, inciso 1°, de la Constitución Política del Estado y del artículo 149 de la Ley Electoral vigente.
