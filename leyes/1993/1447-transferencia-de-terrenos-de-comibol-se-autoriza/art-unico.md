@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorizar a la Corporación Minera de Bolivia, transferir a título de compra - venta, los terrenos del barrio “San Miguel”, de la calle Bolívar entra Baptista y Adolfo Mier, de la ciudad de Oruro, con una superficie de 22.866, 52 mts2, a favor de los socios de la Cooperativa de Vivienda “San Miguel”, con destino a la construcción de viviendas de interés social a favor de sus afiliados.
