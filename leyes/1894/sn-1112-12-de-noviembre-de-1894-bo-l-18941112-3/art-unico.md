@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al ejecutivo para que consultando las conveniencias del fisco, pueda modificar la organización actual de la casa de moneda, sin salir de la suma total destinada á su sostenimiento en el presupuesto actual; ó para darla en arrendamiento en las condiciones que crea convenientes y tomando todas las seguridades del caso para garantizar la buena ley de la moneda y la conservación del edificio y maquinarias.
