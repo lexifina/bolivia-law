@@ -1,0 +1,4 @@
+# Cierre
+Los Señores Ministros de Estado en los Despachos de Hacienda y, Asuntos Campesinos y Agropecuarios quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los diecisiete días del mes de marzo del año dos mil cuatro.
+Fdo. CARLOS D. MESA GISBERT, Juan Ignacio Siles del Valle, José Antonio Galindo Neder, Alfonso Ferrufino Valderrama, Gonzalo Arredondo Millán, Javier Gonzalo Cuevas Argote, Jorge Cortes Rodríguez, Jorge Urquidi Barrau Ministro de Servicios y OO. PP. e Interino de Desarrollo Económico, Antonio Aranibar Quiroga, Donato Ayma Rojas, Rodolfo Erostegui Torres Ministro Interino de Trabajo, Diego Montenegro Ernst Ministro de AA. CC. y Agropecuarios e Interino de Salud y Deportes, Roberto Barbery Anaya, Fermín Guillermo Garzón, Ministro Interino de Asuntos Indígenas y Pueblos Originarios
