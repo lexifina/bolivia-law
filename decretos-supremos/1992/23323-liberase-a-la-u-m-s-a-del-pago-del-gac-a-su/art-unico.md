@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Libérase a la Universidad Mayor de San Andrés del pago del gravamen aduanero consolidado (GAC) a su importación de equipo y material de laboratorio provenientes del crédito español, con cargo al presupuesto de esa casa superior de estudios y dentro las normas especiales prefijadas en el contrato de préstamo, de conformidad a lo dispuesto por los artículos 36, 37 y 38 del Reglamento de exenciones tributarias para importaciones, aprobado por el Decreto Supremo Nº 22225 de 13 de junio de 1989.
