@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59°, atribución 5ta. De la Constitución Política del Estado, apruébase el Contrato de Préstamo, suscrito entre la República de Bolivia y el Banco Interamericano de Desarrollo (BID) el día 30 de noviembre del presente año en la ciudad de La Paz, por la suma de OCHENTA MILLONES DE DÓLARES AMERICANOS ($us. 80.000.000), destinados a financiar el Programa de Generación, Transmisión y Distribución de Energía Eléctrica.
