@@ -1,0 +1,12 @@
+# Encabezado
+JAIME PAZ ZAMORA
+PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+CONSIDERANDO:
+- Que el artículo 199 de la Constitución Política obliga al Estado proteger la salud física, mental asi como moral de la infancia y defender los derechos del niño al hogar y la educación;
+- Que el Gobierno nacional, cumpliendo ese enunciado constitucional, regula mediante los organismos competentes la protección del menor en el ámbito general de su desarrollo e incorporación al medio social asi como económico de la sociedad, siendo su deber fortalecer los organismos protectores del menor, orientando su misión y encauzando la aplicación de los medios científicos, psicotécnicos, sociales y pedagógicos, a fin que respondan a los requerimientos de rehabilitación de menores discapacitados;
+- Que existe una acentuada dispersión de recursos humanos, económicos, programáticos y operativos en el programa de rehabilitación de los impedidos, que no condice con la aplicación de políticas uniformes, ni es respuesta a los requerimientos colectivos o individuales que permita lograr niveles óptimos de atención de los menores discapacitados; ni el país cuenta con el número suficiente de profesionales especializados o técnicos calificados en la rehabilitación de menores;
+- Que el Decreto Supremo Nº 22169 de 11 de abril de 1989 creó el Instituto Nacional de Desarrollo Infantil, bajo tuición de la Junta Nacional de Solidaridad y Desarrollo Social, como organismo rector especializado facultado para formular políticas y aplicar técnicas científicas en protección, desarrollo y rehabilitación física y moral, salud, asi como educación, en favor del menor impedido, en base a varias instituciones existentes y con participación de los ministerios tanto de Educación y Cultura como Previsión Social y Salud Pública en su estructura administrativa funcional;
+- Que el Instituto Nacional de Desarrollo Infantil opera en forma eficaz, en la realidad, como una dependencia de la Junta Nacional de Solidaridad y Desarrollo Social, con cooperación de los mencionados ministerios, sin que hubiera sido constituida nunca la compleja estructura administrativa y funcional formulada por el Decreto Supremo Nº 22169, que ha demostrado ser innecesaria;
+- Que es preciso dotar al Instituto Nacional de Desarrollo Infantil con la mayor funcionalidad y operatividad, para el cumplimiento de sus importantes fines.
+EN CONSEJO DE MINISTROS,
+DECRETA:
