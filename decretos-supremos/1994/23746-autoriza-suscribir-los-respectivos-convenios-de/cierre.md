@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Hacienda y Desarrollo Económico así como Desarrollo Humano quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los diecisiete días del mes de marzo de mil novecientos noventa y cuatro años.
+Fdo. VICTOR HUGO CARDENAS CONDE PRESIDENTE CONSTITUCIONAL INTERINO DE LA REPUBLICA, Jorge Gumucio Granier MIN. SUPLENTE DE RR. EE. Y CULTO, Germán Quiroga Gómez, Antonio Céspedes Toro, Carlos Sánchez Berzain, Carlos Morales Guillén, Ramiro Ortega Landa, MIN. SUPLENTE DE HACIENDA Y DESARROLLO ECONÓMICO, Enrique Ipiña Melgar, MIN. SUPLENTE DE DESARROLLO HUMANO, Alfonso Kreidler Guillaux MIN. SUPLENTE DE DESARROLLO SOSTENIBLE Y MEDIO AMBIENTE, Reynaldo Peters Arzabe, Mauricio Antezana MIN. SUPLENTE DE COMUNICACION SOCIAL.
