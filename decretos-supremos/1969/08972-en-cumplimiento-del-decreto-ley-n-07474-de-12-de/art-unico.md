@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En cumplimiento del Decreto Ley Nº 07474 de 12 de enero de 1966 y del Decreto Supremo Nº 08905 de 27 de agosto de 1969, adjudícase el contrato relativo al establecimiento de una fundición y planta de refinería de bismuto en el distrito de Telamayu, a la firma Belga SOCIETE ANONYME PRB, en las condiciones establecidas en el texto adjunto, autorizándose la Presidente y Gerente General de la Corporación Minera de Bolivia, la suscripción del contrato.
