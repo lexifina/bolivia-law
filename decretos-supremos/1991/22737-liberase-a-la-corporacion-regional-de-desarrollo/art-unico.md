@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Libérase a la Corporación Regional de Desarrollo de Chuquisaca, CORDECH, del pago del gravamen aduanero consolidado sobre la importación de equipos, maquinarias, vehículos, materiales de construcción, insumos y otros, que adquiera con cargo a los préstamos concedidos por el Fondo Internacional de Desarrollo Agrícola FIDA y el Fondo OPEC para el Desarrollo Internacional destinados al Proyecto de desarrollo agrícola del Sur de Chuquisaca, de acuerdo con los artículos 35, 37 y 38 del Decreto Supremo Nº 22225 de 13 de junio de 1.989.
