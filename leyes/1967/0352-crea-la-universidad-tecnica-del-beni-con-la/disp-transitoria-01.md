@@ -1,0 +1,2 @@
+# Artículo transitorio único
+Artículo transitorio Único.- El Comité Por Universidad Beniana, creado en Trinidad y actualmente en funcionamiento, queda facultado para realizar los trámites necesarios a la organización y funcionamiento de la Universidad Técnica “Gral. José Ballivián”, incluyendo el nombramiento provisional de sus autoridades. Posesionadas que sean las autoridades universitarias dicho Comité cesará en sus funciones.
