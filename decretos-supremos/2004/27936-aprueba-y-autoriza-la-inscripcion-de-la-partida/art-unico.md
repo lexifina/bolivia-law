@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba y autoriza la inscripción de la Partida 46200 “Estudios y Proyectos para Inversión para Construcciones de Bienes de Dominio Público”, a favor del proyecto: Construcción camino Tihumayu - Roldana - Heredia, por un monto de Bs.148.426.- (CIENTO CUARENTA Y OCHO mil CUATROCIENTOS veintiséis 00/100 BOLIVIANOS), de conformidad a lo establecido por el Articulo 8 del Decreto Supremo Nº 27327.
