@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con la atribución conferida por el Artículo 59°, numeral 12°, de la Constitución Política del Estado, se aprueba la adhesión de Bolivia a la “Convención sobre la Prevención y el Castigo de Delitos contra Personas Internacionalmente Protegidas, inclusive los Agentes Diplomáticos”, aprobada por la Asamblea General de las Naciones Unidas, el 14 de diciembre de 1973.
