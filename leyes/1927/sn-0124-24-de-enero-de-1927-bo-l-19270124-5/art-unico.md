@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Los residuos de escorias, relaves y otros desperdicios de ingenios que tengan ley de estaño que no exceda del veinte por ciento, abonarán un derecho de exportación de cinco chelines por tonelada, debiendo ser este el único impuesto, no pudiendo gravarse con otros departamentales o de otra índole. Cuando la ley fuere superior de veinte por ciento, se considerarán como medias barrillas y en este caso pagarán el impuesto general que reconocen los minerales de estaño.
