@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Industria, Comercio y Turismo así como de Finanzas, quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veintidós días del mes de noviembre de mil novecientos ochenta y nueve años.
+Fdo. JAIME PAZ ZAMORA, Carlos Iturralde Ballivian, Guillermo Capobianco Ribera, Gustavo Fernández Saavedra, Hector Ormachea Peñaranda, David Blanco Zabala, Mariano Baptista Gumucio, Willy Vargas Vacaflor, Guido Cespedes Argandoña, Oscar Zamora Medinacelli, Guillermo Cuentas Min. P. S. y Salud Pública a. i., Walter Soriano Lea Plaza, Mauro Bertero Gutierrez, Angel Zannier Claros, Elena Velasco de Urresti, Manfredo Kempff Suárez, Luis Gonzales Quintanilla, Guillermo Fortún Suárez
