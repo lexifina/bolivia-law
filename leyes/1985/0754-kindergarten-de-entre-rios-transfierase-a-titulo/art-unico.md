@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Homologar la Ordenanza Municipal Nº 4/83, de fecha 27 de junio de 1983, dictada por la H. Alcaldía Municipal de Entre Ríos, provincia O'Connor del departamento de Tarija, mediante la cual se transfiere a título de donación a favor del Ministerio de Educación y Cultura, y con destino a la construcción del kindergarten de esa localidad, un lote de terreno de propiedad Municipal ubicado entre las calles Sucre y Ayacucho, con una extensión de 2.094, 02 m2.
