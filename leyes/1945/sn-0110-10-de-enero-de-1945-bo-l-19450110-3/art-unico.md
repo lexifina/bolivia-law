@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Exonérase del pago del impuesto catastral durante cinco años, a partir de 1945, a todas las propiedades perjudicadas por el río san Juan del Oro desde el Purón hasta Sivinculla de la provincia Sud Cinti. En igual forma a las propiedades perjudicadas por la quebrada Quirpinchaca, cantón Yotala de la provincia Oropeza, previa calificación de los daños sufridos por las autoridades administrativas, departamentales y municipales.
