@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- La prestación vial de la jurisdicción de Pocona, durante el año 1927, se adjudica a la H. Junta Municipal de dicho pueblo, con destino al ensanche y conclusión de los trabajos de apertura del nuevo camino, iniciada por la citada Junta, por las alturas de la quebrada del río Pocona y que partiendo de Chaqui- laguna se dirige al pueblo indicado por el lugar de Pesquería.
