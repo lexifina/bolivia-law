@@ -1,0 +1,11 @@
+# Encabezado
+HUGO BANZER SUAREZ
+PRESIDENTE DE LA REPÚBLICA
+CONSIDERANDO:
+- Que en sujeción a lineamientos y beneficios determinados en la Ley Nº 1962 de 23 de marzo de 1999 sobre la declaratoria en emergencia al sector agropecuario, agroindustrial y agroexportador, así como a la pequeña agricultura y pequeña economía campesina, en fecha 23 de julio de 1999 fue promulgado el Decreto Supremo Nº 25462, por el cual se define a los beneficiarios de la Ley Nº 1962, las instituciones y entidades que aplicarán los beneficios, y procedimientos de reprogramación y cancelación de deudas.
+- Que el Decreto Supremo Nº 25462 en su artículo 5, dispone la transferencia a la Unidad BAB del Fondo de Desarrollo Campesino de la cartera otorgada a pequeños agricultores y productores campesinos, con saldos iguales o menores a cinco mil 00/100 dólares americanos ($US 5.000), de las entidades e instituciones detalladas en su artículo 4, con excepción del Banco Central de Bolivia, en un plazo no mayor a seis meses (6) a partir de su publicación.
+- Que el artículo 7 del citado Decreto Supremo, determina que para la reliquidación del capital adeudado, se acreditará a capital todos los pagos efectuados por concepto de intereses corrientes y penales, hasta la fecha de promulgación de esa norma, pudiendo estos resultar mayores al capital adeudado.
+- Que el artículo 16 del Decreto Supremo Nº 25462, dispone que la cartera de créditos administrada por la Secretaría Ejecutiva del Programa PL-480, con destino al sector agropecuario y con saldos de capital mayores a cinco mil 00/100 dólares americanos ($US.5000) será transferida a la Unidad BAB del Fondo de Desarrollo Campesino en un plazo no mayor a seis (6) meses de la publicación de la presente norma.
+- Que es necesario ampliar y modificar parcialmente los artículos 5, 7 y 16 del Decreto Supremo Nº 25462, así como reglamentar otros temas que hacen a la pronta y ecuánime aplicación de los beneficios dispuestos en la Ley Nº 1962, con la finalidad de otorgar una mayor operatividad a las transferencias de las carteras a favor de la Unidad BAB del Fondo de Desarrollo Campesino, que resulten en una ejecución integral y de mayor cobertura de los beneficios de condonaciones y reprogramaciones en favor de los pequeños agricultores y prestatarios campesinos.
+EN CONSEJO DE MINISTROS,
+DECRETA:
