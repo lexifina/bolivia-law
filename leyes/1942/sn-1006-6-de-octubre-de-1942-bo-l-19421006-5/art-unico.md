@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Los Comités creados por las leyes de 9 de enero y 4 de septiembre de 1941, para que se encarguen de la apertura de una Avenida entre la Plaza Uriondo y el río Guadalquivir y la construcción de un Balneario en el lugar denominado "El Morro" de la ciudad de Tarija, quedan integrados, además del personal que en dichas leyes se indica, con dos vecinos notables, que designara la Junta Vecinal del Barrio, en el que se ejecutarán dichas obras.
