@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se adiciona al artículo 4° de la Ley que otorga concesión de apertura de un camino de Chililaya al Huanay á los señores Maurice Frochot y José Gonzales Quint, las siguientes frases: es obligatorio para los concesionarios invertir los fondos provenientes del peaje, en la apertura de vías seccionales, después de pasados quince meses de la conclusión del camino principal.
