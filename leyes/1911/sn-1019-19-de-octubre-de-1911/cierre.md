@@ -1,0 +1,7 @@
+# Cierre
+Comuníquese al Poder Ejecutivo para los fines constitucionales Sala de sesiones del H. Congreso Nacional. La Paz, á 17 de septiembre de 1911.
+MACARIO PINILLA. A. S. SAAVEDRA.
+Moisés Ascarrunz Ricardo Ayala. Lobada, Senador Secretario. D. S.
+Luis Pizarro, D. S
+Por tanto: la promulgo para que se tenga y cumpla como ley de la Republica. Palacio del Supremo Gobierno en la cuidad de La Paz, a los diecinueve días del mes de octubre de mil novecientos once años.
+ELIODORO VILLAZON Anibal Capriles
