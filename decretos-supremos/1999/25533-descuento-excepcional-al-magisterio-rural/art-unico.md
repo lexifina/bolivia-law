@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- ( Descuento excepcional al Magisterio Rural) Autorízase con carácter de excepción al Ministerio de Educación, Cultura y Deportes, proceda al descuento voluntario de Bs.- 10 (DIEZ 00/100 BOLIVIANOS) por única vez al Magisterio Rural de Bolivia, en la planilla del mes de septiembre del presente año; los mismos que serán destinados en beneficio de los maestros rurales afectados y heridos por el incendio ocurrido en Ascensión de Guarayos y San Ignacio de Moxos.
