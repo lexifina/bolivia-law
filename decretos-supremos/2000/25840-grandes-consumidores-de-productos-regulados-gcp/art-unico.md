@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se declara ZONA DE EMERGENCIA al Departamento de Cochabamba y se encomienda al Prefecto como máxima autoridad de ese Departamento, tome las acciones necesarias para la ejecución de un Plan de Emergencia que permita el cumplimiento del Plan Operativo Anual y los niveles de inversión y ejecución presupuestaria programados para la presente gestión, en procura de lograr la estabilidad social y la reactivación económica de esa región del país.
