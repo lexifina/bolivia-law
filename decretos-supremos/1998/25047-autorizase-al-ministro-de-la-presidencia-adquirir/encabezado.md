@@ -1,0 +1,11 @@
+# Encabezado
+HUGO BANZER SUAREZ
+PRESIDENTE DE LA REPUBLICA
+CONSIDERANDO:
+- Que es premiosa necesidad de la Presidencia de la República la ampliación del Palacio de Gobierno de la ciudad de La Paz, utilizando los terrenos adyacentes y el vetusto inmueble denominado Casa Alencastre 1821 de la calle Ayacucho esquina Potosí, propia del Seminario San Jerónimo, para la óptima instalación y funcionamiento de sus dependencias y como contribución al ornato de la ciudad;
+- Que la Municipalidad de La Paz ha proyectado la urgente construcción de la Plaza Consistorial en el terreno que tiene frente a su sede, necesitando además por su insuficiencia adquirir el inmueble contiguo situado en la calle Colón número 374 de propiedad del Tesoro General de la Nación, para concretar su proyecto que embellecerá como zona verde a la ciudad;
+- Que la Alcaldía Municipal de La Paz, con el interés de concretar los proyectos señalados, procederá a la adquisición del inmueble Alencastre 1821 conforme a sus atribuciones que la Ley Orgánica de Municipalidades el otorga, con destino exclusivo a la Presidencia de la República para la ampliación del Palacio de Gobierno. Los recursos para el pago de la adquisición provendrán de la coparticipación de la Municipalidad de la ciudad de La Paz, en las regalías e impuestos que el correspondan del Tesoro General de la Nación;
+- Que la Municipalidad de La Paz, debidamente autorizada por su Concejo Municipal, transferirá a la Presidencia de la República adicionalmente el terreno de 197 mts2 que tiene en la calle Ayacucho, sin salida, contiguo al Palacio de Gobierno;
+- Que la Presidencia de la República y el Ministerio de Educación Cultura y Deportes, luego de reubicar las dependencias de la Sociedad Coral Boliviana y la Orquesta Sinfónica Nacional, transferirán a su vez a la Municipalidad de La Paz mediante el Ministerio de Hacienda, en contraprestación, el inmueble ubicado en la calle Colón número 374 de propiedad del Tesoro General de la Nación, cuyo precio de la transferencia quedará compensado con el valor equivalente de la casa Alencastre 1821 a adquirir, y del terreno de 197 m2 de superficie contiguo al Palacio de Gobierno, apreciando los valores catastrales de los tres inmuebles objeto de la presente disposición.
+EN CONSEJO DE MINISTROS,
+DECRETA:
