@@ -1,0 +1,10 @@
+# Estructura
+Título I: Disposiciones generales  [Artículo 1]
+  Capítulo I: Objeto de la Ley, principios institucionales, definiciones y ámbito de aplicación  [Artículo 1]
+Título II  [Artículo 4]
+  Capítulo I: De la organizacion  [Artículo 4]
+  Capítulo II: De la direccion y capitanias  [Artículo 5]
+  Capítulo III: De las funciones y competencias  [Artículo 8]
+Título III  [Artículo 10]
+  Capítulo II: Del patrimonio y recursos financieros  [Artículo 10]
+  Capítulo II: De las disposiciones transitorias  [Artículo 12]
