@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Los fondos y recursos provenientes de los varios impuestos creados por ley para servir el empréstito o empréstitos destinados a la construcción de alcantarillados en las ciudades de Cochabamba, Potosí y Oruro, serán recaudados por el Tesoro Nacional y depositados en cuenta especial en el Banco que mejores condiciones ofrezca, a orden de los respectivos Tesoros Departamentales, sin que en ningún caso tales recursos puedan ser empleados en objeto distinto al de su destino.
