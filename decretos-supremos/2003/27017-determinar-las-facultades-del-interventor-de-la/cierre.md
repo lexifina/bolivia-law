@@ -1,0 +1,4 @@
+# Cierre
+El Señor Ministro de Servicios y Obras Públicas, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno en la ciudad de La Paz a los veintiocho días del mes de abril del año dos mil tres.
+Fdo. CARLOS D. MESA GISBERT, PRESIDENTE INTERINO DE LA REPUBLICA, José Guillermo Justiniano Sandoval Ministro de la Presidencia e Interino de RR. EE. y Culto, Minería e Hidrocarburos, Yerko Kukoc del Carpio, Freddy Teodovich Ortiz, Julio Loayza Cossio Ministro Interino de Hacienda, Carlos Alberto Zamora Ministro Interino de Desarrollo Sostenible, José Núñez del Prado Ministro Interino de Desarrollo Económico, Marcelo Blanco Quintanilla Ministro Interino de Servicios y Obras Públicas, Pánfilo Yapu Condo Ministro Interino de Educación, Félix Sandoval Ríos Ministro Interino de Salud y Deportes, Juan Walter Subirana Suárez, Carlos Sánchez Escobar Ministro Interino de Asuntos Campesinos, Indígenas y Agropecuarios.
