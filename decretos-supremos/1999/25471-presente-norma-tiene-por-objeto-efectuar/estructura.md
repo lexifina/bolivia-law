@@ -1,0 +1,12 @@
+# Estructura
+Capítulo I: Objeto  [Artículo 1]
+Capítulo II: Presidencia de la Republica  [Artículo 2]
+Capítulo III: Ministerio de Relaciones Exteriores y Culto  [Artículo 3]
+Capítulo IV: Ministerio de la Presidencia  [Artículo 4]
+Capítulo V: Ministerio de Gobierno  [Artículo 6]
+Capítulo VI: Ministerio de Salud y Prevision Social  [Artículo 7]
+Capítulo VII: Ministerio de Agricultura, Ganaderia y Desarrollo Rural  [Artículo 9]
+Capítulo VIII: Ministerio de Desarrollo Sostenible y Planificacion  [Artículo 12]
+Capítulo IX: Ministerio de Comercio Exterior e Inversion  [Artículo 15]
+Capítulo X: Disposiciones complementarias para la administracion departamental  [Artículo 17]
+Capítulo XI: Disposiciones finales  [Artículo 19]
