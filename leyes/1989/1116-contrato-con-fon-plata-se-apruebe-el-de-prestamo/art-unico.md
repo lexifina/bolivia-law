@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al artículo 59 atribución 5º. de la Constitución Política del Estado, apruébase el Contrato de Préstamo BOL-09/89, suscrito por la República de Bolivia y el Presidente del Directorio del Fondo Financiero para el Desarrollo de la Cuenca del Plata (FONPLATA) suscrito el 31 de enero de 1989, por la suma de $us 8.280.000.-, para la ejecución de las obras de pavimentación de la carretera Totacoa - Puente Méndez, ubicada en la provincia Oropeza del departamento de Chuquisaca con una longitud de 30 kilómetros.
