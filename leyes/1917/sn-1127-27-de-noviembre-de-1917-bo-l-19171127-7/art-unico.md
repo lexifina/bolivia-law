@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase el Protocolo suscrito en La Paz, el 25 de agosto de 1916, por el Ministro de Relaciones Exteriores de Bolivia, Excelentísimo señor Víctor E. Sanjinés y el Enviado Extraordinario y Ministro Plenipotenciario del Perú, Excelentísimo señor Felipe de Osma, estableciendo que las demandas de extradición que recíprocamente interpongan ambos gobiernos, deberán ceñirse a lo acordado en el tratado de Caracas de 18 de julio de 1911, y al artículo 20 del igual de Derecho Penal Internacional de Montevideo, de 23 de enero de 1899.
