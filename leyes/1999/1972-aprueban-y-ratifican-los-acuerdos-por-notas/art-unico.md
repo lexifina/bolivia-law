@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al Artículo 59, Atribución duodécima, de la Constitución Política del Estado, se aprueban y ratifican los Acuerdos por Notas Reversales suscritos con la República del Perú relativos a la creación y funcionamiento de la Autoridad Binacional Boliviano - Peruana del Sistema Hídrico del Lago Titicaca, Río Desaguadero, Lago Poopó y Salasar de Coipasa, de Fecha 12 de diciembre de 1992; 18 de mayo y 15 de junio de 1993 y 29 de mayo de 1996.
