@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59°, inciso 5° de la Constitución Política del Estado, apruébase el Contrato de Préstamo Nº 931/SF-BO, firmado entre la República de Bolivia y el Banco Interamericano de Desarrollo, el día 9 diciembre de 1994, en la ciudad de Miami, Florida, Estados Unidos, por la suma de hasta OCHENTA MILLONES 00/100 DOLARES AMERICANOS ($US. 80.000.000.--), destinados a financiar el “PROGRAMA DE REFORMA EDUCATIVA”, a ser ejecutado por la Secretaría Nacional de Educación del Ministerio de Desarrollo Humano.
