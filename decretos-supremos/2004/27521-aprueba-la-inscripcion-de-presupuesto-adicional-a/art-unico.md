@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba la inscripción de presupuesto adicional a favor del Registro Unico Automotor - RUA, en la Partida 252 “Estudios e Investigaciones”, por un monto de Bs.3.068.000.- (TRES MILLONES SESENTA Y OCHO mil 00/100 BOLIVIANOS), financiado con recursos de Donación Externa provenientes del Convenio de Donación TF 028328, para la ejecución de la Segunda Fase del Proyecto “Registro Unico de Administración Tributaria Municipal - RUAT”, de acuerdo a detalle presupuestario adjunto.
