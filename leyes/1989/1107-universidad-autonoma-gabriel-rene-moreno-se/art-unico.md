@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase la transferencia a título gratuito del inmueble situado en las calles “Independencia” esquina “Ballivián” de la ciudad de Montero, de propiedad del Banco del Estado, a favor de la Universidad Autónoma Gabriel René Moreno y con destino al funcionamiento del Instituto Tecnológico dependiente de dicha Universidad. La posesión del inmueble se realizará una vez que la escuela “Guillermo Krusbelt”, se hubiese trasladado al nuevo local que el Fondo Social de Emergencia se encuentra habilitando para dicho establecimiento.
