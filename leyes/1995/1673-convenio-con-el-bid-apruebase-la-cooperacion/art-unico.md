@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59°, atribución 5ta de la Constitución Política del Estado, apruébase el Contrato de Préstamo, suscrito entre la República de Bolivia y el Banco y el Banco Interamericano de Desarrollo (BID), el día 28 de agosto de 1995 en la ciudad de La Paz - Bolivia, por la suma de hasta DOCE MILLONES 00/100 DOLARES AMERICANOS ($US. 12.000.000.-), destinado a financiar el proyecto para la implantación del Registro único Nacional de Población de Bolivia.
