@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Con carácter de excepción y por ésta única vez, libérase a la Federación Boliviana de Fútbol, del pago de impuestos fiscales sobre la venta de pasajes aéreos, así corno del pago de los derechos de aeropuerto (AASANA), para las delegaciones deportivas visitantes de: BRASIL, ARGENTINA, COLOMBIA, VENEZUELA, ECUADOR, PERÚ, CHILE, URUGUAY y PARAGUAY, que intervendrán en el Xo. Campeonato Sudamericano de Fútbol “JUVENTUD DE AMERICA”, a realizarse en nuestro país entre el 22 de enero al 13 de febrero de 1983.
