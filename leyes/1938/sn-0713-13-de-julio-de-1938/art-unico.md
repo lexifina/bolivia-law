@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Facúltase al Poder Ejecutivo, con carácter extraordinario, para tomar las medidas de previsión y represión contra los desmanes y licencias de la prensa nacional de extrema derecha. Esto mientras se dicte una nueva ley de Imprenta que, contemplando la realidad boliviana, de libertades amplias a los órganos de prensa, que por su organización económica y social, sean los verdaderos voceros de la opinión pública. Y, también, se reforme el artículo 4° de la Constitución Política del Estado.
