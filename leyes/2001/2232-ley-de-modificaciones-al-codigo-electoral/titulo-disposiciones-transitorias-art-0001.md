@@ -1,0 +1,2 @@
+# Título: Disposiciones transitorias, Artículo 1
+Artículo 1°.- (Declaración en Vacancia) Como consecuencia del cambio de las estructuras organizativas de las Cortes Departamentales Electorales en lo relativo a la forma de su designación, tiempo de su mando y causales de suspensión y remoción, se declaran en vacancia todos los cargos de las vocalías, debiendo el Honorable Congreso Nacional y el Poder Ejecutivo proceder al nombramiento de las nuevas autoridades de las Cortes Departamentales Electorales, de conformidad con la presente Ley.
