@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al artículo 59, atribución 12° de la Constitución Política del. Estado, se aprueba y ratifica el Protocolo Complementario al Acuerdo entre la República de Bolivia y la República Argentina para el fortalecimiento de la Cooperación en Materia de Defensa y Seguridad Internacionales, suscrito en la ciudad de La Paz, a los 19 días del mes de noviembre de 1996.
