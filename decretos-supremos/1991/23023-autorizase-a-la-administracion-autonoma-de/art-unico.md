@@ -1,0 +1,33 @@
+# Artículo único
+Artículo Único.- Autorízase a la Administración Autónoma de Almacenes Aduaneros, AADAA, efectuar en su presupuesto aprobado gestión 1, 991, el siguiente traspaso intrainstitucional de recursos, por la suma de TRESCIENTOS SESENTA Y UN mil UNO 00/100 BOLIVIANOS (Bs361.001.-):
+| ORGANISMO : | ADMINISTRACION AUTONOMA DE ALMACENES ADUANEROS (A. A. D. A. A.) |
+| RECURSOS : | INGRESOS DE OPERACION |
+| GESTION : | 1991 |
+| PROGRAMA 00 | PARTIDAS NO ASIGNABLES A PROGRAMAS |
+| ACTIVIDAD 01 | PARTIDAS INSTITUCIONALES |
+| CODIGO | DESCRIPCION | MONTO |
+| 600 | SERVICIOS DE LA DEUDA PUBLICA Y DISMINUCION DE OTROS PASIVOS | 361.001 |
+| 630 | Disminución de cuentas a pagar acorto plazo | 361.001 |
+| 633 | Disminución de cuentas a pagar acorto plazo por sueldos y salarios | 361.001 |
+|  | TOTAL | 361.001 |
+| PROGRAMA 10 | SERVICIO DE RECEPCION, ALMACENAJE, CUSTODIA Y DESPACHO DE CARGA |
+| ACTIVIDAD 01 | DIRECCION, SUPERVISION Y COORDINACION |
+| 100 | SERVICIOS PERSONALES | 99.317 |
+| 110 | Empleados Permanentes | 99.317 |
+| 115 | Primas | 99.317 |
+|  | SUB - TOTAL | 99.317 |
+| PROGRAMA 10 | SERVICIO DE RECEPCION, ALMACENAJE, |
+| CUSTODIA Y DESPACHO DE CARGA |
+| ACTIVIDAD 02 | SERVICIO EXTERNO |
+| 100 | SERVICIOS PERSONALES | 42.584 |
+| 110 | Empleados Permanentes | 42.584 |
+| 115 | Primas | 42.584 |
+|  | SUB - TOTAL | 42.584 |
+| PROGRAMA 10 | SERVICIO DE RECEPCION, ALMACENAJE, |
+| CUSTODIA Y DESPACHO DE CARGA |
+| ACTIVIDAD 03 | SERVICIO INTERNO NACIONAL |
+| 100 | SERVICIOS PERSONALES | 219.100 |
+| 110 | Empleados Permanentes | 219.100 |
+| 115 | Primas | 219.100 |
+|  | SUB - TOTAL | 219.100 |
+|  | TOTAL : | 361.001 |
