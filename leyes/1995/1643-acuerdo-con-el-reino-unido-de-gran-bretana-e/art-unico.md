@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59, atribución 12º de la Constitución Política del Estado, se aprueba el Acuerdo entre el Gobierno de Bolivia y el Gobierno del Reino Unido de Gran Bretaña e Irlanda del Norte, para evitar la doble imposición y la prevención de evasión fiscal con relación a los impuestos sobre la renta y el patrimonio, suscrito en la ciudad de La Paz, el 3 de noviembre de 1994.
