@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Modificanse los artículos 7, 8, 17, 22, 33, 45, 46, 48, 51, 53, 80, 83, 86, 113, 119, 120, 123, 144, 145, 147, 149, 150, 151, 163, 164, 166, 203, 205, 207, 221, 223, 239, 240, 241, 286, 299, 305 y 320 del Reglamento aprobado mediante Decreto Supremo Nº 24132 de 27 de septiembre de 1995, de acuerdo al texto contenido en el Anexo I, que forma parte del presente Decreto Supremo.
