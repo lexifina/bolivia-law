@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En cumplimiento a lo dispuesto por el Decreto Supremo Nº 25134 de 21 agosto de 1998 y atribuciones conferidas mediante Ley Nº 2042 de Administración Presupuestaría de 21 de diciembre de 1999, se aprueba el reglamento operativo de débito directo de recursos de las prefecturas de departamento al Servicio Nacional de Caminos, a objeto de cumplir con los compromisos pari - passu contraídos por el Estado con organismos de financiamiento, el mismo que en anexo forma parte del presente decreto supremo.
