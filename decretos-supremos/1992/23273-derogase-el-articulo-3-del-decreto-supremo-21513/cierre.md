@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Finanzas así como Trabajo y Desarrollo Laboral quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veintidós días del mes de septiembre de mil novecientos noventa y dos años.
+Fdo. JAIME PAZ ZAMORA, Manfredo Kempff Suárez Min. RR . EE. y Culto a. i., Carlos A. Saavedra Bruno, Gustavo Fernández Saavedra, Alberto Saenz Klinski, Jorge Landívar Roca, Flavio Escobar Min. Planeamiento y Coordinación a. i., Marcelo Montero Min. Finanzas a. i., Hedim Céspedes Cossio, Carlos Aponte Pinto, Roberto Camacho Sevillano Min. Exportaciones y Competitividad Económica a. i., Oscar Zamora Medinacelli, Edgar Pozo Min. Previsión Social y Salud Pública a. i., Alvaro Rejas Villaroel, Oswaldo Antezana Vaca Diez, Alfonso Saavedra Bruno Min. Energía e Hidrocarburos a. i., Fernando Kieffer Guzmán, Jaime Céspedes Toro.
