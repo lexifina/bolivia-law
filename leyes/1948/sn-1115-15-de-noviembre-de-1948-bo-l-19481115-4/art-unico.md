@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El Impuesto fiscal a la testamentaría del que fue Domingo Soligno, se destina en la proporción del ochenta por ciento (80%) a la conclusión del Pabellón de Broncopulmcnares de la ciudad de La Paz, y el veinte por ciento (20%) restante a la iniciación de los trabajos del puente monumental que unirá las zonas de Sopocachi y Miraflores, a la altura de la plaza Isabel La -Católica; el impuesto a la testamentaría del que fué José María Velasco se destina en su integridad al Pabellón de Bronco-Pulmonares.
