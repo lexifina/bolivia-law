@@ -1,0 +1,7 @@
+# Encabezado
+Ley Nº 0428
+GRAL. RENE BARRIENTOS ORTUÑO
+PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+Por cuanto, el Congreso Nacional ha sancionado la siguiente Ley:
+EL HONORABLE CONGRESO NACIONAL,
+DECRETA:
