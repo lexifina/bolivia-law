@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se vota la suma de Bs. 3,000.- y como única subvención al Club "The Strongest Deportivo", de la ciudad de La Paz, que debe viajar a la de Arequipa, con ocasión de solemnizar las fiestas del Centenario de la Batalla de Ayacucho. La erogación se imputará a la Ley de 26 de noviembre último. El Capitán de dicho Club recibirá la suma, para los gastos de representación, viaje y estadía en aquella ciudad con cargo de cuenta al Director del Tesoro Nacional.
