@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Votase como Presupuesto Adicional de Potosí, de la presente gestión, el siguiente: INGRESOS Párrafo "D" Ingresos con fines especiales. ítem 24 - Superávits Gestión 1941 Bs. 110.000.-- EGRESOS Párrafo "K" Gastos complementarios. ítem 131 (a), - Bonificaciones al personal administrativo. . .. . .. .. . . .. .. .. .. . .. .. . . .. .. . Bs. 110.000._ _________________ Sumas iguales. .. .. .. .. . .. .. .. .. .. .. .. . .. .. . Bs. 110.000.-- 110.000.--
