@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59°, atribución 5º., de la Constitución Política del Estado, apruébase el Contrato de Préstamo suscrito entre la República de Bolivia y la Corporación Andina de Fomento, el 30 de Noviembre de 2000, en la República de Bolivia, por la suma de hasta QUINCE MILLONES DE DOLARES AMERICANOS ($US. 15.000.000.-), destinados a financiar el PROGRAMA DE EMERGENCIA DE INFRAESTRUCTURA VIAL.
