@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Destínase el producto del impuesto a la sucesión del que fue señor Anselmo Hernández a la adquisición de útiles y muebles para la nueva Facultad de Ciencias Económicas y Financieras de la Universidad de Chuquisaca, y el de la sucesión del que fue señor Germán Zelada a la construcción del hospital en la Villa de Yotala. La parte del impuesto de la sucesión Hernández, que recaiga sobre las propiedades situadas en el departamento de Potosí será destinada a la compra de muebles para la Universidad de aquella capital.
