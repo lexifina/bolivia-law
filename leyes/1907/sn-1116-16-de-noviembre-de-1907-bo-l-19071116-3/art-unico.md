@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se vota una partida suplementaria de doscientos quince mil bolivianos en el Presupuesto Nacional, para atender á los gastos enunciados en el Mensaje del Ejecutivo de 15 de octubre del presente año, referente á los servicios Legislativo, por noviembre y diciembre, de Relaciones Exteriores, de Gobierno y Fomento, de Guerra y de Colonias y Agricultura, correspondientes á la actual gestión.
