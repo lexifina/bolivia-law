@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59 atribución 5º. de la Constitución Política del Estado, apruébase el Contrato de Préstamo, suscrito entre la República de Bolivia y el Fondo Nórdico de Desarrollo el día 15 de agosto de 1991, en el Helsinski Finlandia, por la suma de hasta CUATRO MILLONES DERECHOS ESPECIALES DE GIRO (DEG 4.000.000.-) (equivalente a $us. 5.329.000.-) destinados a cofinanciar el Programa de Generación, Transmisión y Distribución de Energía Eléctrica a ser ejecutado por la Empresa Nacional de Electricidad (ENDE).
