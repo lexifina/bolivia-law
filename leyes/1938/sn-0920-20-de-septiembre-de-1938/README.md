@@ -1,0 +1,14 @@
+# Ley de 20 de septiembre de 1938
+
+Promulgación: 1938-09-20. En vigor (fecha del registro): 1938-09-20 (promulgation).
+
+Mercados Seccionales.-Se autoriza préstamos hasta dos millones de bolivianos, con destino a la construcción de éstos.
+
+Texto tal como fue promulgado, de LexiVox: https://www.lexivox.org/norms/BO-L-19380920.html
+
+| Archivo | Disposición |
+| --- | --- |
+| [encabezado.md](encabezado.md) | Encabezado |
+| [art-0001.md](art-0001.md) | Artículo 1 |
+| [art-0002.md](art-0002.md) | Artículo 2 |
+| [cierre.md](cierre.md) | Cierre |
