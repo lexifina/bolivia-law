@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba el Convenio de Crédito No 2013-80 suscrito en fecha 4 de agosto de 1989, entre la República de Bolivia y la Asociación Internacional de Fomento AIF. por VEINTISEIS MILLONES QUINIENTOS MIL Derechos Especiales de Giro DEG. 26.500.000.- con destino a financiar el Proyecto de Rehabilitación del Sector Minero, integrado por los Convenios de los Proyectos de COMIBOL y el Banco Central de Bolivia.
