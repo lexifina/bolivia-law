@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Los funcionarios administrativos dependientes del Ministerio de Cultura, que cuenten a la fecha del presente Decreto con 5 años de servicio prestados a los Ministerios de Educación y Cultura indistintamente, tiene derecho a ser inscritos en el Escalafón, Categorizaciones y Ascensos de Categoría, previo cumplimiento del Art.16 del Registro del Escalafón Nacional. El Ministro de Estado en el Despacho de Educación, queda encargado de la ejecuución y cumplimiento del presente Decreto.
