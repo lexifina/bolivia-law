@@ -1,0 +1,10 @@
+# Estructura
+De la soberanía y del gobierno  [Artículo 26]
+Del Poder Legislativo  [Artículo 28]
+Del Congreso  [Artículo 50]
+De la Cámara de Senadores  [Artículo 55]
+De la Cámara de Representantes  [Artículo 60]
+Del Poder Ejecutivo  [Artículo 65]
+El Poder Judicial  [Artículo 82]
+Del régimen interior  [Artículo 93]
+De la reforma de la Constitución  [Artículo 97]
