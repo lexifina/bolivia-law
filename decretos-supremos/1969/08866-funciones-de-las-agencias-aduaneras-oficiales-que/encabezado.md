@@ -1,0 +1,18 @@
+# Encabezado
+Decreto Supremo Nº 08866
+LUIS ADOLFO SILES SALINAS
+PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+CONSIDERANDO:
+- Que, el país tiene suscritos con las Repúblicas limítrofes, convenios sobre libre e irrestricto tránsito de mercaderías de y para Bolivia;
+- Que, en ejecución de dichos convenios, el país mantiene en puertos y lugares de tránsito de mercaderías de y para Bolivia, Agencias Aduaneras, que desempeñan simultáneamente las funciones de Consulados;
+- Que, en la práctica, a causa de los objetivos diferentes emergentes de la doble función atribuída a las citadas Agencias, no han satisfecho los propósitos de un oportuno, económico y eficiente despacho y movilización de la carga boliviana de importación y exportación, resultando por tanto conveniente el desdoblamiento funcional que permita la especialización de los respectivos servicios consulares y aduaneros, con los consiguientes beneficios para el Estado y el público usuario;
+- Que, la falta de personal especializado en las predichas Agencias Aduaneras, su insuficiencia financiera, la carencia de equipo de trabajo y otros factores de orden administrativo, obligan a empresas estatales y paraestatales a mantener en puertos y lugares de operación de tránsito de mercaderías, oficinas aduaneras propias a costos elevados que afectan sus respectivos presupuestos;
+- Que, en consecuencia, es conveniente reorganizar las Agencias Consulares y Aduaneras precitadas, dotándolas de una nueva estructura administrativa, equipo de trabajo adecuado y suficientes recursos financieros y personal técnico que respondan plenamente a las exigencias del comercio internacional del país;
+- Que, por los antecedentes acumulados sobre la materia, se establece que los aludidos Convenios internacionales y los derechos que derivan de ellos son ejercitados por Bolivia en forma limitada, sometiendo su comercio internacional a inadecuadas, gravosas y dilatorias prácticas portuarias y métodos de trabajo rutinarios;
+- Que, de otra parte, las Agencias Aduaneras Privadas, cuyas funciones se concretan al reembarque de las mercaderías en los puertos y lugares de tránsito de carga boliviana de importación, han elevado exageradamente las tarifas por la prestación de sus servicios, determinando recargos injustificados en el costo de dichos bienes;
+- Que, conforme al derecho de libre tránsito que el acuerdan los Convenios internacionales que tiene suscritos el país con las Repúblicas vecinas, corresponde al Supremo Gobierno tomar las providencias adecuadas con la finalidad de proteger la mercadería destinada a Bolivia de daños, pérdidas, demora, gravámenes injustificados y otras incidencias que vienen afectándola, con repercusión desfavorable sobre las inversiones de divisas que supone el comercio internacional.
+CONSIDERANDO:
+- Que, por Decreto Ley Nº 7230 de 30 de junio de 1965 se ha creado la Administración Autónoma de Almacenes Aduaneros, entidad independiente y especializada con las funciones de recibir, almacenar, clasificar, custodiar, proteger, entregar, cuidar de su transporte, embarcar y reembarcar toda la mercadería de importación y exportación del país.
+- Que, dicha entidad por su estructura jurídica, sus sistemas operativos, equipo de trabajo, personal técnico especializado y autarquía económica, es el instrumento adecuado de que dispone el Estado Boliviano para implantar un nuevo sistema técnico, económico y administrativo en las operaciones de despacho de mercadería de y para Bolivia, sin afectar las estipulaciones de convenios internacionales suscritos sobre esta materia.
+EN CONSEJO DE MINISTROS,
+DECRETA:
