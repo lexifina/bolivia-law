@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a lo dispuesto por el Artículo 59, inciso 7) de la Constitución Política del Estado, se autoriza la enajenación de la Aeronave DC-854 F, matrícula CP-2217, a título oneroso, por la modalidad de remate por concurso de propuestas, aplicando las Normas Básicas del Sistemna de Administración de Bienes y Servicios, contenidas en la Resolucón Suprema Nº 216145 de 3 de agosto de 1995.
