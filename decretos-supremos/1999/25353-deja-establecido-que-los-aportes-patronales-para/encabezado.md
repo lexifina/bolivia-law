@@ -1,0 +1,12 @@
+# Encabezado
+HUGO BANZER SUAREZ
+PRESIDENTE DE LA REPÚBLICA
+CONSIDERANDO:
+- Que el Decreto Supremo Nº 24935 de 30 de diciembre de 1997 crea el programa Nacional de Subsidio de Vivienda (PNSV) a cargo del Ministerio de Vivienda y Servicios Básicos;
+- Que este decreto supremo dispone en su artículo 1 que los aportes del 2% patronal y 1% laboral destinados a vivienda de interés social, por disposiciones legales en vigencia, continuarán siendo aportados en los mismos porcentajes por empleadores y trabajadores en la forma y para los fines establecidos en el mismo decreto supremo.
+- Que esta norma, en su artículo 3, crea la Unidad Recaudadora y Administradora de Aportes (URAA), dependiente del Ministerio de Hacienda, unidad que utilizará el aporte patronal del 2% sobre el monto total de los salarios para el financiamiento del PNSV, así como para cancelar obligaciones del Tesoro General de la Nación emergentes de la Ley de Pensiones;
+- Que mediante Ley Nº 1891 de 1 de septiembre de 1998 el Congreso de la Nación aprueba la suscripción del Contrato de Préstamo 1006/SF-BO con el Banco Interamericano de Desarrollo destinado a financiar el “Programa de Apoyo a la Política de Vivienda”. Este Contrato de préstamo establece, en el artículo 4.01 inciso c) de las Normas Generales, que para disponer los recursos destinados al “Subprograma de Mejoramiento de Barrios” se debe contar con recursos del PNSV como contraparte local;
+- Que mediante Ley Nº 1926 de 2 de diciembre de 1998 el Congreso de la Nación aprobó la suscripción del Contrato de Préstamo 1019/SF-BO con el Banco Interamericano de Desarrollo destinado a financiar el “Programa de Ajuste Fiscal y Mantenimiento del Gasto Social”, cuya cláusula 3.05 inciso g) de las Estipulaciones Especiales, establece como condición especial, previa al desembolso del segundo tramo del financiamiento, que se debe presentar evidencia que se encuentren vigentes las medidas legales necesarias para garantizar la disponibilidad de recursos requeridos para el financiamiento del PNSV.
+- Que a objeto de una utilización responsable de los fondos recaudados por la URAA es preciso determinar y reglamentar la proporción de aportes destinados a financiar el PNSV y los que financiarán las obligaciones del Tesoro General de la Nación emergentes de la Ley de Pensiones. El Consejo de Ministros, en ejercicio de las atribuciones establecidas por la Ley Nº 1788 de Organización del Poder Ejecutivo y el Decreto Supremo Nº 24855 que reglamenta la Ley de Organización del Poder Ejecutivo.
+EN CONSEJO DE MINISTROS,
+DECRETA:
