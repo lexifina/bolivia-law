@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Modificando la segunda del Artículo 102 de la Ley General de Bancos, se faculta a las instituciones bancarias del país a computar como una parte de su encaje legal hasta el 35% además de los valores mencionados en dicha ley los "Vales de Aduana 1949" o "Vales Fiscales 1949", a que se refieren el Decreto Supremo de 12 de septiembre de 1949 (Nº 1737) y sus conexos, debiendo los títulos respectivos ser depositados en el Departamento Monetario del Banco Central de Bolivia para establecer el cómputo general.
