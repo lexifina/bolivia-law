@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59°, atribución 5º, de la Constitución Política del Estado, apruébase el contrato de crédito NDF - 358, suscrito entre la República de Bolivia y el Fondo Nórdico para el desarrollo, el 8 de octubre del 2002, por la suma de hasta SIETE MILLONES DE EUROS (EUR 7.000.000.-), destinados a financiar el proyecto de Rehabilitación y Mantenimiento de carreteras, a ser ejecutado por el Servicio Nacional de Caminos.
