@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de Hacienda y Desarrollo Económico quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los dieciséis días del mes de marzo del año dosmil.
+Fdo. JORGE QUIROGA RAMIREZ, PRESIDENTE INTERINO DE LA REPUBLICA, Fernando Messmer Trigo, MINISTRO INTERINO DE RR. EE. Y CULTO, . Franz Ondarza Linares, Walter Guiteras Denis, Jorge Crespo Velasco, Mario Requena Pinto, MINISTRO INTERINO DE HACIENDA, . Juán Antonio Chahin Lupo, Luis Fernando Quiroga Ramírez, MINISTRO INTERINO DE DESARROLLO ECONOMICO, Tito Hoz de Vila Quiroga, Guillermo Cuentas Yañez, Luis Vasquez Villamor, Oswaldo Antezana Vaca Diez, José Luis Carvajal Palma, Carlos Saavedra Bruno, Rubén Poma Rojas, Ronald MacLean Abaroa.
