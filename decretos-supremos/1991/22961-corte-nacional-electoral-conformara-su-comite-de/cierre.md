@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos del Interior Migración Justicia y Defensa Social, Planeamiento y Coordinación así como Finanzas, quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los vienticuatro días del mes de octubre de mil novecientos noventa y un años.
+Fdo. JAIME PAZ ZAMORA, Carlos Iturralde Ballivián, Carlos A. Saavedra Bruno, Gustavo Fernández Saavedra, Alberto Sainz Klinski, Jorge Landívar Roca, Samuel Doria Medina Auza, David Blanco Zabala, Edim Céspedes Cossio, Willy Vargas Vacaflor, Oscar Daza Márquez Min. Industria y Comercio a. i., Oscar Zamora Medinacelli, Mario Paz Zamora, Alvaro Rejas Villarroel Min. Mineria y Metalurgia a. i., Mauro Bertero Gutiérrez, Alejandro Nowotny Min. Energía e Hidrocarburos a. i., Fernando Kieffer Guzmán, Mario Rueda Peña.
