@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado quedan encargados en sus respectivos despachos de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los dos días del mes de mayo de mil novecientos noventa y siete años.
+Fdo. VICTOR HUGO CARDENAS CONDE, PRESIDENTE CONSTITUCIONAL INTERINO DE LA REPÚBLICA, Eduardo Trigo O'Connor d'Arlach, MINISTRO SUPLENTE DE RR. EE. Y CULTO, Victor Hugo Canelas Zannier, Alfonso Erwin Kreidler Guillaux, José Guillermo Justiniano Sandoval, René Oswaldo Blattmann Bauer, Fernando Candia Castillo, Franklin Anaya Vásquez, Moisés Jarmúsz Levy, Alberto Vargas Covarrubias, Cathia Rodríguez Clavijo, MINISTRO SUPLENTE DE COMUNICACION SOCIAL, Edgar Saravia Durnick, MINISTRO SUPLENTE SIN CARTERA, RESPONSABLE DE CAPITALIZACION, Jaime Villalobos Sanjinés.

@@ -1,0 +1,10 @@
+# Encabezado
+VICTOR HUGO CARDENAS CONDE
+PRESIDENTE CONSTITUCIONAL INTERINO DE LA REPÚBLICA
+CONSIDERANDO:
+- Que el Servicio de Asistencia Técnica (S.A.T.) es una institución pública descentralizada de la Secretaría Nacional de Industria y Comercio, de conformidad a lo dispuesto por los decretos supremos Nº 23508 de 22 de mayo de 1993 y Nº 23742 de 14 de marzo de 1994, cuyo objetivo es apoyar al desarrollo del sector privado industrial y en particular al grupo de pequeñas industrias y artesanado, mediante la ejecución de programas de asistencia técnica, capacitación, comercialización y otros, con recursos provenientes del convenio de crédito IDA 2134-BO, suscrito por la República de Bolivia con la Asociación Internacional de Fomento, el 22 de agosto de 1990 y que finaliza el 30 de junio de 1997;
+- Que hay necesidad de continuar, en una segunda fase, las actividades del S.A.T., adecuándolas a las reformas estructurales dispuestas por la ley de descentralización administrativa del Estado y la ley de participación popular, setenta la importancia de fomentar el desarrollo del sector industrial privado del país, constituyéndose el S.A.T. en un instrumento que permita que los pobladores de las áreas deprimidas tengan mejores resultados en sus esfuerzos productivos de carácter industrial y puedan acceder a mejores servicios de asistencia técnica, capacitación, comercialización y otros;
+- Que el Gobierno y el organismo financiador estiman necesario, dada la naturaleza técnica de las actividades del S.A.T. y la importancia de su adecuada implementación, ampliar el período de funciones de quienes dirigen la institución, para garantizar su continuidad y estabilidad y permitir la aplicación en ella de la experiencia técnica e institucional obtenida por su directorio y administración, orientada al cumplimiento eficiente y eficaz de los objetivos planteados de la entidad a corto, mediano y largo plazo;
+- Que es necesario por otra parte, actualizar y recopilar en un sólo cuerpo normativo, todas las disposiciones legales que regulan la vida institucional del S.A.T..
+EN CONSEJO DE MINISTROS,
+DECRETA:
