@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorizase al Ministerio de Educación Cultura y Deportes efectuar los respectivos descuentos por planilla en un monto del uno por ciento (1%) sobre los haberes básicos mensuales, a todo el personal que pertenece a la carrera docente del sector Rural del Magisterio, como apone sindical con destino a su organización matriz por los meses de octubre, noviembre y diciembre del año en curso.
