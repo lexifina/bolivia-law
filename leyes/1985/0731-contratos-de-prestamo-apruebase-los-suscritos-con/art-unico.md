@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueban los contratos de préstamos: Nº 483/OC/BO por $us. 43.800.000.- y Nº 755/SF/BO, por $us. 9.200.000.- para la ejecución del Programa Nacional de Transporte y el Nº 479/OC/BO por $us. 25.000.000.- para el Programa Global del Crédito a la Pequeña y Mediana Minería, suscritos en Washington, distrito de Columbia, Estados Unidos de América el 12 de noviembre de 1984, entre el Banco Interamericano de Desarrollo y el Gobierno de Bolivia.
