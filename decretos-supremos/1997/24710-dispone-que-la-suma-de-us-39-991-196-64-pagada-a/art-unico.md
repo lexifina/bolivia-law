@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se dispone que la suma de TREINTA Y NUEVE MILLONES NOVECIENTOS NOVENTA Y UN MIL CIENTO NOVENTA Y SEIS 64/100 DÓLARES DE LOS ESTADOS UNIDOS DE AMERICA (US 39.991.196.64), pagada a la Empresa Nacional de Electricidad S.A. (ENDE) por la venta de las acciones serie “A” emitidas por la Transportadora de Electricidad S.A.M sea transferida sin compensación en favor del Tesoro General de la Nación.
