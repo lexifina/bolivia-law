@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Constitúyese una comisión estatal de supervigilancia de las obras del gasoducto Santa Cruz-Yacuiba, integrada por un delegado del Ministerio de Minas y Petróleo, un delegado de Yacimientos Petrolíferos Fiscales Bolivianos y un representante de las Fuerzas Armadas de la Nación, que actuará independientemente de las medidas de control y seguridad que, por su cuenta, establecieren las instituciones que utilizarán el gasoducto en el Banco Mundial de Reconstrucción y Fomento.
