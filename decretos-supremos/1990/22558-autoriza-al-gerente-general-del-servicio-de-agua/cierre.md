@@ -1,0 +1,4 @@
+# Cierre
+Los Señores Ministros de Estado en las carteras de Planeamiento y Coordinación, Asuntos Urbanos y Finanzas, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veintisiete días del mes de julio de mil novecientos noventa.
+Fdo. LUIS OSSIO SANJINES, PRESIDENTE CONSTITUCIONAL INTERINO DE LA REPUBLICA, Carlos Iturralde Ballivián, Guillermo Capobianco Ribera, Héctor Ormachea Peñaranda, Gustavo Fernández Saavedra, Enrique García Rodríguez, David Blanco Zabala, Guillermo Fortún Suárez, Mariano Baptista Gumucio, Willy Vargas Vacaflor, Guido Céspedes Argandoña, Oscar Zamora Medinacelli, Mario Paz Zamora, Wálter Soriano Lea Plaza, Mauro Bertero Gutiérrez, Fernando Rodriguez Cornejo Min. Energía é Hidrocarburos a. i., Elena Velasco de Urresti.
