@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorizar al Directorio del Banco Central de Bolivia la transferencia, a título oneroso y por un monto de Bs. 1.466.612.01 correspondiente al valor en libros, del edificio ubicado en la Plaza Colón N' 467 esquina Calle México de la ciudad de, Cochabamba, a favor del Honorable Congreso Nacional para el uso y funcionamiento de la Brigada Parlamentaria de Cochabamba, por tratarse de una transferencia de interés público al Poder Legislativo.
