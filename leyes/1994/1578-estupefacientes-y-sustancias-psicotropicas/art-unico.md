@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a los artículos 59°, atribución 12º de la Constitución Política del Estado, se aprueba y ratifica el Convenio entre los Gobiernos de Bolivia y el Uruguay para la Prevención del Uso Indebido y Represión del Tráfico Ilícito de Estupefacientes, Sustancias Sicotrópicas y sus Precursores y Productos Químicos Específicos, suscrito en La Paz, el 5 de agosto de 1991.
