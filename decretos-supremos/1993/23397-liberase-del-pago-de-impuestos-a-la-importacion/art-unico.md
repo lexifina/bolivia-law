@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Libérase del pago del gravamen aduanero consolidado (GAC), del 0, 5% tributable a AADAA, del 2% por concepto de almacenaje acumulado y del 6% por levantamiento de abandono, a la importación de equipos y materiales provenientes de la donación francesa, destinados a la construcción del Centro de Capacitación del Gas, con un valor de TRESCIENTOS SETENTA mil novecientos SETENTA 43/100 DOLARES AMERICANOS (US$.370 870.43).
