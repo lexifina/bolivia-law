@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al artículo 59°, atribución 5º de la Constitución Política del Estado, apruébase el Convenio de Crédito, suscrito entre la República de Bolivia y la Asociación Internacional de Fomento el día 16 de abril de 1991, en Washington D.C., Estados Unidos de Norteamérica, por la suma de hasta QUINCE MILLONES 00/100 DERECHOS ESPECIALES DE GIRO (DEG. 15.000.000.-), destinados a financiar el Proyecto de Desarrollo y Tecnología Agropecuaria, a ser ejecutado por el Instituto Boliviano de Tecnología Agropecuaria.
