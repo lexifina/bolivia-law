@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se eleva a rango de Ley el Decreto Supremo Nº 23316 de fecha 30 de Octubre de 1992, referente a la permuta de los predios Montecarlo I, Montecarlo II y Jamaica de propiedad de la Universidad Técnica de Beni (U.T.B.) a favor de la comunidad nativa Siriono de “El Eviato”, por el bien inmueble perteneciente al Ex Banco Agrícola, situado sobre la acera oeste de la calle Cochabamba Nº 675, entre María Luisa Viera y Leandro Rocha, de la ciudad de Trinidad - Beni, a favor de la Universidad Técnica de Beni.
