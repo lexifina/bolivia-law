@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Concédase una pensión vitalicia de seiscientos pesos bolivianos ($b. 600.-) mensuales a favor de la señorita Sonia Barriga Añez, inhabilitada físicamente para trabajar, en mérito del que fu su padre el Capitán Enrique Barriga Garrázabal, Héroe Nacional y Defensor de la Patria en las jornadas de “Boqueron” durante la Guerra del Chaco. Esta erogación se imputará en el Capítulo de “Servicio de Obligaciones del Estado” del Presupuesto General de la Nación de cada gestión financiera, a partir de enero de 1968.
