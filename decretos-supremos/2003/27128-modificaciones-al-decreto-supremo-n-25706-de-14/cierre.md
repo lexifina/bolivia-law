@@ -1,0 +1,4 @@
+# Cierre
+Los Señores Ministros de Estado en los Despachos de Hacienda y Desarrollo Económico, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en Palacio de Gobierno de la Ciudad de la Paz, a los catorce días del mes de Agosto del año dos mil tres.
+Fdo. CARLOS D. MESA GISBERT PRESIDENTE CONSTITUCIONAL INTERINO DE LA REPUBLICA, Franklin Anaya Vásquez Ministro Interino de RR. EE. y Culto, José Guillermo Justiniano Sandoval, Yerko Kukoc del Carpio, Carlos Sánchez Berzaín, Javier Comboni Salinas, Erick Reyes Villa Bacigalupi, Jorge Torres Obleas, Carlos Morales Landivar, Jorge Berindoague Alcocer, Hugo Carvajal Donoso, Javier Tórres Goitia Caballero, Adalberto Kuajara Arandia, Guido Añez Moscoso, Dante Pino Archondo, Mir0tha Quevedo Acalinovic.
