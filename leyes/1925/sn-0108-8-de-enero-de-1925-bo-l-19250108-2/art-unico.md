@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Junta Municipal de Arani, departamento de Cochabamba, para la venta en pública subasta y previa tasación de los siguientes inmuebles rústicos y urbanos: Ttacko, Rodeo y Cruzloma; una casa ubicada en la calle Pereira de la capital de aquella provincia y los sitios existentes en la misma calle. El producto de la venta de las expresadas propiedades, será destinado a la instalación del servicio público de luz eléctrica en en la mencionada población de Arani.
