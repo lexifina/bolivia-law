@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Prefectura de La Paz y Municipalidad de Coroico, para que con la facultad que otorga a esta última el inciso 1o. del artículo 152 de la Constitución Política del Estado, pueda gestionar con la Sociedad de Propietarios de Yungas ú otra entidad, la construcción de un hotel en aquella ciudad, cediendo en su caso los terrenos que posee en propiedad en la extensión de 5.000 metros cuadrados en la forma que crea más conveniente a sus intereses.
