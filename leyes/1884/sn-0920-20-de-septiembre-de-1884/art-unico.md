@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase el pacto de trégua celebrado por los plenipotenciarios de la república, señores Belisario Salínas y Belisario Boeto, con el ministro de relaciones exteriores de Chile, señor Aniceto Vergara Albano en Valparaíso a 4 de abril del corriente año, y el protocolo adicional de 8 del misma mes, en la forma de la resolución espedida por el ejecutivo en 8 de mayo siguiente. En su mérito precédase a la ratificación y canje respectivo en la forma de costumbre.
