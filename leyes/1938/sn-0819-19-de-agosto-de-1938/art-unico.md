@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Ratifícase el Tratado con el Brasil sobre salida y aprovechamiento del petróleo boliviano, suscrito en Río de Janeiro el 25 de febrero de 1938 entre el Plenipotenciario boliviano don Alberto Ostria Gutiérrez y el Canciller brasileño don Mario de Pimentel Brandao; aprobándose, asimismo, las notas complementarias de igual fecha, así como las notas reversales cambiadas el 9 de julio de 1938.
