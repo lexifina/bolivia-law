@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase al Ministerio de Hacienda proceda, mediante su Viceministro del Tesoro, a la venta de las acciones que el Banco del Estado, en liquidación, posée en el Banco Exterior de los Andes y de España S.A., conjuntamente con los demás socios accionistas, bajo la modalidad de venta competitiva, a los precios y condiciones más óptimas y convenientes para el Estado boliviano que se pacte en forma conjunta.
