@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En los contratos que el Ejecutivo tenga celebrados o celebrare en lo futuro para la explotación de los yacimientos petrolíferos de reserva fiscal, en participación con el Estado, será válida la cláusula de liberación de todo impuesto nacional, departamental o municipal, durante la vigencia de dichos contratos, exceptuando la participación que la ley asigna al Estado en el producto bruto, el impuesto que grava las utilidades mineras con carácter general y las patentes sobre las pertenencias.
