@@ -1,0 +1,10 @@
+# Estructura
+Capítulo I: Del tribunal del personal  [Artículo 1]
+Capítulo II: De la calificación  [Artículo 3]
+Capítulo III: Jerarquías y límites de grado  [Artículo 14]
+Capítulo IV: Del ascenso del personal  [Artículo 24]
+Capítulo V: La comisión deascensos del ejercito  [Artículo 30]
+Capítulo VI: Condiciones generales requeridas para el ascenso  [Artículo 34]
+Capítulo VII: Condiciones de prioridad para el ascenso  [Artículo 37]
+Capítulo VIII: Del procedimiento de calificaciones  [Artículo 40]
+Capítulo IX: Disposiciones generales  [Artículo 42]
