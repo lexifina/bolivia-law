@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El servicio de prestación vial de los cantones orientales de la provincia de Nor-Chichas, sera aplicado exclusivamente a la construcción de un camino carretero, que partiendo de la villa de Cotagaita, se dirija a la provincia de Cinti por la región de Parinolque y la margen derecha del Río Grande, para ir á empalmar con el camino carretero que actualmente se construye desde la ciudad de Camargo con rumbo dicha Villa Cotagaita.
