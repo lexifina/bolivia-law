@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se instruye a los Ministros de Defensa Nacional, Desarrollo Económico y, Servicios y Obras Públicas preparar en un plazo no mayor a treinta (30) días de promulgado el presente Decreto Supremo, el Proyecto de Construcción de una vía férrea y/o carretera a Puerto Busch, a fin de iniciar la construcción de un Puerto Soberano sobre el río Paraguay. Este Proyecto patriótico debe ser llevado a cabo con el liderazgo y participación de las Fuerzas Armadas y, debe permitir la participación del sector privado nacional.
