@@ -1,0 +1,16 @@
+# Ley de 6 de noviembre de 1834
+
+Promulgación: 1834-11-06. En vigor (fecha del registro): 1834-11-06 (promulgation).
+
+Para que la administracion de la aduana de Potosi se separe de la del tesoro: dotacion del administrador &c.
+
+Texto tal como fue promulgado, de LexiVox: https://www.lexivox.org/norms/BO-L-18341106-5.html
+
+| Archivo | Disposición |
+| --- | --- |
+| [encabezado.md](encabezado.md) | Encabezado |
+| [art-0001.md](art-0001.md) | Artículo 1 |
+| [art-0002.md](art-0002.md) | Artículo 2 |
+| [art-0003.md](art-0003.md) | Artículo 3 |
+| [art-0004.md](art-0004.md) | Artículo 4 |
+| [cierre.md](cierre.md) | Cierre |
