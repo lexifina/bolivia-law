@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se aprueban los Convenios Interinstitucionales de fecha 20 de abril de 2001, por los cuales se regularizan mediante cláusulas aclarativas de derechos y obligaciones (sobre: el Examen Médico y la Extensión de Certificados de Salud, como requisito básico, para la extensión y renovación de licencias de conducir automotores en general, a cargo de la Dirección Nacional de Salud y Bienestar Social de la Policía Nacional, en el primer caso; y normas de recepción de transferencias por la venta de “Hojas de Circulación” en el segundo caso, como aportes voluntarios del auto transporte Nacional que otorga la Confederación Sindical de Choferes de Bolivia, en favor de la Policía Nacional.
+II. Se dispone además, la convalidación legal de las transferencias ya efectuadas, en virtud de los Convenios Interinstitucionales sustituidos de 29 de agosto de 1991 y 14 de agosto de 1994.
