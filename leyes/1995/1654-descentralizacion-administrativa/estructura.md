@@ -1,0 +1,11 @@
+# Estructura
+Título I: Régimen de descentralizacion administrativa del Poder Ejecutivo a nivel departamental  [Artículo 1]
+  Capítulo I: Del concepto y el objeto  [Artículo 1]
+  Capítulo II  [Artículo 4]
+    Sección I: De la naturaleza, designación y atribuciones del Prefecto  [Artículo 4]
+    Sección II: De los Subprefectos y Corregidores  [Artículo 7]
+    Sección III: De la composición y atribuciones del Consejo Departamental  [Artículo 10]
+Título II  [Artículo 20]
+  Capítulo I: Del régimen económico y financiero  [Artículo 20]
+Título III  [Artículo 24]
+  Capítulo Único: Disposiciones finales y transitorias  [Artículo 24]
