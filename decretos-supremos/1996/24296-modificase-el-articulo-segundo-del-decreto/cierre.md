@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en el despacho de Hacienda y Sin Cartera Responsable de Desarrollo Económico quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los diecisiete días del mes de mayo de mil novecientos noventa y seis años.
+Fdo. VICTOR HUGO CARDENAS CONDE, PRESIDENTE CONSTITUCIONAL, INTERINO DE LA REPUBLICA, Eduardo Trigo O’Connor d’Arlach, MIN. SUPLENTE DE RR. EE. Y CULTO, Carlos Sánchez Berzaín, Jorge Otasevic Toledo, José Guillermo Justiniano Sandoval, René Oswaldo Blattmann Bauer, Gonzalo Afcha de la Parra, MINISTRO SUPLENTE DE HACIENDA, Freddy Teodovich Ortíz, Moisés Jarmúsz Levy, Reynaldo Peters Arzabe, Guillermo Ritcher Ascimani, Alfonso Revollo Thenier, Alfonso Kreidler Guillaux, MIN. SUPLENTE SIN CARTERA RESPONSABLE DE DESARROLLO ECONOMICO.
