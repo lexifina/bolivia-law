@@ -1,0 +1,15 @@
+# Ley de 31 de julio de 1861
+
+Promulgación: 1861-07-31. En vigor (fecha del registro): 1861-07-31 (promulgation).
+
+Hospitales de la Paz. - Asignacion de fondos.
+
+Texto tal como fue promulgado, de LexiVox: https://www.lexivox.org/norms/BO-L-18610731-1.html
+
+| Archivo | Disposición |
+| --- | --- |
+| [encabezado.md](encabezado.md) | Encabezado |
+| [art-0001.md](art-0001.md) | Artículo 1 |
+| [art-0002.md](art-0002.md) | Artículo 2 |
+| [art-0003.md](art-0003.md) | Artículo 3 |
+| [cierre.md](cierre.md) | Cierre |
