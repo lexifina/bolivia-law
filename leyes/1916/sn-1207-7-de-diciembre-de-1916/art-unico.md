@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se vota en el Presupuesto Departamental de Potosí, correspondiente a la gestión Próxima, la suma de diez mil bolivianos, destinada a la celebración del tercer centenario del grito de independencia lanzado en Potosí, el 15 de mayo de 1617 por el Protomártir José Alonzo de Ibáñez, declarándose feriado Nacional el 15 de mayo del año 1917, día en el que, en todos los establecimientos escolares de la República, se darán conferencias públicas, relacionadas con el mencionado hecho histórico.
