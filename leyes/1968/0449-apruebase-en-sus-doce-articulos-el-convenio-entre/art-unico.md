@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase en sus doce artículos el Convenio entre el Gobierno de Bolivia y el Gobierno de Israel sobre Cooperación Agropecuaria a las Fuerzas Armadas de Bolivia, firmado en La Paz, el 7 de febrero de 1964 por el Ministerio de Relaciones Exteriores de Bolivia, señor Fernando Iturralde Chinel y el Embajador Extraordinario y Plenipotenciario de Israel, señor Netanel Lorch.
