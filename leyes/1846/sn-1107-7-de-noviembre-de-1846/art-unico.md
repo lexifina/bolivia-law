@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Queda autorizado el Poder Ejecutivo para restablecer en el Departamento de Cochabamba para restablecer en el Departamento de Cochabamba la contribución predial, y hacer rectificar los padrones para su cobranza, siempre que las indirectas decretadas por la ley, ofrezcan graves inconvenientes en su recaudación, o que ella sea preferida a estas por las juntas inspectoras.
