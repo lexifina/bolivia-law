@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Para los efectos de la Ley de 24 de enero de 1969, el Ministerio de Trabajo, por intermedio de la Dirección General de Seguridad Social, con carácter previo a la inclusión en las planillas de pago a los beneficiarios separados de las listas de 1967, establecerá si éstos pertene al sector de Jubilados o rentistas del Gobierno Central o Municipal, debiendo acompañarse en cada caso el respectivo informe a cuyo fin los interesados presentarán sus expedientes a la repartición nombrada.
