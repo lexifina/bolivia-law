@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- A fin de incentivar el desarrollo económico de la región amazónica del país, el Ministerio de Asuntos Campesinos y Agropecuarios efectuará las gestiones que fueren necesarias para obtener del Banco Interamericano de Desarrollo (BID) u otras entidades crediticias internacionales el financiamiento que se requiera para el estudio de factibilidad del Proyecto de Desarrollo Ganadero y Comercialización de Carne en el Departamento del Beni.
