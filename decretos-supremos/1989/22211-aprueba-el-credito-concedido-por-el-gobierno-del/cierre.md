@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Relaciones Exteriores y Culto, Finanzas, y Planeamiento y Coordinación quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los dos días del mes de junio de mil novecientos ochenta y nueve años.
+Fdo. VICTOR PAZ ESSTENSORO, Valentín Abecia Valdiviezo, Eduardo Pérez Beltrán, Alfonso Revollo Thenier, Fernando Candia Min. Planeamiento y Coordinación a. i., Ramiro Cabezas Masses, Enrique Ipiña Melgar, Alfonso Balderrama Maldonado, Luis Palenque Cordero, Luis A. Peña Rueda, Joaquin Arce Lema, Jaime Villalobos Sanjinés, José G. Justiniano Sandoval, Fernando Illanes de la Riva, Roberto Roca Iriarte, Herman Antelo Laughlin, Walter Zuleta Roncal, Jaime Zagada Hurtado.
