@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59°, atribución 5º, de la Constitución Política del Estado, se aprueba el Contrato de Crédito 749 - P, suscrito entre la República de Bolivia y el Fondo OPEC de Desarrollo Internacional en la ciudad de Viene - Austria, por la suma de hasta CINCO MILLONES 00/100 DE DOLARES AMERICANOS ($us. 5.000.000.-), destinados a financiar el proyecto de Inversión rural Participativa, que será ejecutado por el Fondo de Desarrollo Campesino, quedando abrogada la Ley Nº 2056, de 23 de febrero de 2000.
