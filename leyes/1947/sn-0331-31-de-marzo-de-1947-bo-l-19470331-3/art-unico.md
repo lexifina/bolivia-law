@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Con cargo al fondo creado por Resolución Suprema No 22897 de 21 de febrero de 1947, se destina la suma de cien mil bolivianos(Bs. 100.000.00), para socorrer a los damnificados de la zona Este y Sud Este de la ciudad de Oruro, para lo que se comisionara al señor Prefecto del Departamento, un Delegado de la Contraloría Departamental, un Delegado de la Federación Obrera Sindical y un Delegado de la Junta de Vecinos de la Zona, para la calificación de los daños y la correspondiente distribución de los fondos asignados.
