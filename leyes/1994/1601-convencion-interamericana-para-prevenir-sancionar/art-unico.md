@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al artículo 59, atribución 12º de la Constitución Política del Estado, se aprueba y ratifica la Convención Interamericana para Prevenir, Sancionar y Erradicar la violencia contra la Mujer “Convención de Belém Dó Pará” adoptada el 9 de junio de 1994, en Belém Dó Pará, Brasil, en el Vigésimo Cuarto Período Ordinario de Sesiones de la Asamblea General de la organización de los Estados Americanos y firmada por Bolivia el 14 de septiembre de 1994.
