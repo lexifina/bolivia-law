@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Los bancos nacionales o extranjeros, sus sucursales o agencias, pagarán como impuesto fiscal, el doce por ciento de sus utilidades líquidas. Para obtener éstas, en ningún caso, podrán exceder los gastos generales, castigos, etc. del cuarenta por ciento (40%) de las utilidades brutas. Quedando modificados en este sentido los artículos 39 y 4o de la ley de 10 de enero de 1914 y las leyes de 11 de febrero de 1924 y 2 de febrero de 1925.
