@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- La nacion reconoce los patrióticos servicios prestados a la causa de los pueblos por el H. señor José Manuel Rendon, así como su competencia para haber decretado los gastos hechos por la revolucion de 22 de octubre, en su clase de jerente de ella. Respecto de las cuentas, pásense al Poder Ejecutivo, para que las mande examinar y aprobar con los tribunales competentes.
