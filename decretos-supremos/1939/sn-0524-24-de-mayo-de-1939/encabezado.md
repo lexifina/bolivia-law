@@ -1,0 +1,2 @@
+# Encabezado
+LEY GENERAL DEL TRABAJO
