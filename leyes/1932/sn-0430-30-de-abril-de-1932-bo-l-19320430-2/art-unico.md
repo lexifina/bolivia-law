@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Modifícase el artículo 3° de la ley de 10 de diciembre de 1927 en sentido de que: en el Presupuesto nacional de 1932 se fijará la suma de trescientos mil bolivianos (Bs. 300,000.-- ) a cuenta de mayores sumas que adeuda el Tesoro Nacional al Departamento de Oruro y que han sido invertidas en otros objetos, la que se destina a la continuación de las obras de pavimentación de dicha ciudad.
