@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a Yacimientos Petrolíferos Fiscales Bolivianos la transferencia de 155 viviendas ubicadas en el ex campamento de Sanandita, a favor de sus trabajadores, a los precios de avalúo fijados por la Dirección de Bienes de la Contraloría General de la República, debiendo extenderse las escrituras traslativas de dominio con intervención de la Contraloría General de la República y la Fiscalía de Gobierno.
