@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- Modifícase el artículo 5º del Decreto Supremo Nº 24935, de la siguiente manera:
+“Artículo 5.- La liquidación de la entidad estará a cargo de una Comisión Liquidadora compuesta por dos representantes del Ministerio de la Presidencia, dos del Ministerio de Hacienda y uno del Ministerio de Vivienda y Servicios Básicos. La designación será efectuada por resolución ministerial conjunta emitida por los ministerios señalados anteriormente. La presidencia de la Comisión Liquidadora será ejercida por uno de los representantes del Ministerio de la Presidencia. Las decisiones serán adoptadas con el voto afirmativo de por lo menos tres de los cinco miembros.”
