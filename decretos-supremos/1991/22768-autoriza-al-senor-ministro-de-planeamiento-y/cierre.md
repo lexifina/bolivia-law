@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Planeamiento y Coordinación, y Asuntos Campesinos y Agropecuarios quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los cuatro días del mes de abril de mil novecientos noventa y un años.
+Fdo. JAIME PAZ ZAMORA, Marcelo Pérez Monasterios Min. Relaciones Exteriores y Culto a. i., Carlos A. Saavedra Bruno, Gustavo Fernández Saavedra, Héctor Ormachea Peñaranda, Guillermo Fortún Suárez, Marcelo Zalles Barriga Min. Planeamiento y Coordinación a. i., David Blanco Zabala, Mariano Baptista Gumucio, Willy Vargas Vacaflor, Guido Céspedes Argandoña, Oscar Zamora Medinacelli, Mario Paz Zamora, Wálter Soriano Lea Plaza, Mauro Bertero Gutiérrez, Carlos Rios Dabdoub Min. Energía e Hidrocarburos a. i., Elena Velasco de Urresti, Mario Rueda Peña.
