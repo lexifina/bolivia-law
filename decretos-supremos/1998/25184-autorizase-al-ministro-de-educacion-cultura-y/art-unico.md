@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase al Ministro de Educación, Cultura y Deportes efectuar los respectivos descuentos por planilla en un monto del uno por ciento (1%) sobre los haberes básicos mensuales, a todo el personal que pertenece a la carrera docente del Magisterio Nacional, como aporte sindical con destino a su organización matriz por los meses de septiembre, octubre y noviembre de 1998, a fin de cubrir los requerimientos para organizar su Congreso Nacional.
