@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Universidad "Tomas Frías" de Potosí para contratar un empréstito hasta SEIS MILLONES DE BOLIVIANOS (Bs. 6.000.000.-- ), en el Banco Central de Bolivia u otra institución de crédito o industrial, con destino a la construcción del nuevo edificio Universitario, con garantía de los bienes y rentas que sean necesarios, de conformidad con el último período del artículo 159 de la Constitución Política del Estado.
