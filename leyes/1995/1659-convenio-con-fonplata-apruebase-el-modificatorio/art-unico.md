@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atribución 5º de la Constitución Política del Estado, apruébase el Contrato Modificatorio Nº 3 de Préstamo para el Desarrollo de la Cuenca del Plata (FONPLATA), del día 20 de julio de 1995, por la suma de hasta CUATRO MILLONES 00/100 DOLARES AMERICANOS ($us. 4.000.000.--) destinados a financiar la conclusión de la Pavimentación de la Carretera Santa Cruz - Trinidad.
