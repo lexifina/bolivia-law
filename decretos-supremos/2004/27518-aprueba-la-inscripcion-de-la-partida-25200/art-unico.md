@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba la inscripción de la Partida 25200 “Estudios e Investigaciones” dentro del presupuesto de la Superintendencia Agraria, Fuente80: Donación Externa, Organismo Financiador: 517, Agencia de Cooperación Técnica Alemana - GTZ, por el monto de Bs.126.080,22.- (CIENTO veintiséis mil OCHENTA 22/100 BOLIVIANOS), dentro del marco del Convenio de Coordinación Institucional de la Superintendencia Agraria GFA/GTZ PDR Norte de Potosí y Mancomunidad de los Municipios del Norte de Potosí de fecha 18 de diciembre de 2002.
