@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De acuerdo con el Artículo 59°, atribución 12ava. de la Constitución Política del Estado, aprobar y ratificar el “Acuerdo de Asunción sobre la Restitución de Vehículos Automotores Terrestres y/o Embarcaciones que trasponen ilegalmente las Fronteras, entre los Estados Partes del MERCOSUR, la República de Bolivia y la República de Chile”, adoptado en Montevideo - Uruguay el 7 de diciembre de 1999.
