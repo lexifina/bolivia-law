@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59, Atribución 5ta., de la Constitución Política del Estado, apruébase el Convenio de Crédito suscrito entre la República de Bolivia y la Corporación de Crédito para Mercancías de los Estados Unidos de América del Norte, en fecha 21 de diciembre de 1995, por un monto que asciende a 10.000.000.- (Diez Millones 00/100 de Dólares Americanos), destinados a financiar la compra de hasta 45.000 toneladas métricas de productos agrícolas.
