@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se modifica el Art.5° del Decreto Supremo Nº 08317 de 9 de abril de 1968 como sigue: La provisión de cargos en todos los organismos del Sector Público, que se consideran indispensables, se hará mediante Resolución Ministerial, firmada por el titular del ramo y el Ministro de Hacienda previa justificación del Servicio respectivo e informe favorable de la Dirección General de Presupuestos.
