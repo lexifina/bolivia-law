@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Conforme al artículo 53 de la Constitución Política del Estado, las Cámaras tienen la facultad para formar su presupuesto y ordenar su pago; en consecuencia, la Ley de Contraloría de 27 de abril de 1928, no comprende a los senadores y diputados cuyas dietas, si como los sueldos del personal subalterno y demás gastos, se pagarán en todo tiempo, a simple orden de los Presidentes de las Cámaras de Senadores y Diputados.
