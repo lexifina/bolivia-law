@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Ampliar los plazos establecidos en los artículos 1 y 2 del Decreto Supremo Nº 25230 por un término de 180 días, a partir de la publicación del presente decreto supremo La Corte Nacional Electoral y los señores Ministros de Estado en los Despachos de Justicia y Derechos Humanos y de Salud y Previsión Social, quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
