@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Las mercaderías consideradas como libres de derechos por el artículo 11 de la ley de 31 de diciembre de 1915, no han sido sometidas a los derechos aduaneros comunes por la de 1° de diciembre de 1911; entendiéndose que el artículo 3° de esta última ley, las ha sujetado solamente a un derecho, del dos por ciento sobre el avalúo de la tarifa, y que el artículo 4° de la misma se reduce a enumerar las mercaderías que quedaron por completo libres, aun del derecho del dos por ciento mencionado. Esta interpretación no afecta los pagos ya realizados.
