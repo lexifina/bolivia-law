@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se exime, por esta vez, de derechos aduaneros los útiles y materiales de construcción que se internen por el concejo municipal de esta ciudad para el servicios de conducción de aguas potables, construcción del "Teatro Sucre" é instalación de alumbrado eléctrico; previa presentación al ejecutivo de la nota de pedido, factura original y liquidación de las respectivas pólizas, en la aduana correspondiente.
