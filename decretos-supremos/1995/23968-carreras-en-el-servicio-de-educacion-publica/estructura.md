@@ -1,0 +1,10 @@
+# Estructura
+Título I  [Artículo 1]
+  Capítulo Único: De las normas generales  [Artículo 1]
+Título II  [Artículo 7]
+  Capítulo II: De la carrera docente  [Artículo 7]
+  Capítulo III: Del salario docente  [Artículo 19]
+  Capítulo IV: De las sanciones y retiros en la carrera docente  [Artículo 26]
+Título III  [Artículo 34]
+  Capítulo V: De la carrera administrativa  [Artículo 34]
+  Capítulo VI: Disposiciones transitorias  [Artículo 39]
