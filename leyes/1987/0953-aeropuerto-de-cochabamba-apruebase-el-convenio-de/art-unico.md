@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza y aprueba el Convenio de Crédito suscrito el 29 de mayo de 1987 entre el gobierno de Bolviia y el Instituto Centrales per il Credito a medio termine Mediocredito centrale, Baco “Mediocredito” debidamente autorizado por el Gobierno de Italia, por un monto de $US. 19.000.000.- (DIECINUEVE MILLONES DE DOLARES AMERICANOS) con destino a la ejecución de la primera fase del nuevo aeropuerto de Cochabamba.
