@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Para precisar la aplicación del Decreto Supremo Nº 27327, donde se establece el marco de austeridad y racionalización del gasto público, se define que los Delegados Presidenciales, por la alta función que desempeñan y el grado de responsabilidad y coordinación con el Presidente de la República y sus Ministros, serán considerados dentro del nivel de Ministros de Estado, para los temas establecidos en el mencionado Decreto Supremo en lo que corresponda.
