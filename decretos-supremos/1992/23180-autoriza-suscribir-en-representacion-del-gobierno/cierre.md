@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de Planeamiento y Coordinación y de Finanzas, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los doce días del mes de junio de mil novecientos noventa y dos años.
+Fdo. LUIS OSSIO SANJINES PRESIDENTE CONSTITUCIONAL INTERINO DE LA REPÚBLICA, Ronald Mac Lean Abaroa, Carlos A. Saavedra Bruno, Gustavo Fernández Saavedra, Alberto Saenz Klinski, Jorge Landivar Roca, Samuel Doria Medina Auza, Jorge Quiroga Ramírez, Hedim Céspedes Cossio, Carlos Aponte Pinto, Fernando Campero Prudencio, Jaime Vega Quiroga Min. Trabajo y Desarrollo Laboral a. i., Carlos Dabdoub Arrien, Alvaro Rejas Villarroel, Oswaldo Antezana Vaca Diez, Herbert Muller Costas, Fernando Kieffer Guzmán, Jaime Céspedes Toro.
