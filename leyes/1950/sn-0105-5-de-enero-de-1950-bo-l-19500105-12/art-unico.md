@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Con cargo al Capítulo de Obligaciones del Estado del Presupuesto Nacional de 1950, se otorga la cantidad de TRESCIENTOS MIL BOLIVIANOS, para la construcción del puente sobre los ríos Piraimiri y la Ciénega, del camino carretero Mataral - Vallegrande - Lagunillas, en devolución a los tramos metálicos destinados para tal fin y que han sido colocados en la carretera Totora - Aiquile.
