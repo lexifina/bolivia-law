@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorizar a la Prefectura del Departamento de Cochabamba a transferir, en favor de los Municipios de Arque, Tapacarí, Bolívar y Tacopaya, los bienes recibidos al cierre del Programa de Seguridad Alimentaria (PROSANA), según el inventario de entrega. Es dada en la Sala de Sesiones del Honorable Congreso Nacional, a los dieciocho días del mes de septiembre de dos mil tres años.
