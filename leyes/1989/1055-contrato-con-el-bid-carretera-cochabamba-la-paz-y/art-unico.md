@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba el Contrato de Préstamo Nº 549/OC/BO suscrito el 9 de enero de 1989 entre la República de Bolivia y el Banco Interamericano de Desarrollo (BID) por la suma de TREINTA Y TRES MILLONES DOSCIENTOS MIL DOLARES AMERICANOS ($us. 33.200.000.-) para financiar las obras y adquisiciones previstas en dicho instrumento y referidas a las carreteras CONFITAL - CAIHUASI; COCHABAMBA - CONFITAL - CAIHUASI y LA PAZ - SANTA CRUZ.
