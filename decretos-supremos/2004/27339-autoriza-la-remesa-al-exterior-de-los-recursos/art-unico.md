@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza la remesa al exterior de los recursos correspondientes de la reducción de capital de inversionistas extranjeros, previo un aporte voluntario del doce coma cinco por ciento (12,5%) del valor de las remesas a un Fondo de Desarrollo Vial, el cual se utilizará para el pago de requisitos de contrapartida en el desarrollo de proyectos de infraestructura vial a ser priorizados por el Ministerio de Servicios y Obras Públicas. El Fondo será manejado en fideicomiso a través de un Banco.
+II. El Valor que corresponda al Fondo Común de Capitalización - FCC será invertido en Bonos UFV's del Tesoro General de la Nación - TGN a quince (15) años plazo y a un interés anual del cinco por ciento (5%). Los recursos de los Bonos del TGN estarán destinados al Fondo de Desarrollo Vial para financiar proyectos viales priorizados por el Ministerio de Servicios y Obras Públicas.
