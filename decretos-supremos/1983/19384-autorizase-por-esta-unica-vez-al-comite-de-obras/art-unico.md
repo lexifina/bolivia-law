@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase por esta única ves al Comité de Obras Deportiva Departamentales de Santa Cruz, la Contratación directa para la perforación, construcción e instalación de un pozo de agua en el Estadio Departamental “Tahuichi Aguilera” de la ciudad de Santa Cruz, debiendo invitarse por lo menos a tres (3) Empresas del ramo, legalmente inscritas y suscribirse el contrato respectivo con intervención de las autoridades y garantías establecidas por Ley.
