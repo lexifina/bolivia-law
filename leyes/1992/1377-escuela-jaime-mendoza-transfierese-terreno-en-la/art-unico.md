@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Transfiérese en forma gratuíta el área que ocupaba la Policía Boliviana en la ciudad de Llallagua, departamento de Potosí, ubicado en la esquina de la Plaza 6 de agosto, propiedad perteneciente a la Empresa Catavi de la Corporación Minera de Bolivia, a favor del Ministerio de Educación, destinándose dicho terreno en beneficio de la “Escuela Jaime Mendoza” de esa localidad.
