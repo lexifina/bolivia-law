@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59 atribución 5º de la Constitución Política del Estado, apruébese el Contrato de Préstamo, suscrito entre la República de Bolivia y el Fondo Internacional de Desarrollo Agrícola, el 20 de febrero de 1995, por un monto que asciende a DEB. 4.300.000.00 (CUATRO MILLONES TRESCIENTOS MIL 99/100 DERECHOS ESPECIALES DE GIRO); destinados a financiar el Proyecto de Desarrollo Sostenible de los Pueblos Indígenas del Beni, en especial de los Pueblos Mojeños, Yuracarés, Cavineños, Chácobos, Chimanes y Esse Ejjas.
