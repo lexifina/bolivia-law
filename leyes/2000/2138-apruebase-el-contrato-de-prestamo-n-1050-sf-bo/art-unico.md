@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59°, atribución 5ta., de la Constitución Política del Estado, apruébase el Contrato de Préstamo Nº 1050/SFBO, suscrito entre la República de Bolivia y el Banco Interamericano de Desarrollo (BID), el 29 de marzo de 2000, en la ciudad de Nueva Orleans, Lusiana, por la suma de hasta CUARENTA MILLONES 00/100 DOLARES AMERICANOS ($US. 40.000.000.-), destinados a financiar el programa de Saneamiento Básico de Pequeños Municipios, a ser ejecutado por el Ministerio de Vivienda y Servicios Básicos.
