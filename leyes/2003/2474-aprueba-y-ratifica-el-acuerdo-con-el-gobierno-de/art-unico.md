@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con la atribución conferida por el artículo 59°, numeral 12 de la Constitución Política del Estado, se aprueba y ratifica el acuerdo entre el Gobierno de la República de Bolivia y el Gobierno de la República de Costa Rica, sobre Autorización Reciproca de Trabajo, a favor de los Familiares Dependientes del Personal Diplomático, Consular, Administrativo y Técnico de Misiones Diplomáticas y Consulares, suscrito en San José de Costa Rica, el 7 de octubre de 2002.
