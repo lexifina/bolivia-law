@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Destínase para palacio de justicia en la ciudad de La Paz, el edificio fiscal conocido con el nombre de "Las Cajas" y "Palacio Chico", con excepcion de la oficina actual de correos y del salon destinado a las sesiones del senado nacional; debiendo asignarse en el presupuesto departamental de 1888, la suma precisa para su reparacion y mejor compartimiento, conforme a las necesidades de los tribunales, juzgados y sus respectivas dependencias.
