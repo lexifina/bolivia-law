@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Dentro del año calendario, el Banco Agrícola de Bolivia cancelará la suma de Ocho Millones de Bolivianos que se adeuda a las poblaciones beneficiadas con los fondos del sobreprecio a la mayor producción de goma, de acuerdo a las leyes de 31 de diciembre de 1945 y 2 de junio de 1947, suma total que fué injustamente cargada a dichas poblaciones por la Resolución Suprema de 8 de octubre de 1947.
