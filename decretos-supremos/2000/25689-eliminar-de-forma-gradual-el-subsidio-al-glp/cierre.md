@@ -1,0 +1,4 @@
+# Cierre
+Artículo 5° (Alcance de la reducción) La reducción del margen de refinería mediante los mecanismos establecidos en los artículos precedentes se suspenderá cuando el margen de refinería para el GLP haya alcanzado la cifra de cero dólares por barril ($us 0.00 por barril) Los señores Ministros de Estado en los Despachos de Hacienda y de Desarrollo Económico quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veinte y nueve días del mes de febrero del año dosmil.
+Fdo. JORGE QUIROGA RAMIREZ, Javier Murillo de la Rocha, Franz Ondarza Linares, Walter Guiteras Denis, Jorge Crespo Velasco, Herbert Müller Costas, Juán Antonio Chahin Lupo, José Luis Lupo Flores, Tito Hoz de Vila Quiroga, Guillermo Cuentas Yañez, Luis Vasquez Villamor, Oswaldo Antezana Vaca Diez, José Luis Carvajal Palma, Carlos Saavedra Bruno, Rubén Poma Rojas, Jorge Landivar Roca.
