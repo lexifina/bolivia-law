@@ -1,0 +1,6 @@
+# Artículo único
+Artículo Único.- Modifícase el artículo 260 de la Ley de Organización Judicial vigente (Ley Nº 1455), en los siguientes términos:
+“Los Ministros, Vocales, Jueces y Personal Subalterno del Poder Judicial, gozarán de una vacación anual de 25 días calendario, la que será de carácter colectivo entre los funcionarios de cada Distrito.
+La Corte Suprema, a tiempo de la inauguración del Año Judicial señalará la fecha de iniciación de la vacación para ese Tribunal y para el distrito de Chuquisaca y, las Cortes Superiores, la de sus respectivos Distritos.
+Durante los períodos de vacaciones, todo término en la tramitación de los juicios quedará interrumpido y se reabrirá automáticamente a la reiniciación de labores, debiendo cada Corte establecer con precisión el momento de interrupción y de reapertura de dichos términos, a fin de evitar incidentes al respecto.
+Mientras dure la vacación colectiva y por designación de la respectiva Corte Superior, permanecerán en funciones uno o más Juzgados de Partido e Instrucción en materia penal, en cada capital de Departamento, para la atención de las causas criminales que sean de urgente tramitación. Los Jueces y Personal Subalterno que permanezcan en turno, harán uso de su vacación en forma posterior.”
