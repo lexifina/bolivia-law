@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Finanzas y Asuntos Campesinos y Agropecuarios quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el palacio de gobierno de la ciudad de La Paz, a los veinte días del mes de Diciembre de mil novecientos noventa y un años.
+Fdo. JAIME PAZ ZAMORA, Carlos Iturralde Ballivián, Carlos A. Saavedra Bruno, Gustavo Fernández Saavedra, Hernán Lara Paravicini Min. Defensa Nacional a. i., Jorge Landívar Roca, Jorge Quiroga Ramirez Min. Planeamiento y Coordinación a. i., Edgar Schwarz de Achá Min. Finanzas a. i., Hedim Céspedes Cossio, Willy Vargas Vacaflor, Leopoldo López Cossio, Oscar Zamora Medinacelli, Mario Paz Zamora, Gonzalo Valda Cárdenas, Mauro Bertero Gutiérrez, Herbert Muller Costas, Fernando Kieffer Guzmán, Mario Rueda Peña.
