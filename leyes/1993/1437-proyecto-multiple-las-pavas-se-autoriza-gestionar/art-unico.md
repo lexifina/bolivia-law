@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase al Poder Ejecutivo, para que a través del Comité Ejecutivo del Proyecto Multiple “Las Pavas” gestione el financiamiento ante organismos nacionales e internacionales, para los estudios de factibilidad técnico - económica del Proyecto Multiple “Las Pavas” en la proporción y cuota parte que corresponda a nuestro país, por tratarse de un proyecto de interés binacional Boliviano - Argentino.
