@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se dispone la vigencia administrativa del Décimo Cuarto Protocolo Adicional del Acuerdo de Complementación Económica Nº 22 - ACE Nº 22, suscrito el 14 de junio de 2004, entre el Gobierno de la República de Bolivia y el Gobierno de la República de Chile, que incorpora al ACE Nº 22 en el “Acuerdo de Cooperación e Intercambio de Información en Materia Aduanera entre la República de Bolivia y la República de Chile”, suscrito entre el Gobierno de la República de Bolivia y el Gobierno de la República de Chile el 17 de febrero de 2004.
