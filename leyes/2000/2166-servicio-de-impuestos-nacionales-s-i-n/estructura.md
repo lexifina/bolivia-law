@@ -1,0 +1,13 @@
+# Estructura
+Título I: Del marco institucional, atribuciones y organización  [Artículo 1]
+  Capítulo I: Marco Institucional y atribuciones  [Artículo 1]
+  Capítulo II: Estructura organizativa  [Artículo 5]
+    Sección I: Directorio  [Artículo 6]
+    Sección II: Presidente Ejecutivo  [Artículo 13]
+  Capítulo III: Disposiciones comunes  [Artículo 15]
+Título II: Del régimen económico y financiero  [Artículo 20]
+  Capítulo Único  [Artículo 20]
+Título III: De la función pública  [Artículo 22]
+  Capítulo Único  [Artículo 22]
+Título: Disposiciones transitorias  [Título: Disposiciones transitorias, Artículo 1]
+Título: Derogaciones  [Título: Disposiciones transitorias, Artículo único]
