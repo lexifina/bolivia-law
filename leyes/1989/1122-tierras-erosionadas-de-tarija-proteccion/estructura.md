@@ -1,0 +1,11 @@
+# Estructura
+Capítulo I: Objetivos de la Ley  [Artículo 1]
+Capítulo II: De la habilitación y rehabilitación de tierras  [Artículo 2]
+Capítulo III: De la reversión de las tierras al Estado  [Artículo 5]
+Capítulo IV: De la justificación de la reversión  [Artículo 7]
+Capítulo V: De la dotación de tierras rehabilitadas  [Artículo 8]
+Capítulo VI: De las prioridades y límites en la dotación  [Artículo 11]
+Capítulo VII: Del uso y conservación de tierras rehabilitadas  [Artículo 14]
+Capítulo VIII: De la participación de las oficinas estatales  [Artículo 16]
+Capítulo IX: De la función de la institución ejecutora (PERTT)  [Artículo 18]
+Capítulo X: Del financiamiento de las obras técnicas  [Artículo 26]
