@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Prefectura del Departamento de Cochabamba dar cumplimiento al Plan de Acción, Prevención y Emergencia Contra Inundaciones, con recursos propios por un monto de Bs.4.130.378.-, en el marco de lo establecido por las Normas Básicas del Sistema de Administración de Bienes y Servicios, debiendo en caso necesario, tramitar la Emergencia Departamental ante el CONARADE, en el marco de la Ley Nº 2140.
