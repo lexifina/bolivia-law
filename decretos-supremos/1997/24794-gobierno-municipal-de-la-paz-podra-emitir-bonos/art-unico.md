@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El Gobierno Municipal de La Paz podrá emitir bonos en los Mercados Bursátiles Internacionales, en aplicación de las disposiciones legales establecidas para este fin. A efectos del cumplimiento de los límites de endeudamiento a ser establecidos en el Presupuesto General de la Nación, a partir de la gestión 1998, la Municipalidad de La Paz acordará con el Ministerio de Hacienda, la adopción de las medidas necesarias reflejadas en el Presupuesto Municipal que garanticen el cumplimiento de los límites pertinentes.
