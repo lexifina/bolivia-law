@@ -1,0 +1,16 @@
+# Decreto Supremo Nº 22459, 14 de marzo de 1990
+
+Promulgación: 1990-03-14; Gaceta Oficial, edición 1641, 1990-04-02. En vigor (fecha del registro): 1990-04-02 (gaceta-publication).
+
+Declárase a 1990 como "Año del Niño Boliviano".
+
+Texto tal como fue promulgado, de LexiVox: https://www.lexivox.org/norms/BO-DS-22459.html
+
+Gaceta / origen según LexiVox: http://www.gacetaoficialdebolivia.gob.bo/normas/verGratis/8649
+
+| Archivo | Disposición |
+| --- | --- |
+| [encabezado.md](encabezado.md) | Encabezado |
+| [art-0001.md](art-0001.md) | Artículo 1 |
+| [art-0002.md](art-0002.md) | Artículo 2 |
+| [cierre.md](cierre.md) | Cierre |
