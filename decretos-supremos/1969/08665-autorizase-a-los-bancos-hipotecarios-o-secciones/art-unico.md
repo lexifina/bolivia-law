@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase a los Bancos Hipotecarios o Secciones Hipotecarias de los Bancos Comerciales, emitir letras hipotecarias hasta quince veces su capital y reservas. Si el capital y reservas combinados bajaren de la proporción establecida precedentemente, el Banco o Sección Hipotecaria, estará en la obligación de proceder al aumento inmediato de capital y reservas referido y no podrán aumentar el monto total de sus letras hipotecarias en manos del público hasta que la expresada proporción haya sido restablecida.
