@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al Artículo 59°, atribución 12°, de la Constitución Política del Estado, se aprueba el “Convenio entre la República de Bolivia y la República del Perú, sobre Cooperación en Materia de Desarrollo Alternativo, Prevención del Consumo, Rehabilitación, Control de Tráfico Ilícito de Estupefacientes y Sustancias Psicotrópicas y sus Delitos Conexos”, suscrito en Lima-Perú, el 9 de junio de 2000.
