@@ -1,0 +1,11 @@
+# Estructura
+Imprenta offset color  [Artículo 2]
+Imprenta “edvil”  [Artículo 2]
+Talleres graficos “el carmen”  [Artículo 2]
+Empresa comercial industrial “letras”  [Artículo 2]
+Empresa “la papelera” s. a.  [Artículo 2]
+Imprenta “hermenca”  [Artículo 2]
+Imprenta “nacional”  [Artículo 2]
+Imprenta “millan”  [Artículo 2]
+Imprenta “contabilidad ruf (bol.) s. a.  [Artículo 2]
+Resumen  [Artículo 2]
