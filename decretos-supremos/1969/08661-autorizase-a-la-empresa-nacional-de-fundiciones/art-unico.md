@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase a la Empresa Nacional de Fundiciones (ENAF), la suscripción del contrato de suministros de una subestación eléctrica, de 69/6.9 KV., con la firma BROWN, BOVERY & CIE. A. G., de Mannheim.(Alemania Federal), de acuerdo a los pliegos de especificaciones aceptados por esta firma, por la suma de $US.159.202 (CIENTO CINCUENTA Y NUEVE mil DOSCIENTOS DOS DOLARES AMERICANOS), CIF Antofagasta (Chile), con las seguridades previstas por Ley, así como la consiguiente importación de los suministros.
