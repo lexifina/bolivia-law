@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorizar a la Administración de Aeropuertos y Servicios Auxiliares a la Navegación Aérea (AASANA) y a la Aduana Nacional de Bolivia a suscribir un adendum al Convenio Conciliatorio de fecha 21 de septiembre de 2000 celebrado entre SABSA y AASANA, que sea favorable a los intereses del Estado boliviano. El adendum a suscribirse, deberá contar con la correspondiente Resolución Administrativa de aprobación por parte de la Superintendencia de Transportes.
