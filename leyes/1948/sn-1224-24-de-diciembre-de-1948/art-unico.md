@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En el Capítulo Obligaciones del Estado, del Presupuesto de la Nación, correspondiente a la gestión financiera de 1949, se consignará, indefectiblemente la suma de Cincuenta y Ocho millones de bolivianos (Bs. 58.000.000, --), suma que adeuda el Estado al Comité Pro IV Centenario de la Fundación de la Villa Imperial, de acuerdo al inciso a) del artículo primero de la Ley de 21 de diciembre de 1944.
