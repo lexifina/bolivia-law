@@ -1,0 +1,2 @@
+# Encabezado
+CODIGO DE TRÁNSITO
