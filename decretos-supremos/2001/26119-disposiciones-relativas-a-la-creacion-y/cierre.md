@@ -1,0 +1,3 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Salud y Previsión Social, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo. Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veintidós días del mes de marzo del año dos mil uno
+FDO. HUGO BANZER SUAREZ, Javier Murillo de la Rocha, Marcelo Pérez,Monasterios, Guillermo Fortún Suárez, Oscar Vargas Lorenzetti, Alberto Machicao Barbery MINISTRO INTERINO DE HACIENDA, Luis Vásquez Villamor, Carlos Saavedra Bruno, Tito Hoz de Vila Quiroga, Guillermo Cuentas Yañez, Jorge Pacheco Franco, Hugo Carvajal Donoso, Ronald MacLean Abaroa, Claudio Mancilla Peña, Rubén Poma Rojas, Manfredo Kempff Suárez, Wigberto Rivero Pinto.
