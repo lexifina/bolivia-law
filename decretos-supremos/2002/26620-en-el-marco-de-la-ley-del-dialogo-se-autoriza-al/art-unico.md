@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En el marco de la Ley del Diálogo, se autoriza al Ministerio de Salud y Previsión Social, para que utilice los saldos presupuestados y no ejecutados por los meses de enero a marzo de la gestión 2002, correspondientes al Fondo Solidario Municipal para la Educación Escolar y Salud Pública, asignados al mencionado Ministerio para el pago a los trabajadores de salud, por el incremento de horas laborales que permitan el aumento de coberturas de vacunación y parto institucional; conforme a reglamentación a ser elaborada para tal efecto.
