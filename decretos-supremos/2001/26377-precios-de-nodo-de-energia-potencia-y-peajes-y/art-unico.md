@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Los precios de nodo de energía, potencia y peajes y sus respectivas fórmulas de indexación establecidos por la Superintendencia de Electricidad mediante Resolución SSDE Nº 072/2001 de 2 de mayo de 2001, para el semestre mayo - octubre de 2001, continuarán vigentes en el trimestre noviembre de 2001 - enero de 2002 y los Costos Marginales de Corto Plazo de Energía para este período se determinarán con los precios de combustibles declarados para la programación de mediano plazo de período mayo 2001 - abril 2005.
