@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atribución 5ta. de la Constitución Política del Estado, apruébase el Convenio de Préstamo suscrito el 22 de diciembre de 1988 entre la República de Bolivia y la OPEC, Fondo para el Desarrollo Internacional, por un monto de TRES MILLONES DOSCIENTOS MIL DOLARES AMERICANOS ($US. 3.200.000), con destino al Proyecto de Rehabilitación y Expansión de Infraestructura.
