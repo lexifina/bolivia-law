@@ -1,0 +1,13 @@
+# Encabezado
+CARLOS D. MESA GISBERT
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que la Caja Nacional de Salud - CNS ha recibido por parte de la Cooperativa Popular “COPOSA”, ubicada en la población de Llallagua, la propuesta de Transferencia de su Hospital, en razón de haberse determinado la disolución de la referida Cooperativa.
+- Que la disolución debe estar enmarcada de acuerdo a los Estatutos y Reglamentos de la Cooperativa Popular “COPOSA”, los que establecen, entre las causas de disolución, que su Hospital no puede ser vendido sino transferido a una Institución que pueda continuar con la prestación de servicios en salud.
+- Que en este sentido, se propone la transferencia del Hospital de la Cooperativa Popular “COPOSA” a la CNS, a condición de que la misma, asuma las obligaciones pendientes de pago como beneficios sociales, cuentas por pagar, aportes a la propia CNS y, asimile a 9 trabajadores (personal médico, paramédico y administrativo).
+- Que las diferentes representaciones sindicales y civiles de Llallagua, Federación Nacional de Rentistas Mineros, Asociación de Rentistas Mineros de COMIBOL - Llallagua, Rentistas Mineros de Cooperativas de Llallagua, Sindicato Mixto de Trabajadores Municipales de Llallagua, Sector Laboral del Magisterio de Llallagua y los propios trabajadores de la Cooperativa Popular “COPOSA” vienen exigiendo a la CNS, se de curso a la propuesta de transferencia del Hospital de “COPOSA” o en su defecto se construya un nuevo Hospital.
+- Que las mencionadas representaciones señalan la obligación que tiene la CNS de prestar servicios de salud a los asegurados de Llallagua, en vista que el recurrir al Hospital de Uncía implica además del gasto de transporte, el cual se duplica en las atenciones de emergencia cuando estas se presentan de noche o en días feriados, la falta de atención oportuna sobre todo en los casos de emergencia.
+- Que la CNS con la voluntad de atender la solicitud de las diferentes representaciones de la población de Llallagua, ha efectuado el correspondiente análisis técnico para proceder a la transferencia del Hospital de la Cooperativa Popular “COPOSA”, a ser financiada con recursos propios; sin embargo, para ello es necesario viabilizar la correspondiente norma legal, que autorice a la CNS, cancelar las correspondientes cargas sociales.
+- Que en atención a todos los fundamentos expuestos, se hace necesario contar con una norma legal que permita viabilizar la Transferencia del Hospital de la Cooperativa Popular “COPOSA” a la CNS, con el fin de que ésta, otorgue servicios en salud a toda la población asegurada de Llallagua y, se eviten conflictos sociales.
+EN CONSEJO DE GABINETE,
+DECRETA:
