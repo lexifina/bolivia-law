@@ -1,0 +1,5 @@
+# Cierre
+Comuníquese al Poder Ejecutivo para su ejecucion y cumplimiento. Sala de Sesiones en la Paz, a 29 de julio de 1861.-
+José de la Reza - Presidente - Miguel Rivas - Diputado Secretario - Manuel M. Caballero - Diputado Secretario - Ministerio de lo Interior y Justicia -
+La Paz, julio 31 de 1861 - Ejecútese -
+Lugar del sello - José Maria de Achá - El Ministro de lo Interior - Ruperto Fernandez.
