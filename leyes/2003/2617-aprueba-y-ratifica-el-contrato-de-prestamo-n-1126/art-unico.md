@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a lo establecido por el Artículo 59°, atribución 5º, de la Constitución Política del Estado, se aprueba y ratifica el Contrato de Préstamo Nº 1126 suscrito con el Banco Interamericano de Desarrollo (BID), el 17 de junio de 2003, por un monto de sus. 36.000.000. (TREINTA Y SEIS MILLONES 00/100 DE DOLARES AMERICANOS), destinados al financiamiento del Programa de Reforma Educativa, Segunda Parte.
