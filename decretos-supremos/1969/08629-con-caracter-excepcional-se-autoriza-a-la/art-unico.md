@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Con carácter excepcional, se autoriza a la Dirección General de Presupuestos y a la Contraloría General de la República, dar curso a los Presupuestos por el Ministerio de Hacienda, por los meses de ENERO Y FEBRERO, correspondientes a la Gestión de 1969, con destino a la Empresa Nacional de Televisión Boliviana (ENTBOL), mientras se apruebe el Presupuesto General de la Nación.
