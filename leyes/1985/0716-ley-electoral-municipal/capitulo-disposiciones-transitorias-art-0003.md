@@ -1,0 +1,2 @@
+# Capítulo: Disposiciones transitorias, Artículo 3
+Artículo 3°.- Mientras se sanciones y promulgue la ley especial establecida por el artículo 203° de la Constitución Política del Estado, los concejales, munícipes y agentes cantonales serán elegidos mediante el voto emitido por los ciudadanos que sufraguen en el asiento electoral donde se encuentra ubicado el municipio. La Corte Nacional Electoral dispondrá el funcionamiento de asientos electorales en los puertos y en cada cantón de la República.
