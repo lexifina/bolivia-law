@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Desígnase Presidente del Consejo Nacional de Aeronáutica Civil, al señor Coronel DAEM León Kolle Cueto, Comandante de la Fuerza Aérea Boliviana en representación de la Aviación Militar; como Vocales, al Cop. de Aviación Jaime Zegada Hurtado , Director Nacional de Aeronáutica Civil, en representación de la Aviación Civil y se ratifica al señor Hugo Mirabal Guardia, en el cargo de Administrador Nacional de la Administración de Aeropuertos y Servicios Auxiliares a la Navegación Aérea, en representación de la infraestructura Aeronáutica.
