@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Las partidas correspondientes a sueldos de preceptores en las escuelas de Belén, Tuctaparí, Potobamba, Machacamarca, Río Blanco, Cornaca, Guadalupe de Lípez, Sujumi, San Marcos, Tacarani, Tocla, Antora, Tecoya y Micani, que no han funcionado, consignadas en el capítulo noveno, párrafo único, ítem uno, del presupuesto departamental de Potosí de 1915, se destinan a la publicación del "Boletín de Minas" de aquella ciudad.
