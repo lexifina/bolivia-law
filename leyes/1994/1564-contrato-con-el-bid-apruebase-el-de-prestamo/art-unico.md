@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59°, atribución 5º de la Constitución Política del Estado, apruébase el Contrato de Préstamo, suscrito el día 13 de enero de 1994, en la ciudad de La Paz, Bolivia, entre la República de Bolivia y el Banco Interamericano de Desarrollo, por la suma de SEIS MILLONES 00/100 DOLARES AMERICANOS ($us. 6.000.000.00) destinado a financiar el Establecimiento de una Línea de Crédito para la Preparación de Proyectos.
