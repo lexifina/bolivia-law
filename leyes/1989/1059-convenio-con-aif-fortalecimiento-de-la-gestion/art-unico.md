@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En cumplimento del Artículo 59 inciso. 5) de la Constitución Política del Estado, apruébase el Convenio de Crédito de Fomento 1977 BO suscrito el 4 de enero de 1989, entre la República de Bolivia y la Asociación Internacional de Fomento (IDA) por el equivalente de SIETE MILLONES CIENTO CUARENTA Y SIETE MIL SESENTA Y SIETE 00/100 DERECHOS ESPECIALES DE GIRO a desembolsarse en varias monedas, con destino al fortalecimiento de la Gestión Económica del Sector Público (EMSO).
