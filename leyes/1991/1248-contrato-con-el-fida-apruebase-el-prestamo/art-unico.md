@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al artículo 59°, atribución 5º de la Constitución Política del Estado, apruébase el Contrato de Préstamo, suscrito entre la República de Bolivia y el Fondo Internacional de Desarrollo Agrícola (FIDA), el día 15 de enero del presente año en la ciudad de Roma, Italia, por la suma de : OCHO MILLONES SETECINETOS MIL DERECHOS ESPECIALES DE GIRO (DEG 8.700.000), destinados a financiar el Proyecto de Desarrollo y Consolidación de Colonias de Pequeños Agricultores en el Departamento de Santa Cruz.
