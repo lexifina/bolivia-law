@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Municipalidad de la ciudad de Tarija la venta de cinco mil ochocientos noventa y nueve metros cuadrados (5.899 mts2) de terrenos sobre la avenida Víctor Paz Estensoro, a favor de la Caja Nacional de Seguridad Social, para la construcción de un Hospital. El monto resultante de la indicada transferencia servirá para la cancelación de la suma adeudada por la H. Alcaldía a la C.N.S.S.
