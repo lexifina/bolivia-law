@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De los fondos señalados en el ítem 108 del Presupuesto Departamental de Oruro para el presente año que se hallan destinados a la captación de aguas potables mientras se crean mayores recursos para llevar cabo dicha, se destinará la suma que fuere necesaria para pagar el saldo que la Junta de Obras Publicas de Challapata, adeuda por el valor del reloj adquirido para la plaza de esa población.
