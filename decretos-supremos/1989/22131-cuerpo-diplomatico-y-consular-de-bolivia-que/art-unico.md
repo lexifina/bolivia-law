@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El cuerpo diplomático y consular de Bolivia que preste servicios en el exterior tendra como base de cálculo para la liquidación de su impuesto complementario del IVA, por razones de equidad, el cincuenta por ciento (50%) de la remuneración percibida sobre el que se aplicará la alicuota del diez por ciento (10%) por concepto del impuesto complementario al impuesto al valor agregado.
