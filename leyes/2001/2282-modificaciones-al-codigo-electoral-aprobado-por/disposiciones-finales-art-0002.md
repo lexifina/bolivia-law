@@ -1,0 +1,2 @@
+# Disposiciones finales, Artículo 2
+Artículo 2°.- La Corte Nacional Electoral, en el plazo de 30 (TREINTA) días procederá a ordenar el texto de la Ley Nº 1984, de 25 de junio de 1999, incorporando al texto original, las modificaciones posteriores insertadas por Ley Nº 2006, de 7 de septiembre de 1999, Ley Nº 2232, de 25 de julio de 2001, incluidas las que se disponen por la presente Ley, texto ordenado que deberá ser remitido al Poder Ejecutivo para su publicación.
