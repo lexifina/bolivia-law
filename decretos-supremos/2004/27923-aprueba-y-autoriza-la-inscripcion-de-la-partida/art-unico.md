@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba y autoriza la inscripción de la Partida 252 “Estudios e Investigaciones”, por un monto de Bs.1.066.113,69.- (UN MILLON SESENTA Y SEIS mil CIENTO TRECE 69/100 BOLIVIANOS) a favor del Ministerio de Servicios y Obras Publicas - Proyecto Infraestructura Descentralizada para la Transformación Rural - IDTR, mediante el traspaso presupuestario instrainstitucional de la Partida de Gasto 26900 “Otros Servicios No Personales”, de conformidad al Anexo Presupuestario adjunto, que forma parte del presente Decreto Supremo.
