@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- La Asamblea Nacional Constituyente adopta provisionalmente para su réjimen interior, el Reglamento de debates sancionado por la Convencion Nacional de 1851, con las modificaciones determinadas por los artículos 13, 15, 16, 17 y 18 de la ley de 14 de Agosto de 1862 y reduciendo ademas el quorum exijido por el artículo 24 del mencionado Reglamento á la mayoría absoluta.
