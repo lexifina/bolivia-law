@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se aprueban los contratos de Compra Venta de Gas Natural con la República de Argentina.
+II. Se autoriza a Yacimientos Petrolíferos Fiscales Bolivianos - YPFB, suscribir los Contratos de Compra - Venta de Gas Natural con las Empresas YPF S. A. según Anexo Nº 1 y Petrobras Argentina S. A. según Anexo Nº 2, que forman parte indivisible del presente Decreto Supremo, para la exportación de Gas Natural a la República de Argentina, hasta el volumen máximo de Cuatro Millones de metros cúbicos día y sus posibles ampliaciones o renovaciones (sujeto al Referéndum Vinculante), dentro del marco de los términos establecidos en el mencionado Convenio Temporario de Venta de Gas Natural, los mismos que contendrán todos los correspondientes términos y condiciones contractuales de estilo, al que se sujetarán las Partes Contratantes.
