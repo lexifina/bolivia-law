@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Municipalidad de Tarija para que permute los terrenos de su propiedad con los de Fresia Lema Aráoz, los cuales serán destinados a la construcción de un Colegio Secundario, debiendo sujetarse la permuta a los términos, condiciones y superficies especificadas en la escritura pública Nº 23/59 de 8 de diciembre de 1959, la misma que queda aprobada en los términos de su redacción.
