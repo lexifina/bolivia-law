@@ -1,6 +1,6 @@
 # Ley Nº 1970, 25 de marzo de 1999
 
-Promulgación: 1999-03-25. En vigor (fecha del registro): 2001-05-31 (stated-in-text: vigencia plena twenty-four months after its publication in the Gaceta Oficial of 31 May 1999 (Disposiciones transitorias, art. 6)).
+Promulgación: 1999-03-25. En vigor (fecha del registro): 1999-03-25 (promulgation). Corrección de 2026-11-27: el registro la fechaba el 2001-05-31 sin documento; el propio Código dispone su vigencia plena veinticuatro meses después de su publicación (Disposiciones transitorias, artículo 6) y ninguna fuente del registro da el día de esa publicación, por lo que se fecha por su promulgación.
 
 Nuevo Código de Procedimiento Penal
 
