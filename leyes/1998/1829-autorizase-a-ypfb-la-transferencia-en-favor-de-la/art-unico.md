@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase al Poder Ejecutivo, la transferencia a título oneroso a favor de la Honorable Alcaldía Municipal de La Paz en la Zona de Kallpani, calle No 35, lote No 3, Código Catastral No 44-381-3 perteneciente a Yacimientos Petrolíferos Fiscales Bolivianos, por tratarse de una transferencia de interés público, y para poder atender demandas sociales de infraestructura de primera necesidad.
