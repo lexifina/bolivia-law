@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Asuntos Campesinos y Agropecuarios queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en Palacio de Gobierno de la ciudad de La Paz, a los vienticuatro días del mes de septiembre de mil novecientos noventa años.
+Fdo. JAIME PAZ ZAMORA, Javier Murillo de la Rocha Min. RR. EE y Culto a. i., Guillermo Capobianco Ribera, Héctor Ormachea Peñaranda, Gustavo Fernández Saavedra, Enrique García Rodríguez, Helga Salinas C. Min. Finanzas a. i., Guillermo Fortún Suárez, Mariano Baptista Gumucio, Willy Vargas Vacaflor, Oscar Daza Marquez, Min. Industria y Comercio y Turismo a. i. Oscar Zamora Medinacelli, Edgar Pozo Valdivia, Min. Previsión Social y Salud Pública a. i. Wálter Soriano Lea Plaza, Mauro Bertero Gutiérrez, Angel Zannier Claros, Elena Velasco de Urresti.
