@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Poder Ejecutivo a donar gratuitamente en favor de la Federación Sindical Ferroviaria de Oruro, la extensión de mil doscientos metros cuadrados de los terrenos pertenecientes al Estado, que se hallan en la esquina formada por las calles Velasco Galvarro y Montesinos de la ciudad de Oruro, a objeto de que dicha entidad pueda construir su Hogar Social, no pudiendo ser transferida a ningún título ni en ningún tiempo por el Sindicato beneficiado.
