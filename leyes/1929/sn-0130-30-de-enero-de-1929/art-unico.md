@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Entre tanto se realice la contratación del empréstito para las obras de saneamiento de Oruro, (autorizado por ley de14 de julio de 1928), las entradas especiales que se contemplan en las partidas o ítems Nos. 20, 21, 22, 23, 24, 25, 26, 27, 28 y 29 del Presupuesto de aquel Departamento, para el ejercicio financiero del año en curso, se destinarán exclusivamente a cubrir los gastos que demande la ejecución de las obras ya iniciadas de saneamiento de dicha población.
