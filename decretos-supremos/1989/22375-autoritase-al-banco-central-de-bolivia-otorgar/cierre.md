@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de Relaciones Exteriores y Culto, de Finanzas y de Planeamiento y Coordinación, quedan encargados de la ejecución y cumplimiento del presente decreto.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veintitrés días del mes de noviembre de mil novecientos ochenta y nueve años.
+Fdo. JAIME PAZ ZAMORA, Carlos Iturralde Ballivián, Guillermo Capobianco Ribera, Gustavo Fernández Saavedra, Héctor Ormachea Peñaranda, David Blanco Zabala, Enrique García Rodriguez, Mariano Baptista Gumucio, Willy Vargas Vacaflor, Guido Céspedes Argandoña, Oscar Zamora Medinacelli, Mario Paz Zamora, Wálter Soriano Lea Plaza, Mauro Bertero Gutiérrez, Angel Zannier Claros, Elena Velasco de Urresti, Manfredo Kempff Suárez, Luis Gonzales Quintanilla, Guillermo Fortún Suárez.
