@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se modifica el artículo 90 de la ley de 20 de julio de 1928, sobre reorganización del Banco de la Nación Boliviana, en el sentido de que la parte de las utilidades realizadas por el Banco Central de Bolivia, como consecuencia de la devaluación del patrón de oro, que perteneciera al Gobierno Nacional, será invertido por éste en la prosecución de los trabajos del camino de automóviles de Tarija a Villa Montes.
