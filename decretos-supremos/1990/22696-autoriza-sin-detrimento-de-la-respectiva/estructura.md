@@ -1,0 +1,2 @@
+# Estructura
+Ingresos  [fin]
