@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Prorrógase por tres años más, o sea hasta el 19 de abril de 1961, el cobro del impuesto creado por el Decreto Supremo Nº 1125 de 19 de abril de 1948, elevado a categoría de ley en fecha 25 de agosto del mismo año, impuesto que será destinado exclusivamente a la construcción del nuevo Hospital “Santa Bárbara” de la ciudad de Sucre, Cualquier excelente que resulte, una vez concluida dicha construcción será invertido en la adquisición del instrumental y mobiliario correspondiente para montar el indicado nosocomio.
