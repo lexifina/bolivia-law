@@ -1,0 +1,6 @@
+# Cierre
+Remítase al Poder Ejecutivo, para fines constitucionales.
+Es dada en la Sala de Sesiones del Honorable Congreso Nacional, a los veintisiete días del mes de marzo de mil novecientos noventa y ocho años.
+Fdo. Wálter Guiteras Denis, Hormando Vaca Diez Vaca Diez, Gonzalo Molina Ossio, Edgar Lazo Loayza, Guido Roca Villavicencio, Jhonny Plata Chalar.
+Por tanto, la promulgo para que se tenga y cumpla como ley de la República.Santa Cruz de la Sierra, a los seis días del mes de abril de mil novecientos noventa y ocho años.
+Fdo., HUGO BANZER SUAREZ, Carlos Iturralde Ballivián, Edgar Millares Ardaya, Ivo Kuljis Futchner.
