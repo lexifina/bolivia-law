@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Banco Central de Bolivia conceder su caución, mediante carta de garantía, en favor de la Corporación Regional de Desarrollo de Santa Cruz (CORDECRUZ) para las empresas constructoras señaladas, por el monto de DIEZ MILLONES novecientos CUARENTA Y SEIS mil SEISCIENTOS CINCO 60/100 DOLARES AMERICANOS ($US.10, 746, 605.60 ), debiendo otorgarse al instituto emisor las respectivas contra garantías.
