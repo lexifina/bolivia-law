@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a lo establecido por el Artículo 59°, atribución 5º, de la Constitución Política del Estado, se aprueba y ratifica el Convenio de Crédito 911P, suscrito entre la República de Bolivia y el Fondo OPEP. para el Desarrollo Internacional, suscrito e] 29 de octubre de 2002, por la suma de hasta Sus 5.600.000.- (Cinco Millones Seiscientos Mil 00/100 Dólares Americanos), destinados a financiar el Proyecto de la Carretera Otorongo-Cerro Pucara, a ser ejecutado por el Servicio Nacional de Caminos.
