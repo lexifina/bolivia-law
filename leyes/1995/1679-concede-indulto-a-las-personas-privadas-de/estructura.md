@@ -1,0 +1,12 @@
+# Estructura
+Anexo: Lista de indultados  [fin]
+Distrito de La Paz - Ancianos  [fin]
+Distrito La Paz - Menores  [fin]
+Distrito de Cochabamba - Ancianos  [fin]
+Distrito de Cochabamba - Menores  [fin]
+Distrito Santa Cruz - Ancianos  [fin]
+Distrito Santa Cruz - Menores  [fin]
+Distrito de Tarija - Menores  [fin]
+Distrito de Oruro - Ancianos  [fin]
+Distrito de Oruro - Menores  [fin]
+Distrito de Potosí - Menores  [fin]
