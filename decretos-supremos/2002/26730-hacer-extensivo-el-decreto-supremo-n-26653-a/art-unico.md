@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Hacer extensivo el Decreto Supremo Nº 26653 a favor de los 33 trabajadores del Instituto Nacional de Salud Ocupacional - INSO, con el pago único de Bs.1.150.- (UN mil CIENTO CINCUENTA 00/100 BOLIVIANOS), como “Asignación por Campaña de Vacunación” por la gestión 2002, bajo responsabilidad exclusiva del Ministerio de Salud y Previsión Social, con cargo íntegramente a los recursos establecidos en el Artículo 27 de la Ley Nº 2042.
