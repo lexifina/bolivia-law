@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El saldo de los fondos acumulados, durante las gestiones de 1942 a 1944, en la cuenta "Fondos en Custodia" del Subtesoro Nacional de Tarija, de conformidad a la ley de 8 de diciembre de 1941, que asciende a la suma de doscientos setentisiete mil seiscientos diez bolivianos, seis centavos (Bs. 277.610.06) se destina a la adquisición de una linotipo para la Escuela de Artes y Oficios "Julio Crevaux", de aquella ciudad.
