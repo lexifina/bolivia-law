@@ -1,0 +1,2 @@
+# Artículo transitorio 4
+Artículo transitorio 4°.- Los juicios de responsabilidad contra el Presidente y Vicepresidente de la República, ministros de Estado y prefectos de Departamento, mientras no sea promulgada una nueva Ley de Responsabilidades, se substanciaran y resolverán de acuerdo a las previsiones de la Constitución política del Estado de 2 de febrero de 1967 y las leyes especiales de 31 de octubre de 1884 y 23 de octubre de 1944.
