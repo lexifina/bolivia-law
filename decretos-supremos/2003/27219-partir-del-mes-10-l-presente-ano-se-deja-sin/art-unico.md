@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- A partir del mes de octubre del presente año, se deja sin efecto el descuento restante que el Servicio Nacional del Sistema de Reparto - SENASIR, debe efectuar a las rentas calificadas durante los meses de mayo y junio de 2003, que por no aplicar el Artículo 18 del Decreto Supremo Nº 27028 de 8 de mayo de 2003, incluyeron los beneficios de Importe Adicional y Compensación Monetaria en las nuevas rentas calificadas.
