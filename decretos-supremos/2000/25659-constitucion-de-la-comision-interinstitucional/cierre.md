@@ -1,0 +1,4 @@
+# Cierre
+Los Ministros de Estado, en los despachos de la Presidencia, de Gobierno, Defensa Nacional, Desarrollo Económico, Desarrollo Sostenible y Planificación, Agricultura, Ganadería y Desarrollo Rural, Hacienda, Justicia y Derechos Humanos, Salud y Previsión Social, Educación Cultura y Deportes y de Vivienda y Servicios Básicos, quedan encargados del cumplimiento y ejecución del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la Ciudad de La Paz, a los veintiocho días del mes de enero del año dos mil.
+Fdo. HUGO BANZER SUAREZ, Javier Murillo de la Rocha, Franz Ondarza Linares, Walter Guiteras Denis, Jorge Crespo Velasco, Herbert Müller Costas, Juán Antonio Chahin Lupo, José Luis Lupo Flores, Tito Hoz de Vila Quiroga, Guillermo Cuentas Yañez, Luis Vasquez Villamor, Oswaldo Antezana Vaca Diez, Erick Reyes Villa Bacigalupi, Carlos Saavedra Bruno, Rubén Poma Rojas, Jorge Landivar Roca
