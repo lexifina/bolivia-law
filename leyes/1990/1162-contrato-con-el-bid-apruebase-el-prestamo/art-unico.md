@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59 atribución 5ta. de la Constitución Política del Estado, apruébase el Contrato de Préstamo, suscrito entre la República de Bolivia y el Banco Interamericano de Desarrollo (BID) el día 30 de marzo del presente año en la ciudad de Montreal, Canadá por la suma de CINCUENTA Y UN MILLONES DOSCIENTOS MIL DOLARES AMERICANOS ($us 51.200.000, 00.-) destinados a financiar el Programa Global de Crédito Agropecuario.
