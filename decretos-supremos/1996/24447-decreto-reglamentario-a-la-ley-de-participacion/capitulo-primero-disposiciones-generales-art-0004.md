@@ -1,0 +1,2 @@
+# Capítulo Primero: Disposiciones generales, Artículo 4
+Artículo 4°.- a solicitud de los Gobiernos Municipales, el Tesoro General de la Nación podrá proceder a la apertura de cuentas fiscales en las entidades del Sistema Financiero nacional que se encuentren realizando sus actividades de intermediación financiera en sujeción a las normas reglamentarias emitidas por el Banco Central de Bolivia. y que cuenten con la respectiva licencia de funcionamiento emitida por la Superintendencia de Bancos y Entidades Financieras.
