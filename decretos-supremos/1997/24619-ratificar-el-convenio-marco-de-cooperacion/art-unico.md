@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Ratificar en todas y cada una de sus cláusulas el CONVENIO MARCO DE COOPERACION INTERINSTITUCIONAL, suscrito en fecha 25 de marzo de 1997, y adendum al Convenio de fecha 8 de mayo de 1997, suscrito entre el Estado Boliviano, representado por el Ministro de Desarrollo Humano y la Iglesia Católica, representada por el Presidente de la Conferencia Episcopal de Bolivia.
