@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Para la celebración del Centenario de la República, se encarga al poeta nacional señor Gregorio Reynolds, el trabajo de una obra literaria destinada a exaltar las glorias de la Patria, sobre el tema y la forma que crea más conveniente, debiendo presentarla al Ministerio de Instrucción Pública hasta el 1° de mayo de 1925. En las leyes financiales de 1924 y 1925, se consignarán las partidas necesarias para el cumplimiento de la presente ley.
