@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se adjudica el Criadero de Truchas “Piusilla” ubicado en la localidad de Ayopaya, Cochabamba, en favor de la empresa Concentrados y Minerales de Exportación (COMINEX S.R.L.), por la suma total de VEINTIOCHO mil novecientos CINCUENTA 00/100 DOLARES AMERICANOS (US$.28.750.-), pagadera al contado, de acuerdo a las condiciones de la oferta preadjudicada, debiendo las autoridades designadas en el artículo 7 del Decreto Supremo Nº 23170 suscribir el respectivo contrato de venta..
