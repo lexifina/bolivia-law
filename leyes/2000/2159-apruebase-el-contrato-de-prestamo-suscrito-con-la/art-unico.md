@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59°, atribución 5º., de la Constitución Política del Estado, apruébase el Contrato de Préstamo suscrito entre la República de Bolivia y la Corporación Andina de Fomento, el 7 de Diciembre de 2000, en la República de Bolivia, por la suma de hasta CUARENTA Y CINCO MILLONES DE DOLARES AMERICANOS ($US. 45.000.000.-), destinados a financiar el PROGRAMA DE APOYO AL PLAN DE READECUACION FINANCIERA de las Municipalidades de La Paz, Cochabamba, Santa Cruz y Tarija.
