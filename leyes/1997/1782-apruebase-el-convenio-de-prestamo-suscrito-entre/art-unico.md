@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al Artículo 59, atribución 5º., de la Constitución Política del Estado, apruébase el Convenio de Préstamo, suscrito entre la República de Bolivia y la Corporación Andina de Fomento, por un monto de DIECIOCHO MILLONES DE DOLARES AMERICANOS ($us. 18.000.000.-) o su equivalente en otras monedas, destinadas a financiar el Segundo Programa de Mantenimiento Vial.
