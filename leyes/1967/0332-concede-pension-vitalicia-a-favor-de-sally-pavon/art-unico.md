@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Concedese a la señora Sally Pabón de Bisval, hija del héroe del Chaco, Capitán Rafael Pabón, la pensión vitalicia de quinientos pesos bolivianos ($b. 500.-) mensuales a partir de enero de 1967, en mérito a los eminentes servicios prestadoa por dicho servidor de la Patria. La erogación anterior será imputada al Servicio de Obligaciones del Estado del Presupuesto Nacional.
