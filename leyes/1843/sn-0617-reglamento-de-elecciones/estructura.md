@@ -1,0 +1,11 @@
+# Estructura
+Título 1: Número de Senadores, Representantes y suplentes, y método de su elección  [Artículo 1]
+Título 2: Elección, número y calidades de los compromisarios  [Artículo 6]
+Título 3: Calidades para gozar el derecho de sufrajio  [Artículo 9]
+Título 4: Juntas calificadoras  [Artículo 10]
+Título 5: Juntas receptoras  [Artículo 26]
+Título 6: Juntas escrutadoras  [Artículo 40]
+Título 7: Juntas departamentales  [Artículo 49]
+Título 8: Disposiciones comunes  [Artículo 58]
+Título 9: Eleccion de Presidente de la República  [Artículo 70]
+Título 10: Escrutinio  [Artículo 82]
