@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébanse los siguientes reglamentos de la Ley de Hidrocarburos Nº 1689 de 30 de abril de 1996, cuyos textos en anexos forman parte del presente Decreto Supremo. - Reglamento de Transporte de Hidrocarburos por Ductos, que consta de 14 títulos y 97 artículos. - Reglamento de Delimitación de Areas, que consta de 10 capítulos , 35 artículos y 8 anexos. - Reglamento de Expropiaciones y Servidumbres, que consta de 6 capítulos y 34 artículos.
