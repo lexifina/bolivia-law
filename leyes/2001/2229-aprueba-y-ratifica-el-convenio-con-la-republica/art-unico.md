@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al Artículo 59°, atribución 12º de la Constitución Política del Estado, se aprueba y ratifica el “Convenio entre la República de Bolivia y la República Argentina, sobre Cooperación para el Control de Tráfico Ilícito de Estupefacientes, Sustancias Sicotrópicas y Delitos Conexos, Prevención del Consumo, Rehabilitación y Desarrollo Alternativo”, suscrito en la ciudad de La Paz, el 6 de noviembre del año 2000.
