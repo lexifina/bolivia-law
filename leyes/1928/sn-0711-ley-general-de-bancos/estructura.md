@@ -1,0 +1,13 @@
+# Estructura
+Capítulo Primero: De la renovación de la concesión, domicilio y fines del Banco  [Artículo 1]
+Capítulo SEGUNDO: Del capital y acciones del Banco  [Artículo 5]
+Capítulo TERCERO: Del Directorio  [Artículo 22]
+Capítulo CUARTO: De los Estatutos  [Artículo 37]
+Capítulo QUINTO: De la administración y control  [Artículo 39]
+Capítulo SEXTO: De las operaciones del Banco (Exceptuando las de emisión)  [Artículo 47]
+Capítulo SEPTIMO: De la emisión de billetes  [Artículo 59]
+Capítulo OCTAVO: Del Encaje  [Artículo 71]
+Capítulo NOVENO: Relaciones contractuales con el Gobierno  [Artículo 76]
+Capítulo DECIMO: De la supervigilancia  [Artículo 77]
+Capítulo UNDECIMO: De las utilidades del Banco  [Artículo 83]
+Disposiciones transitorias  [Artículo 87]
