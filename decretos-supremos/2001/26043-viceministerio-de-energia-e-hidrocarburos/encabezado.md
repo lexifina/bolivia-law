@@ -1,0 +1,16 @@
+# Encabezado
+HUGO BANZER SUAREZ
+PRESIDENTE DE LA REPUBLICA
+CONSIDERANDO:
+- Que los gobiernos de las Repúblicas de Bolivia y del Brasil, celebraron en fecha 5 de agosto de 1996 en la ciudad de Brasilia el Acuerdo para la Exención de Impuestos Relativos a la Implementación del Proyecto del Gasoducto Bolivia - Brasil; el mismo que fue ratificado por el H. Congreso Nacional mediante Ley Nº 1755 de fecha 23 de enero de 1997.
+- Que las exenciones serán aplicadas cuando dichas operaciones sean realizadas o contratadas por los ejecutores del Gasoducto, directamente o por intermedio de empresas especialmente seleccionadas por ellos para este fin.
+- Que el Artículo 3° de dicho Acuerdo establece que las exenciones referidas en el Artículo 1 se aplicaran exclusivamente para la construcción del Gasoducto hasta alcanzar la capacidad de transporte de treinta (30) millones de metros cúbicos de gas por día.
+- Que en cumplimiento del Artículo 2° del Acuerdo y el Artículo 1° del Decreto Supremo Nº 25415 de fecha 11 de junio de 1999, el ejecutor del proyecto para la construcción del Gasoducto en el lado boliviano es Gas Transboliviano S. A.(GTB).
+- Que por efecto de la capitalización, mediante Decreto Supremo Nº 24617 de fecha 14 de mayo de 1997, se instruyó a la Presidencia Ejecutiva de YPFB, entre otros, la suscripción del Contrato de Cesión y Aceptación para la cesión del Contrato de Ingeniería, Adquisición y Construcción Llave en Mano a favor de GTB, Contrato que fue suscrito en fecha 15 de mayo de 1997.
+- Que el Decreto Supremo Nº 24488 de fecha 31 de enero de 1997 que reglamenta la exención de impuestos, en su Artículo 10º, segundo párrafo establece: .. .“la Secretaría Nacional de Energía (hoy Viceministerio de Energía e Hidrocarburos) deberá comunicar oficialmente al Ministerio de Hacienda el efectivo uso directo y/o incorporación en la construcción del Gasoducto de los bienes y servicios a que se refiere el presente decreto supremo, en base a certificaciones emitidas por YPFB como supervisor de la obra”.
+- Que, la aplicación de la disposición legal antes citada, dejó de tener vigencia debido a la subrogación del Contrato Llave en Mano en favor de GTB mediante Decreto Supremo Nº 24617 de 14 de mayo de 1997, motivo por el cual YPFB dejo de ser Supervisor de la obra.
+- Que es necesario que el Gobierno de Bolivia cuente con el respaldo técnico para aprobar las solicitudes que efectúe la empresa propietaria del Gasoducto para la exención de impuestos de las operaciones comprendidas en el Articulo 1° del Acuerdo, hasta completar la capacidad de treinta (30) millones de metros cúbicos en el Gasoducto.
+- Que el Artículo 6° del Acuerdo establece que las Partes Contratantes (República de Bolivia y la República Federativa del Brasil) dictarán las normas legales internas necesarias para la aplicación del mismo.
+- Que en consecuencia es necesario asignar recursos adicionales a favor del Viceministerio de Energía e Hidrocarburos para que pueda atender las tareas que temporalmente el serán asignadas hasta que concluya la certificación de los bienes y servicios que deben ser exentos de impuestos en virtud del Acuerdo suscrito entre la República Federativa del Brasil y la República de Bolivia.
+EN CONSEJO DE MINISTROS,
+DECRETA:
