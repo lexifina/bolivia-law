@@ -1,0 +1,7 @@
+# Cierre
+Comuníquese al Poder Ejecutivo para su puntual cumplimiento.- Sala de sesiones de la Cámara de Representantes en la Ilustre y Heróica capital Sucre á 11 de Noviembre de 1844.
+José Lorenzo Maldonado, Presidente - Felix Romero, Secretario Representante.
+Palacio de Gobierno en Sucre á 11 de Noviembre de 1844.- Ejecútese -
+José Ballivian.- El Ministro del Interior - Pedro Buitrago.
+Mandamos por tanto á todas las autoridades de la República que la cumplan y la hagan cumplir. El Ministro del Interior la hará imprimir, publicar y circular á quienes corresponde. Dada en la Ilustre y Heróica capital Sucre á 11 de Noviembre de 1844
+Joé Ballivian - El Ministro del Interior - Pedro Bnitrago.
