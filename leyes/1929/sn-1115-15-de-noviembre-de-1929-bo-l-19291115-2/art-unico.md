@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En el Presupuesto Departamental de Potosí, se consignará anualmente la suma de cuatro mil bolivianos (Bs. 4.000.- ), para el servicio de amortización e intereses del préstamo que debe contraer la H. Junta Municipal de Sacaca, capital de la provincia Alonso de Ibáñez, destinado a la implantación de luz eléctrica y para captación de aguas potables en aquella población.
