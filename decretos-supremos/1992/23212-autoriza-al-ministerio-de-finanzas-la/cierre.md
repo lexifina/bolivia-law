@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de Trabajo y Desarrollo Laboral y de Finanzas, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veinte días del mes de julio de mil novecientos noventa y dos años.
+Fdo. JAIME PAZ ZAMORA, Manfredo Kempff Suárez Min. RR. EE. y Culto a. i., Carlos A. Saavedra Bruno, Mario Catacora Landívar Min. Presidencia de la República a. i., Hernán Lara Paravicini Min. Defensa Nacional a. i., Jorge Landívar Roca, Carlos Alberto López Quiroga Min. Planeamiento y Coordinación a. i., Jorge Quiroga Ramirez, Hedim Céspedes Cossio, Carlos Aponte Pinto, Fernando Campero Prudencio, Oscar Zamora Medinacelli, Carlos Dabdoub Arrien, Alvaro Rejas Villarroel, Oswaldo Antezana Vaca Diez, Herbert Muller Costas, Fernando Kieffer Guzmán, Jaime Céspedes Toro.
