@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al FONDO COMPLEMENTARIO DE SEGURIDAD SOCIAL DE LA POLICIA NACIONAL, por esta única vez, suscribir con el Batallón de Seguridad Física, un convenio de cancelación del saldo deudor de Bs.380.600.49 (Trecientos ochenta mil Seiscientos 49/100 Bolivianos) calculados según Decreto Supremo Nº 22578, de aportes devengados sin cómputo de interes y multas, a un plazo a convenir entre partes.
