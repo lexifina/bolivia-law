@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Los impuestos creados para el Departamento de Oruro, por leyes de 28 de diciembre de 1918, 24 de febrero de 1920 y 19 de junio de 1921, quedan fijados en la suma de Bs. 0,72 por docena de botellas de cerveza o su equivalente en litros, ya sea que la cerveza provenga de otros departamentos y se interne y consuma en el de Oruro o sea elaborada en el mismo departamento, quedando así uniformados los impuestos sobre cerveza, sin que pueda haber ninguna diferencia de impuesto sobre este producto.
