@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Mientras dure la ausencia de los señores Ministros de Hacienda Lic. Jorge Jordán, Secretario General de la Presidencia de la República Dr. Wálter Morales; de Coordinación y Planeamiento Ing. Dante Pavisich y de Cultura Información y Turismo Sr. Edwin Tapia, se encarga la atención de dichas Carteras a los siguientes señores Ministros: de Minas y Petróleo Dr. Jaime Rojas Muñoz, de Salud Pública, Dr. Jorge Rojas Tardío, de Gobierno Jus icia e Inmigración Cap. David Fernández y de Asuntos Campesinos Prof. Ignacio Paravicini, respectivamente.
