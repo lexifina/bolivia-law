@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- La operación de crédito del Ministerio de Obras Públicas, Comunicaciones y Transportes con el Bank Of América para cancelar las tres primeras letras que se adeudan a INELEC, fucionadas en una sola, con vencimiento al 30 de abril de 1970 por un valor de $us.486.009.90 más intereses por la operación de descuento y respectivas comisiones bancarias, están exentas del pago de impuestos sobre el capital movible y la Renta total. disponiéndose por consiguiente que, los intereses sean cancelados en su totalidad, sin reducción alguna.
