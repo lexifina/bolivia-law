@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Los impuestos creados por Leyes de 12 de noviembre de 1938 y 20 de septiembre de 1943 con destino a la colocación de un empréstito por la suma de Un millón de bolivianos para la adquisición de una Editorial Moderna para la ciudad de Potosí, continuaran recaudándose hasta la cantidad de Cinco millones de bolivianos (Bs. 5.000.000) en que se ha calculado el valor de la Editorial mencionada. Las sumas cobradas sobre el millón de boliviano autorizado por las leyes anteriormente citadas, quedan consolidadas para servir el empréstito indicado.
