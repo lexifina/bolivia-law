@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase lo actuado por la H. Junta de Almonedas de los Ministerios de Previsión Social y Salud Pública y de Urbanismo y Vivienda, para la adjudicación de obras de terminación del Hospital de Villazón, en favor de la Empresa Constructora Unipersonal “CERMAC” por el precio de DOS MILLONES TRESCIENTOS CINCUENTA Y UN mil CIENTO OCHENTA Y TRES 58/100 PESOS BOLIVIANOS ($b.2.351.183,58).
