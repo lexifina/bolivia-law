@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59°, atribución 12º. de la Constitución Política del Estado, se aprueba y ratifica el “Acuerdo de Cooperación entre el Gobierno de la República de Bolivia y el Gobierno de la República Federativa del Brasil”, para impedir el Uso Ilegal de Precursores y Sustancias Químicas Esenciales para el Procesamiento de Estupefacientes y Sustancias Psicotrópicas, suscrito en la ciudad de La Paz, el 27 de julio de 1999.
