@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Dispónese la vigencia administrativa del Acuerdo de Alcance Parcial de Promoción del Comercio entre la República de Bolivia y la República Federativa del Brasil (Suministro de Gas Natural) suscrito el 17 de agosto de 1992, en el marco del Tratado de Montevideo 1980, que crea la Asociación Latinoamericana de Integración y que en anexo forma parte del presente decreto supremo.
