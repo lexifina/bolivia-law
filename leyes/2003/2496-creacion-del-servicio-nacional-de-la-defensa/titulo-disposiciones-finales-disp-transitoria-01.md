@@ -1,0 +1,2 @@
+# Título: Disposiciones finales, Artículo transitorio único
+Artículo transitorio Único.- (Convenios para uso de infraestructura) Hasta la total implementación del Servicio, el Director Nacional del Servicio podrá celebrar los convenios respectivos con instituciones operadoras del Sistema de Administración de Justicia, así como con instituciones del Poder Ejecutivo o descentralizado y con los Gobiernos Municipales para el uso de infraestructura destinada al funcionamiento de oficinas de Defensa Pública en las diversas localidades del territorio nacional.
