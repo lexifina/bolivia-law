@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59°, atribución 5ta. de la Constitución Política del Estado, apruébase el Convenio de Crédito, suscrito entre la República de Bolivia y la Asociación Internacional de Fomento (AIF) el día 4 de marzo de 1992, en el Distrito de Columbia, Estados Unidos de América, por la suma de hasta DIEZ MILLONES SEISCIENTOS MIL DERECHOS ESPECIALES DE GIRO (DEG. 16.600.000.-) destinados a financiar el Proyecto de Desarrollo Agroexportador a ser ejecutado por la Fundación Bolivia Exporta (F.B.E.).
