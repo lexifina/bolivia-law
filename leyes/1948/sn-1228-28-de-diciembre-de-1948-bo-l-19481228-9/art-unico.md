@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El artículo segundo de la ley de 21 de Noviembre de 1947, que crea impuestos sobre la venta de estaño en favor de los trabajadores mineros y de las Universidades de Potosí y Oruro, queda redactado así: "Artículo 2° El Banco Central de Bolivia concederá acreditivos en divisas para las compras en el exterior, hasta el cíento por ciento (Í00%) del monto total recaudado por los anteriores conceptos".
