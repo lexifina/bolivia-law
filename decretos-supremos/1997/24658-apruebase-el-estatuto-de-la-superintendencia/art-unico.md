@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase el Estatuto de la Superintendencia Agraria que consta de cinco títulos, nueve capítulos, cincuenta y un artículos y una disposición transitoria. TITULO PRIMERO: Características institucionales TITULO SEGUNDO: Objetivos y atribuciones TITULO TERCERO: Estructura, funciones y servidores públicos TITULO CUARTO: Procedimientos Administrativos TITULO QUINTO: Disposiciones transitorias
