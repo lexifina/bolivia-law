@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De Conformidad con el artículo 59 atribución 5º de la Constitución Política del Estado, apruébase el Acuerdo General de Cooperación para el Desarrollo suscrito entre los Gobiernos de Canadá y Bolivia el 2 de agosto de 1989, mediante el cual el Gobierno de Canadá ofrece al Gobierno de Bolivia, un crédito no reembolsable de CINCO MILLONES DE DOLARES CANADIENSES (CD $us. 5.000.000.-) en equipos de telecomunicaciones.
