@@ -1,0 +1,5 @@
+# Cierre
+Comuníquese al Poder Ejecutivo para los fines constitucionales. Sala de sesiones del H. Congreso Nacional. La Paz, 20 de septiembre de 1950.
+(Fdo. ) Juan Ml. Balcázar.- (Fdo. ) L. Lanza Solares.- (Fdo. ) C. López Arce, Senador Secretario.- (Fdo. ) P. Saucedo, Senador Secretario.- (Fdo. ) Julio Crespo, Diputado Secretario.- (Fdo. ) Alberto Brito M., Diputado Secretario.
+Por tanto: la promulgo para que se tenga y cumpla como Ley de la República. Palacio de Gobierno, en la ciudad de La Paz, a los dos días del mes de octubre de mil novecientos cincuenta años.
+(Fdo. ) MAMERTO URRIOLAGOITIA H.- (Fdo. ) Julio Alvarado.
