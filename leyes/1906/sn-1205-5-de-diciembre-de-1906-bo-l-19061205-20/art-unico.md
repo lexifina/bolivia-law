@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El rendimiento del impuesto de prestación vial del año de 1907, de la tercera Sección de la Provincia Punata, del Departamento de Cochabamba, queda afectado á la conclusión del camino Carretero de Tiraque, que empalma con el del Chimoré, corriendo la administración é inversión de los fondos á cargo de una Junta de Caminos que organizará el Ejecutivo, de acuerdo con las leyes del caso. Dicha Junta de caminos funcionará en la ca- pital de la tercera Sección merituada,
