@@ -1,0 +1,7 @@
+# Cierre
+Comuníquese al Poder Ejecutivo, para los fines Constitucionales.
+Sala de sesiones del Congreso Nacional.- La Paz, a 9 de diciembre de 1916.
+BENEDICTO GOYTIA.- P. SÁNCHEZ.- Ad. Trigo Achá, S. S. J. Enrique Calvo, D. S.- W. González Duarte, D. S.
+Por tanto: la promulgo para que se tenga y cumpla como ley de la República.
+Palacio de Gobierno.- La Paz, a 14 de diciembre de 1916.
+ISMAEL MONTES.- Arturo Molina Campero.
