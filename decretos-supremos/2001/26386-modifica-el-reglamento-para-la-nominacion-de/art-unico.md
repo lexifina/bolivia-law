@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- (Modificacion) Se modifica el Reglamento para la Nominación de Plazas y Volúmenes para la Comercialización Mayorista de carburantes, aprobado mediante Decreto Supremo Nº 25503 de 3 de septiembre de 1999 de la forma que se indica a continuación: Se sustituye el Artículo 2 por el siguiente texto:
+“ARTÍCULO 2.- El o los titulares de las Refinerías del País, junto con representantes de la Superintendencia de Hidrocarburos (Superintendencia) y CLHB, organizarán las nominaciones de lugar y volumen de manera semestral. Las nominaciones serán abiertas y se realizarán 30 días antes del inicio del siguiente período”
