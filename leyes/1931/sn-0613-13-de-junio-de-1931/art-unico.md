@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- La Oficina Recaudadora de impuestos Nacionales en la Capital Sucre, entregará anualmente un cinco por ciento de sus rentas al Tesoro Departamental de Chuquisaca, en concepto de amortización de los Be, 221, 732, 23, que en préstamo transitorio tomó el Gobierno Nacional de los fondos propios de ese Tesoro; pudiendo éste aceptar buenas cuentas posteriores en Bonos del Estado de 1914, 1924 y 1930, hasta la cancelación total de dicho préstamo.
