@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase al Concejo Municipal de La Paz, á contraer un empréstito público en la forma y condiciones expresadas en la resolución votada por dicha corporación, en fecha 3 de agosto de 1904 y que dice: EL H. CONCEJO MUNICIPAL DEL DEPARTAMENTO. Resuelve: Gestionar ante el Poder Legislativo, autorización para emitir obligaciones en la forma y condiciones que siguen, recomendando su ejecución á los señores Munícipes, miembros á su vez, de las Representación Nacional:
