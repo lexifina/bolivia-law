@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con la atribución conferida por el Artículo 59°, numeral 5); de la Constitución Política del Estado, se aprueba el Contrato de Crédito suscrito entre la República de Bolivia y la Corporación Andina de Fomento CAF, por la suma de hasta $us. 124.000.000 (CIENTO VEINTICUATRO 00/100 MILLONES DE DOLARES AMERICANOS), destinados a financiar el programa Económico de Bolivia.
