@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- La totalidad de los impuestos a las sucesiones testamentarias de Quintín G. Cárdenas, Francisco Sandoval, Casta v. de Villazón y Antonia Cardona v. de Vega, se destina: El 60% para la construcción del edificio del Colegio "Caballero" de Vallegrande; y El 40% restante para distribuirse en partes iguales a la reconstrucción de los edificios de las Escuelas "Juan Carmen Román" de la capital Vallegrande y la de Pulquina.
