@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59, Atribución 5° de la Constitución Política del Estado, apruébase el Convenio de Crédito, suscrito entre la República de Bolivia y el Fondo Internacional de Desarrollo Agrícola (FIDA) el día 5 de agosto de 1997, en Roma, Italia, por un monto en varias monedas equivalente a CINCO MILLONES OCHOCIENTOS CINCUENTA MIL DERECHOS ESPECIALES DE GIRO (DEG. 5.850.000), destinado a financiar el Proyecto de Servicios de Asistencia Técnica a Pequeños Productores.
