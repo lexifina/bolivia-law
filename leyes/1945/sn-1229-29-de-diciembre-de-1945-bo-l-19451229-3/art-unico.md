@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Los ítems 468, 469 y 470 del Párrafo "B" Partidos Judiciales, Capítulo XII, Distrito Judicial de Santa Cruz, asignados al Partido Judicial de Puerto Suárez, se asigna al del Sara con asiento en Portachuelo, creado por ley de 31 de Octubre de 1924, por todo el año en curso; transferencia que se hace del Presupuesto General de la Nación, votado por Decreto de 9 de Febrero pasado.
