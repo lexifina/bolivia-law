@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Salud y Previsión Social, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los quince días del mes de junio del año dos mil uno.
+Fdo. HUGO BANZER SUAREZ, Javier Murillo de la Rocha, Marcelo Pérez Monasterios, Guillermo Fortún Suárez, Oscar Vargas Lorenzetti, Eduardo Antelo Callisperis MINISTRO INTERINO DE HACIENDA, Carlos Alberto Goitia Caballero MINISTRO INTERINO DE JUSTICIA Y DERECHOS HUMANOS, Carlos Saavedra Bruno, Tito Hoz de Vila Quiroga, Guillermo Cuentas Yañez, Jorge Pacheco Franco, Hugo Carvajal Donoso, Neisa Roca Hurtado MINISTRA INTERINA DE DESARROLLO SOSTENIBLE Y PLANIFICACION, Claudio Mansilla Peña, Rubén Poma Rojas, Manfredo Kempff Suárez, Wigberto Rivero Pinto.
