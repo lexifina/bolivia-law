@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Previsión Social y Salud Pública así como Finanzas, quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los catorce días del mes de noviembre de mil novecientos noventa y un años.
+Fdo. JAIME PAZ ZAMORA, Carlos Iturralde Ballivián, Carlos A. Saavedra Bruno, Gustavo Fernández Saavedra, Alberto Sainz Klinski, Jorge Landívar Roca, Samuel Doria Medina Auza, Luis Fernando Terrazas Min. Finanzas a. i., Edim Céspedes Cossio, Willy Vargas Vacaflor, Jorge Paz Navajas Min. Industria Comercio y Turismo a. i., Oscar Zamora Medinacelli, Edgar Pozo Valdivia Min. Previsión Social y Salud Pública a. i., Gonzalo Valda Cárdenas, Osvaldo Antezana, Vaca Diez Min. Asuntos Campesinos y Agropecuarios a. i., Herbert Muller Costas, Fernando Kieffer Guzmán, Mario Rueda Peña.
