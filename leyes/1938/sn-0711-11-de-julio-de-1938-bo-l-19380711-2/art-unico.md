@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El millón de pesos bolivianos destinados a la celebración del cuarto centenario de la fundación de Chuquisaca, a que se refiere la ley sancionada el 23 de j u n i o de último, se imputará a los ítems con superávit al primer semestre del año en curso o a las economías que se efectúen en el presupuesto nacional vigente, alternativamente, a cuyo efecto se otorga la facultad consiguiente al Poder Ejecutivo.
