@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de Desarrollo Económico y Trabajo y Microempresa, así como el señor Superintendente de Telecomunicaciones quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo .
+Es dado en el Palacio de Gobierno en la ciudad de La Paz a los diecisiete días del mes de agosto del año dos mil uno.
+Fdo. ENRIQUE TORO TEJADA, Alberto Zelada Castedo MINISTRO INTERINO DE RR. EE. Y CULTO, José Luís Lupo Flores, Leopoldo Fernández Ferreira, Oscar Guilarte Lujan, Jacques Trigo Loubiere, Mario Serrate Ruíz, Carlos Kempff Bruno, Amalia Anaya Jaldín, Enrique Paz Argandoña, Jorge Pacheco Franco, Walter Núñez Rodríguez, Ramiro Cavero Uriona, Claudio Mansilla Peña, Xavier Nogales Iturri, Hernán Terrazas Ergueta MINISTRO INTERINO SIN CARTERA RESPONSABLE DE LA INFORMACION GUBERNAMENTAL, Wigberto Rivero Pinto.
