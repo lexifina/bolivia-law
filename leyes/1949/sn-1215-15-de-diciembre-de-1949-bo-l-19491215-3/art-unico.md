@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se amplía los efectos de la Ley de 30 de diciembre de 1948 y de 24 de agosto de 1949, en sentido de que el juicio de Responsabilidades contra los ex- dignatarios del Gobierno Villaroel, se conocerá durante el año de 1050, a partir de la 1a. sesión en que se reanuden las labores del presente período legislativo en 1º de febrero próximo de acuerdo a la Resolución Congresal de fecha 7 del presente mes.
