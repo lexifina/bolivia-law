@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el inciso 7° del artículo 59 de la Constitución Política del Estado y en razón del interés público que reviste, se autoriza a la Universidad Mayor, Real y Pontificia de San Francisco Xavier, de Chuquisaca, transferir, con carácter gratuito, 40.000 metros cuadrados de terreno que posee en la zona de Bajo Tucsupaya, en la ciudad de Sucre, en favor de la Universidad Andina “Simón Bolívar”.
