@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase el contrato de financiamiento suscrito en Caracas, Venezuela, el 10 de diciembre de 1985, entre el Gobierno de Bolivia y la Corporación Andina de Fomento, CAF por (diez millones quinientos mil dólares americanos) $us. 10.500.-, con destino al Proyecto de Interconexión Eléctrica Central Oriental que conforme a la planificación del Gobierno nacional cubrirá el crecimiento de la demanda de energía eléctrica del Sistema Interconectado Nacional.
