@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se eleva al rango de ley, la resolución suprema de 27 de julio de 1928, que autoriza a la Prefectura del Departamento de La Paz, para ceder a la Sociedad Cooperativa de Aurigas y Obreros, a título gratuito, una fracción de la casa expropiada a Justo M. Tapia, entre la calle nueva que parte de la Avenida Tarapacá y la calle Conde Huyo, de la ciudad de La Paz, con el objeto de que edifique dicha sociedad un local destinado a escuela nocturna y a la celebración de actos públicos.
