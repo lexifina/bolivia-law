@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de Hacienda y de Desarrollo Humano, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los cuatro días del mes de mayo de mil novecientos noventa y cinco años.
+Fdo. GONZALO SANCHEZ DE LOZADA, Eduardo Trigo O' Connor d' Arlach MIN. SUPLENTE DE RR. EE. Y CULTO, Carlos Sánchez Berzaín, Raúl Tovar Piérola, José G. Justiniano Sandoval, Rene Oswaldo Blattmann Bauer, Fernando Álvaro Cossio, Enrique Ipiña Melgar, Luis Lema Molina, Reynaldo Peters Arzabe, Ernesto Machicao Argiró, Alfonso Revollo Thenier, Jaime Villalobos Sanjinés.
