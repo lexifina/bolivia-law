@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos del Interior Migración y Justicia asi como de Finanzas, quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los trece días del mes de octubre de mil novecientos ochenta y nueve años.
+Fdo. JAIME PAZ ZAMORA, Carlos Iturralde Ballivián, Guillermo Capobianco Ribera, Gustavo Fernández Saavedra, Héctor Ormachea Peñaranda, Luis Fernando Terrazas Min. Finanzas a. i., Enrique García Rodríguez, Mariano Baptista Gumucio, Willy Vargas Vacaflor, Guido Céspedes Argandoña, Oscar Zamora Medinacelli, Mario Paz Zamora, Wálter Soriano Lea Plaza, Mauro Bertero Gutiérrez, Angel Zannier Claros, Enrique Prada Abasto, Manfredo Kemff Suárez, Luis Gonzáles Quintanilla, Guillermo Fortún Suárez.
