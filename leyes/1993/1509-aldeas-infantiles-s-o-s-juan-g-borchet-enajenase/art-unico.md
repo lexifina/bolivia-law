@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase a la H. Alcaldía Municipal de La Paz, la enajenación de un terreno municipal de 1.900 Mts2 ubicado en el área de equipamiento de la Zona Achumani Alto, en la ciudad de La Paz, a favor de la entidad benefactora, Aldeas Infantiles S.O.S. “JUAN G. BORCHET”, con destino a la construcción de una aldea infantil, para servir a la niñez desvalida, homologándose al efecto la Ordenanza Municipal Nº 40/88 de 13 de septiembre de 1988.
