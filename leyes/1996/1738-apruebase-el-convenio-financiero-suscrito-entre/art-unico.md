@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59, Atribución 5º., de la Constitución Política del Estado, apruébase el Convenio Financiero, suscrito entre la República de Bolivia y el Instituto Centrale per il Crédito a Medio Termino S.PA. - MEDIOCREDITO CENTRALE, el 10 de octubre de 1996, por un monto de TREINTA MIL MILLONES DE LIRAS ITALIANAS (Lit. 30.000.000.000), destinadas a financiar el Proyecto de Trasvase de los Ríos Titiri y Serkheta (Proyecto Múltiple Misicuni).
