@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El rendimiento del recargo del diez por ciento establecido por el artículo 1o. inciso d) de la ley de 5 de febrero de 1941, sobre los impuestos municipales, en el Departamento de Tarija, será percibido por la Municipalidad de la ciudad de Tarija e invertido en el sostenimiento de becados Universitarios, mientras sea fundada la Escuela para Mayordomos a que se refiere el artículo 2o. de la misma ley.
