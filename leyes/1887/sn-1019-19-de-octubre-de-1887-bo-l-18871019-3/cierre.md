@@ -1,0 +1,11 @@
+# Cierre
+Comuníquese al poder ejecutivo para su ejecucion y cumplimiento.
+Sala de sesiones en Sucre, a 15 de octubre de 1887.
+M. BAPTISTA.
+JENARO SANJINÉS.
+Horacio Ríos,
+Gasto Román, diputado secretario.
+R. Arano Peredo, diputado secretario.
+Por tanto: la promulgo para que se tenga y cumpla como lei de la república.
+Casa de gobierno en Sucre, a los diez y nueve dias del mes de octubre de mil ochocientos ochenta y siete años.
+G. PACHECO.- J. M. del Carpio.
