@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59°, atribución 5a, de la Constitución Política del Estado, apruébese el Contrato de Crédito NDF-367, suscrito entre la República de Bolivia y el Fondo Nórdico para elDesarrollo, el21 de junio de 2002, por la suma de hasta TRES MILLONES QUINIENTOS MIL 00/100 ETJROS (Euros 3.500.000.-), destinados a financiar el Proyecto de Protección Medioambiental y Social para la carretera Santa Cruz - Puerto Suárez, a ser ejecutado por el Ministerio de Desarrollo Sostenible y Planificación.
