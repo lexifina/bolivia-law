@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se eleva a la categoría de Ley el Decreto Supremo de fecha 10 de marzo de 1948, referente al promedio del salario ganado en los últimos noventa días precedentes a la fecha del accidente de trabajo o del día en que se declaró la enfermedad profesional que debe servir de base para el cálculo de las indemnizaciones, con la sola modificación en el artículo 1º de que en vez de "días hábiles" dirá "Días trabajados".
