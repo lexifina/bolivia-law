@@ -1,0 +1,12 @@
+# Estructura
+Capítulo I: De la afiliacion  [Artículo 2]
+Capítulo II: De la vigencia de derechos  [Artículo 13]
+Capítulo III: Del sistema medico familiar  [Artículo 17]
+Capítulo IV: De las prestaciones en dinero  [Artículo 28]
+  Sección A: Subsidios al asegurado  [Artículo 28]
+  Sección B: Renta del seguro de invalidez, vejez y muerte  [Artículo 33]
+  Sección C: De las rentas de riesgos profesionales  [Artículo 43]
+Capítulo V: De las asignaciones familiares  [Artículo 51]
+Capítulo VI: De las cotizaciones  [Artículo 56]
+Capítulo VII: De la organizacion de la Caja Nacional de Seguridad Social  [Artículo 68]
+Capítulo VIII: De las disposiciones finales y transitorias  [Artículo 71]
