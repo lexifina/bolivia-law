@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Hacienda a realizar la Modificación Presupuestaria de incremento de presupuesto del Grupo 100 - Servicios Personales, para la Administración Central, Escuela de Salud La Paz, Escuela de Salud Cochabamba y el Instituto Nacional de Laboratorios de Salud - INLASA, dependientes del Ministerio de Salud y Deportes, por un monto de Bs.762.035- (SETECIENTOS SESENTA Y DOS mil TREINTA Y CINCO 00/100 BOLIVIANOS), con Fuentede Financiamiento 10-111 TGN, Entidad 046.
