@@ -1,0 +1,7 @@
+# Encabezado
+Santa Cruz.
+MINISTERIO DE GOBIERNO
+GENERAL ENRIQUE PEÑARANDA
+Presidente Constitucional de la República
+Por cuanto el Congreso Nacional ha sancionado la siguiente ley:
+Decreta:
