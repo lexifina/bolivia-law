@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El artículo 1° de la ley reformatoria de 29 de noviembre de 1902, queda redactada en los siguientes términos: El artículo 1° del Procedimiento Criminal, que encarga el ejercicio de la acción pública ó penal para acusar los delitos comprendidos en el artículo 5° del Código Penal, no quita á los jueces y tribunales, su jurisdicción para calificar los hechos denunciados ó acusados y proceder, de oficio en su caso, aun contra el dictamen fiscal, correspondiendo esa calificación á las salas respectivas en las Cortes Supremas y de Distrito.
