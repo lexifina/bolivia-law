@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En ejercicio de la atribución conferida en el Artículo 59°, numeral 12), de la Constitución Política del Estado, se aprueba y ratifica el “Convenio de Financiación entre la Comunidad Europea y la Comisión Trinacional para el Desarrollo de la Cuenca del Río Pilcomayo (ASR/B7 - 3100/99/136)”, suscrito en Asunción del Paraguay, el 18 de diciembre de 2000, con sus anexos 1 (Condiciones Generales) y 2 (Disposiciones Técnicas y Administrativa de Ejecución) y el Addendum No. 1 al Convenio de Financiación (ASR/B7 - 3100/99/136).
