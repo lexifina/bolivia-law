@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de la Presidencia, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz a los veintitrés días del mes de junio de mil novecientos noventa y nueve años.
+Fdo. HUGO BANZER SUAREZ, Fernando Messmer Trigo, Ministro Interino de RR. EE. y Culto, Franz Ondarza Linares, Walter Guiteras Dennis, Jorge Crespo Velasco, Ramiro Cavero Uriona Ministro Interino de Hacienda, Carlos Alberto Subirana Suárez, José Luis Lupo Flores, Tito Hoz de Vila Quiroga, José Alfredo Henicke, Ministro Interino de Salud y Previsión Social, Luis Vasquez Villamor, Walter Nuñez Rodríguez, Ministro Interino de Agricultura, Ganadería y Desarrollo Rural, José Antonio Barriga Arroyo, Ministro Interino de Desarrollo Sostenible y Planificación, Carlos Saavedra Bruno, Rubén Poma Rojas, Jorge Landivar Roca.
