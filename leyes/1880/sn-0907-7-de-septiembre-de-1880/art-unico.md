@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En conformidad a la atribucion 7.ª del artículo 64 de la constitucion política del Estado, y en atencion a los perseverantes servicios de doña Ignacia Zebállos al ejército en campaña, se le asigna el sueldo vitalicio de cuarenta bolivianos mensuales. Además, se le concede una medalla de plata con la siguiente inscripcion en el anverso: "La Convencion Nacional de 1880" y en el reverso "A los servicios humauitarios de doña Ignacia Zebállos al ejército en campaña. "
