@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- Se complementa lo establecido en el Artículo 7 del Decreto Supremo Nº 27327 de 31 de enero de 2004, modificado por el Decreto Supremo Nº 27375 de 17 de febrero de 2004, con el siguiente texto:
+“Por la responsabilidad que conlleva el cargo honorífico, la Primera Dama de la Nación tendrá derecho a pasajes, gastos de representación y otros gastos que resulten de los viajes que realice en Representación Oficial del País y dentro del marco protocolar que se establece para dichos eventos, debiendo autorizarse los mismos, mediante Resolución Ministerial del Ministerio de la Presidencia.”
