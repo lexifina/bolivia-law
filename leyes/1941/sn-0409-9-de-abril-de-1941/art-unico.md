@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase al Ministerio de Educación, Bellas Artes y Asuntos Indígenas, efectuar la transferencia de las partidas señaladas en los ítems 2076, del Párrafo "Ñ"; 2132 del Párrafo "T"; 2164 del Párrafo "W"; 2185 del Párrafo "Y"; 2254 del Párrafo "Z-8" y 2302 del Párrafo "Z-19" que corresponden a "Alquileres de Escuelas" en la ciudad de Cochabamba a la instalación de servicios sanitarios de las mismas, de acuerdo al artículo 37 de la Ley Orgánica del Presupuesto.
