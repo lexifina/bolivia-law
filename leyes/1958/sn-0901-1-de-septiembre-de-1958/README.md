@@ -1,0 +1,13 @@
+# Ley de 1 de septiembre de 1958
+
+Promulgación: 1958-09-01. En vigor (fecha del registro): 1958-09-01 (promulgation).
+
+Elévase a rango de Ley
+
+Texto tal como fue promulgado, de LexiVox: https://www.lexivox.org/norms/BO-L-19580901.html
+
+| Archivo | Disposición |
+| --- | --- |
+| [encabezado.md](encabezado.md) | Encabezado |
+| [art-unico.md](art-unico.md) | Artículo único |
+| [cierre.md](cierre.md) | Cierre |
