@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase al Poder Ejecutivo a conceder con arreglo a las leyes de la materia, hasta treinta mil hectáreas de tierras de dominio fiscal, a la Sociedad Cooperativa de Agricultura, Ganadería e Industria, en la jurisdicción de la provincia Sud Yungas del departamento de La Paz, dichas tierras se encuentran ubicadas en la margen izquierda del río Bopi y fueron revertidas al dominio del Estado, habiendo sido antes adjudicadas a la extinguida compañía The Bolivian General Enter prisse Limited.
