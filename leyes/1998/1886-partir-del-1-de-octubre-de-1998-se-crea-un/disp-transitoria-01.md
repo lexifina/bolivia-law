@@ -1,0 +1,2 @@
+# Artículo transitorio único
+Artículo transitorio Único.- Hasta tanto se ponga en servicio el Registro de Identificación Nacional (RIN), son docurnentos válidos para ser beneficiario del régimen de descuentos y privilegios, la Cédula de Identidad, el carnet de Registro único Nacional y la Libreta de Servicio Militar. Los descuentos establecidos en la presente Ley, deberán efectuarse en forma expedita, a la prestación de cualquiera de los documentos señalados.
