@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba y autoriza la inscripción de Presupuesto Adicional Gestión 2004 en la partida 25200 “Estudios e Investigaciones” por Bs.251.347.- (DOSCIENTOS CINCUENTA UN mil TRESCIENTOS CUARENTA Y siete 00/100 BOLIVIANOS), a favor del Ministerio Sin Cartera Responsable de Participación Popular, financiados con recursos provenientes del Acuerdo de Donación del Reino de los Países Bajos, para el “Programa de Apoyo Presupuestario para la Implementación del Proceso de Participación Popular y Descentralización Administrativa”
