@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a lo establecido por el Artículo 59°, atribución 5º, de la Constitución Política del Estado, aprobar el Acuerdo del Programa de Cooperación Financiera Hispano - Boliviano, suscrito entre el Gobierno de Bolivia y el Reino de España, el 15 de abril de 2003, por un monto de hasta 73.000.000 de Euros (SETENTA Y TRES MILLONES DE EUROS), destinados a financiar bienes y servicios de origen español para Proyecto de Inversión Pública.
