@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- La suma de diez mil bolivianos, (Bs. 10,000.-- ) saldo de la consolidación en favor del Estado por incumplimiento de la firma Beckman Hnos., destinado al empalme del camino Zegarra-Meleán por ley de 17 de septiembre de 1929, se destina a la compra de cañería para conducción de aguas potables a la ciudad de Totora, cinco mil bolivianos (Bs. 5,000.-- ) y a la conclusión del camino carretero por Pocona de la provincia Carrasco cinco mil bolivianos (Bs. 5,000.-- ).
