@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Ministerio de Instrucción Pública, autorizará libre ejercicio profesional a los extranjeros que durante la presente campaña hayan prestado servicios al país en el Territorio del Chaco, previa presentación de los títulos y diplomas que les hubieran sido expedidos por Universidades extranjeras, debidamente legalizados: la prueba de su identidad personal y el pago de los impuestos vigentes,
