@@ -1,0 +1,13 @@
+# Estructura
+Título I: Objeto  [Artículo 1]
+Título II: Procedimiento  [Artículo 2]
+  Capítulo Único: Procedimiento administrativo  [Artículo 2]
+Título III: Del contrato y su aplicacion  [Artículo 6]
+  Capítulo Único  [Artículo 6]
+Título IV: Normas supletorias  [Artículo 12]
+  Capítulo Único  [Artículo 12]
+Título V: Disposiciones transitorias  [Artículo 13]
+  Capítulo Único  [Artículo 13]
+Título VI: Disposiciones modificatorias  [Artículo único]
+  Capítulo Único  [Artículo único]
+Anexo: Anexo  [fin]
