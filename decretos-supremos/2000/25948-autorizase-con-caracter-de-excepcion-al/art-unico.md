@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- (Descuento excepcional) Autorízase con carácter de excepción al Ministerio de Educación, Cultura y Deportes, proceda al descuento del 1% mensual a los maestros urbanos y rurales del Departamento de Santa Cruz, destinado exclusivamente al pago de un “premio pecuniario en dinero”, que será entregado por una vez, a los maestros de esa jurisdicción que se acojan a la jubilación. Dichos recursos serán administrados por las respectivas Federaciones de Maestros de Santa Cruz (Urbana y Rural).
