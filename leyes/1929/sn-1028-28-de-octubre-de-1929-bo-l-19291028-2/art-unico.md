@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El impuesto fiscal proveniente de la testamentaría de la que fue señora Judiht Valverde Calle v. de Hullman, se destina a cubrir los siguientes gastos: A la compra de útiles para el laboratorio de la Escuela de Ingenieros; A la compra de muebles y útiles para las oficinas y dependencias de la Prefectura de Oruro. A la compra de un automóvil para el servicio de la mismo Prefectura.
