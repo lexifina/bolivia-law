@@ -1,0 +1,15 @@
+# Encabezado
+CARLOS D. MESA GISBERT
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que los tramos que forman parte de la Red Vial Fundamental tienen un avanzado deterioro, debido a las precipitaciones pluviales, y alta densidad de tráfico, que exigen una intervención urgente e inmediata para la atención de los trabajos de emergencia que aseguren la normal transitabilidad y prevengan riesgos.
+- Que de acuerdo al Decreto Supremo Nº 25134 de 21 de agosto de 1998 se establece el Sistema Nacional de Carreteras siendo de responsabilidad del Servicio Nacional de Caminos la Red Vial Fundamental.
+- Que el Servicio Nacional de Caminos ha remitido al Poder Ejecutivo el Informe referido al Puente del Río Chapare del Departamento de Cochabamba, estableciendo que por el derrumbe originado se debe encarar en forma inmediata los trabajos de reparación
+- Que al haberse originado una emergencia en las Rutas 4 y 7 de la Red Vial Fundamental es necesaria la inmediata contratación de empresas o ampliaciones de contrato a empresas que se encuentran ejecutando servicios de mantenimiento en las zonas en las que se produjeron los derrumbes o requieren trabajos de mantenimiento.
+- Que por las mencionadas Rutas circula un gran número de vehículos de transporte del país, siendo, asimismo, la principal ruta comercial tanto para el mercado nacional como para el internacional.
+- Que se debe establecer que por la emergencia el Tesoro General de la Nación podrá efectuar transferencias extraordinarias al Servicio Nacional de Caminos y al Comando de Ingeniería del Ejército, en el marco de lo establecido en el Artículo 148 de la Constitución Política del Estado y que estén directamente relacionados con la Red Vial Fundamental.
+- Que el Artículo 148 de la Constitución Política del Estado establece que el Presidente de la República con el acuerdo del Consejo de Ministros, podrá decretar pagos no autorizados por ley del presupuesto, únicamente para atender necesidades impostergables derivadas de calamidades públicas, de conmoción interna o del agotamiento de recursos destinados a mantener los servicios cuya paralización causaría graves daños. Los gastos destinados a estos fines no excederán del uno por ciento del total de egresos autorizados por el Presupuesto Nacional.
+- Que el inciso e) del Artículo 61 del Decreto Supremo Nº 25964 de 21 de octubre de 2000 Normas Básicas del Sistema de Administración de Bienes y Servicios establece que la Máxima Autoridad Ejecutiva de la entidad decidirá la contratación por excepción por emergencia, declarada mediante Decreto Supremo.
+- Que el Artículo 33 de la Ley Nº 1178 de 20 de julio de 1990, de Administración y Control Gubernamental, establece que no existirá responsabilidad administrativa, ni civil cuando se pruebe que la decisión hubiese sido tomada en procura de mayor beneficio y en resguardo de los bienes de la entidad, dentro de los riesgos propios de operación y las circunstancias imperantes al momento de la decisión, o cuando situaciones de fuerza mayor originaron la decisión o incidieron en el resultado final de la operación.
+EN CONSEJO DE GABINETE,
+DECRETA:
