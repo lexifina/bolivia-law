@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59°, Atribución 5º, de la Constitución Política del Estado, apruébase el Contrato de Crédito FND No. 320, suscrito entre la República de Bolivia y el Fondo Nórdico para el Desarrollo, el 3 de abril de 2000, por la suma de hasta TRES MILLONES QUINIENTOS MIL 00/100 DERECHOS ESPECIALES DE GIRO (DEG's 3.500.000.-) destinados a financiar el Proyecto de Reforma Institucional, a ser ejecutado por el Servicio Nacional de Aduanas.
