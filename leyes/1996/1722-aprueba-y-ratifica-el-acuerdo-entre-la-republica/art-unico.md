@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59, Atribución 12º., de la Constitución Política del Estado, se aprueba y ratifica el Acuerdo entre la República de Bolivia y la Comunidad Europea relativo a los Precursores y Sustancias Químicas utilizadas con frecuencia en la Fabricación Ilícita de Estupefacientes o de Sustancias Sicotrópicas, suscrito en Madrid el 18 de diciembre de 1995.
