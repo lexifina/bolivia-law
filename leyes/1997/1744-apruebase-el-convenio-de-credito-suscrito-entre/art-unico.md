@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al artículo 59º, atribución 5a., de la Constitución Política del Estado, apruébase el Convenio de Crédito, suscrito entre la República de Bolivia y el Skandinaviska Enskilda Banken de Suecia, el día 24 de julio de 1996, por un monto equivalente a VEINTIDÓS MILLONES SETECIENTOS QUINCE MIL DOSCIENTOS DIECISIETE 00/100 CORONAS SUECAS (SEK. 22.715.217.00), destinados a financiar el PROYECTO DE TENSIÓN DE LA LINEA DE TRANSMISIÓN ENTRE SAN JOSE Y VINTO, a ser ejecutado por la Empresa Nacional de Electricidad S.A.
