@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se dispone diferir la obligación del Tesoro General de la Nación de pago de Bs.8.820.258.- (OCHO MILLONES novecientos VEINTE mil DOSCIENTOS CINCUENTA Y OCHO 00/100 BOLIVIANOS), por cuenta de Yacimientos Petrolíferos Fiscales Bolivianos - YPFB, a la Superintendencia de Hidrocarburos, a partir de diciembre de 2004, por el período de 5 años, establecida en el inciso b) de la “Deuda 1” correspondiente al Artículo 4 del Decreto Supremo Nº 24616 de 14 de mayo de 1997.
