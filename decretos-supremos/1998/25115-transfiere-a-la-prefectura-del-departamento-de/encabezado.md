@@ -1,0 +1,14 @@
+# Encabezado
+HUGO BANZER SUAREZ
+PRESIDENTE DE LA REPUBLICA
+CONSIDERANDO:
+- Que la Asociación de Productores de Goma y Castaña de Pando ha solicitado la transferencia de la administración de los recursos del Fondo Rotativo de Apoyo para la reactivación de la producción de Goma y Castaña en el mencionado departamento, originando reuniones con el Fondo de Inversión Social y poniendo de manifiesto la liquidación de la fideicomitente Caja Central de Ahorro y Préstamo para la Vivienda, CACEN, así como la incapacidad de la asociación impetrante para lograr la devolución inmediata de los recursos;
+- Que el Decreto Supremo Nº 21456 de 28 de noviembre de 1986 creó el Fondo Social de Emergencia para la generación de empleos financiando la ejecución de proyectos en las áreas de salud, alimentación, educación y reactivación del sector productivo, cuyas actividades concluyeron definitivamente el 31 de marzo de 1991;
+- Que atento el carácter temporal del exFondo Social de Emergencia, el Poder Ejecutivo creó el Fondo de Inversión Social, con carácter permanente, para el mejoramiento de la salud y educación en las áreas empobrecidas, como objetivo principal;
+- Que el Decreto Supremo Nº 23086 de 13 de marzo de 1992 dispuso la transferencia de todos los activos y pasivos del extinguido Fondo Social de Emergencia a favor del Fondo de Inversión Social, como aporte del Estado, subrogándole además todos los créditos que terceros adeudaren al mencionado exfondo;
+- Que el exFondo Social de Emergencia había suscrito con la Caja Central de Ahorro y Préstamo para la Vivienda, CACEN, el 23 de agosto de 1988, un contrato de crédito por US$ 422.400.-, a fin que estos recursos fueran canalizados a miembros de la Asociación de Productores de Goma y Almendra, ASPROGOALPA, mediante un fondo rotativo de apoyo para ese sector productivo, proyecto financiado con recursos otorgados por USA-AID al Gobierno boliviano;
+- Que se incluyó en ese monto total de US$ 422.400.- la suma de US$ 47.400.-, para gastos de administración y operación no reembolsables, siendo la obligación neta final de US$ 375.000.- entregada en fideicomiso a la Caja Central de Ahorro y Préstamo para la Vivienda, mediante el contrato de 23 de mayo de 1991, habida cuenta la imposibilidad manifestada por los prestatarios para la atención de crédito;
+- Que el art.69 de la Ley Nº 1732 de 26 de noviembre de 1996 abrogó al Decreto Ley Nº 7585 de 20 de noviembre de 1966 extinguiendo a la Caja Central de Ahorro y Préstamo para la Vivienda;
+- Que ante la imposibilidad de una recuperación a corto plazo de los recursos concedidos para la reactivación de la producción de goma y castaña, desarrollada en una zona deprimida económicamente, es interés del Gobierno determinar políticas económicas que permitan a largo plazo medidas de ajuste y estabilización a favor de sectores afectados económicamente, cumpliendo programas de reactivación de empleos y asistencia social.
+EN CONSEJO DE MINISTROS,
+DECRETA:
