@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En ejercicio de la atribución conferida en el Artículo 59°, numeral 5), de la Constitución Política del Estado, apruébase el Convenio de Crédito Suplementario 2742 - 1 - BO, suscrito entre la República de Bolivia y la Asociación Internacional de Fomento (AIF), por un monto de CUATRO MILLONES OCHOCIENTOS MIL 00/100 DERECHOS ESPECIALES DE GIRO (DEG'S 4.800.000.-) destinados a financiar el Proyecto Nacional de Administración de Tierra.
