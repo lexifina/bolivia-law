@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al artículo 59, atribución 5º. de la Constitución Política del Estado, autorízase y apruébase el contrato de préstamo suscrito por el Gobierno de Bolivia con la Organización de Países Exportadores de Petróleo (OPEP), en la ciudad de Viena, Austria, el 30 de marzo de 1988, por la suma de $US. 2.000.000.- (DOS MILLONES DE DOLARES AMERICANOS), con destino al “Proyecto de Desarrollo Rural de Chuquisaca”.
