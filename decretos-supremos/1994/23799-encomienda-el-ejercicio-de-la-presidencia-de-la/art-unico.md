@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se encomienda el ejercicio de la Presidencia de la República al señor Vicepresidente de la nación, Lic. VICTOR HUGO CARDENAS CONDE, mientras dure la ausencia del señor Presidente Constitucional, Lic. Gonzalo Sánchez de Lozada. Todos los señores Ministros de Estado quedan encargados en sus respectivos despachos del cumplimiento y ejecución del presente decreto supremo.
