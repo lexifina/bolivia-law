@@ -1,0 +1,2 @@
+# Artículo final 1
+Artículo final 1°.- Conforme al Parágrafo I del Artículo 106° del Código Tributario Boliviano, para el decomiso preventivo de mercaderías, bienes y medios de transporte en materia aduanera, la Superintendencia Tributaria podrá mediante Resolución Administrativa de carácter general, autorizar a la Aduana Nacional de Bolivia la adopción de estas medidas precautorias, sin perjuicio de las facultades de acción preventiva prevista en el Artículo 186° del Código Tributario Boliviano.

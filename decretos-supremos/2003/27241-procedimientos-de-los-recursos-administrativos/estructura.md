@@ -1,0 +1,13 @@
+# Estructura
+Título I: Disposiciones generales  [Artículo 1]
+  Capítulo I: Objeto  [Artículo 1]
+  Capítulo II: Composicion y competencia territorial  [Artículo 2]
+Título II: De los procedimientos aplicables ante la Superintendencia Tributaria  [Artículo 5]
+  Capítulo I: Recursos administrativos  [Artículo 5]
+  Capítulo II: Normas generales de los recursos administrativos y regimen probatorio  [Artículo 10]
+    Sección I: Normas generales  [Artículo 10]
+    Sección II: Prueba  [Artículo 26]
+  Capítulo III: Procedimientos  [Artículo 29]
+  Capítulo IV: Medidas precautorias  [Artículo 31]
+Título III: Disposiciones transitorias  [Artículo único]
+Título IV: Disposiciones finales  [Artículo final 1]
