@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Las partidas de cincuenta mil bolivianos (Bs. 50.000.-- ) y diez mil bolivianos (Bs. 10.000.-- ), entregadas por el ex-Presidente de la República General Enrique Peñaranda, para obras públicas de la Segunda Sección de la provincia del Gran Chaco y defensivos de El Palmar, que se encuentran depositadas en la cuenta "Reserva Custodia Especial" del Banco Central de Tarija, se destinan para reparaciones de los locales de las escuelas de Caraparí y El Palmar, respectivamente, del a citada provincia.
