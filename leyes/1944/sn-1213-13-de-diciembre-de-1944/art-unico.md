@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El Poder Ejecutivo organizará una comisión compuerta por técnicos, que tendrá por misión estudiar los problemas bancarios y monetarios del país, debiendo formular los proyectos de reforma de la legislación bancaria y monetaria vigente de reorganización del Banco Central de Bolivia y de otros Bancos en los que el Estado haya hecho aporte de capital, los que serán sometidos a la consideración del Poder Legislativo en las primeras sesiones de la legislatura del año 1945.
