@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- A partir de la gestión fiscal 1989, el Presupuesto General de la Nación consignará obligatoriamente, en el rubro de inversiones de la Administración de Aeropuertos y Servicios Auxiliares a la Navegación Aérea (AASANA), los recursos de procedencia interna o externa, necesarios conforme al cronograma de ejecución, para cubrir el financiamiento del Proyecto de Aeropuerto de Cobija.
