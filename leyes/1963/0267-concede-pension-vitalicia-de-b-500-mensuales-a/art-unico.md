@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Concédase pensión vitalicia de $b. 500.- mensuales, a favor del señor JACINTO OBLITAS BENAVENTE, por sus meritorios servicios prestados a la Revolución y en reconocimiento del que fue su hijo Tte. Luis Oblitas Bustamante, mártir que ofrendó su vida en holocausto de la Revolución Nacional el 27 de septiembre de 1946. Esta erogación se imputará en el Párrafo correspondiente del Presupuesto General de la Nación en cada gestión económica, a partir de enero de 1964.
