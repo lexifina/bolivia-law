@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Incorpórase al artículo lo. del Decreto Supremo Nº 22106 de 29 de diciembre de 1988 la Subsecretaría de Coordinación General y la Subsecretaría de Política Financiera, a traves de las cuales conjuntamente con las Subsecretarías de Presupuesto, Tesoro, Recaudaciones Tributarias y de la Contaduría General del Estado, el Ministerio de Finanzas ejercerá sus atribuciones como rector de la política fiscal y de administración financiera.
