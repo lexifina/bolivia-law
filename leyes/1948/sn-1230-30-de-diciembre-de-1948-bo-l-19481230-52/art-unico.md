@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Para el caso que recese el Congreso antes de considerar el Juicio de Responsabilidad contra los ex-dignatarios del Gobierno Villarroel, se prorroga los efectos del artículo 1° de la ley de 13 de noviembre de 1947, por esta única vez, hasta la próxima Legislatura Extraordinaria, en la cual se conocerá dicho juicio en cumplimiento del artículo 61 (Atribución 12) de la Constitución Política del Estado.
