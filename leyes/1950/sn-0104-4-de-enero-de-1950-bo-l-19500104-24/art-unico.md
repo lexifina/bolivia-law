@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Declárase monumento nacional el templo católico de San Ignacio de Velasco, Departamento de Santa Cruz, construido durante la colonización jesuítica de los siglos XVI y XVII, y los que en esa época se construyeron en los pueblos de San Javier, San Rafael, San José, San Juan, Concepción, San Miguel, Santa Ana, Santo Corazón y Santiago que se encuentran bajo la jurisdicción del Vicariato Apostólico de Chiquitos, debiendo el Supremo Gobierno proveer a su restauración y conservación dentro del menor plazo posible.
