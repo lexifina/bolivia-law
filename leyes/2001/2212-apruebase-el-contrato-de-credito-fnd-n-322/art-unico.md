@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59°, atribución 5º de la Constitución Política del Estado, apruébase el Contrato de Crédito FND Nº 322, suscrito entre la República de Bolivia y el Fondo Nórdico para el Desarrollo, el 3 de marzo de 2000, por la suma de hasta CINCO MILLONES 00/100 DERECHOS ESPECIALES DE GIRO (DEG's 5.000.000.oo) destinados a financiar el “PROYECTO ESCUDO EPIDEMIOLÓGICO Y REFORMA DE SALUD”, a ser ejecutado por el Ministerio de Salud y Previsión Social.
