@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Modifícase la Ley de 30 de diciembre de 1948, en la siguiente forma: El impuesto sucesorio al fallecimiento de la señora Bethsabé v. de Montes, en su integridad, se destinará a la construcción de edificios escolares en las poblaciones de Taraco, Tiahuanacu y Jesús de Machaca de la Provincia Ingavi, en la proporción del cuarenta, treinta y treinta por ciento, respectivamente".
