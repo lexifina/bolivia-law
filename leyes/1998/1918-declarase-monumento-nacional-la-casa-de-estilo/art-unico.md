@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Declárase Monumento Nacional la casa de estilo colonial donde nació el Gral. Germán Busch Becerra, Héroe Nacional de la Guerra del Chaco y Ex - Presidente de la República. El Inmueble se encuentra ubicado en la esquina formada por las calles Miguel Hurtado Rivero y Parejas, diagonal lado Nor este de la Plaza “3 de Diciembre” del pueblo de San Javier, capital de la Segunda Sección de la Provincia ñuflo de Chávez en el departamento de Santa Cruz y que es propiedad de la Honorable Alcaldía Municipal de dicha localidad.
