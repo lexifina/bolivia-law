@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros en los Despachos del Interior, Migración, Justicia y Defensa Social, de la Presidencia de la República, de Educación y Cultura, de Trabajo y Desarrollo Laboral y de Previsión Social y Salud Pública, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los siete días del mes de abril de mil novecientos noventa y tres años.
+FDO. JAIME PAZ ZAMORA, Ronald MacLean Abaroa, Marco A. Oviedo Huerta Min. Interior Migración Justicia y Defensa Social a.i., Gustavo Fernández Saavedra, Alberto Saenz Klinsky, Roberto Peña Rodriguez, Samuel Doria Medina Auza, Pablo Zegarra Arana, Olga Saavedra de Querejazu, Carlos Aponte Pinto, Roberto Camacho Sevillano Min. M.E.C.E. a.i., Eusebio Gironda Cabrera, Carlos Dabdoub Arrien, Alvaro Rejas Villarroel, Oswaldo Antezana Vaca Diez, Herbert Muller Costas, Fernando Kieffer Guzmán, José Luis Lupo Flores.
