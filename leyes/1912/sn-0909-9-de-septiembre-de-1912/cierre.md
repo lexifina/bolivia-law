@@ -1,0 +1,13 @@
+# Cierre
+Comuníquese al Poder Ejecutivo, para los fines constitucionales.
+Sala de sesiones del H. Congreso Nacional.
+La Paz, 6 de septiembre de 1912.
+JUAN M. SARACHO.
+JOSE SALINAS.
+Moisés Ascarrunz Senador Secretario
+Apolinar Mendizábal. D. S.
+Néstor Suárez, D. S.
+Por lo tanto: la promulgo para que se tenga y cumpla como ley de la República.
+Palacio de Gobierno.- - La Paz, a los nueve días del mes de septiembre de mil novecientos doce años.
+ELIODORO VILLAZÓN.
+Julio La Faye.
