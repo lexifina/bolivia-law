@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.- Se incorporan dentro de los artículos de la Ley Electoral, las siguientes disposiciones modificatorias:
+1. No se aplicará la prohibición contenida en el artículo 32 de la Ley Electoral, para las elecciones convocadas para el 29 de junio próximo, pudiendo recaer la designación de Notarios Electorales de la República en las mismas personas que ejercieron estos cargos en la elección de 1979.
+2. Igualmente, queda sin efecto por esta única vez la obligación de publicar las listas de los ciudadanos inscritos, a que se refiere el artículo 6° de las disposiciones transitorias de la misma ley.
+3. Con el propósito de facilitar la adquisición de bines y materiales, necesarios para el verificativo de las próximas elecciones, se exime a la Corte Nacional Electoral de la obligación de sujetarse a las prescripciones de la Ley Electoral vigente, pudiendo efectuarse las mismas, por esta única vez mediante invitaciones directas a las firmas proveedoras, con la intervención de la Contraloría General de la República.
