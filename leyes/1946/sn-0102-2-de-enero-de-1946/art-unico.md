@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De los fondos destinados por ley de 26 de septiembre último a la adquisición de un Equipo de Proyección Cinematográfica para el Hogar Obrero de Tarija, se exceptúan también las partidas que se encuentran en la Cuenta "Custodia Reserva Especial" del Subtesoro Nacional de Tarija, bajo la denominación de "Comité Hospital Villa Montes", y "Casa de Gobierno", las mismas que ascienden a un total de Bs. 146.200.-, sumas que serán traspasadas al Tesoro Nacional de Yacuiba.
