@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Declárase de prioridad nacional, la construcción de las obras de integración caminera “Kuchu Ingenio - Villazón” en el departamento de Potosí, como parte de la Red Vial Fundamental a cuyo objeto se autoriza proseguir con todos los trámites correspondientes hasta su conclusión, destinados a obtener el respectivo financiamiento y posterior ejecución de este proyecto hasta su finalización.
