@@ -1,0 +1,7 @@
+# Cierre
+Comuníquese al poder ejecutivo para su cumplimiento.
+Sala de sesiones en Sucre, a 29 de octubre de 1884.
+M. Baptista - Isaac Tamayo.- Juan F. Velarde, senador secretario.- Dámaso Sánchez, diputado secretario.- Domingo Paz, diputado secretario.
+Por tanto, la promulgo para que se tenga y cumpla como lei de la república.
+Palacio de gobierno en Sucre, a 31 de octubre de 1884.
+GREGORIO PACHECO.- M. D. Medina
