@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase a la Alcaldía Municipal de Irupana, Segunda Sección de la Provincia Sud Yungas del Departamento de La Paz, para que disponga el loteamiento de 3.206. metros cuadrados de terrenos propios de Comuna, ubicada en el sector urbano comprendido entre "Liconani" y Churiaca, y proceda a la subasta pública de los mismos, destinando su producto a trabajos de adoquinado y alcantarillado de dicha localidad.
