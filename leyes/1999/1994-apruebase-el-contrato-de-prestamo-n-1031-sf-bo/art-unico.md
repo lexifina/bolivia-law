@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59°, Atribución 5° de la Constitución Política del Estado, apruébase el contrato de préstamo Nº 1031/SF/-BO, suscrito entre la República de Bolivia y el Banco Interamericano de Desarrollo (BID), el 17 de marzo de 1999, en la ciudad de País, por la suma de hasta CUARENTA Y CINCO MILLONES 00/100 DOLARES AMERICANOS ($us. 45.000.000.-) destinados a financiar el Programa de Escudo Epidemiológico y Apoyo a la Reforma del Sector Salud, a ser ejecutado por el Ministerio de Salud y Previsión Social.
