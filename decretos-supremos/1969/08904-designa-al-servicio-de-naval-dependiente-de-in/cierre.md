@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de Relaciones Exteriores, Hacienda, Defensa Nacional, Obras Públicas, Comunicaciones y Transportes, Minas y Petróleo, Agricultura, Ganadería y Colonización y la Secretaría Técnica de Planificación y Coordinación, quedan encargados de la ejecución y cumplimiento del presente Decreto.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veintisiete días del mes de agosto de mil novecientos sesenta y nueve años.
+FDO. DR. LUIS ADOLFO SILES SALINAS, Dr. Gustavo Medeiros Q., Cnl. Eufronio Padilla, Gral. Enrique Gallardo, Sr. Luis d’Avis S., Dr. Víctor Quinteros R., Dr. Ernesto David Pereira, Lic. René Candia, Dr. Mario Quintela Vaca Diez, Dra. Alcira Espinoza, Dr. Jorge Rojas Tardío, Sr. Félix Gómez, Lic. Lucio Paz, Ing. Gustavo Méndez, Sr. Rodolfo Luzio Lazarte.
