@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59°, atribución 5ta de la Constitución Política del Estado, apruébase el Convenio de Préstamo, suscrito entre la República de Bolivia y The Overseas Economic Cooperation Fund del Japón en fecha 21 de octubre de 1992, por la suma de hasta TRES MIL NOVECIENTOS CINCUENTA Y CINCO MILLONES DE YENES (Y. 3.955.000.000.-), destinados a financiar el proyecto “Mejoramiento de la carretera Patacamaya - Tambo Quemado” a ser ejecutado por el Servicio Nacional de Caminos (SENAC).
