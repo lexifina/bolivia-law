@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el despacho de Finanzas queda encargado de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veintiséis días del mes de junio de mil novecientos noventa y dos años.
+Fdo. LUIS OSSIO SANJINES, Presidente Constitucional Interino de la Republica, Ronald Mac Lean Abaroa, Carlos A. Saavedra Bruno, Gustavo Fernández Saavedra, Alberto Saenz Klinksi, Jorge Landívar Roca, Samuel Doria Medina Auza, Marcelo Montero Min. Finanzas a. i., Hedim Céspedes Cossio, Carlos Aponte Pinto, Fernando Campero Prudencio, Jaime Vega Quiroga Min. Trabajo y Desarrollo Laboral a. i., Guillermo Cuentas Yañes Min. Previsión Social y Salud Pública a. i., Alvaro Rejas Villarroel, Oswaldo Antezana Vaca Diez, Alfonso Saavedra Bruno Min. Energía e Hidrocarburos a. i., Fernando Kieffer Guzmán, Jaime Céspedes Toro.
