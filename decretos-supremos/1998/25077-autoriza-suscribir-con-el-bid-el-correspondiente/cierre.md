@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado, en lo despachos de Hacienda, Presidencia y Vivienda y Servicios Básicos, quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los dieciocho días del mes de junio de mil novecientos noventa y ocho años.
+Fdo. HUGO BANZER SUAREZ, Javier Murillo de la Rocha, Carlos Iturralde Ballivián, Guido Náyar Parada, Fernando Kieffer Guzmán, Helga Salinas Campana, MINISTRO INTERINO DE HACIENDA, Ana María Cortéz de Soriano, Ivo Kuljis Futchner, Tito Hoz de Vila Quiroga, Tonchy Marinkovic Uzqueda, Juan Carlos Torres, MINISTRO INTERINO DE TRABAJO Y MICROEMPRESA, Oswaldo Antezana Vaca Diez, MINISTRO INTERINO DE AGRICULTURA, GANADERIA Y DESARROLLO RURAL, Erick Reyes Villa Bacigalupi, Jorge Crespo Velasco, Javier Escóbar Salguero.
