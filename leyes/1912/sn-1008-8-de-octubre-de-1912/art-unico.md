@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- La Partida de cuatro mil bolivianos consignada en el Presupuesto Nacional de la presente gestión, en el capitulo 5°, ítem 26 del Servicio de Hacienda, para el servicio de amortización e intereses de un empréstito de cincuenta mil bolivianos, que no ha tenido colación, se aplica a la construcción del camino carretero de Camargo a la línea Potosí a Sucre, en actual trabajo.
