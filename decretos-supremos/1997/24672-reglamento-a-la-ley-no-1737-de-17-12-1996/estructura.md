@@ -1,0 +1,10 @@
+# Estructura
+Capítulo I: Politica nacional del medicamento  [Artículo 1]
+Capítulo II: Ambito de aplicacion  [Artículo 4]
+Capítulo III: Registro de empresas  [Artículo 7]
+Capítulo IV: Registro sanitario  [Artículo 9]
+Capítulo V: Control de calidad de los medicamentos  [Artículo 26]
+Capítulo VI: Industria farmaceutica  [Artículo 33]
+Capítulo VII: Importacion de medicamentos  [Artículo 39]
+Capítulo VIII: Donacion de medicamentos  [Artículo 44]
+Capítulo IX: Establecimientos farmaceuticos  [Artículo 49]
