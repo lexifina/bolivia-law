@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Gobierno Municipal de La Paz transferir, a título gratuito, en favor de la Federación Departamental de Trabajadores Campesinos de la Paz “Tupac Katari” y la Federación Departamental de Mujeres Campesinas de La Paz “Bartolina Sisa”, la Chatarra de propiedad de la Empresa Municipal de Transporte Automotor, que se encuentra depositada en el predio ubicado en el Municipio de El Alto (Santa Rosa).
