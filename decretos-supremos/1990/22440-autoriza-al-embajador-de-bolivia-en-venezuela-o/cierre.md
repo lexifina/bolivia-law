@@ -1,0 +1,4 @@
+# Cierre
+Los Señores Ministros de Estado en los despachos de Relaciones Exteriores y Culto, Energía e Hidrocarburos, Planeamiento y Coordinación y Finanzas quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veintiún días del mes de febrero de mil novecientos noventa años.
+Fdo. JAIME PAZ ZAMORA, Jorge Soruco V. Min. Relaciones Exteriores y Culto a. i., Guillermo Capobianco Ribera, Gustavo Fernández Saavedra, Héctor Ormachea Peñaranda, David Blanco Zabala, Jorge Urquidi Barrau Min. Planeamiento y Coordinación a. i., Mariano Baptista Gumucio, Willy Vargas Vacaflor, Guido Céspedes Argandoña, Oscar Zamora Medinacelli, Guillermo Cuentas Yáñez Min. Previsión Social y S. P. a. i., Wálter Soriano Lea Plaza, Mauro Bertero Gutiérrez, Angel Zannier Claros, Elena Velasco de Urresti, Manfredo Kempff Suárez, Luís Gonzáles Quintanilla, Guillermo Fortún Suárez.
