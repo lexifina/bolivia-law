@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorizase al Tesoro General de la Nación gestionar ante el Directorio del Banco Central de Bolivia la otorgación de un crédito hasta SESENTA MILLONES DE BOLIVIANOS 00/100 (Bs60.000.000-), destinado a atender necesidades derivadas del fenómeno de “EL NIÑO”, que será administrado por el Sistema de Defensa Civil, con garantía de títulos de deuda pública emitidas por el T.G.N.
