@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Entiéndase para efectos y aplicación del parágrafo II del Art.89del Decreto Supremo Nº 24200 de 29 de diciembre de 1995, que el termino “PERSONAL DE PLANTA”, comprende a todos los trabajadores y empleados que han sido remunerados por las Corporaciones de Desarrollo en sus sueldos y salarios con las partidas presupuestarias 117y120, cuyas liquidaciones deberán practicarse de conformidad con la Ley General del Trabajo, su Reglamento y disposiciones concordantes.
