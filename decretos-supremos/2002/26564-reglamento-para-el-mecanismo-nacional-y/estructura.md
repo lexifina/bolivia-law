@@ -1,0 +1,13 @@
+# Estructura
+Título I: Disposiciones generales  [Artículo 1]
+Título II: Participacion y control social a nivel municipal  [Artículo 7]
+  Capítulo I: De la ampliacion de las atribuciones del control social  [Artículo 7]
+  Capítulo II: Consejo de Desarrollo Productivo, Economico y Social  [Artículo 12]
+Título III: Participación y control social a nivel nacional y departamental  [Artículo 20]
+  Capítulo I: De los mecanismos nacional y departamental de control social  [Artículo 20]
+  Capítulo II: Mecanismo departamental de control social  [Artículo 28]
+  Capítulo III: Mecanismo nacional de control social  [Artículo 35]
+Título IV: Disposiciones transitorias, modificatorias y derogaciones  [Artículo 43]
+  Capítulo I: Disposiciones transitorias  [Artículo 43]
+  Capítulo II: Disposiciones modificatorias  [Artículo 44]
+  Capítulo III: Disposiciones abrogatorias y derogatorias  [Artículo 47]
