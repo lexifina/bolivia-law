@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- A partir de la fecha, amplíase en favor de los trabajadores ferroviarios dependientes de la Empresa Nacional de Ferrocarriles, los alcances del Decreto Ley No 19114 de 6 de septiembre de 1982. Los señores Ministros de Estado en los Despachos de Trabajo y Desarrollo Laboral y de Transportes y Comunicaciones, quedan encargados de la ejecución y cumplimiento del presente Decreto.
