@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El impuesto adicional de diez centavos sobre litro de alcohol laborado en el país, creado por Ley de 12 de septiembre de 1938 para el fomento agropecuario, se destina, en la proporción correspondiente al Departamento de Cochabamba y recaudado desde el año 1938 hasta el presente año inclusive, al incremento de la Granja Experimental Agrícola que mantiene la Escuela Superior de Agricultura en el distrito de Cochabamba.
