@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Concejo Municipal de esta ciudad para que, modificando el tenor de su resolución de 22 de febrero de 1906, elevada á escritura pública y ratificada por ley de 26de noviembre de 1908, ceda de un modo gratuito y definitivo á la sociedad de artesanos "Obreros de la Cruz", el sitio solar comprendido entre las calles Pichincha y Comercio, donde ha construido su edificio social.
