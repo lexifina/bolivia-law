@@ -1,0 +1,2 @@
+# Título: Disposiciones transitorias, Artículo 2
+Artículo 2°.- (Designaciones Nuevas) En tanto se organice el escalafón y la carrera fiscal y por esta única vez el procedimiento de selección de los Fiscales de Distrito estará a cargo de la Cámara de Diputados. Los demás fiscales que, por las exigencias del servicio, deban ser designados antes del funcionamiento de la carrera fiscal, tendrán la calidad de personal eventual.
