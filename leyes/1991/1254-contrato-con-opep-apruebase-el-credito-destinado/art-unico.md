@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al artículo 59°, atribución 5º de la Constitución Política del Estado, apruébase el Convenio de Crédito, suscrito entre la República de Bolivia y el Fondo OPEP, el día 7 de enero de 1991, en la ciudad de Viena, Austria, por la suma de TRES MILLONES DE DÓLARES AMERICANOS ($us. 3'000.000.-), destinados a financiar el Proyecto de Expansión y Rehabilitación de Infraestructura en Salud y Educación.
