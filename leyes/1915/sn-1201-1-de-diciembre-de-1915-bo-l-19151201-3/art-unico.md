@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se modifica el artículo 2° de la Ley de 15 de enero de 1900, en sentido de que los fondos provenientes de la venta de terrenos sobrantes y vacantes en el departamento de Cochabamba, adjudicados al H. Concejo, para el sostenimiento de la instrucción popular, y los que pudieran obtenerse por igual motivo, se invertirán en la adquisición y reparación de locales para escuelas, descontadas que sean las sumas que demanden los procedimientos de venta.
