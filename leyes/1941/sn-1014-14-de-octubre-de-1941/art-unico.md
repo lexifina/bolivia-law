@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se modifica el artículo 56 de la Ley de Organización Judicial en los siguientes términos: "Artículo 56° Los Vocales de la Corte Suprema, así como los de Distrito, tendrán vacación anual por veinte días seguidos cada año, la cual será parcial o individual de manera que no se interrumpa el despacho de la sala. Podrán acumulara por tres años para usar la vacación en una sola vez. Los jueces y subalternos de Cortes y juzgados gozarán de la misma vacación anual, en iguales condiciones".
