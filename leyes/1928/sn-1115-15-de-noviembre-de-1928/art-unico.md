@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Habiéndose concluido el camino Potosí - Challapata, antes de la colocación del empréstito a que se refiere la ley de 10 de diciembre de 1927, se destinan los cien mil bolivianos (Bs. 100.000.- ) relativos al departamento de Potosí, a la construcción de un puente sobre el río Tumusla; quedando así modificado el artículo 1°. De dicha ley y subsistentes sus demás disposiciones
