@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- La suma de un millón de bolivianos (Bs. 1.000.000.-- ) asignada por ley de 27 de noviembre de 1943, para la adquisición de Riberalta, se amplía hasta la cantidad de tres millones de bolivianos (Bs. 3.000.000.-- ) que será pagada con los mayores ingresos de los impuestos sobre exportación de goma despachada por la aduanas de Villa Bella y Guayaramerín, que se obtengan en las gestiones de 1944 y 1945, en comparación a las recaudaciones de 1942, comprendiendo dicho rendimiento los derechos arancelarios y el recargo por diferencia de cambio.
