@@ -1,0 +1,11 @@
+# Estructura
+Capítulo: I - ACTOS ADMINISTRATIVOS  [Artículo 5]
+Capítulo: II.- ACTOS JUDICIALES  [Artículo 5]
+Capítulo: III.- TRÁMITES AGRARIOS Y SOCIALES.  [Artículo 5]
+Capítulo: IV.- CONTRATOS  [Artículo 5]
+Capítulo: V - ACTOS ADUANEROS  [Artículo 5]
+Capítulo: VI - ACTOS NOTARIALES Y DE REGISTRO CIVIL  [Artículo 5]
+Capítulo: VII.- CERTIFICADOS.  [Artículo 5]
+Capítulo: VIII - DOCUMENTOS Y OBLIGACIONES SUJETAS A PLAZOS. BANCOS4 COMERCIO E INDUSTRIA.  [Artículo 5]
+Capítulo: IX - DISPOSICIONES GENERALES  [Artículo 5]
+Capítulo: X - SANCIONES  [Artículo 27]
