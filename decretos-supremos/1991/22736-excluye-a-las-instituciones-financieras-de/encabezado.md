@@ -1,0 +1,13 @@
+# Encabezado
+JAIME PAZ ZAMORA
+PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+CONSIDERANDO:
+- Que el Gobierno nacional expidió el Decreto Supremo Nº 20856 de 5 de junio de 1,985, autorizando la organización y establecimiento de financieras de desarrollo regional, con status de sociedades anónimas de economía mixta y permitiendo a las corporaciones regionales de desarrollo promover su organización y formar parte de esta especie de sociedades, setenta la inexistencia de legislación específica en la materia;
+- Que los decretos supremos Nº 16967, Nº 17419 y Nº 17421 de 2 de agosto de 1,979 el primero y 26 de mayo de 1,980 los dos últimos, autorizaron la creación del Fondo Ganadero de Santa Cruz con status jurídico de sociedad anónima de economía mixta;
+- Que la Financiera de Desarrollo de Santa Cruz, FINDESA S. A. M., así como el Fondo Ganadero de Santa Cruz han sido constituídos y organizados de acuerdo a los preceptos del Código de Comercio sobre sociedades de economía mixta, con la calidad de personas de derecho privado, con todos los derechos y obligaciones que esa condición los otorga;
+- Que tales instituciones están sometidas a la Ley General de Bancos, la denominada Ley del Sistema Financiero Nacional, el Código de Comercio y demás preceptos legales conexos, así como a la autoridad de la Superintendencia de Bancos, en cuanto a su funcionamiento y fiscalización;
+- Que la creación de las referidas entidades financieras implica mejorar y fortalecer el instrumento operativo del sistema financiero nacional, constituyendo instrumentos para efectivizar los créditos necesarios para el desarrollo regional y cuya participación es importante en los sectores de la actividad privada comprometidos con el proceso de desarrollo y progreso nacional;
+- Que los artículos 63 del Decreto Supremo Nº 21660 de 10 de julio de 1987 y 2 del Nº 22195 de 17 de mayo de 1,989, así como la resolución biministerial 109/90 de 31 de enero de 1,990, incluyen a las sociedades de economía mixta dentro las instituciones públicas que tienen la obligación de mantener sus depósitos y efectuar sus operaciones bancarias exclusivamente en el Banco del Estado, desconociendo su carácter de persona jurídica de derecho privado que el artículo 425 del Código de Comercio las reconoce;
+- Que la aplicación de los mencionados preceptos a las financieras de desarrollo y fondos ganaderos existentes o por instituirse, con el status de sociedades de economía mixta, perturbaría y entrabaría sus objetivos, dirigidos a coadyuvar sostenidamente el desarrollo económico y social de las regiones, para el crecimiento permanente de la producción e incremento de los índices de empleo.
+EN CONSEJO DE MINISTROS,
+DECRETA:
