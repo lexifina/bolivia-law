@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al Artículo 59°, atribución 12º., de la Constitución Política del Estado, se aprueba el “Protocolo Adicional al Convenio de Migración”, entre la República de Bolivia y la República Argentina, suscrito en Buenos Aires, el 16 de diciembre de 1999, con el propósito de establecer un nuevo plazo de 180 días, para la regularización de la situación migratoria de nacionales de una Parte que se encontraren en el territorio de la otra Parte.
