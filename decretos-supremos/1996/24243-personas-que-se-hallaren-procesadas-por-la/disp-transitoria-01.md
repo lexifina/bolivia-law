@@ -1,0 +1,2 @@
+# Artículo transitorio único
+Artículo transitorio Único.- Los expedientes de causas resueltas que a la fecha de entrada en vigencia del presente Decreto Supremo se devolvieren por la Corte Suprema de Justicia, deberán ser recibidos por las oficinas de servicios postales de la ciudad de Sucre y remitidos a sus destinatarios, sin necesidad de exigir el pago de pone de correo, cuyo costo será cubierto en el lugar de destino final, a excepción de las exenciones aquí dispuestas.
