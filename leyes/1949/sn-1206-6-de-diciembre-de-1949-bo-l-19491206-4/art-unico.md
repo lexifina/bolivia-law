@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébese la Resolución Suprema No. 25861, de 6 de septiembre de 1947, por la cual el Gobierno de Bolivia se adhiere a los textos del Acta Final de la Conferencia Internacional de la Salud, de la Constitución de la Organización Mundial de la Salud, del acuerdo concertado entre los Gobiernos representados en la Conferencia Internacional de la Salud y del Protocolo referente al Office Internacional D' Hygiene Publique, firmados en Nueva York el 22 de julio de 1948.
