@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba la Modificación Presupuestaria en la Partida 25200 “Estudios e Investigaciones”, por un monto de Bs.183.920.- (CIENTO OCHENTA Y TRES mil novecientos VEINTE 00/100 BOLIVIANOS), en el presupuesto del Directorio Unico de Fondos - DUF, a ser financiados con recursos provenientes del traspaso intrainstitucional de la Partida 57100 “Incremento de Caja y Bancos” del presupuesto del DUF.
