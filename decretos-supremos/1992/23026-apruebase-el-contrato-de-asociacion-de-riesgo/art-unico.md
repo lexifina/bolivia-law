@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase el contrato de asociación de riesgo compartido suscrito entre la Corporación Minera de Bolivia y la empresa Compañía de Minerales Especializados S.A., COMINESA, el 27 de diciembre de 1991, para la exploración, desarrollo, explotación, beneficio y fundición de los minerales provenientes de los yacimientos mineralógicos del centro minero Tasna, situados en la provincia Nor Chichas del departamento de Potosí.
