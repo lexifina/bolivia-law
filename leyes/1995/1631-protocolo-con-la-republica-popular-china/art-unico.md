@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59 atribución 5º de la Constitución Política del Estado, se aprueba y ratifica el Protocolo suscrito entre los Gobiernos de Bolivia y la República Popular China, el 8 de marzo de 1990, sobre el otorgamiento de una línea de crédito por la suma de hasta DOS MILLONES 00/100 DOLARES AMERICANOS ($us. 2.000.000.00), destinado a financiar la provisión de equipos militares.
