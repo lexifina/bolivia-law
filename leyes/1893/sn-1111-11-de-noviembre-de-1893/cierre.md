@@ -1,0 +1,12 @@
+# Cierre
+Comuníquese al poder ejecutivo.
+Sala de sesiones del congreso nacional.--La Paz, á 16 de noviembre de 1893.
+Severo F. Alonso.
+José Vicente Ochoa.
+Antonio Modesto Vásquez, S. Secretario.
+Casto Román, D. Secretario.
+L. Trigo, D. Secretario.
+Por tanto, la promulgo para que se tenga y cumpla como ley de la república.
+Palacio de gobierno en La Paz, a los 11 dias del mes de noviembre de 1893.
+M. Baptista.
+E Borda.
