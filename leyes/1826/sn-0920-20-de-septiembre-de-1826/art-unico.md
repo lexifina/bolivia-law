@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Queda suspensa la ejecución del decreto de 4 de julio de 1825, espedido en el Cuzco, y referente al de Trujillo de 8 de abril de 1824, en órden á la repartición de tierras á los indíjenas; entre tanto que los prefectos de los departamentos informen sobre el número de ellos y la porción de terrenos sobrantes, para que según su localidad se modifique y asigne lo que á cada uno se le conceptúe necesario.
