@@ -1,0 +1,2 @@
+# Artículo transitorio 2
+Artículo transitorio 2°.- El Consejo de ministros reemplazará al Presidente provisorio en caso de impedimento temporal; mas si éste fuere de carácter permanente, el consejo de ministros convocará en el término de 30 dias a lo mas a elecciones de Presidente y Vice-presidente constitucional de la República y de diputados y senadores, procurando que la eleccion y reunion de las cámaras se efectúe en el menor tiempo posible. Los ministros en este caso no podrán ser candidatos para la Presidencia de la República.
