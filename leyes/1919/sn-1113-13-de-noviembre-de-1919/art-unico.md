@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase el Protocolo suscrito en Lima en 16 de septiembre de 1918, entre el Enviado Extraordinario y Ministro Plenipotenciario en el Perú don Néstor Cueto Vidaurre y el Ministro de Relaciones Exteriores de aquella República Excmo. señor doctor don Francisco Tudela y Varela, modificando el artículo XV de la Convención reglamentaria del tráfico por Mollendo, de 21 de enero de 1917.
