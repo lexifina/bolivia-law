@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase el tratado de extradición entre Bolivia y el Perú, ajustado en la ciudad de La Paz á 16 de abril de 1886 por los plenipotenciarios doctores don Juan C. Carrillo y don Manuel María del Valle; así como el protocolo adicional que le es referente, celebrado por los plenipotenciarios doctores Mariano Baptista y Manuel María Rivas en 17 de septiembre del presente año.
