@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En cumplimiento al Artículo 59, Atribución 5º., de la Constitución Política del Estado, se autoriza al Gobierno Municipal de Sucre, a contraer un crédito de hasta $us. 1.005.425.90 (UN MILLON CINCO MIL CUATROCIENTOS VEINTICINCO 90/100 DOLARES AMERICANOS) con un interés anual máximo de 14% (Catorce por Ciento), con destino a cubrir los costos que demande el Catastro Multifinalitario de aquella ciudad.
