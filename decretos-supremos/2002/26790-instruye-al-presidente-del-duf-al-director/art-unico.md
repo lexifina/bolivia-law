@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se instruye al Presidente del Directorio Único de Fondos, al Director Ejecutivo del Fondo Nacional de Desarrollo Regional y al Director Ejecutivo del Fondo Nacional de Inversión Productiva y Social proceder al reordenamiento administrativo de sus respectivas Instituciones, en el plazo máximo de 45 días a partir de la promulgación del presente Decreto Supremo, debiendo remitir al Poder Ejecutivo, los instrumentos técnicos y jurídicos que sean necesarios para su aprobación y aplicación en el indicado reordenamiento.
