@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase al Ministerio de Exportaciones y Competitividad Económica, proceder a la transferencia de las acciones serie “A” de la Fábrica Nacional de Fósforos S. A. M. en favor de la Asociación Departamental de Productores de Coca “ADEPCOCA” y aprobar la resolución del Consejo Nacional de Economía y Planeamiento (CONEPLAN), de 11 de Diciembre de 1992, que formará parte de la Escritura de transferencia.
