@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Los productos de la aduanilla del Paracti, en las montañas del Espitiru-Santo, Provincia del Chaparé, Departamento de Cochabamba, se adjudican para la apertura del camino al Departamento del Beni por la via del Colomi y los Yungas del Espiritu-Santo, quedando por consecuencia subistentes la órden Suprema espedida en 24 de Diciembre de 1863, y las leyes á que esta se refiere.
