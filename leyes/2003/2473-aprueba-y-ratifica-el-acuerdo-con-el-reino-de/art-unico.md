@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De acuerdo con el artículo 59°, numeral 12º, de la Constitución Política del Estado, se aprueba y ratifica el acuerdo suscrito entre la República de Bolivia y el reino de España. Sobre el Libre Ejercicio de Actividades Remuneradas para Familiares Dependientes del Personal Diplomático, Consular, Administrativo y Técnico de Misiones Diplomáticas y Oficinas Consulares, suscrito en Madrid (España), el 26 de julio de 2002.
