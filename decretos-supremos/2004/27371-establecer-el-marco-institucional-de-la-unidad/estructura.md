@@ -1,0 +1,12 @@
+# Estructura
+Título I: Disposiciones institucionales  [Artículo 1]
+  Capítulo I: Objeto y marco institucional  [Artículo 1]
+  Capítulo II: Estructura de la Unidad Desconcentrada de Concesiones  [Artículo 5]
+  Capítulo III: Atribuciones de la Unidad Desconcentrada de Concesiones  [Artículo 6]
+Título II: Régimen administrativo y económico  [Artículo 10]
+  Capítulo I: Régimen administrativo  [Artículo 10]
+  Capítulo II: Régimen económico  [Artículo 12]
+Título III: Disposiciones finales  [Artículo 13]
+  Capítulo I: Disposición complementaria  [Artículo 13]
+  Capítulo II: Disposición transitoria  [Artículo 14]
+  Capítulo III: Disposiciones finales  [Artículo 15]
