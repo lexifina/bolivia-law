@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El Tesoro General de la Nación asumirá el pasivo del Banco Agrícola de Bolivia, hasta la suma de novecientos CINCUENTA Y OCHO mil CIENTO SETENTA Y DOS 00/100 DOLARES AMERICANOS (US$.758.172.-), valor de avalúo, por concepto de cobertura de la transferencia gratuita del inmueble referido de propiedad del banco, en la ciudad de Cochabamba, en favor de la Universidad Mayor de San Simón.
