@@ -1,0 +1,2 @@
+# Anexo 1, Artículo 2
+Artículo 2°.- La Convencion nacional durará en sus funciones hasta el seis de agosto de mil ochocientos ochenta y uno, pudiendo, en este período, ser convocada por el poder ejecutivo, cuantas veces sea necesario. Tambien podrá reunirse siempre que lo solicite la mitad de sus miembros al presidente, o, en defecto de éste, al vice- presidente que hubiese clausurado sus sesiones.
