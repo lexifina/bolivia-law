@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- Sustitúyase el Articulo Único del Decreto Supremo Nº 26033 de fecha 22 de diciembre de 2000 por lo siguiente:
+“Si hasta el 31 de mayo de 2001 la Empresa Laboral no inicia actividades de mayoreo cumpliendo todas las disposiciones legales aplicables, los volúmenes asignados a ésta, serán licitados por la Superintendencia de Hidrocarburos entre distribuidores mayoristas de productos regulados de las refinerías Gualberto Villarroel y Guillermo Elder Bell. Dichos volúmenes serán incluidos en el Reglamento de Nominación de Plazas y volúmenes para la comercialización de mayoristas de carburantes.”
