@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Los ítems comprendidos en el Capítulo 2°, párrafo 3° del Presupuesto Nacional en el ramo de Industria correspondiente a la gestión presente, referentes al servicio Departamental de Minas de Potosí, se aplicarán en la suma que fuere indispensable, al pago de lo adeudado durante el año en curso, a don Avelino Córdova V., por publicación del "Boletín de Minas" del mencionado Departamento.
