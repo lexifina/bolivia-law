@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- (Precios Exrefinería de GLP) Modifícase el artículo 35 del Decreto Supremo Nº 24914 de 5 de diciembre de 1997, en la forma que se indica a continuación: La Superintendencia será la responsable de establecer, publicar y verificar la aplicación de los Precios Pre-Terminal y Finales de los Productos Regulados y Precio Exrefinería y Final para el GLP. Asimismo, será la encargada de vigilar la correcta aplicación del Reglamento Sobre el Régimen de Precios de los Productos del Petróleo.
