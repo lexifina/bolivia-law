@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- La correspondencia telegráfica de los Senadores y Diputados, en los casos previstos por la tercera parte del artículo cuarenta y siete de la Constitución, será gratuita en los Telégrafos del Estado, y en las de empresas particulares, de cuenta del Tesoro Nacional, entendiéndose extensiva esta disposición para las comunicaciones de los mismos con los funcionarios del distrito que representan, siempre que se trate del servicio público.
