@@ -1,0 +1,4 @@
+# Cierre
+Constitución aprobada mediante Ley Nº 1615 a los seis días del mes de febrero de mil novecientos noventa y cinco años
+Fdo. GONZALO SÁNCHEZ DE LOZADA, Dr. Carlos Sánchez Berzain, Ministro de Gobierno; José Guillermo Justiniano Sandoval, Ministro de la Presidencia de la República; Dr. Enrique Ipiña Melgar, Ministro de Desarrollo Humano; Lic. Fernando A. Cossio, Ministro de Hacienda; Alfonso Revollo Thenier, Ministro de Capitalización; Dr. Reynaldo Peters Anzabe, Ministro de Trabajo; Ing. Luis Lema Molina, Ministro de Desarrollo Sostenible y Medio Ambiente; René Blattmann, Ministro de Justicia; Dr. Antonio Araníbar Quiroga, Ministro de Relaciones Exteriores y Culto; Lic. Ernesto Machicao A., Ministro de Comunicación Social; Dr. Raúl Tovar Piérola, Ministro de Defensa Nacional; Dr. Jaime Villalobos, Ministro de Desarrollo Económico.
+Esta Contitución abroga la Constitución Política de 1967

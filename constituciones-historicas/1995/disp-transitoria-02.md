@@ -1,0 +1,2 @@
+# Artículo transitorio 2
+Artículo transitorio 2°.- El nombramiento de Ministros de la Corte Suprema de Justicia, Vocales, Jueces y personal subalterno de las Cortes Departamentales, hasta que no se promulgue la ley que regule el funcionamiento del Consejo de la Judicatura, se regirá por lo dispuesto en el Título III Parte Segunda de la Constitución Política del Estado de 2 de febrero de 1967 y la Ley de Organización Judicial.
