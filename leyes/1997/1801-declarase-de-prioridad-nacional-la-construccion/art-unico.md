@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Declárase de prioridad nacional, la construcción del camino carretero Millares, a los Cahadones de Poco Poco - Turuchipa y Oroncota, ubicados en la Provincia Cornelio Saavedra del Departarnento de Potosi. Encomiéndase al Servicio Nacional de Caminos y a la Prefectura del Departamento, la ampliación, mejoramiento y apertura de tramos en la mencionada ruta, debiendo efectuarse las programaciones presupuestarias para tal fin.
