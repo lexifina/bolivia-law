@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59º, atribución 12º, de la Constitución Política del Estado, se aprueba la adhesión de Bolivia al Protocolo de Modificación del Convenio Multilateral sobre Cooperación y Asistencia Mutua entre las Direcciones Nacionales de Aduanas, adoptado en la XX Reunión de Directores Nacionales de Aduanas de América Latina, España y Portugal, el 29 de octubre de 1999, en Cancún-México.
