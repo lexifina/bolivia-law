@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorizar a la Empresa Residual (Y.P.F.B.), la transferencia a título oneroso de las Viviendas que posee esta Empresa en la ciudad de Camiri Plan “Ex - Granja” a los ex - trabajadores despedidos a consecuencia del proceso de capitalización y privatización de Y.P.F.B. y que no cuentan con vivienda propia, para lo cual deberán presentar certificado negativo de vivienda, otorgado por la entidad estatal correspondiente.
