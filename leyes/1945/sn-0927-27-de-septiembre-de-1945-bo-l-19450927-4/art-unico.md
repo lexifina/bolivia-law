@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- La partida de ciento cincuenta y un mil ciento sesenta bolivianos (Bs. 151.160.-- ) que como ahorro del servicio de alimentación de presos por el año 1943 se encuentra en el Subtesoro Nacional de Potosí, en la cuenta "Custodia Reserva Especial", se destina a la captación de aguas potables de Caripuyo, capital de la Segunda Sección de la Provincia Alonso de Ibáñez.
