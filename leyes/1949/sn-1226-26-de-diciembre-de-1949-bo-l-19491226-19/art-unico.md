@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Para los efectos de las leyes de 4 de marzo de 1941, 17 de diciembre de 1942 y de 10 de enero de 1945, se dispone que los rendimientos de los impuestos que se han creado por las referidas leyes son permanentes y recusaos propios de la Provincia de Omasuyos y serán depositados a la orden del Tesoro Departamental de la ciudad de La Paz y su inversión deberá ser administrada por los Comités de Obras Públicas de Achacachi y Copacabana en obras públicas de la Provincia, distribuyéndose al 50% en cada, gestión económica.
