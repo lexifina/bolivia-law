@@ -1,0 +1,6 @@
+# Encabezado
+LUIS ADOLFO SILES SALINAS
+PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA a.i
+Por cuanto, el Congreso Nacional ha sancionado la siguiente Ley:
+El HONORABLE CONGRESO NACIONAL,
+DECRETA:
