@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se instruye a Yacimientos Petrolíferos Fiscales Bolivianos (Y.P.F.B) adquirir de la Empresa Petrolera Chaco S.A , la Planta Procesadora de Gas Natural de Colpa, incluidas sus instalaciones, equipos y maquinarias, por la suma de US$. 667.000.- (seiscientos sesenta y siete mil 00/100 dólares norteamericanos) para cuyo efecto el Presidente Ejecutivo de Y.P.F.B. deberá suscribir el correspondiente compromiso de compraventa.
