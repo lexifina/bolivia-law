@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado de la Presidencia, de Hacienda, de Agricultura, Ganadería y Desarrollo Rural y de Desarrollo Sostenible y Planificación, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veinticinco días del mes de agosto del año dosmil.
+Fdo. HUGO BANZER SUAREZ, Javier Murillo de la Rocha, Walter Guiteras Denis, Guillermo Fortún Suárez, Oscar Vargas Lorenzetti, Ronald Mac Lean Abaroa, Juan Antonio Chahin Lupo, José Luis Lupo Flores, Ivan Tavel Torres MINISTRO INTERINO DE EDUCACION, CULTURA Y DEPORTES, Guillermo Cuentas Yañez, Luis Vásquez Villamor, Jaime Cardozo Sáins, MINISTRO INTERINO DE AGRICULTURA, GANADERIA Y DESARROLLO RURAL, José Luis Carvajal Palma, Carlos Saavedra Bruno, Rubén Poma Rojas, Hernán Terrazas Ergueta, MINISTRO INTERINO SIN CARTERA RESPONSABLE DE LA INFORMACION GUBERNAMENTAL.
