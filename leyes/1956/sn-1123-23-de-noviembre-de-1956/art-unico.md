@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se tendrá como leyes de la República los Decretos Supremos números 4403 de 21 de mayo de 1956, que autorizó a Yacimientos Petrolíferos Fiscales Bolivianos a suscribir con Bolivian Gulf Olí Corporation, un contrato de Operación de Financiación y de Préstamo, para el incremento de sus actividades; y 4526 de 15 de noviembre del presente año, que autorizó a la misma entidad a suscribir nuevos Acuerdos que permitan la plena ejecución de los Contratos anteriormente mencionados.
