@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Ratifícase el “Convenio sobre el Contrato de Transporte Internacional y las Normas sobre Responsabilidades Civil del Porteador Terrestre” (CRT), como asimismo el “Convenio sobre Transporte Internacional Terrestre” con todos sus anexos, suscritos por los señores Ministros de Obras Públicas y Transportes de los países del Cono Sur, en fechas 31 de agosto y 1° de septiembre de 1989 respectivamente, en la ciudad de Santiago de Chile.
