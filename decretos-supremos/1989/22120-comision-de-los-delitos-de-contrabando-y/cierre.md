@@ -1,0 +1,3 @@
+# Cierre
+Es dado en el Palacio de Gobierno de la ciudad de La Paz a los treinta días del mes de enero de mil novecientos ochenta y nueve años.
+Fdo. VICTOR PAZ ESTENSSORO, Jorge Gumucio Granier Min. Relaciones Exteriores a. i., Juan Carlos Duran Saucedo, Alfonso Revollo Thenier, Ramiro Cabezas Masses Min. Planeamiento a. i., Enrique Ipiña Melgar, Andrés Petricevic Raznatovic, Luis F. Palenque C. Min. Energia a. i., Luis Alfonso Peña Rueda, Joaquin Arce Lema, Jaime Villalobos Sanjines, José G. Justiniano, Franklin Anaya Vasquez, Walter H. Zuleta Roncal, Herman Antelo Laughlin, Jaime Zegada Hurtado.
