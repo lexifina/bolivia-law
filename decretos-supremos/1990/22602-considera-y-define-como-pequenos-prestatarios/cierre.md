@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Finanzas, Planeamiento y Coordinación asi como Asuntos Campesinos y Agropecuarios quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veinte días del mes de septiembre de mil novecientos noventa años.
+Fdo. JAIME PAZ ZAMORA, Javier Murillo de la Rocha Min. RR. EE. y Culto a. i., Guillermo Capobianco Ribera, Héctor Ormachea Peñaranda, Mario Catacora Landívar Min. de la Presidencia de la República a. i., Enrique García Rodríguez, David Blanco Zabala, Guillermo Fortún Suárez, Mariano Baptista Gumucio, Willy Vargas Vacaflor, Oscar Daza Márquez Min. Industria, Comercio y Turismo a. i., Oscar Zamora Medinacelli, Edgar Pozo Valdivia Min. Previsión Social y Salud Pública a. i., Wálter Soriano Lea Plaza, Mauro Bertero Gutiérrez, Angel Zannier Claros, Elena Velasco de Urresti.
