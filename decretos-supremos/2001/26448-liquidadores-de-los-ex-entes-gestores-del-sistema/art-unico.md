@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Los Liquidadores de los ex entes gestores del sistema de seguridad de largo plazo, dependientes del Ministerio de Comercio Exterior e Inversión a través de la Unidad de Reordenamiento asumirán el patrocinio y defensa de los procesos judiciales que se sustancian actualmente o se inicien por pago de honorarios profesionales como consecuencia de contratos celebrados por ejecutivos de los entes gestores con anterioridad a la Ley de Pensiones.
