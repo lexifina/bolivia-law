@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Páguese por la Tesorería General de la Nación la cantidad de Bs. 813.476.13 por concepto.de intereses, al 30 de diciembre de 1943, del préstamo contraído en el Banco Central de Bolivia, para el pago a la Standard Oil Company, debiendo imputarse la erogación al ítem 16 del Servicio de Obligaciones del Estado del Presupuesto Nacional vigente. El señor Miembro de la Junta de Gobierno en la Cartera de Hacienda y Estadística queda encargado de la ejecución y cumplimiento del presente Decreto.
