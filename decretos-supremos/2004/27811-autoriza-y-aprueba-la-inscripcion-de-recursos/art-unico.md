@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza y aprueba la inscripción de recursos para la gestión 2004 en la Partida 25200 “Estudios e Investigaciones” por un monto de Bs 2.757.646.- (DOS MILLONES novecientos CINCUENTA Y siete mil SEISCIENTOS CUARENTA Y SEIS 00/100 BOLIVIANOS) a favor del Programa de Financiamiento de Vivienda - PFV, dependiente del Viceministerio de Desarrollo Urbano y Vivienda, financiado mediante el traspaso presupuestario interinstitucional del TGN.
