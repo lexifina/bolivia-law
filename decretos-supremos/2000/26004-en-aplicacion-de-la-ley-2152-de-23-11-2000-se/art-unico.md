@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En aplicación de la Ley Nº 2152 de 23 de noviembre de 2000 se establecen las siguientes tasas específicas del Impuesto Especial a los Hidrocarburos y sus Derivados: PRODUCTO UNIDAD DE MEDIDA TASA DEL IEHD Gasolina Especial Litro 1.24 Gasolina de Aviación Litro 0.34 Jet Fuel Nacional Litro 0.09 Jet Fuel Internacional Litro 0.32 Diesel Oíl Nacional Litro 0.865 Diesel Oíl Importado Litro 0.58
