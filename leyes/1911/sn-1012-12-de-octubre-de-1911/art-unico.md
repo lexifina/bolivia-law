@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase en todas sus partes el Convenio celebrado entre el Gobierno de la República de Bolivia representado por su E. E. y Ministró Plenipotenciario en Washington don Ignacio Calderón y el Gobierno de los E. E. U. U. de Norte América representado por su Excelentísimo señor Elihu Root, Ministro de Relaciones Exteriores cae los E. E. U. U. de Norte América, suscrito en Washington en 7 de enero de 1909.
