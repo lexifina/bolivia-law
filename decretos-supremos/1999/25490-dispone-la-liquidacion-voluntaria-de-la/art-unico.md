@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se dispone la liquidación voluntaria de la Financiera de Desarrollo de Santa Cruz, FINDESA SAM, con fecha de corte al 28 de febrero de 1999 a cargo de una comisión liquidadora designada por su Junta General, que debe estar compuesta por miembros del sector público y del sector privado, de acuerdo a la Ley Nº 1488 de Bancos y Entidades Financieras, Código de Comercio y sus estatutos.
