@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase a la Prefectura del Departamento Pando, transferir a título gratuito, el derecho de propiedad que tiene sobre los inmuebles situados entre las calles “6 de Agosto”, “Félix Arano” y Plaza “Potosí” de la ciudad de Cobija, con una superficie de 792 mt2, a favor de la Caja Nacional de Seguridad Social, con destino a la instalación de un Servicio de Medicina Externa, para la atención de sus asegurados en dicha capital.
