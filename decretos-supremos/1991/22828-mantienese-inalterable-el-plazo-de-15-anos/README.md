@@ -1,0 +1,17 @@
+# Decreto Supremo Nº 22828, 6 de junio de 1991
+
+Promulgación: 1991-06-06; Gaceta Oficial, edición 1696, 1991-06-17. En vigor (fecha del registro): 1991-06-17 (gaceta-publication).
+
+Mantiénese inalterable el plazo de 15 años acordado por el Art. 1 del decreto supremo 21784 de 4 de diciembre de 1,987, para el funcionamiento del Fondo Nacional Cañero.
+
+Texto tal como fue promulgado, de LexiVox: https://www.lexivox.org/norms/BO-DS-22828.html
+
+Gaceta / origen según LexiVox: http://www.gacetaoficialdebolivia.gob.bo/normas/verGratis/16846
+
+| Archivo | Disposición |
+| --- | --- |
+| [encabezado.md](encabezado.md) | Encabezado |
+| [art-0001.md](art-0001.md) | Artículo 1 |
+| [art-0002.md](art-0002.md) | Artículo 2 |
+| [art-0003.md](art-0003.md) | Artículo 3 |
+| [cierre.md](cierre.md) | Cierre |

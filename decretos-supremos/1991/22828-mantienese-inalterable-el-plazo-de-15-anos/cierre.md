@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de Planeamiento y Coordinación, Finanzas, Asuntos Campesinos y Agropecuarios, e Industria, Comercio y Turismo quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los seis días del mes de junio de mil novecientos noventa y un años.
+Fdo. JAIME PAZ ZAMORA, Marcelo Pérez Min. RR. EE. y Culto a. i., Carlos A. Saavedra Bruno, Héctor Ormachea Peñaranda, Lauro Ocampo Carrasco Min. Presidencia de la República a. i., Enrique García Rodriguez, David Blanco Zabala, Guillermo Fortún Suárez, Mariano Baptista Gumucio, Willy Vargas Vacaflor, Guido Céspedes Argandoña, Mario A. Uría Portocarrero Min. Trabajo y Desarrollo Laboral a. i., Mario Paz Zamora, Wálter Soriano Lea Plaza, Mauro Bertero Gutiérrez, Carlos Ríos Min. Energía e Hidrocarburos a. i, Elena Velasco de Urresti, Mario Rueda Peña.
