@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba y autoriza la inscripción de la partida 252 “Estudios e Investigaciones”, por un monto de Bs.390.630,32.- (TRESCIENTOS NOVENTA mil SEISCIENTOS TREINTA 32/100 BOLIVIANOS), a favor del Ministerio de Servicios y Obras Publicas - Proyecto Infraestructura Descentralizada para la Transformación Rural - IDTR, financiado con la transferencia de recursos específicos y de acuerdo al Anexo que forma parte del presente Decreto Supremo.
