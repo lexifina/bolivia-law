@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con la atribución conferida por el Artículo 59°, numeral 12), de la Constitución Política del Estado, se aprueba la ratificación de Bolivia al “Convenio sobre la Marcación de Explosivos Plásticos para los fines de Detección” y su Anexo Técnico, abierta a la firma en Montreal el 1 de marzo de 1991 y, vigente a partir del 21 de junio de 1998. Bolivia suscribió el citado instrumento el 1 de marzo de 1991.
