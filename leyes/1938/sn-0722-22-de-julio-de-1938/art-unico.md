@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se modifica el articulo 3° de la Ley de 25 de octubre de 1900, en la siguiente forma: En caso de muerte o renuncia de los Senadores o Diputados propietarios, percibirán sus suplentes que concurran a las Cámaras tanto los viáticos de ida como de regreso. En los casos de licencia o impedimento temporal de los Senadores o Diputados propietarios, los suplentes se incorporarán sin percibir dichos viáticos, exceptuando el caso de los suplentes llamados para completar el quorum legal de las Cámaras.
