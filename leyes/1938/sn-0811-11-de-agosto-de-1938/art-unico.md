@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Ratificase el tratado de Paz, Amistad y Límites con la República del Paraguay, suscrito en la ciudad de Buenos Aires el 21 de julio de 1938 entre los Plenipotenciarios bolivianos señores Eduardo Diez de Medina y Enrique Finot y los representantes del Paraguay señores Cecilio Baez, José Félix Estigarribia, Luis A. Riart y Efraín Cardoso, bajo los auspicios y la garantía moral de los Gobiernos Mediadores de la Argentina, Brasil, Chile, Estados Unidos de Norte América, Perú y Uruguay.
