@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Para cubrir los gastos de pensión y educación de un internado de la República de las menores Nelly y Carmela Jordán Aramayo, hijas legítimas del que fue Teniente Coronel Germán Jordán, se f i j a r á anualmente en el Presupuesto de Gastos de l a Nación, a partir de la próxima gestión económica de 1939 y hasta que obtenga título profesional, la suma de diez mil bolivianos (Bs. 10,000.- ).
