@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- La patente minera sobre yacimientos de borato de cal y otras sustancias gravadas de formación análoga, cuyas propiedades se han constituido y se constituyeren en lo sucesivo, conforme á la ley de 11 de abril de 1900, será de un boliviano por hectárea, abonable por semestres anticipados, reduciéndose á cincuenta centavos la que se paga sobre el carbón de piedra y nafta ó petróleo.
