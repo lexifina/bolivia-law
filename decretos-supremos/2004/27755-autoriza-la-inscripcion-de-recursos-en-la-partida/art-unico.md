@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza la inscripción de recursos en la Partida de Gasto 25200 “Estudios e Investigaciones” por el monto de Bs.60.000.- (SESENTA mil 00/100 BOLIVIANOS) a favor del Proyecto de “Turismo Comunitario en Copacabana” del Viceministerio de Turismo, financiados con recursos de donación externa del Centro de Comercio Internacional - CCI, conforme Anexo adjunto al presente Decreto Supremo.
