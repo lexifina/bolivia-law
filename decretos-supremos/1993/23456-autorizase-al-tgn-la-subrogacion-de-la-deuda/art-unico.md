@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorizase al Tesoro General de la Nación, la subrogación de la deuda proveniente del crédito otorgado por el Banco Central de Bolivia al Ministerio de Transportes Comunicaciones y Aeronaútica Civil por TRESCIENTOS CUARENTA Y siete mil novecientos SETENTA Y TRES50/100 DOLARES AMERICANOS (US$.347.873.50) debiendo incorporarse la obligación de pago a ese efecto en el presupuesto general de la nación de la gestión de 1993.
