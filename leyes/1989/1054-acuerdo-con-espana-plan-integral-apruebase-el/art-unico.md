@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al artículo 59, atribución 12 de la Constitución Política del Estado, apruébase el “Acuerdo Complementario de Cooperación Técnica entre Bolivia y España para el Desarrollo de un plan de Cooperación Integral”, suscrito en Madrid el 13 de mayo de 1986, destinado a promover actividades de cooperación técnica en el ámbito de la subregión Andina y de la cooperación prestada a Bolivia a nivel nacional.
