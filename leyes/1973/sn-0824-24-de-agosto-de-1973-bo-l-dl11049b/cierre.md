@@ -1,0 +1,3 @@
+# Cierre
+Documento Anexo al Decreto Ley Nº 11049 , promulgado a los veinticuatro días del mes de agosto de mil novecientos setenta y tres años
+FDO. GRAL. HUGO BANZER SUAREZ, Mario R. Gutiérrez Gutiérrez, Wálter Castro Avendaño, Jaime Florentino Mendieta Vargas, Luis Bedregal Rodo, Germán Ascárraga Jiménez, Ambrosio García Rivera, Luis Leigue Suárez, Guillermo Fortún Suárez, Jaime Caballero Tamayo, Raúl Lema Patiño, Jaime Tapia Alípaz, Alberto Natusch Busch, Roberto Capriles Gutiérrez, Juan Pereda Asbún, Julia Prado Salmón, Ramón Azero Sanzetenea, Waldo Cerruto Calderón de la Barca, Mario Escobari Guerra.
