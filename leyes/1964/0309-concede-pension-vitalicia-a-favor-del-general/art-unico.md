@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Concedese a favor del General Roberto Ayoroa Zorrilla, la pensión vitalicia mensual de un mil quinientos pesos bolivianos ($b. 1.500.-), en mérito a los relevantes servicios prestados a la Patria, en tiempo de paz y de guerra, y a su estado de invalidez total. Esta erogación que regirá a partir de la gestión de 1964, será imputada al Item “Obligaciones del Estados”.
