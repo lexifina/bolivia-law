@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase a la Empresa Nacional de Fundiciones, la adquisición de un equipo y/o implementos de laboratorio metalúrgico, de la firma proveedora KARL KOLB, (Sciantific-Technical-Supplles) de Fronkfurt, Alemania Occidental, de acuerdo a los planos y proyectos aceptados por ENAF hasta un valor total de CUATROCIENTOS TREINTA Y NUEVE mil novecientos TREINTA Y TRES MARCOS ALEMANES 95/100 (DM 439.733.95.-), CIF Antofagasta (Chile), así como la suscripción del respectivo contrato con todas las seguridades previstas por ley.
