@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El Tesoro General de la Nación, asumirá el pasivo del exBanco Agrícola de Bolivia en liquidación hasta la suma de doce mil CUATROCIENTOS TREINTA Y CUATRO 00/100 DOLARES AMERICANOS ($US.12.434.-) valor de avalúo, en concepto de cobertura por la transferencia de un terreno de propiedad del nombrado Banco en la ciudad de Cobija, en favor de la Universidad Técnica de Pando.
