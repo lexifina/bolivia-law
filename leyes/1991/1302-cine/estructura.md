@@ -1,0 +1,10 @@
+# Estructura
+Capítulo I: De las actividades cinematográficas en general  [Artículo 1]
+Capítulo II: Del Consejo Nacional del Cine  [Artículo 5]
+Capítulo III: De la producción cinematográfica  [Artículo 10]
+Capítulo IV: De la distribución, exhibición y comercialización  [Artículo 20]
+Capítulo V: Del Archivo Nacional de imágenes en movimiento  [Artículo 26]
+Capítulo VI: De la cultura cinematográfica  [Artículo 30]
+Capítulo VII: De las asociaciones cinematográficas  [Artículo 35]
+Capítulo VIII: De la Junta de Calificación  [Artículo 36]
+Capítulo IX: Disposiciones transitorias y finales  [Artículo 41]
