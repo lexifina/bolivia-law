@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado, en el despacho de Justicia y Derechos Humanos conjuntamente con el Colegio Nacional de Abogados quedan encargados de la ejecución y publicación del texto del Código de Etica Profesional para el ejercicio de la abogacía.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veintitrés días del mes de febrero del año dos mil uno.
+Fdo. HUGO BANZER SUAREZ, Javier Murillo de la Rocha, José Rivera Eterovíc, MINISTRO INTERINO DE LA PRESIDENCIA, Guillermo Fortún Suárez, Oscar Vargas Lorenzetti, José Luis Lupo Flores, Luis Vásquez Villamor, Carlos Saavedra Bruno, Tito Hoz de Vila Quiroga, Guillermo Cuentas Yañez, Jorge Pacheco Franco, Hugo Carvajal Donoso, Mario Galindo Soza, MINISTRO INTERINO DE DESARROLLO SOSTENIBLE Y PLANIFICACION, Claudio Mancilla Peña, Rubén Poma Rojas, Manfredo Kempff Suárez, Wigberto Rivero Pinto.
