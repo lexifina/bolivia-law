@@ -1,0 +1,2 @@
+# Artículo transitorio 1
+Artículo transitorio 1°.- Todos los beneficios de orden social que otorga la Ley de Seguro Social General Obligatorio de 23 de diciembre de 1949, se hacen extensivos a los componentes de la Policía y Carabineros de Bolivia para cubrir los riesgos de enfermedad, maternidad, invalidez, vejez, viudedad y orfandad por causas naturales o profesionales. La Caja Nacional de Seguro Social efectuará los estudios para poner en vigencia esos beneficios, en el menor tiempo posible, de acuerdo con el artículo 113 de dicha Ley.
