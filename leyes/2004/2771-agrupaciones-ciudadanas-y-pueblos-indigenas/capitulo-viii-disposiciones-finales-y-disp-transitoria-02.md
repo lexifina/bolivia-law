@@ -1,0 +1,2 @@
+# Capítulo VIII: Disposiciones finales y transitorias disposiciones finales, Artículo transitorio 2
+Artículo transitorio 2°.- (Registro de las Agrupaciones y Pueblos Indígenas) Las Agrupaciones Ciudadanas y los Pueblos Indígenas que pretendan participar en las Elecciones Municipales de 2004, deberán obtener registro ante el órgano Electoral, por lo menos con sesenta (60) días de anticipación a la fecha señalada para la elección.
