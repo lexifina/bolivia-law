@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro del Interior Migración Justicia y Defensa Social queda encargado de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veintiún días del mes de septiembre de mil novecientos noventa y dos años.
+Fdo. JAIME PAZ ZAMORA, Manfredo Kempff Suárez Min. RR. EE. y Culto a. i., Carlos A. Saavedra Bruno, Gustavo Fernández Saavedra, Alberto Saenz Klinski, Jorge Landívar Roca, Flavio Escobar Min. Planeamiento y Coordinación a. i., Marcelo Montero Min. Finanzas a. i., Hedim Céspedes Cossio, Carlos Aponte Pinto, Roberto Camacho Sevillano Min. Exportaciones y Competitividad Econ. a. i., Oscar Zamora Medinacelli, Edgar Pozo Min. Previsión Social y Salud Pública a. i., Alvaro Rejas Villarroel, Oswaldo Antezana Vaca Diez, Alfonso Saavedra Bruno Min. Energía e Hidrocarburos a. i., Fernando Kieffer Guzmán, Jaime Céspedes Toro.
