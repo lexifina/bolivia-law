@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al Artículo 59°, atribución 12º., de la Constitución Política del Estado, se aprueba y ratifica el “Acuerdo entre el Gobierno de la República de Bolivia y el Gobierno de la República Federativa del Brasil sobre la Recuperación de Bienes Culturales, Patrimoniales y otros específicos Robados, Importados o Exportados Ilícitamente”, suscrito en la ciudad de La Paz, el 26 de julio de 1999.
