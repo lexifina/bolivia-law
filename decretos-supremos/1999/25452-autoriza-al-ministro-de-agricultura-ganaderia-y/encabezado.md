@@ -1,0 +1,13 @@
+# Encabezado
+HUGO BANZER SUAREZ
+PRESIDENTE DE LA REPÚBLICA
+CONSIDERANDO:
+- Que la Fundación para la Promoción e Investigación de Productos Andinos (fundación PROIMPA) ha sido constituida el 16 de abril de 1998, con domicilio legal en la ciudad de Cochabamba, con el propósito de contribuir a la cadena agroalimentaria de raíces, papa y otros tubérculos andinos, mejorando los ingresos de los actores y preservando los recursos naturales;
+- Que la prefectura del departamento de Cochabamba, usando las atribuciones que la Ley de Descentralización Administrativa el confiere, ha otorgado a la fundación PROIMPA, el 4 de junio de 1998, la personalidad jurídica exigida por ley para su funcionamiento, aprobando también su estatuto orgánico y reglamento;
+- Que la fundación PROIMPA tiene a la fecha protocolizados sus documentos de constitución en la Notaría de Gobierno de la Prefectura del departamento de Cochabamba;
+- Que la Estación Experimental de Toralapa, ubicada en la provincia Tiraque del departamento de Cochabamba, ha servido desde 1989 de base de actividades del exprograma de investigación de la papa, que ha finalizado sus actividades en junio de 1998, reemplazado por la Fundación PROIMPA, por decisión de sus miembros fundadores, entre los que se encuentra el Ministerio de Agricultura Ganadería y Desarrollo Rural;
+- Que el Ministerio de Agricultura Ganadería y Desarrollo Rural es legítimo propietario del inmueble en el cual está instalada la Estación Experimental de Toralapa, bajo la partida 94 fs.94 de 28 de diciembre de 1990 del libro 1º de propiedad de la provincia Tiraque del Registro de Derechos Reales, según manifiesta la escritura protocolizada de la cesión gratuita de tierras que otorgaron los sindicatos agrarios de las zonas de Boquerón y Cañicota del expredio de Toralapa a favor del exMinisterio de Agricultura Ganadería y Colonización, actual Ministerio de Agricultura Ganadería y Desarrollo Rural;
+- Que la Estación Experimental de Toralapa, ubicada en la provincia Tiraque del Departamento de Cochabamba, se encuentra bajo la tuición del Ministerio de Agricultura Ganadería y Desarrollo Rural, quien es parte integrante del directorio de la fundación PROIMPA, según la cláusula primera de la escritura pública de constitución de la fundación;
+- Que la cláusula sexta de la escritura pública de constitución de la fundación PROIMPA, referida al patrimonio, expresa que el Ministerio de Agricultura Ganadería y Desarrollo Rural suscribirá con la fundación PROIMPA, un contrato de comodato por cuarenta años de la estación Experimental de Toralapa, compuesta por el inmueble y otros activos de propiedad del Estado que se encuentren en ese centro experimental y/o están relacionados con el mismo.
+EN CONSEJO DE MINISTROS,
+DECRETA:
