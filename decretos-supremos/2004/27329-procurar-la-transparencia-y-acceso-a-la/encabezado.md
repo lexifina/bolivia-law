@@ -1,0 +1,15 @@
+# Encabezado
+CARLOS D. MESA GISBERT
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que la Carta Democrática Interamericana señala en su Artículo 4 que son componentes fundamentales del ejercicio de la democracia: la transparencia de las actividades gubernamentales, la probidad, la responsabilidad de los gobiernos en la gestión pública, el respeto por los derechos sociales, la libertad de expresión y de prensa.
+- Que el acceso a la información pública es un requisito indispensable para el funcionamiento de la democracia y la transparencia informativa es el pilar fundamental de una buena gestión pública.
+- Que la Asamblea General de la Organización de Estados Americanos, a través de la Resolución aprobada el 10 de junio de 2003, considerada en el presente Decreto Supremo, establece que las excepciones al derecho de información en poder del Estado, que eventualmente se prescriban en la ley, basadas en el concepto de seguridad nacional, sólo deben consignar casos específicos de información clasificada para proteger la capacidad de respuesta al uso de amenaza de fuerzas externas o internas.
+- Que la Declaración de Jefes de Estado y de Gobierno de Santa Cruz de la Sierra, aprobada el 15 de noviembre de 2003, establece como un objetivo y empeño primordial el fortalecimiento institucional del Estado, lograr administraciones públicas más eficaces y transparentes y, promover los instrumentos necesarios para una mayor participación de la sociedad civil en el proceso de toma de decisiones.
+- Que la Declaración de Santa Cruz de la Sierra expresa la voluntad de combatir la corrupción y la impunidad en los sectores público y privado, que constituyen una de las mayores amenazas a la gobernabilidad democrática, reiterando la importancia del acceso a la información en poder del Estado para promover la transparencia, constituyéndose en un elemento esencial para la lucha contra la corrupción y es condición indispensable para la participación ciudadana y el pleno goce de los derechos humanos.
+- Que la transparencia en la gestión pública reduce la discrecionalidad del funcionario y que la libertad de información contribuye a la credibilidad de las instituciones democráticas.
+- Que la transparencia presupuestaria es un conjunto de elementos que permiten a los actores externos al gobierno entender y analizar la información sobre los recursos públicos, para hacer posible que los observadores externos verifiquen si la distribución de esos recursos y su aplicación en función a las preferencias e iniciativas sociales priorizadas por el gobierno, cumplen con los criterios de equidad, igualdad y justicia.
+- Que el Gobierno presidido por el Presidente de la República tiene la voluntad de transparentar la información pública, en el ámbito de su competencia, en tanto el Congreso Nacional apruebe una Ley de acceso a la información.
+- Que la Atribución 1° del Artículo 96 de la Constitución Política del Estado faculta al Presidente de la República a ejecutar y hacer cumplir las Leyes expidiendo los decretos y órdenes convenientes.
+EN CONSEJO DE GABINETE,
+DECRETA:
