@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se amplía el artículo 9º de la Ley de 6 de mayo de 1941, sobre impuestos a los alcoholes y aguardientes, en los siguientes términos: "El alcohol desnaturalizado que las fábricas del Departamento de Santa Cruz envían a Ios otros centros del país, podrá ser envasado en recipiente metálicos del cien y doscientos litros. La seguridad y control, en resguardo de las rentas fiscales, será reglamentada por el Poder Ejecutivo.
