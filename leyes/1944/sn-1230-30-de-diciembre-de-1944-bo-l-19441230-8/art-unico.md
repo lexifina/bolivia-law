@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Municipalidad de la ciudad de La Paz, para transferir en calidad de venta el terreno en el que ha sido edificada la central de Teléfonos Automáticos, situada en la calle Colón de esta ciudad, con la superficie de 522, 31 metros cuadrados y por el precio de un millón cuarenta y cuatro mil seiscientos veinticinco bolivianos (Bs. 1.044.625.- ), que se ha pagado en acciones de la empresa, conforme a los términos de la resolución de 10 de diciembre de 1940.
