@@ -1,0 +1,10 @@
+# Estructura
+Capítulo I: Disposiciones generales  [Artículo 1]
+Capítulo II: Procedimiento  [Artículo 5]
+Capítulo III: Síndico de Reestructuración  [Artículo 8]
+Capítulo IV: Registro de créditos  [Artículo 10]
+Capítulo V: Junta de acreedores  [Artículo 12]
+Capítulo VI: Oposición y homologación  [Artículo 16]
+Capítulo VII: Liquidación  [Artículo 18]
+Capítulo VIII: Superintendencia de Empresas  [Artículo 20]
+Capítulo IX: Disposiciones finales  [Artículo 26]
