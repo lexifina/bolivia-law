@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se modifica la ley de 17 de julio de I880, en los siguientes términos: Se crea un impuesto sobre el monto líquido de las sucesiones, donaciones mortis causa y de las trasmisiones gratuitas de propiedad, en la forma siguiente: El I0% sobre las sucesiones, donaciones mortis causa y legados a favor de personas extrañas. El 6% sobre las sucesiones, donaciones mortis causa y legados a favor de herederos legales, que no sean forzosos. El 8% sobre toda mejora comprendida en el tercio ó quinto. El I0% sobre las donaciones inter-vivos en general.
