@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza la nacionalización de un equipo completo de televisión llegado a consignación de la Ekklesía Misión Boliviana, con un valor nominal de $us.259.308.55, amparado con guía aérea Nº 305-6759, con el pago del cinco por ciento (5%) del Gravamen Aduanero Consolidado (GAC) concedido a los bienes de capital, debiendo tributar además, el impuesto al valor agregado (IVA) de acuerdo a Ley de Reforma Tributaria 843.
