@@ -1,0 +1,12 @@
+# Encabezado
+JORGE QUIROGA RAMIREZ
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que en el mes de noviembre de 2001, Aguas del Tunari S. A. presentó una solicitud de arbitraje en contra de la República de Bolivia ante el Centro Internacional de Arreglo de Diferencias Relativas a Inversiones - CIADI, con sede en la ciudad de Washington D. C., para reclamar a la República de Bolivia una compensación por la supuesta expropiación de la concesión de agua potable y alcantarillado sanitario en la ciudad de Cochabamba, que el fuera otorgado por la Superintendencia de Aguas, hecho que se enmarca en los acontecimientos de abril de 2000, que son de conocimiento público.
+- Que después de una revisión de los antecedentes del caso y de las presentaciones tanto del Ministro de Comercio Exterior e Inversión como de Aguas del Tunari S. A., la Secretaría General del CIADI, ha notificado a la República de Bolivia, a través del señor Presidente de la República, al Ministro de Hacienda y al Ministro de Comercio Exterior e Inversión, que la solicitud de arbitraje presentada por Aguas del Tunari S. A., ha sido admitida y que un proceso de arbitraje debe ser organizado con participación de la República de Bolivia.
+- Que la admisión de la solicitud de Aguas del Tunari S. A., señala el inicio de un proceso de arbitraje administrativo de conformidad con las reglas del CIADI, en el cual la República de Bolivia debe ejercer su derecho de defensa.
+- Que la Ley Nº 1788 de 16 de septiembre de 1997, Ley de Organización del Poder Ejecutivo, y Disposiciones complementarias, confieren a los Ministerios de Relaciones Exteriores y Culto, Justicia y Derechos Humanos, Comercio Exterior e Inversión, y Vivienda y Servicios Básicos, las atribuciones de representar y defender los intereses del Estado en el ámbito internacional; coadyuvar en los procesos legales del Poder Ejecutivo; formular políticas para captar inversiones privadas nacionales y extranjeras; y formular, ejecutar y controlar políticas y normas destinadas al desarrollo e instalación de servicios básicos, respectivamente.
+- Que el Artículo 52 del Decreto Supremo Nº 24855 de 22 de septiembre de 1997, establece que los Ministros de Estado podrán constituir Consejos Interministeriales, para coordinar y concertar asuntos de competencia concurrente o de responsabilidad compartida.
+- Que en relación con el proceso de arbitraje referido, es necesario adoptar medidas en resguardo de los derechos e intereses de la República de Bolivia.
+EN CONSEJO DE MINISTROS,
+DECRETA:
