@@ -1,0 +1,12 @@
+# Estructura
+Sección Del: Derecho público de los bolivianos  [Artículo 1]
+Sección De: la soberanía y del Gobierno  [Artículo 26]
+Sección Del: Poder Lejislativo  [Artículo 28]
+Sección El: Congreso  [Artículo 50]
+Sección De: la Cámara de Senadores  [Artículo 55]
+Sección De: la Cámara de Representantes  [Artículo 60]
+Sección Del: Poder Ejecutivo  [Artículo 65]
+Sección De: los Ministros de Estado  [Artículo 77]
+Sección Del: Poder Judicial  [Artículo 82]
+Sección Del: Réjimen interior  [Artículo 93]
+Sección De: la reforma de la Constitucion  [Artículo 97]
