@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El crédito de bolivianos diez mil, que el Presupuesto Nacional de la gestión de mil novecientos diez y ocho reconoce en favor del Tesoro Departamental de Cochabamba, se consignará como ingreso en el Presupuesto de aquel departamento, del presente año, fijándose las siguientes partidas de egreso que serán adicionadas. Subvención a la Sociedad Protectora de Pobres Bs. 2,200. Para el empiedre de la Avenida Aroma Bs. 6,000. Para un Oficial de Minas Bs. 1.800.
