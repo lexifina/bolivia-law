@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se faculta al Directorio Unico de Fondos - DUF, al Fondo Nacional de Inversión Productiva y Social - FPS y al Fondo Nacional de Desarrollo Regional - FNDR, a aprobar por Resoluciones expresas, las modificaciones presupuestarias de asignaciones destinados a créditos y transferencias a Prefecturas Departamentales, Gobiernos Municipales y, otros sujetos de crédito o transferencia, con cargo a los recursos de los programas específicos de financiamiento de inversión administrados por estas entidades.
+II. A fines de aplicación del Parágrafo I del presente Artículo, se aprueba el Reglamento específico de aprobación de modificaciones presupuestarias facultadas al DUF, FNDR y al FPS, Reglamento contenido en II Capítulos y 8 Artículos, cuyo texto, en Anexo, es parte indisoluble del presente Decreto Supremo, que es compatible con el Reglamento General de Modificaciones Presupuestarias vigente.
