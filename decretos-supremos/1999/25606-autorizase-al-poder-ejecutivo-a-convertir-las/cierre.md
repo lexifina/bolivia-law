@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de Hacienda, de Desarrollo Económico y de Comercio Exterior e Inversión, quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de la Paz, a los dos días del mes de diciembre de mil novecientos noventa y nueve años.
+Fdo. HUGO BANZER SUAREZ, Fernando Messmer Trigo MINISTRO INTERINO DE RR. EE. Y CULTO, Franz Ondarza Linares, Walter Guiteras Denis, Oscar Guilarte Luján MINISTRO INTERINO DE DEFENSA NACIONAL, Herbert Müller Costas, Juán Antonio Chahin Lupo, Luis Fernando Quiroga Ramirez MINISTRO INTERINO DE DESARROLLO ECONOMICO, Tito Hoz de Vila Quiroga, Guillermo Cuentas Yañez, Luis Vasquez Villamor, Oswaldo Antezana Vaca Diez, Erick Reyes Villa Bacigalupi, Miguel López Bakovíc MINISTRO INTERINO DE COMERCIO EXTERIOR E INVERSION, Rubén Poma Rojas, Jorge Landivar Roca.
