@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al artículo 59, atribución 12º, y el artículo 96, inciso 2 de la Constitución Política del Estado, se aprueba y ratifica el Convenio entre el Gobierno de la República de Bolivia y la República del Ecuador para la Prevenir el Uso Indebido y Represión del Tráfico Ilícito de Estupefacientes y Sustancias Psicotrópicas, suscrito en la ciudad de La Paz, el 28 de noviembre de 1990.
