@@ -1,0 +1,7 @@
+# Encabezado
+Ley Nº 411
+GRAL. RENE BARRIENTOS ORTUÑO
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+Por cuanto, el H. Congreso ha sancionado la siguiente Ley:
+EL CONGRESO NACIONAL,
+DECRETA:

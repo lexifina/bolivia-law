@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Modifícase el artículo 4° del Decreto Supremo Nº 05668, de 23 de diciembre de 1960, y el artículo 3° de la Ley Nº 238, de 2 de enero de 1963, determinándose que, a partir de la presente gestión de 1967, el 7% de la participación del impuesto a la chicha en el Departamento de Cochabamba, que corresponde al Tesoro General de la Nación, pase en favor del Comité Cuarto Centenario de Cochabamba.
