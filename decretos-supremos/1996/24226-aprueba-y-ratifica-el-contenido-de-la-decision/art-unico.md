@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba y ratifica el contenido de la decisión 376 de la Comisión del Acuerdo de Cartagena que crea el “Sistema Andino de Normalización, Acreditación, Ensayos, Certificación, Reglamentos Técnicos y Metrología”, y se instruye al Ministerio de Desarrollo Económico que proceda a ejecutar por medio de la Secretaria Nacional de Industria y Comercio las pertinentes tareas para su aplicación.
