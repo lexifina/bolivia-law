@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Modifícase el artículo segundo del Decreto Supremo Nº 22401 de 8 de enero de 1990 en la siguiente forma: “Los Bienes de Capital incluidos en el artículo primero de este decreto son aquellos adquiridos por cooperativas y empresas legalmente establecidas y que prestan servicios públicos de telefonía, cualquiera sea su naturaleza jurídica y destinados a la implementación y expansión de sus servicios”.
