@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- La liquidación de los porcentajes sobre impuestos a los alcoholes y aguardientes del Departamento de Santa Cruz, destinados por leyes de 17 de diciembre de 1926 y 21 de noviembre de 1940 al Tesoro Departamental y a obras públicas de las provincias Warnes y Obispo Santiestéban, se hará sobre el monto total de las recaudaciones hechas conforme a Ley de 6 de mayo de 1941.
