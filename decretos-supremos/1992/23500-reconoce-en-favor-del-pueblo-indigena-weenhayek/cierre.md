@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de Planeamiento y Coordinación y de Asuntos Campesinos y Agropecuarios y de Defensa Nacional, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los diecinueve días del mes de abril de mil novecientos noventa y tres años.
+Fdo. JAIME PAZ ZAMORA, Ronald MacLean Abaroa, Carlos Saavedra Bruno., Gustavo Fernández Saavedra, Alberto Saenz Klinski, Roberto Peña Rodriguez, Samuel Doria Medina Auza, Pablo Zegarra Arana, Emma Navajas de Alandia, Carlos Aponte Pinto, Roberto Camacho Sevillano Min. Exportaciones y competitividad Económica a. i., Eusebio Gironda Cabrera, Carlos Dabdoub Arrien, Alvaro Rejas Villarroel, Oswaldo Antezana V. D., Herbert Müller Costas, Germán Velasco Cortéz, José Luis Lupo Flores.
