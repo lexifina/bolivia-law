@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se asigna al Presupuesto del Ministerio de Defensa Nacional, Bs 1.349.760.20 (UN MILLON TRESCIENTOS CUARENTA Y NUEVE mil novecientos SESENTA 20/100 BOLIVIANOS), para trabajos de limpieza y control del Pozo Nº 8 de la “QUEBRADA LOS MONOS”, de acuerdo al detalle adjunto. Esta asignación en ningún caso significará un incremento en el gasto del Sector Público presupuestado para la gestión 1999.
