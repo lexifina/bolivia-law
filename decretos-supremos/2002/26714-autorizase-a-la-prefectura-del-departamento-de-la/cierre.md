@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de Hacienda y de Desarrollo Sostenible y Planificación, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veintiséis días del mes de julio del año dos mil dos.
+Fdo. ENRIQUE TORO TEJADA, PRESIDENTE INTERINO DE LA REPUBLICA, Ana María Solares Gaité, MINISTRA INTERINA DE RELACIONES EXTERIORES Y CULTO, Alberto Leytón Avilés, José Luis Lupo Flores, Oscar Guilarte Luján, Jacques Trigo Loubiere, Carlos Alberto Goitia Caballero, José Abel Martínez Mrden, MINISTRO INTERINO DE DESARROLLO ECONOMICO, Amalia Anaya Jaldín, Enrique Paz Argandoña, Juan Antonio Chahín Lupo, Walter Núñez Rodríguez, Ramiro Cavero Uriona, Claudio Mansilla Peña, Xavier Nogales Iturri, Hernán Terrazas Ergueta, Tomasa Yarhui Jacome
