@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a Yacimientos Petrolíferos Fiscales Bolivianos, transferir a título gratuito a la Honorables Alcaldía Municipal de Camiri el Cine Teatro de Y.P.F.B., inmueble ubicado en la calle Teniente Coronel Sánchez de la ciudad de Camiri con una superficie de 1.596.84 mts. 2, así como el terreno ubicado en la Av. Ing. Humberto Suárez Roca de la ciudad de Camiri, con una extensión de 37.625.00 mts2., destinado a la construcción de la Terminal de Buses de esa localidad.
