@@ -1,0 +1,2 @@
+# Artículo transitorio único
+Artículo transitorio Único.- Se permite hasta el primero de abril próximo, la elaboración de alcoholes y aguardientes, con las materias primas extranjeras que se encuentren actualmente internadas quedando autorizado el Poder Ejecutivo para prorrogar prudencialmente este término, en caso de manifiesta necesidad. El impuesto para esta elaboración será el siguiente: 60 centavos por litro de alcohol y 30 centavos por litro de aguardiente.
