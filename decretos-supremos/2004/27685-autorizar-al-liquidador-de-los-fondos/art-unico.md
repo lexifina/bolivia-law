@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorizar al Ministerio de Hacienda, a través del Liquidador de los Fondos Complementarios de Seguridad Social, a suscribir un Contrato de Comodato con la Mutual del Magisterio Nacional - MUMANAL, por las oficinas del 4° Piso del Edificio Loza ubicado en la Avenida América esquina Pando Nº 289 de la ciudad de La Paz, cuya vigencia será por un año a partir de su firma.
