@@ -1,0 +1,12 @@
+# Estructura
+Título I: Marco estratégico  [Artículo 1]
+  Capítulo Único: Objeto general  [Artículo 1]
+Título II: Elementos constitutivos del Plan Quinquenal  [Artículo 2]
+  Capítulo I: Objetivos específicos  [Artículo 2]
+  Capítulo II: Desarrollo de los elementos constitutivos del Plan Quinquenal  [Artículo 4]
+Título III: Infraestructura estratégica  [Artículo 9]
+  Capítulo Único: Obras básicas  [Artículo 9]
+Título IV: Responsabilidades institucionales  [Artículo 10]
+  Capítulo I: Órganos de coordinación, ejecicion operativa y comisiones de trabajo  [Artículo 10]
+  Capítulo II: Presupuesto  [Artículo 13]
+  Capítulo III: Disposiciones finales  [Artículo 17]
