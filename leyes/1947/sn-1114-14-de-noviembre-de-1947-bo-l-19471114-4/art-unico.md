@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En atención a la crisis general que aqueja al país y a la baja del precio de la goma, dispónese la rebaja del 30% de alquileres que pagan por hectárea los campesinos de los departamentos Beni y Pando, así como la igual rebaja del 20% del alquiler que actualmente pagan por las estradas gomeras los siringueros a los propietarios de si ríngales en los mismos departamentos.
