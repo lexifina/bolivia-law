@@ -1,0 +1,12 @@
+# Estructura
+Título I: Creacion, delimitacion, restablecimiento o supresion DE UNIDADES POLITICO - ADMINISTRATIVAS  [Artículo 1]
+  Capítulo I: Autoridad competente  [Artículo 1]
+  Capítulo II: Creacion delimitacion, restablecimiento o supresion de unidades politico administrativas requisitos y procedimientos  [Artículo 2]
+Título II: Recursos  [Artículo 6]
+  Capítulo I: Apelacion  [Artículo 6]
+  Capítulo II: Recurso constitucional  [Artículo 8]
+Título III: Organismo tecnico  [Artículo 9]
+  Capítulo UNICO: Comision interministerial de limites: atribuciones  [Artículo 9]
+Título IV: Disposiciones transitorias  [Artículo 10]
+  Capítulo I: Regularizacion de tramites  [Artículo 10]
+  Capítulo II: Anteproyectos de ley, aplicacion procedimiento, remision de procesos, abrogacion y derogacion  [Artículo 11]
