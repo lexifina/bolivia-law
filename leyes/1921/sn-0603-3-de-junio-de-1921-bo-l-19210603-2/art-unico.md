@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se empleará en la reapertura del camino carretero de Santa Rosa del Sara a la Estrella, la suma de seis mil bolivianos (Bs. 6,000.- ) votada por ley de 13 de diciembre de 1919, que se consignará en el Presupuesto del presente año de 1921, así como el producto en dinero de la prestación vial de dicho año, correspondiente a los cantones Santa Rosa, Loma Alta y Palometas de la provincia del Sara.
