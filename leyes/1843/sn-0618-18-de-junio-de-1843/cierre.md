@@ -1,0 +1,5 @@
+# Cierre
+Comuníquese al Poder Ejecutivo para su ejecucion y cumplimiento. Dada en la Sala de Sesiones en la Capital Sucre á 18 de Junio de 1843
+Manuel Hermenegildo Guerra, Presidente - José de Ugarte, diputado Secretario.
+Casa del Supremo Gobierno en Sucre á 18 de Junio de 1843. Ejecútese - José Ballivian -
+En ausencia del Miministro, como encargado del Despacho - Pantaleon Dalence.
