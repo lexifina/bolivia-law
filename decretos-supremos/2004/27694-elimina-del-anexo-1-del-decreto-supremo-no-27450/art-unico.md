@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se elimina del Anexo 1 del Decreto Supremo Nº 27450 de 14 de abril de 2004, el techo presupuestario del Grupo 10000 “Servicios Personales” establecido para el Ministerio de Asuntos Campesinos y Agropecuarios, exclusivamente para el Organismo Financiador 114 “Recursos de Contravalor” por el monto de Bs.2.303.317.- (DOS MILLONES TRESCIENTOS TRES mil TRESCIENTOS diecisiete 00/100 BOLIVIANOS).
