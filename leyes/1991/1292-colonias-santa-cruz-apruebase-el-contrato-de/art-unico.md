@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59°, atribución 5º de la Constitución Política del Estado, apruébase el Contrato de Préstamo, suscrito entre la República de Bolivia y el Fondo OPEP para el Desarrollo Internacional (FONDO OPEP), el día 6 de junio de 1991, en Viena - Austria, por la suma de hasta DOS MILLONES QUINIENTOS MIL 00/100 DOLARES AMERICANOS ($us. 2.500.000.--) destinados a financiar el Proyecto de Asentamiento de Pequeñas Colonias en Santa Cruz, a ser ejecutado por la Corporación de Desarrollo Regional de Santa Cruz.
