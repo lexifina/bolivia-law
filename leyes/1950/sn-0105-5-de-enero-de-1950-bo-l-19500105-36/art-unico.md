@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Destínase la suma de Bs. 500.000.-- (Quinientos mil bolivianos), imputable a los fondos provenientes del impuesto adicional sobre venta de giros internacionales con destino a construcciones escolares, correspondiente al Presupuesto Nacional del próximo año de 1950, como subvención a la Tercera Orden Franciscana del Departamento de Tarija, para que construya una Escuela de Varones en el solar cedido a dicha institución por el señor Moisés Navajas para el indicado objeto.
