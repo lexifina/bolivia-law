@@ -1,0 +1,11 @@
+# Encabezado
+HUGO BANZER SUAREZ
+PRESIDENTE DE LA REPUBLICA
+CONSIDERANDO:
+- Que el Decreto Supremo Nº 22641 promulgado el 8 de marzo de 1990, declara la veda general e indefinida para el acoso, la captura, el acopio y acondicionamiento de animales silvestres y colecta de plantas silvestres y sus productos derivados como cueros, pieles, y otros;
+- Que el Decreto Supremo Nº 25458 ratifica la Veda General e Indefinida establecida en el Decreto Supremo Nº 22641 de 8 de marzo de 1990, pero modifica los artículos 4 y 5, para permitir el uso sostenible de algunas especies de fauna silvestre, en base a planes de uso sostenible, estudios e inventarios por grupos taxonómicos que determinen la factibilidad de su aprovechamiento y los cupos permisibles por periodos de dos años, mediante reglamentación expresa aprobada por Resolución Ministerial emitida por el Ministerio de Desarrollo Sostenible y Planificación;
+- Que de acuerdo al artículo 5 del Decreto Supremo Nº 25458, el Consejo Consultivo de Vida Silvestre, actuará como instancia de análisis técnico de las propuestas de los planes de uso sostenible, debiendo asesorar, evaluar y recomendar respecto al manejo de la vida silvestre, al Viceministro de Medio Ambiente, Recursos Naturales y Desarrollo Forestal;
+- Que el Decreto Supremo Nº 25210 del 27 de octubre de 1998 crea una Comisión de Revisión del Decreto Supremo Nº 24774 del 31 de julio de 1997 que ponía en vigencia el Reglamento para la Conservación y Aprovechamiento del Lagarto, cuyo contenido y procedimiento ha sido observado por los actores sociales involucrados, motivando la derogación de los artículos 4, 5, 22, 26, 37 y 56 del mencionado reglamento;
+- Que la mencionada Comisión en uso de las facultades conferidas por el Decreto Supremo Nº 25210 autoriza mediante Resolución N.-01/98 el remate de 17609 cueros de lagartos (Caimán yacaré) decomisados por las Autoridades del Departamento del Beni, cuyos fondos obtenidos serán utilizados exclusivamente en los programas de aprovechamiento de la fauna silvestre del Beni, bajo fiscalización del Comité de Fiscalización de uso de fondos presidido por el Comité Cívico del Beni y con la supervisión del Viceministro de Medio Ambiente, Recursos Naturales y Desarrollo Forestal;
+EN CONSEJO DE MINISTROS,
+DECRETA:
