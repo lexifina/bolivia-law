@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Liberar el pago del Gravamen Aduanero Consolidado (GAC), Servicios Prestados y Levantamiento de Rezago a la importación de equipos y materiales de Tecnología Avanzada provenientes de España, cuyo monto alcanza a la suma de $us.4.208.600.- (CUATRO MILLONES DOSCIENTOS OCHO mil SEISCIENTOS 00/100 DOLARES AMERICANOS), el cual forma parte del total del Crédito FAD consistente en $us.5.220.600.- (CINCO MILLONES DOCIENTOS VEINTIOCHO mil SEISCIENTOS 00/100 BOLIVIANOS), en favor de la Empresa Nacional de Televisión Boliviana ENTB-Canal 7.
