@@ -1,0 +1,10 @@
+# Estructura
+Capítulo I: Disposiciones generales  [Artículo 1]
+Capítulo II: Calificación de beneficiarios  [Artículo 3]
+Capítulo III: Incentivos  [Artículo 5]
+Capítulo IV: Obligaciones  [Artículo 6]
+Capítulo V: Trámite de exención tributaria  [Artículo 7]
+Capítulo VI: Registro control y verificación  [Artículo 8]
+Capítulo VII: Cancelación y suspensión de beneficios y sanciones  [Artículo 9]
+Capítulo VIII: Uso de suelo industrial  [Artículo 12]
+Capítulo IX: Disposiciones finales  [Artículo 13]
