@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se reconoce a favor de Gregoria Ramírez, madre del cabo Eugenio Céspedes fallecido en servicio en la Boca del Abuná, la pensión a que se refieren los artículos 33, 34 (inciso 2°) y 41 (inciso 2°) de la ley de 5 de septiembre de 1907, debiendo el Poder Ejecutivo atender el pago inmediato de este crédito para cuyo efecto se fijará la correspondiente partida en los presupuestos de las gestiones venideras.
