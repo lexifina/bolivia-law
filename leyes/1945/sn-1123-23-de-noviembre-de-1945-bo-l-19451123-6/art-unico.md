@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se consolida el derecho de posesión sobre los lotes edificados y comprendidos dentro de las 300 hectáreas que se han declarado como propiedad del Municipio de la Sexta Sección Municipal, de Camiri, Provincia Cordillera, Departamento de Santa Cruz, aclarando que la segunda parte del artículo 3o. de la ley de 19 de octubre de 1945, se refiere asimismo al contenido del artículo 1o. de la citada ley.
