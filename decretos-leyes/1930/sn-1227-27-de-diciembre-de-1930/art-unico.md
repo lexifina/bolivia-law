@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se prorroga los efectos de la ley de 18 de febrero de 1929, en el Departamento de Cochabamba, hasta el 31 de diciembre del presente año, debiendo cobrarse los impuestos catastrales, sanitarios y pro-centenario, sin recargo alguno, hasta la mencionada fecha, haciéndose extensiva esta prórroga a la cobranza de los impuestos correspondientes a los años 1929 y 1930, y dejándose sin efecto el Decreto Supremo de 18 del mes en curso.
