@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en sus respectivos Despachos, quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los catorce días del mes de agosto de mil novecientos noventa años.
+Fdo. LUIS OSSIO SANJINES PRESIDENTE CONSTITUCIONAL INTERINO DE LA REPUBLICA, Javier Murillo de la Rocha Min. RR. EE. y Culto a. i., Guillermo Capobianco Ribera, Héctor Ormachea Peñaranda, Mario Catacora Landívar Min. Presidencia de la República a. i., Enrique García Rodríguez. David Blanco Zabala, Guillermo Fortún Suárez, Mariano Baptista Gumucio, Willy Vargas Vacaflor, Guido Céspedes Argandoña, Oscar Zamora Medinacelli, Mario Paz Zamora, Carlos Alberto Zamora Min. Minería y Metalurgia a. i., Mauro Bertero Gutiérrez, Fernando Rodríguez Cornejo Min. Energía e Hidrocarburos a. i., Elena Velasco de Urresti.
