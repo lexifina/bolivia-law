@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Todo propietario de un fundo inferior erial o cultivado tiene el derecho de abrir una acequia o acueducto por la heredad ajena superior y conducir por ella las aguas que sirvan para la irrigacion de su propiedad; sin mas obligacion que pagar anticipadamente el valor del terreno que ocupa en dicha acequia o acueducto, las plantas o árboles que destruya o cualesquier otros perjuicios que cause, a justa tasacion, y afianzar tambien la indemnizacion de perjuicios futuros, cuando haya razon fundada de temerlos.
