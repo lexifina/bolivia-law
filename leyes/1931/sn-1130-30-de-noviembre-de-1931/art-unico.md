@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En la provincia Azurduy, se eleva al rango de cantón la aldea Capactala, con el nombre de " Ma riscal Braun", bajo los siguientes límites: el Norte, el río Sumula, colindante con el cantón Icla de la provincia Zudáñez; al Sud. la quebrada Sacpuco-mayu hasta la abra de Llórente, colindante con el cantón Pomabamba; al Este, la cordillera de Sombreros y Matancería--aguas vertientes con el cantón San Pedro, siguiendo la misma cordillera hasta Viscachani y Minas--, y al Oeste, el río Pilcomayo.
