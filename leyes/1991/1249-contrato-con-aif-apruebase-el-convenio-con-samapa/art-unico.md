@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al artículo 59°, atribución 5º de la Constitución Política del Estado, apruébanse el Convenio de Crédito y los Convenios de Proyecto de SAMAPA, SEMAPA Y SAGUAPAC, suscritos entre la República de Bolivia y la Asociación Internacional de Fomento el día 17 de diciembre de 1990, en la ciudad de Washington, por la suma de VEITICINO MILLONES DOSCIENTOS MIL DERECHOS ESPECIALES DE GIRO (DEG 25.200.000), destinados a financiar el Proyecto de Provisión de Agua Potable y Rehabilitación de Alcantarillado en las ciudades principales.
