@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Municipalidad de Portachuelo, capital de la Provincia del Sara, Departamento de Santa Cruz, a vender en pública subasta un motor usado marca Internacional y una máquina peladora de arroz, que posee, dedicándose el producto de esta venta, a pagar la adquisición del nuevo motor que ha hecho la Municipalidad indicada, para el servicio de luz eléctrica.
