@@ -1,0 +1,3 @@
+# Cierre
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veintisiete días del mes de febrero de mil novecientos noventa años.
+Fdo. JAIME PAZ ZAMORA, Carlos Iturralde Ballivián, Guillermo Capobianco Ribera, Gustavo Fernández Saavedra, Héctor Ormachea Peñaranda, Luís Fernando Terrazas Salas Min. Finanzas a. i., Jorge Urquidi Barrau Min. Planeamiento y Coordinación a. i., Mariano Baptista Gumucio, Willy Vargas Vacaflor, Guido Céspedes Argandoña, Oscar Zamora Medinacelli, Guillermo Cuentas Y. Min. Previsión Social y S. P. a. i., Wálter Soriano Lea Plaza, Mauro Bertero Gutiérrez, Angel Zannier Claros, Elena Velasco de Urresti, Manfredo Kempff Suárez, Luís Gonzáles Quintanilla, Guillermo Fortún Suárez.
