@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Elévase a categoría de Ley el Decreto Supremo Nº 3835 de 22 de septiembre de 1954, que expropia el fundo "Mosojllajta" o "Villa Aurora", ubicado en Cotagaita, jurisdicción de la Provincia Nor Chichas del Departamento de Potosí, en favor del Ministerio de Asuntos Campesinos para la instalación de una granja Experimental y organización de una comunidad agropecuaria por los Reverendos Padres Redentoristas de Potosí.
