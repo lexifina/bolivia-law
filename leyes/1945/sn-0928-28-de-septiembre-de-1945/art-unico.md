@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Exprópiase dos mil quinientas hectáreas de terreno, para delimitar el radio urbano y suburbano del Cantón "Montero Hoyos", ubicado en la Provincia "Andrés Ibáñez" del Departamento de Santa Cruz. El valor de la expropiación, que se justipreciará de acuerdo a la ley de 3 de diciembre de 1883, será pagado por los vecinos del Cantón previa reglamentación que al efecto dictará al Poder Ejecutivo.
