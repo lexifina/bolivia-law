@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se aprueba y autoriza la inscripción de la Partida 46200 “Estudios y Proyectos para Inversión para Construcciones de Bienes de Dominio Público”, del presupuesto de la Prefectura de Chuquisaca, a favor del Proyecto Rehabilitación del Sistema de Agua Cajamarca por Bs.80.960.- (OCHENTA mil novecientos SESENTA 00/100 BOLIVIANOS) y del Proyecto Mejoramiento Canal de Aducción Ravelo por Bs.206.300.- (DOSCIENTOS SEIS mil TRESCIENTOS 00/100 BOLIVIANOS), financiado mediante transferencia interinstitucional del Ministerio de Hacienda, con recursos provenientes del Convenio de Cooperación del Reino de Bélgica - Fondo de Estudios y Misiones de Apoyo Técnico - Programa Nacional de Preinversión Social - PRONAPRES.
+II. Se abroga el Decreto Supremo Nº 27816 de 22 de octubre de 2004.
