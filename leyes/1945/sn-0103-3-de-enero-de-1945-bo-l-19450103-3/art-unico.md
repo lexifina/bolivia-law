@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase a la Alcaldía Municipal de Santa Ana, provincia Yacuma, al Párroco y al Ecónomo de la Iglesia de la indicada capital, para que en subasta pública, vendan hasta la cantidad de trescientas cabezas de ganado bovino, pertenecientes a dicha iglesia, con destino a la construcción del templo de la capital provincial, previo inventario de los bienes que posee la nombrada iglesia.
