@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Incluir a las Federaciones Departamentales de Colonizadores y a las Federaciones Departamentales de Mujeres Campesinas de Bolivia, en las Subcomisiones Departamentales conformadas mediante Decreto Supremo Nº 26147 de 12 abril de 2001, las mismas que deberán estar conformadas por representantes de las Prefecturas, Alcaldías, Productores Campesinos, Federaciones Departamentales de Campesinos, Federaciones Departamentales de Colonizadores y Federaciones Departamentales de Mujeres Campesinas de Bolivia.
