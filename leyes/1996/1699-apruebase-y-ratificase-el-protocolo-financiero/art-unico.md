@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al artículo 59a, atribución 1ra de la Constitución Política del Estado, apruébase y ratifícase el protocolo Financiero, suscrito entre la República de Bolivia y la República de Francia, el 27 de diciembre de 1995, por un monto que asciende a Fr. F. 11.0 millones; destinados a financiar el suministro de imágenes spot y equipos informáticos, así como la capacitación del personal del Servicio Geodésico de Mapas.
