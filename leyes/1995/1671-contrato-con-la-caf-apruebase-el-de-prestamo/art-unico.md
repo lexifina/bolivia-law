@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59°, atribución 5ta de la Constitución Política del Estado, apruébase el Contrato de Préstamo, suscrito entre la República de Bolivia y la Corporación Andina de Fomento, el 28 de septiembre de 1995, por un monto que asciende al CIEN MILLONES 00/100 DE DOLARES, ($us. 100.000.000.-), destinados a financiar parcialmente el “Programa de Fortalecimiento y Expansión del Sistema Financiero de la República de Bolivia”.
