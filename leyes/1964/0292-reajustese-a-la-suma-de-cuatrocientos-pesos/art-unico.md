@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Reajústese a la suma de cuatrocientos pesos bolivianos ($b. 400.-) la pensión vitalicia otorgada mediante Resolución Suprema de fecha 19 de agosto de 1948, a favor de la señora Adela Reynolds v. De Reynolds, en reconocimiento a los relevantes servicios prestados al país pro el que fue su esposo don Gregorio Reynolds Ipiña, poeta laureado. Este beneficio será a partir de enero de 1964, debiendo la erogación correspondiente ser imputada en el ítem que actualmente percibe.
