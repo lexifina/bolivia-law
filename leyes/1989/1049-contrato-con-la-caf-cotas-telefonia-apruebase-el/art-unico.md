@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase el contrato de fecha 25 de junio de 1988, suscrito con la CORPORACIÓN ANDINA DE FOMENTO, por los señores Ministros de Planeamiento y Coordinación y Finanzas, en nombre de la República de Bolivia, que garantiza el crédito concedido a la Cooperativa de Teléfonos Automáticos de Santa Cruz de la Sierra (COTAS) Limitada, por la suma de VEINTINUEVE MILLONES CIENTO CINCUENTA MIL 00/100 DOLARES AMERICANOS ($US. 29.150.000.00).
