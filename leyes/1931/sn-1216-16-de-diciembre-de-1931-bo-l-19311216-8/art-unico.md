@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase al Poder Ejecutivo el traspaso de un mil trescientos diez y seis bolivianos de los ahorros obtenidos en la partida 3296, Capítulo II, Párrafo A, del Presupuesto Nacional vigente, para el pago de los haberes de la Secretaria-Regente de la "Escuela Eufronio Viscarra" y de la Portera de la Escuela de Niñas "27 de Mayo", debiendo distribuirse esta suma en la forma acordada por el Ministerio de Instrucción.
