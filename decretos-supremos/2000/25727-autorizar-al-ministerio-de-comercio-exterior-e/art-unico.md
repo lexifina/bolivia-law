@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorizar al Ministro de Comercio Exterior e Inversión, a nombre del Gobierno de Bolivia, a suscribir una enmienda al Contrato de Capitalización, Suscripción de Acciones y de Administración, en la que se apruebe sustituir a Dominion Energy Inc., como OPERADOR y OTROS TITULARES, por Dominion Energy Interamerican Holding Company LDC (DEIHC), y en la que se apruebe el perfeccionamiento de la transferencia de las acciones de DEIHC, las que serán de propiedad de las empresas designadas por DUKE ENERGY.
