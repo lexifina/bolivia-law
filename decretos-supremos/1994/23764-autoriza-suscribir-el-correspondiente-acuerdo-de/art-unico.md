@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Secretaria Nacional de Hacienda o indistintamente al Subsecretario del Tesoro, suscribir en representación del Gobierno boliviano el correspondiente acuerdo de cooperación con el Gobierno de la Argentina por un monto de OCHENTA Y CUATRO MILLONES 00/100 DOLARES AMERICANOS (US$.84.000.000.-) de los cuales 54.000.000 se destinará a fondos de contrapartida local y $us.34.000.000 a financiar bienes y servicios para un programa de salud en las áreas de frontera de Bolivia con la Argentina.
