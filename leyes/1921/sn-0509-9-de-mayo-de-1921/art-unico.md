@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- La autorización conferida por ley al Poder Ejecutivo para contratar dos empréstitos destinados a la construcción de los ferrocarriles Atocha - Villazón y Potosí - Sucre, no se entenderá exclusiva para la firma Ulen Contracting Corporation, pudiendo el Gobierno contratar tanto los empréstitos como la construcción de los expresados ferrocarriles con otras firmas o empresas.
