@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Las enfermeras de guerra que prestaron servicios en la zona de operaciones y los hospitales de sangre, durante la Guerra del Chaco, percibirán la pensión vitalicia que les asigna la ley de 16 de enero de 1945 a partir de enero de 1950, conforme a la escala que fije el Ministerio del Trabajo y Previsión Social, sin perjuicio de recibir otra remuneración por empleo público o particular.
