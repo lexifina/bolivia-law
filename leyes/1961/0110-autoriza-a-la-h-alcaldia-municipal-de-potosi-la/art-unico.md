@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase a la H. Alcaldía Municipal de Potosí la transferencia, a titulo gratuito y perpetuo de mil trescientos veintiséis metros cuadrados (1.326 mts), situados entre las avenidas 9 de abril, Villazón y la calle Fortunato Gumiel, a favor del Sindicato de Choferes Empleados “1º de Mayo” de aquel distrito, con destino a la construcción de viviendas para sus afiliados.
