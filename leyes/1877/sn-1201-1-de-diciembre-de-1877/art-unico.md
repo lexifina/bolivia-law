@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba y ratifica definitivamente en sus cinco artículos el contrato ad referendum celebrado en esta ciudad el 14 del mes de marzo del año corriente entre el Gobierno nacional y don Ricardo R. Harris, representante del Comité de tenedores de bonos del empréstito Church, con las aclaraciones contenidas en la escritura de ratificacion otorgada en esta ciudad el 15 de septiembre último.
