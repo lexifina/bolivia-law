@@ -1,0 +1,9 @@
+# Cierre
+Comuníquese al Poder Ejecutivo, para los fines constitucionales.
+Sala de sesiones del H. Congreso Nacional.
+La Paz, 9 de marzo de 1926.
+A, S, SAAVEDRA.- F7avio Abastoflor.
+Antonio L. Velasco, S. S, --L. Herrero, D. S.--Salomón A. Nogales, D. S.
+Por tanto: la promulgo para que se tenga y cumpla como ley de la República.
+Palacio de Gobierno.- La Paz, a los 20 días del mes de marzo de 1926 años.
+H. SILES.- A. Mier.,
