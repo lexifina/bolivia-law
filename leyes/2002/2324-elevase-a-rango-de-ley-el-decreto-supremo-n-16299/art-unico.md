@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Elévase a Rango de Ley el Decreto Supremo Nº 16299 de 22 de marzo de 1979, que autoriza la transferencia, a título gratuito, un terreno municipal con una superficie de 26.791 metros cuadrados, ubicado dentro de la Ex Estación Ferroviaria La Paz - Guaqui de esta ciudad, a favor de la Fuerza Naval Boliviana, para la instalación, infraestructura y funcionamiento de la Escuela Naval Militar, dispuesta mediante Resolución Municipal Nº 1216 de 20 de junio de 1979.
