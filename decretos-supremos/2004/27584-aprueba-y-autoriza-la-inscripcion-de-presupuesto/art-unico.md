@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba y autoriza la inscripción de Presupuesto Adicional Gestión 2004 de la partida 25200 “Estudios e Investigaciones” por Bs.341.280.- (TRESCIENTOS CUARENTA Y UN mil DOSCIENTOS OCHENTA 00/100 BOLIVIANOS), en favor de la Delegación Presidencial Anticorrupción, Acuerdo de Contribución, Agencia Canadiense para el Desarrollo - ACDI, para la ejecución del Proyecto “Brigadas Móviles - Fase de Implementación”,
