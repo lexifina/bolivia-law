@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El impuesto de un boliviano creado por ley de 28 de diciembre de 1915, sobre cada cien kilos de mercaderías extranjeras que se introduzcan para el consumo al Departamento de Tarija, se destina en primer término a la Construcción de un camino de automóviles entre Villazón y la capital de aquel Departamento. Concluída esta obra, con el producto de dicho impuesto se formará un fondo especial para la construcción de una línea férrea a la misma.
