@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase el protocolo suscrito en Santiago el 16 de abril de 1907, por el Enviado Extraordinario Ministro Plenipotenciario de la República de Bolivia, señor don Sabino Pinilla, y el Ministro de Relaciones Exteriores de la República de Chile, don Ricardo Salas Edwards, relativo a la modificación del artículo 12 del Tratado de Paz y Amistad de 20 de octubre de 1904.
