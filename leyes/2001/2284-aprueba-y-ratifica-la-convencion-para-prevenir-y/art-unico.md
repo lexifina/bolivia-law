@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con la atribución conferida por el Artículo 59°, numeral 12), de la Constitución Política del Estado, se aprueba y ratifica la “Convención para Prevenir y Sancionar los Actos de Terrorismo Configurados en Delitos Contra las Personas y la Extorsión Conexa cuando estos tengan Trascendencia Internacional”, abierta a la firma en la ciudad de Washington, el 2 de febrero de 1971.
