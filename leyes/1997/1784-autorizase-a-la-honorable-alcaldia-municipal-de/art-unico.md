@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En virtud al Artículo 59, inciso 7), de la Constitución Política del Estado, autorízase a la Honorable Alcaldía Municipal de La Paz la transferir a título oneroso y a precios de valores catastrales históricos evaluados por la Unidad Técnica correspondiente, un lote de terreno de 558 m2, ubicado en la zona de Sopocachi, aledaño al Stadium “Luis Lastra”, de propiedad Municipal en favor del señor Luis Lastras Fernández.
