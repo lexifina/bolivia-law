@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al Artículo 59, atribución 5a. de la Constitución Política del Estado, apruébanse el Contrato de Préstamo Nº 1006/SF-BO, suscrito entre la República de Bolivia y el Banco Interamericano de Desarrollo (BID), el 19 de junio de 1998, en la ciudad de La Paz, por la suma de hasta SETENTA MILLONES 00/100 DOLARES AMERICANOS ($us 60.000.000.-), destinados a financiar el PROGRAMA DE APOYO A LA POLITICA DE VIVIENDA (PROVIVIENDA) a ser ejecutados por el Ministerio de Vivienda y Servicios Básicos.
