@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Aprobar para la Empresa Local de Agua Potable y Alcantarillado de Sucre, para su vigencia a partir del mes de mayo de 1997, la escala salarial que contempla la aplicación del Decreto 24646, según anexo adjunto, debiendo la entidad efectuar las modificaciones presupuestarias que correspondan, dentro el presupuesto aprobado para el grupo 10000 “Servicios Personales”.
