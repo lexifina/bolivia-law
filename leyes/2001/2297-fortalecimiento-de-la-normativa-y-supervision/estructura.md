@@ -1,0 +1,13 @@
+# Estructura
+Título I: Administración y reprogramación de cartera no vinculada de los actuales procesos de liquidación forzosa de entidades de intermediación financiera  [Artículo 1]
+  Capítulo Único: De la administración y reprogramación de cartera no vinculada  [Artículo 1]
+Título II: Modificaciones a las Leyes Nº 1488 de Bancos y Entidades Financieras, Nº 1670 del Banco Central de Bolivia, Nº 1864 de propiedad de Crédito Popular, Nº 2201 de condonación a pequeños agricultores y productores campesinos, Nº 843 de Reforma Tributaria y Nº 1760 de Abreviación Procesal Civil  [Artículo 5]
+  Capítulo I: Modificaciones a la Ley Nº 1488 de Bancos y Entidades Financieras de 16 de abril de 1993  [Artículo 5]
+  Capítulo II: Modificaciones a la Ley Nº 1670 del Banco Central de Bolivia de 31 de octubre de 1995  [Artículo 15]
+  Capítulo III: Modificaciones a la Ley Nº 1864 de Propiedad y Crédito Popular de 15 de junio de 1998  [Artículo 16]
+  Capítulo IV: Modificaciones a la Ley Nº 2201 de 18 de mayo de 2001  [Artículo 17]
+  Capítulo V: Modificaciones a la Ley Nº 843 de 20 de mayo de 1986  [Artículo 18]
+  Capítulo VI: Modificaciones a la Ley Nº 1760 de 28 de febrero de 1997  [Artículo 19]
+Título III: Disposiciones transitorias y derogaciones  [Artículo 20]
+  Capítulo I: Disposiciones transitorias  [Artículo 20]
+  Capítulo II: Derogaciones  [Artículo 32]
