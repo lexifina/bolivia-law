@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Transfiérase al Ministerio de Salud Pública el inmueble denominado Centro de Demostraciones Magdalena ubicado en la localidad del mismo nombre, Provincia Itenéz del Departamento del Beni en sus 505 hectáreas de extensión con sus edificaciones, muebles, enseres y todas sus existencias establecidas en inventario, con destino a adaptarlo para instalar un Centro de Investigación y Laboratorio de Virología y Ecología de la Fiebre Hemorrágica.
