@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Adjudícase a las Juntas Municipales de las provincias de Tarata y Punata del departamento de Cochabamba, las máquinas perforadoras de pozos artesianos, adquiridas por el Supremo Gobierno para aquellas provincias; debiendo la máquina adjudicada a Tarata ser empleada también por la Junta Municipal de Cliza, en forma alternativa con la de aquella, de dos en dos perforaciones.
