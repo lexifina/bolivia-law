@@ -1,0 +1,11 @@
+# Encabezado
+JAIME PAZ ZAMORA
+PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+CONSIDERANDO:
+- Que el Decreto Supremo Nº 22775 de 8 de abril de 1,991 aprueba las “Disposiciones generales del régimen arancelario de importaciones”, que consta de treinta y uno artículos contenidos en el anexo que forma parte de su texto;
+- Que el articulo 31 inc. a) de las mencionadas “Disposiciones generales” establece que las mercancías no extraídas dentro los treinta días de su ingreso a los almacenes fiscales, estarán sujetas al recargo adicional del 2% aplicable sobre el valor CIF frontera, por cada período de treinta días excedentes de estada y que las fracciones de mes se liquidarán en la proporción correspondiente por días vencido;
+- Que los artículos 175 y 561 de la Ley Orgánica de Aduanas disponen que el recargo adicional del 2%, por almacenaje, se cobrará por meses comerciales de treinta días o fracción, considerándose las fracciones que no lleguen a treinta días, como mes completo;
+- Que las “Disposiciones generales del régimen arancelario de importaciones” tienen como propósito actualizalas normas y procedimientos para el tratamiento arancelario y otros de carácter operativo, así como la modificación de la legislación aduanera sobre importaciones, con la incorporación de normas y reglas principales de Código de Valoración del Acuerdo General sobre Aranceles Aduaneros y Comercio (GATT) a la legislación nacional, y de la nueva nomenclatura denominada “Sistema armonizado de designación y codificación de mercancías” (Sistema armonizado), en cumplimiento de acuerdos suscritos en el ámbito multilateral, así como actualizar la parte normativa del Régimen Arancelario de Importaciones y los aspectos operativos del despacho aduanero, sin modificar la estructura de los tributos vigentes;
+- Que es preciso mantener vigente las disposiciones inherentes al funcionamiento de la Administración Autónoma de Almacenes Aduaneros, sin modificación de su estructura básica, mientras se cumplen los propósitos contenidos en el articulo 147 del Decreto Supremo Nº 21660 de 10 de julio de 1987, en cuanto a la determinación de las tarifas por los servicios que presta y el reordenamiento dispuesto por Decreto Supremo Nº 22836 de 14 de junio de 1991.
+EN CONSEJO DE MINISTROS,
+DECRETA:
