@@ -1,0 +1,11 @@
+# Encabezado
+GONZALO SANCHEZ DE LOZADA
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que el 18 de Octubre de 1996, se promulgó la Ley Nº 1715, del Servicio Nacional de Reforma Agraria, que tiene por objeto garantizar el derecho propietario sobre las tierras rurales, regular el saneamiento de la propiedad agraria, establecer la estructura orgánica y atribuciones de los órganos que componen el Servicio Nacional de Reforma Agraria, crear la Judicatura Agraria y la Superintendencia Agraria.
+- Que durante la ejecución del proceso de saneamiento de la propiedad agraria, se han identificado predios que cumplen la función social o económico social en superficies mayores a las tituladas o en trámite, mismas que deberían ser no sólo objeto de adjudicación, sino de identificación específica en campo, situación realmente complicada porque el propietario de buena fé no sabía que tenía una superficie excedentaria a la establecida en sus documentos de propiedad, llámense título ejecutorial, proceso agrario en trámite o documento de compra - venta con antecedente en título ejecutorial o trámite agrario.
+- Que el Instituto Nacional de Reforma Agraria ha demostrado la existencia de razones administrativo - financieras, jurídicas, sociales y técnicas que determinan la necesidad de establecer tolerancias de excedentes de superficies, que eviten fraccionamientos de la propiedad, a fin de darle mayor agilidad al proceso de saneamiento, disminuir costos operativos y mantener criterios de equidad en el perfeccionamiento del derecho propietario agrario.
+- Que además de lo mencionado, resulta importante normar de manera clara aspectos procedimentales y la forma de notificación de las resoluciones de fijación de valores de adjudicación que dicta la Superintendencia Agraria, así como la regularización del cobro de las obligaciones que por dicho concepto tienen los poseedores legales de la tierra con el Instituto Nacional de Reforma Agraria.
+- Que el Artículo 96, numeral I, de la Constitución Política del Estado declara que es atribución del Presidente de la República ejecutar y hacer cumplir las leyes, expidiendo los decretos y órdenes convenientes, sin definir privativamente derechos, alterar los definidos por la ley ni contrariar sus disposiciones, guardando las restricciones consignadas en la ley fundamental.
+EN CONSEJO DE GABINETE,
+DECRETA:
