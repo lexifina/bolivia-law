@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba la contribución del Estado boliviano por un monto de $us. 100.000.- (CIEN Mil 00/100 DOLARES AMERICANOS) en favor de la Fundación Guayasamin, destinado al proyecto “La Capilla del Hombre”, en construcción en la ciudad de Quito, República del Ecuador, con cargo al presupuesto del Ministerio de Desarrollo Humano. El Ministerio de Hacienda deberá realizar la incorporación de este aporte al Presupuesto Nacional y concretar el desembolso una vez que dicha apropiación presupuestaria hubiera sido formalizada.
