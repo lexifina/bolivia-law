@@ -1,0 +1,11 @@
+# Encabezado
+JORGE QUIROGA RAMIREZ
+PRESIDENTE INTERINO DE LA REPUBLICA
+CONSIDERANDO:
+- Que la Ley Nº 2196 de 4 de mayo de 2001, creó el Fondo Especial de Reactivación Económica (FERE) y el Programa de Fortalecimiento Patrimonial (PROFOP), con la finalidad de reprogramar la cartera en el sistema financiero nacional de los sectores productivo, servicios, comercio y consumo, así como, de fortalecer patrimonialmente a las entidades de intermediación financiera bancarias y no bancarias mediante el otorgamiento por única vez de créditos subordinados de capitalización; y estableció características de constitución de las entidades financieras de segundo piso.
+- Que mediante Decreto Supremo Nº 26195 de 24 de mayo de 2001 y Decreto Supremo Nº 26204 de 1º de junio de 2001, se reglamentó el Fondo Especial de Reactivación Económica y el Programa de Fortalecimiento Patrimonial, respectivamente.
+- Que la Ley Nº 2064 de “Reactivación Económica” de 3 de abril de 2000, en sus artículos 21º, 22º y 23º, dispuso que Nacional Financiera Boliviana (NAFIBO SAM) canalice créditos a pequeños productores a través del sistema de intermediación financiera del país; y que el Fondo de Desarrollo del Sistema Financiero y de Apoyo al Sector Productivo (FONDESIF) otorgue recursos para el apoyo institucional a las entidades financieras no reguladas, siendo necesario constituir fideicomisos en esas entidades inicialmente con recursos provenientes de las utilidades de NAFIBO SAM, correspondientes al Estado que no fueron capitalizadas ni utilizadas para el pago por la administración del programa de reactivación.
+- Que mediante Decreto Supremo Nº 26109 de 16 de marzo de 2001, se aprobó el financiamiento de recursos económicos destinados al sector campesino del altiplano boliviano; para tal fin, se autorizó al Tesoro General de la Nación constituir un fideicomiso en el FONDESIF para la canalización de estos recursos.
+- Que es necesario realizar ajustes a los Decretos Supremos Nº 26195 y Nº 26204 con el propósito de lograr eficientemente los objetivos trazados por la Ley Nº 2196; y asignar recursos al FONDESIF para el cumplimiento de lo dispuesto por la Ley Nº 2064 y el Decreto Supremo Nº 26109.
+EN CONSEJO DE MINISTROS,
+DECRETA:
