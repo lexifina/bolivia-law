@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con él artículo 59, atribución 5ta. de la Constitución Política del Estado, apruébase el Contrato de Crédito, negociado entre la República de Bolivia y la Asociación Internacional Fomento - Banco Mundial, el 5 de diciembre de 2003, por la suma de hasta NUEVE MILLONES OCHOCIENTOS MIL DERECHOS ESPECIALES DE GIRO (DEG 9.800.000.-), destinados a financiar el Proyecto de Emergencia para la Recuperación Económica.
