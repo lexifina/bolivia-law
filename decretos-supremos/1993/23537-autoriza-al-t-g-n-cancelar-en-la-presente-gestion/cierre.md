@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Finanzas y Transportes Comunicaciones y Aeronáutica Civil quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los vienticuatro días del mes de junio de mil novecientos noventa y tres años.
+Fdo. JAIME PAZ ZAMORA, Ronald MacLean Abaroa, Carlos Saavedra Bruno., Gustavo Fernández Saavedra, Alberto Saenz Klinsky, Roberto Peña Rodriguez, Samuel Doria Medina Auza, Pablo Zegarra Arana, Emma Navajas de Alandia, Carlos Aponte Pinto, Fernando Campero Prudencio, Jaime Vega Quiroga, Min. Trabajo y Desarrollo Laboral a. i., Carlos Dabdoub Arrien Alvaro Rejas Villarroel, Hugo Vega Franco Min. AA. CC. y Agropecuarios a. i., Herbert Muller Costas, Germán Velasco Cortes, José Luis Lupo Flores.

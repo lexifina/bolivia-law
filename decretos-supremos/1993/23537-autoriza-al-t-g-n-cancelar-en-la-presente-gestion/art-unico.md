@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Tesoro General de la Nación, cancelar en la presente gestión con saldos de la partida 611 correspondiente a deuda pública, la suma de Bs 289.492.50 en favor de Rosenda Chena Justiniano de Antelo, por concepto de indemnización de la expropiación de 14.316 Has. de su pertenencia, con destino a la construcción del nuevo aeropuerto de Santa Cruz, en la zona de Viru Viru.
