@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase el Tratado de Paz y Amistad, suscrito en Santiago el 20 de octubre del próximo pasado año de 1904, por el Plenipotenciario de Bolivia don Alberto Gutiérrez y el Ministro de Relaciones Exteriores de la República de Chile don Emilio Bello Codecido, y los Protocolos de 20 de octubre y 15 de noviembre, y las notas reversales de 21 de octubre y 16, 17 y 21 de noviembre del mismo año.
