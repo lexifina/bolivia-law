@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Las aeronaves a que se refiere el Decreto Supremo Nº 21408 de 26 de septiembre de 1986 que no hubieren sido reinscritas en el plazo de sesenta días establecido por el artículo 1° de la propiedad de sus poseedores, así como su correcta importación al país y la legalidad de las actividades en que son empleadas, serán incautadas y entregadas en propiedad de la Fuerza Aérea Boliviana, con registro en la Dirección de Bienes del Estado.
