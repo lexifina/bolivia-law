@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Los fondos recaudados hasta la fecha, incluyendo las subvenciones del Estado, para la construcción de un Hotel Teatro en la ciudad de Vallegrande, por concepto de la Ley de 29 de noviembre de 1947, acumulados en la cuenta Nº 4 de la Alcaldía Municipal de aquella ciudad, se destinan en su integridad a la prosecución de los trabajos de construcción del edificio del Colegió Nacional “Manuel María Caballero” de la indicada capital.
