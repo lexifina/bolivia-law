@@ -1,0 +1,11 @@
+# Encabezado
+ENRIQUE TORO TEJADA
+PRESIDENTE INTERINO DE LA REPUBLICA
+CONSIDERANDO:
+- Que mediante Decreto Supremo Nº 24916 de 5 de diciembre de 1997 el Gobierno Nacional de la República de Bolivia aprobó el Plan General de Desarrollo Económico y Social para el período 1997-2002 denominado “Bolivia XXI-País socialmente solidario”, el cual estableció como uno de sus pilares el de la INSTITUCIONALIDAD con el propósito de revitalizar y consolidar las instituciones públicas y recuperar la credibilidad de sus operaciones.
+- Que a partir de las políticas y estrategias definidas en el Pilar de Institucionalidad el Gobierno Nacional promovió la firma el 21 de septiembre de 1998 del Acuerdo Interinstitucional por el Plan Nacional de Integridad (PNI), el mismo que contempla un conjunto de acciones destinadas al desarrollo institucional del Estado y a la lucha contra la corrupción en la Administración Pública.
+- Que en el contexto de este Plan, el Gobierno Nacional emitió el Decreto Supremo Nº 26255 de 20 de julio de 2001 con el objeto de promover una Reforma y Modernización de las instituciones del sector público que busque mejorar y hacer más eficiente, eficaz y transparente su capacidad de gestión, incorporando la aplicación de principios y mecanismos de administración gerencial y de gestión por resultados, con criterio ampliamente participativo y acorde a las exigencias que plantea el proceso de descentralización y municipalización en que está comprometido el país.
+- Que el Ministerio de Educación, Cultura y Deportes (MECyD) en su condición de entidad seleccionada como piloto dentro del Proyecto de Reforma Institucional firmó con el Ministerio de Hacienda y la Unidad Técnica de la Comisión Nacional de Integridad el Acuerdo de Reforma Institucional el 20 de mayo de 2002, en el cual se establecen los alcances de la Reforma Institucional del Ministerio de Educación, Cultura y Deportes.
+- Que en estricta aplicación a lo establecido en la LOPE se hace necesaria la actualización, modificación y complementación de sus normas reglamentarias, que permitan garantizar el reordenamiento institucional del sector educativo, así como el adecuado desarrollo organizacional para el logro continuo y sostenible de sus fines como sector importante de la economía boliviana.
+EN CONSEJO DE MINISTROS,
+DECRETA:

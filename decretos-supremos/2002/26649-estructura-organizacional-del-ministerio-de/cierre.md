@@ -1,0 +1,4 @@
+# Cierre
+El Señor Ministro de Estado en la Cartera de Educación, Cultura y Deportes, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los trece días del mes de junio del año dos mil dos.
+FDO. ENRIQUE TORO TEJADA, PRESIDENTE INTERINO DE LA REPUBLICA, Alberto Zelada Castedo MINISTRO INTERINO DE RR. EE. Y CULTO, Alberto Leytón Avilés, José Luis Lupo Flores, Oscar Guilarte Luján, Jacques Trigo Loubiere, Carlos Alberto Goitia Caballero, Carlos Kempff Bruno, Ivan Tavel Torres MINISTRO INTERINO DE EDUCACION, CULTURA Y DEPORTES, Enrique Paz Argandoña , Mario Galindo Soza MINISTRO INTERINO DE TRABAJO Y MICROEMPRESA, Alan Bojanic Helbingen MINISTRO DE AGRICULTURA, GANADERIA Y DESARROLLO RURAL, Ramiro Cavero Uriona, Claudio Mansilla Peña , Xavier Nogales Iturri, Hernán Terrazas Ergueta, Tomasa Yarhui Jacome.
