@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Desarrollo Económico, queda encargado de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los dieciocho días del mes de junio de mil novecientos noventa y ocho años.
+Fdo. HUGO BANZER SUAREZ, Javier Murillo de la Rocha, Carlos Iturralde Ballivián, Guido Náyar Parada, Fernando Kieffer Guzmán, Helga Salinas Campana, Ministro Interino de Hacienda, Ana María Cortéz de Soriano, Ivo Kuljis Futchner, Tito Hoz de Vila Quiroga, Tonchy Marinkovic Uzqueda, Juan Carlos Torres, Ministro Interino de Trabajo y Microempresa, Oswaldo Antezana Vaca Diez, Ministro Interino de Agricultura, Ganaderia y Desarrollo Rural, Erick Reyes Villa Bacigalupi, Jorge Crespo Velasco, Javier Escóbar Salguero.
