@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59°, atribución 5º, de la Constitución Política del Estado, apruébase el Contrato de Préstamo Nº 1039/SF-BO, suscrito entre la República de Bolivia y el Banco Interamericano de Desarrollo (BID), el 27 de septiembre de 1999, en la ciudad de Washington, por la suma de hasta CINCUENTA Y DOS MILLONES 00/100 DOLARES AMERICANOS ($US. 52.000.000.-), para financiar el Programa de Mejoramiento de la Carretera Ventilla - Tarapaya y Apoyo al Sector Transporte, a ser ejecutado por el Servicio Nacional de Caminos.
