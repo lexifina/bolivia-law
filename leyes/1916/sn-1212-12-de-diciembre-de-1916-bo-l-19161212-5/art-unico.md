@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Al artículo 2° de la Ley de 23 de octubre de 1915, se añade el siguiente inciso: La administración de estos fondos, para los que el Tesoro Departamental abrirá cuenta especial, y la dirección de los trabajos, correrá a cargo de una Junta compuesta del Prefecto del Departamento, del Presidente del Concejo Municipal y de dos ciudadanos nombrados de su seno por la Junta Central de Caminos.
