@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- La tubería utilizable, que resulte de la renovación de cañería en la ciudad de Cochabamba, se destina a la distribución de aguas potables en los pueblos de Charamoco, Pocona, Pojo, Sicaya y Totora del departamento de Cochabamba, debiendo efectuarse dichos trabajos, por cuenta de las juntas municipales o juntas de vecinos organizadas al efecto en la referidas localidades.
