@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba el Tratado General de Arbitraje, firmado en la ciudad de Buenos Aires en 3 de febrero último, por los Plenipotenciarios de Bolivia y la República Argentina, con la adición sancionada por el Congreso Argentino en su Ley de aprobatoria de 26 de julio último; así como el Acta de prórroga para la ratificación y canje del Tratado, suscrito en 19 del mismo mes de julio del presente año.
