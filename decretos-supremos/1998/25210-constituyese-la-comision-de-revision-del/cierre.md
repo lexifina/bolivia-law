@@ -1,0 +1,4 @@
+# Cierre
+Los Señores Ministros de Estado en los despachos de la Presidencia, Hacienda, Desarrollo Sostenible y Planificación, quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz a los veintisiete días del mes de octubre de mil novecientos noventa y ocho años.
+FDO. MUGO BANZER SUAREZ, Javier Murillo de la Rocha. Carlos Iturralde Ballivián, Guido Náyar Parada. Femando Kieffer Guzmán, Herbert Müller Costas, Ana María Cortéz de Soriano. Jorge Pacheco Franco, Tito Hoz de Vila Quiroga. Guillermo Cuentas Yañez, Leopoldo López Cossio. Walter Nuñez Rodriguez, MINISTRO INTERINO DE AGRICULTURA. GANADERIA Y DESARROLLO RURAL. Erick Reyes Villa Bacigalupi. Adhemar Guzmán Ballivián, MINISTRO INTERINO DE COMERCIO EXTERIOR E INVERSION. Amparo Ballivián Valdés.
