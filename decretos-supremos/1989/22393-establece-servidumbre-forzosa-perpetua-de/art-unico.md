@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se establece servidumbre forzosa perpetua de acueducto en favor del proyecto multipropósito San Jacinto, conforme al artículo 266 del Código Civil, sobre todos los predios, inmuebles y terrenos de personas particulares, individuales o colectivas, así como estatales, ubicados dentro el perímetro de las obras, para la construcción de canales, tendido e instalación de tuberías, líneas de energía depósitos de regulación, plantas de bombeo, caminos de servicios y mantenimiento de obras, etcétera.
