@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase el Acuerdo de Cooperación entre el Acuerdo de Cartagena y sus países miembros, Bolivia, Colombia, Ecuador, Perú y Venezuela, por una parte, y por otra la Comunidad Económica Europea, así como el Protocolo Complementario de la Aplicación de dicho Acuerdo en los campos abarcados por el tratado que instituye la Comunidad Europea del Carbón y del Acero, firmados en Cartagena de Indias, República de Colombia, el 17 de diciembre de 1983.
