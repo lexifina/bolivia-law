@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se instalarán estaciones inalámbricas de un máximum de cinco kilowats, en la capital del Departamento del Beni, Trinidad; Santa Ana, capital de la provincia de Yacuma; Magdalena, capital de la provincia del Iténez; Mateguá, fortín avanzado en la frontera del Brasil y Villa Bella; votándose para los efectos de esta ley, la suma de cuarenta mil bolivianos en el presupuesto de 1917 y pudiendo hacerse la construcción de estos inalámbricos por licitación o por administración fiscal.
