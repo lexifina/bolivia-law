@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Los partidos judiciales en que hayan dos ó mas jueces instructores residentes en el mismo lugar, conocerán por turnó en todas las causas atribuidas á su competencia por la ley de organización judicial; debiendo los fiscales de distrito en las capitales de departamento, y los fiscales de partido en las provincias, resolver los reclamos que ocurran en cuanto á la distribución de causas, y arreglar el modo cómo ha de tener lugar el turno.
