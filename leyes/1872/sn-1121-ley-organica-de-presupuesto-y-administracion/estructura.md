@@ -1,0 +1,10 @@
+# Estructura
+Capítulo 1: De las rentas públicas y su clasificacion  [Artículo 1]
+Capítulo: 2  [Artículo 5]
+  Sección 1: De la administracion de fondos nacionales  [Artículo 5]
+  Sección 2: De la administracion de los fondos departamentales  [Artículo 10]
+  Sección 3: De los fondos municipales  [Artículo 14]
+Capítulo: 3  [Artículo 21]
+  Sección 1: Contabilidad  [Artículo 21]
+  Sección 2: Direccion Jeneral de Contabilidad  [Artículo 26]
+  Sección: Disposiciones Jenerales - Presupuesto  [Artículo 34]
