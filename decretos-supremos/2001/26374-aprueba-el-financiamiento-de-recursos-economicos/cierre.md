@@ -1,0 +1,4 @@
+# Cierre
+Los Señores Ministros de Estado en las Carteras de Hacienda, y de Agricultura, Ganadería y Desarrollo Rural, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veinte y nueve días del mes de octubre del año dos mil uno.
+Fdo. ENRIQUE TORO TEJADA, PRESIDENTE INTERINO DE LA REPUBLICA, Alberto Zelada Castedo MINISTRO INTERINO DE RR. EE. Y CULTO, José Luís Lupo Flores, Leopoldo Fernández Ferreira, Oscar Guilarte Lujan, Eduardo Antelo Callisperis MINISTRO INTERINO DE HACIENDA, Mario Serrate Ruíz, José Abel Martínez Mrden MINISTRO INTERINO DE DESARROLLO ECONOMICO, Amalia Anaya Jaldín, Enrique Paz Argandoña, Jorge Pacheco Franco, Walter Núñez Rodríguez, Ramiro Cavero Uriona, Claudio Mansilla Peña, Xavier Nogales Iturri, Hernán Terrazas Ergueta MINISTRO INTERINO SIN CARTERA RESPONSABLE DE LA INFORMACION GUBERNAMENTAL, Wigberto Rivero Pinto.
