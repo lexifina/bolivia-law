@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. El presente Decreto Supremo tiene por objeto autorizar la inscripción de recursos adicionales en el marco del Contrato de Préstamo 964/SF-BO, destinado a la ejecución y cumplimiento de las metas programáticas del Componente de Inversiones del Programa Nacional de Riego - CIP PRONAR.
+II. Se autoriza al Componente de Inversiones del Programa Nacional de Riego, a través del Ministerio de Asuntos Campesinos y Agropecuarios, a proceder con la inscripción de recursos adicionales en la Partida Presupuestaria 46200 “Estudios y Proyectos para Inversión para Construcciones de Bienes de Dominio Público”, por un monto de Bs.3.259.534.- (TRES MILLONES DOSCIENTOS CINCUENTA Y NUEVE mil QUINIENTOS TREINTA Y CUATRO 00/100 BOLIVIANOS), de acuerdo al detalle que figura en Anexos 1 y 2 que forman parte del presente Decreto Supremo.
