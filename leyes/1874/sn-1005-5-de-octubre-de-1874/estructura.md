@@ -1,0 +1,10 @@
+# Estructura
+  Sección 1.a: Del derecho de propiedad de los indíjenas  [Artículo 1]
+  Sección 2.a: Del ejercicio del derecho de propiedad  [Artículo 5]
+  Sección 3.a: De los titulos de propiedad  [Artículo 10]
+  Sección 4.a: De la propiedad y repartimiento de las aguas  [Artículo 16]
+Capítulo: 2°  [Artículo 19]
+  Sección 1.a: Del impuesto y de su recaudacion  [Artículo 19]
+  Sección 2.a: De los indíjenas sin tierras  [Artículo 28]
+Capítulo: 3  [Artículo 31]
+  Sección Única.: De los terrenos sobrantes  [Artículo 31]
