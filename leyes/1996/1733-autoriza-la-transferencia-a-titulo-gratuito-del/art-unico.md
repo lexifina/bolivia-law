@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En uso de las atribuciones establecidas en el artículo 59º Inciso 7 de la Constitución Política del Estado, se autoriza la transferencia a título gratuito del terreno y edificación que tiene una superficie de 8.054.50 m2 y se halla ubicada entre las calles Aramayo, calle sin nombre y las Avenidas Circunvalación y Poliducto, en la ciudad de Potosí, propiedad del “Banco Minero en Liquidación” a favor de la Policía Nacional, con destino a la Unidad Operativa de Tránsito para uso exclusivo de su respectiva prestación de Servicios.
