@@ -1,0 +1,7 @@
+# Encabezado
+HUGO BANZER SUAREZ
+PRESIDENTE DE LA REPÚBLICA
+CONSIDERANDO:
+- Que el Ministro de Agricultura, Ganadería y Desarrollo Rural, Ing. Oswaldo Antezana Vaca Diez, debe ausentarse del país en misión oficial de 11 al 16 de abril de 1999, a la ciudad de Washington D. C. Estados Unidos de América, a objeto de asistir a la XI REUNION INTERAMERICANA DE SALUD ANIMAL A NIVEL MINISTERIAL (RIMSA XI) y DE LA VI REUNION DE LA COMISION HEMISFERICA PARA LA ERRADICACION DE LA FIEBRE AFTOSA (COHEFA),
+- Que es necesario designar Ministro interino para la continuidad administrativa del mencionado despacho, de conformidad a lo dispuesto por el artículo 10, numeral II de la Ley Nº 1788 de 16 de septiembre de 1997.
+DECRETA:
