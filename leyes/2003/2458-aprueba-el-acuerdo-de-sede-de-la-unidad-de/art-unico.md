@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con la atribución conferida por el Artículo 59°, numeral 12), de la Constitución Política del Estado, se aprueba el Acuerdo de Sede de la Unidad de Gestión del Proyectó de Gestión Integrada y Plan Maestro para el Desarrollo de la Cuenca del Río Pilcomayo, suscrito en la ciudad de Tarija el 11 de diciembre de 2001, entre el Gobierno de la República de Bolivia y la Comisión Trinacional para el desarrollo de la Cuenca del Río Pilcomayo.
