@@ -1,0 +1,5 @@
+# Cierre
+Comuníquese al Poder Ejecutivo para su cumplimiento. Sala de Sesiones en Cochabamba, á 3 de septiembre de 1864.
+Lucas Mendoza de la Tapia, Presidente. Ricardo Mujía, Secretario. Eulojio D. Medina, Secretario. Lugar del gran Sello.
+Palacio del Supremo Gobierno en Cochabamba, á 3 de septiembre de 1864. Ejecútese.
+José María de Achá. El Ministro de Justicia é Instruccion. Diego Monroy.
