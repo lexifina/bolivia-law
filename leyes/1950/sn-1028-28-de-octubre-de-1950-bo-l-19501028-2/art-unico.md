@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Universidad de Oruro a contratar un préstamo en el Banco Central de Bolivia o en cualquiera otra institución de crédito particular, hasta la suma de Veinte Millones de Bolivianos (Bs. 20.000.000.) con la garantía de sus bienes o rentas de conformidad al artículo 162 de la Constitución Política del Estado, independientemente del márgen de créditos fiscales.
