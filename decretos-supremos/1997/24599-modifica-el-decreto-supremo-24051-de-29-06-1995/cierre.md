@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el despacho de Hacienda queda encargado de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los seis días del mes de mayo de mil novecientos noventa y siete años.
+Fdo. GONZALO SANCHEZ DE LOZADA, Eduardo Trigo O'connor d'Arlach, MINISTRO SUPLENTE DE RR. EE. Y CULTO, Victor Hugo Canelas Zannier, Alfonso Erwin Kreidler Guillaux, José Guillermo Justiniano Sandoval, MIN. DE LA PRESIDENCIA Y SUPLENTE DE JUSTICIA, Fernando Candia Castillo, Franklin Anaya Vásquez, Moisés Jarmúsz Levy, Alberto Vargas Covarrubias, Mauricio Antezana Villegas, Alfonso Revollo Thenier, Jaime Villalobos Sanjinés.
