@@ -1,0 +1,9 @@
+# Cierre
+Comuníquese al poder ejecutivo.
+Sala de sesiones del congreso nacional.--Sucre, a 29 de noviembre de 1888.
+J. M. DEL CARPIO.- Manuel José Fernandez.- Severo F. Alonso-- Senador Secretario.- Adolfo Siles-- Diputado Secretado.- Manuel Othon Jofré (hijo)--Diputado Secretario.
+Por tanto, la promulgo para que se tenga y cumpla como lei de la república.
+Casa de gobierno, en Sucre, a treinta de noviembre de mil ochocientos ochenta y ocho años.
+ANICETO ARCE.
+El ministro de gobierno --
+T. Ichaso.
