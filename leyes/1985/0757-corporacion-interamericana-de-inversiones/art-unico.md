@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con la atribución 12 del artículo 59 de la Constitución Política del Estado, apruébase el Convenio Constitutivo de la Corporación Interamericana de Inversiones, abierta en el Banco Interamericano de Desarrollo el 19 de noviembre de 1984, a la firma de los países miembros de dicho Banco signatarios del acta final de las negociaciones para la creación de la Corporación Interamericana de Inversiones, suscrita en Roma, Italia, el 4 de noviembre de 1984.
