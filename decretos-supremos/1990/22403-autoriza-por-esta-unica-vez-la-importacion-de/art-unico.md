@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza por esta única vez la importación de veintiún mil (21.000) toneladas métricas de trigo a granel de procedencia argentina y paraguaya, libre del gravamen aduanero consolidado, GAC, con pago del IVA sobre importaciones, a ser efectuada por el Ministerio de Industria Comercio y Turismo y/o las empresas molineras participantes en la operación mediante la Asociación de Industriales Molineros de Bolivia, con destino a cubrir necesidades del departamento de Santa Cruz,
