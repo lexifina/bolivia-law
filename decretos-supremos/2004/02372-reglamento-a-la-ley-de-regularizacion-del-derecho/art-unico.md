@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba el Reglamento de la Ley Nº 2372 de 22 de mayo de 2002 - Ley de Regularización del Derecho Propietario Urbano y, de la Ley Nº 2717 de 28 de mayo de 2004, en sus 6 Títulos y 73 Artículos y 6 Disposiciones Finales, cuyo texto, en anexo, forma parte integrante e indisoluble del presente Decreto Supremo, con vigencia a partir de su publicación, aplicable a los procedimientos en curso.
