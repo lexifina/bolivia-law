@@ -1,0 +1,16 @@
+# Encabezado
+GONZALO SANCHEZ DE LOZADA
+PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+CONSIDERANDO:
+- Que el artículo sexto de la Ley Nº 1544 de 21 de marzo de 1994 (Ley de Capitalización) autoriza al Poder Ejecutivo a transferir a título gratuito , en beneficio de los ciudadanos bolivianos, las acciones de propiedad del Estado en las sociedades de economía mixta que hubiesen sido capitalizadas del modo establecido en el artículo cuarto de la misma Ley.
+- Que el artículo séptimo de la mencionada Ley, señala que el Poder Ejecutivo dispondrá mediante decreto supremo, mecanismos idóneos, transparentes y apropiados para que los ciudadanos bolivianos mencionados en el artículo sexto se beneficien con la transferencia de dichas acciones a fondos de pensiones de capitalización individual a crearse de acuerdo a Ley.
+- Que el artículo séptimo de la Ley de Capitalización establece también que el Poder Ejecutivo podrá disponer, mediante decreto supremo, que las acciones a ser transferidas a los bolivianos sean constituidas en fideicomiso, hasta que las sociedades encargadas de la administración de los fondos de pensiones de capitalización individual inicien su funcionamiento.
+- Que mediante Decreto Supremo Nº 23985 de 30 de marzo de 1995, el Poder Ejecutivo autoriza al Ministerio sin Cartera Responsable de Capitalización a realizar todos los actos necesarios para llevar a cabo el proceso de capitalización establecido por la Ley de Capitalización.
+- Que de conformidad al Decreto Supremo Nº 23809 de 24 de junio de 1994, el Ministro sin Cartera Responsable de Capitalización ha procedido a la selección del fiduciario, cumpliendo con los procedimientos exigidos por el Banco Mundial en su calidad de organismo financiador.
+- Que de acuerdo a las normas señaladas en el párrafo anterior y los términos de referencia correspondientes, el Ministro sin Cartera Responsable de Capitalización ha seleccionado a la firma Cititrust (Bahamas) Limited, una empresa de propiedad de Citicorp, Inc., que a su vez es propietaria del Citibank, N. A..
+- Que el Ministerio sin Cartera Responsable de Capitalización, a través del Secretario Nacional de Capitalización e Inversión, ha realizado negociaciones con el Cititrust (Bahamas) Limited, habiendo obtenido el acuerdo requerido para la suscripción de la Declaración de Fideicomiso, el Contrato de Servicios, y la Carta Acuerdo sobre el Contrato de Custodio Global, de conformidad a los términos de referencia del proceso de selección.
+- Que a los afectos de la operación de fideicomiso es necesaria la conformación de un Comité de Administración, de conformidad con el Acuerdo de Establecimiento del Comité de Administración, previamente negociado por el Secretario Nacional de Capitalización e Inversión y aceptado por el Cititrust (Bahamas) Limited.
+- Que el inciso 2) de del artículo 429 del Código de Comercio establece que las acciones estatales en las sociedades de economía mixta serán transferibles sólo mediante decreto supremo.
+- Que es necesario disponer mediante decreto supremo la constitución en fideicomiso de las acciones de propiedad del Estado, en beneficio de los ciudadanos bolivianos, en cumplimiento del artículo séptimo de la Ley de Capitalización.
+EN CONSEJO DE MINISTROS,
+DECRETA:
