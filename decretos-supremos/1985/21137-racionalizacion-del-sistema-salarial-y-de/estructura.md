@@ -1,0 +1,10 @@
+# Estructura
+Capítulo I: Del fondo social de emergencia  [Artículo 1]
+Capítulo II: De la racionalización salarial  [Artículo 7]
+Capítulo III: De los recursos salariales  [Artículo 18]
+Capítulo V: De la racionalización de personal  [Artículo 31]
+Capítulo VI: De los beneméritos de la patria  [Artículo 39]
+Capítulo VIII: De la renta interna  [Artículo 43]
+ESCALA IMPOSITIVA BASICA  [Artículo 47]
+(En Unidades Tributarias)  [Artículo 47]
+Capítulo IX: DEL REGIMEN DE ASISTENCIA DE PERSONAL EN EL SECTOR PUBLICO  [Artículo 47]
