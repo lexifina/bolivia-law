@@ -1,0 +1,5 @@
+# Cierre
+Comuníquese al Poder Ejecutivo para los fines constitucionales. Sala de sesiones del H. Congreso Nacional. La Pez, 17 de noviembre de 1947.
+M. Urriolagoitía.- A. Landívar Ribera.- C. López Arce, Senador Secretario.- A. Sarti, Senador Secretario.- P. Montaño, Diputado- Secretario.- A. Camacho Pórcel, Diputado Secretario.
+Por tanto; en ejercicio de la facultad conferida por el artículo 79 de la Constitución Política del Estado, la promulgo para que se tenga y cumpla como Ley de la República, Palacio del Congreso Nacional, en la ciudad de La Paz, veinticuatro días del mes de julio de mil novecientos cuarenta y ocho años.
+M. Urriolagoitia.- M. Mogro Moreno, Congresal Secretario. __ A. Camacho Pórcel, Congresal Secretario.
