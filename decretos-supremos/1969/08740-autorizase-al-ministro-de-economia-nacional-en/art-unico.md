@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase al Ministro de Economía Nacional, en concordancia con la Ley de fecha 20 de Diciembre de 1968 y los Decret s Supremos Nos.07674 y 08696 de 22 de Julio de 1966 y 12 de Marzo de 1969 para que en representación del Gobierno de Bolivia suscriba con International Development Association, el Contrato de Préstamo por la suma de Dólares Americanos siete Millones Cuatrocientos mil ($us 7.400.000.00).
