@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase la resolución dictada por el Consejo Universitario de la Universidad "Tomás Frías" de Potosí, fechada el 18 de junio del año en curso, relativa a la venta en subasta pública de las propiedades inmuebles que dicha Universidad posee en aquella Capital, así como para la compra del lote o lotes que elija el mencionado Consejo Universitario con destino a la construcción del edificio de la Universidad.
