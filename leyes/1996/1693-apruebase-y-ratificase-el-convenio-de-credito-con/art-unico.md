@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con los artículos 59°, atribución 5º y 96º Inc. 2 de la Constitución Política del Estado, apruébase y ratifíquese el Convenio de Crédito, suscrito entre la República de Bolivia y el Fondo de Desarrollo Nórdico (NDF), el día 29 de diciembre de 1995, por un monto en varias monedas equivalentes a CINCO MILLONES 00/100 DERECHOS ESPECIALES DE GIRO (DEG. 5.000.000.-) destinado a confinanciar el Proyecto de Medio Ambiente, Industrial y Minería.
