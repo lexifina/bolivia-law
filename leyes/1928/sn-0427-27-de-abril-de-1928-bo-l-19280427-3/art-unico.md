@@ -1,0 +1,7 @@
+# Artículo único
+Artículo Único.- Se amplían y complementan las prescripciones de las leyes que gravan la propiedad inmueble en la siguiente forma:
+a) Hasta que estén hechos los nuevos padrones catastrales contemplados en aquellas, se hará únicamente un recargo del medio por mil (1/2 0/00) sobre el valor venal de la propiedad rústica y urbana, quedando en vigencia las tasas de las leyes catastrales existentes., mientras se practique la nueva evaluación de las propiedades.
+b) El producto de este recargo se empleará íntegramente, deducidos las gastos de esta cobranza, en levantar los padrones rústicos y urbanos catastrales.
+c) La Comisión fiscal Permanente encargada según la ley de controlar y reglamentar estos impuestos, elevará al Poder Ejecutivo aquellos padrones que se encuentren terminados para su aprobación y para que se les imponga las tasas consideradas en las leyes originales a que se hace referencia.
+d) La misma Comisión podrá indicar la tasa que se aplicará para cada departamento catastrado, desde las actuales tasas hasta el máximum del cuatro por mil (4 0/00) contemplado en aquellas leyes.
+e) Se deroga el artículo 4° de la ley que crea el impuesto a la renta global y se mantiene el artículo 30 de la ley que grava la propiedad inmueble, con la salvedad de que la décima parte correspondiente al Tesoro Nacional se cobrará a medida que se ponga en ejecución las tasas correspondientes a los nuevos catastros.
