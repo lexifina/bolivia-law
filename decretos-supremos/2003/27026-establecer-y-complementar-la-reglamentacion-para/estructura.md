@@ -1,0 +1,11 @@
+# Estructura
+Título I: Disposiciones generales  [Artículo 1]
+Título II: Superintendencia general del SIREFI  [Artículo 4]
+Título III  [Artículo 9]
+  Capítulo i: Superintendencias del SIREFI  [Artículo 9]
+  Capítulo II: Financiamiento de las Superintendencias del SIREFI  [Artículo 13]
+Título IV: Coordinacion interinstitucional  [Artículo 15]
+Título V: Impugnaciones y recursos  [Artículo 16]
+Título VI  [Artículo 18]
+  Capítulo i: Disposiciones finales  [Artículo 18]
+  Capítulo II: Sustituciones y abrogaciones  [Artículo 19]
