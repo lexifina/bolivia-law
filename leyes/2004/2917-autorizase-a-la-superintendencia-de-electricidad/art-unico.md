@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En cumplimiento estricto al Artículo 71º de la ley de Electricidad Nº 1604 de 21 de diciembre de 1994, autorízase a la Superintendencia de Electricidad, otorgar la Concesión de Licencia de Distribución de Fluido Eléctrico a la Cooperativa de Electricidad “TUPIZA” de la localidad de Tupiza del Departamento de Potosí, respetando y manteniendo su condición de Cooperativa, toda vez que la misma inició sus trámites de concesión provisional con la que desempeña.
