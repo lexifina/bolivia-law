@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En el Presupuesto Nacional se asignará anualmente la suma de quince mil bolivianos sobre la partida que actualmente existe, para extender un ramal telefónico que partiendo de la capital Corque y cruzando por los cantones Huachacalla y Sabaya de la provincia de Carangas, vaya a rematar en el pueblo fronterizo de Todosantos. Dicha asignación se votará hasta cubrir la cantidad de cincuenta y nueve mil doscientos bolivianos, valor calculado para la construcción de esta obra.
