@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se complementa el artículo 9° de la Ley de Enero del presente año, en los términos siguientes: El Estado garantiza, además del 6% de intereses, el 2% de amortización sobre el empréstito de trescientos mil libras que debe contraer la "Empresa de Luz y Fuerza Eléctrica Cochabamba" para la construcción del ferrocarril eléctrico de Quillacollo á Arani. Para este objeto, la empresa depositará en los bancos nacionales, la suma anual de seis mil libras esterlinas, á órdenes del gobierno,
