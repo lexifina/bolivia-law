@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Junta encarada de la pavimentación de las calles de la ciudad de Cochabamba, a contraer un préstamo hasta la suma de ciento cincuenta mil bolivianos, aplicables a los trabajos de alcantarillado y pavimentación de las calles de aquella ciudad. El interés y amortización correspondientes, serán servidos por el producto del impuesto de prestación vial de la capital y la provincia del Cercado de aquel Departamento.
