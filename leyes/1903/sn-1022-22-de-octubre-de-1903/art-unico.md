@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébese el Tratado de Arbitraje entre Bolivia y el Perú, sobre demarcación de límites, , celebrado en esta ciudad, en treinta de diciembre de mil novecientos dos, entre el Ministro de Relaciones Exteriores de Bolivia, doctor Eliodoro Villazón y el Excelentísimo Enviado Extraordinario y Ministro Plenipotenciario del Perú en Bolivia, doctor Felipe de Osma, con la salvedad introducida en la aprobación del Tratado de veintitrés de septiembre del mismo año, relativa á la cláusula primera.
