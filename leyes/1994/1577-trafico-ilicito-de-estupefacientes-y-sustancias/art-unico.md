@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a los artículos 59°, atribución 12º de la Constitución Política del Estado, se aprueba y ratifica el Acuerdo sobre Control, Fiscalización y Represión del Tráfico Ilícito de Estupefacientes y Sustancias Psicotrópicas y Productos Químicos Esenciales y Precursores, suscrito en la ciudad de Santiago, en fecha 6 de noviembre de 1992, entre el Gobierno de Bolivia y el Gobierno de la República de Chile.
