@@ -1,0 +1,8 @@
+# Cierre
+Comuníquese al Poder Ejecutivo, para fines constitucionales.
+Sala de Sesiones del H. Congreso Nacional
+La Paz, 13 de noviembre de 1990
+Fdo. H. Gonzalo Valda Cárdenas, Presidente H. Senado Nacional - H. Leopoldo López Cossío, Presidente H. Cámara de Diputados - H. Leopoldo Fernández Ferreira, Senador Secretario H. Senado Nacional - H. José Luis Carvajal Palma, Senador Secretario H. Senado Nacional - H. Luis Morgan Lopez Baspineiro, Diputado Secretario - H. Enrique Toro Tejada, Diputado Secretario
+Por tanto, la promulgo para que se tenga y cumpla como Ley de la República.
+Palacio de Gobierno de la ciudad de La Paz, a los cuatro días del mes de diciembre de mil novecientos noventa años.
+Fdo. JAIME PAZ ZAMORA, David Blanco Zabala, Ministro de Finanzas
