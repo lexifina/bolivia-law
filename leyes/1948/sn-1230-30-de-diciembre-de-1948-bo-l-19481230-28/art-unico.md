@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Tan pronto como los trabajos del Ferrocarril La Paz-Beni, lleguen a Chovacollo, sin perjuicio de continuar con la obra principal, se construirán simultáneamente el tramo Chovacollo-Coroico y el ramal Chovacollo-Coripata o inmediaciones de Coripata y su prolongación, mediante una carretera de primera clase, hasta el cantón Huancané, punto de empalme con la red caminera de la Provincia Sud Yungas.
