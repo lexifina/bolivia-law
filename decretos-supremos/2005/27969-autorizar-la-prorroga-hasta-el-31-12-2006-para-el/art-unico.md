@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. El presente Decreto Supremo tiene por objeto autorizar la prorroga hasta el 31 de diciembre de 2006 para el pago de los saldos adeudados por los Pequeños Agricultores y Productores Campesinos, que se acojan a los beneficios de la condonación de su adeudos dispuestos por la Ley Nº 2297 de 20 de diciembre de 2001.
+II. Se prorroga el funcionamiento de la Unidad de Pequeños Agricultores y Productores Campesinos - UPAPC hasta el 31 de diciembre de 2006. Vencido este plazo, el Viceministro de Asuntos Campesinos y Desarrollo Rural asumirá el proceso de cierre de ésta Unidad.
+III. Los recursos recuperados, producto de la cobranza realizada a los beneficiarios de la Ley Nº 2201, serán depositados en la cuenta del Tesoro General de la Nación. Los gastos en que incurran el Ministerio de Asuntos Campesinos y Agropecuarios, ya sea en forma directa o a través de terceros para la cobranza judicial o extrajudicial, administración de cartera, activos bienes, recursos financieros y otros, se efectuarán con cargo a los recursos provenientes de las recuperaciones, de acuerdo a lo establecido en el Artículo 10 del Decreto Supremo Nº 26648.
