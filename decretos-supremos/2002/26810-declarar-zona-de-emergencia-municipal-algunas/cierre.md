@@ -1,0 +1,4 @@
+# Cierre
+Los Señores Ministros de Estado en los Despachos de la Presidencia, Gobierno, Defensa Nacional, Hacienda, Salud y Previsión Social, Agricultura, Ganadería y Desarrollo Rural, Desarrollo Sostenible y Planificación, y Vivienda y Servicios Básicos, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en Palacio de Gobierno de la ciudad de La Paz, a los diez días del mes de octubre del año dos mil dos.
+Fdo. GONZALO SANCHEZ DE LOZADA, Carlos Saavedra Bruno, Manuel Suárez Avila Ministro Interino de la Presidencia, Alberto Gasser Vargas, Freddy Teodovich Ortiz, Gina Luz Méndez Hurtado, José Guillermo Justiniano Sandoval, Javier Comboni Salinas, Oscar Farfán Mealla, Arturo Liebers Baldivieso, Juan Carlos Virreira Méndez, Carlos Morales Landivar, Isaac Maidana Quisbert, Javier Torres Goitia Caballero, Jaime Navarro Tardio, Fernando Illanes de la Riva, Hernán Paredes Muñoz, Javier Suárez Ramirez, Silvia Amparo Velarde Olmos.
