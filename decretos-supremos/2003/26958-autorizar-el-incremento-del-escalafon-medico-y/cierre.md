@@ -1,0 +1,4 @@
+# Cierre
+Los Señores Ministros de Estado en los Despachos de Hacienda y Salud y Previsión Social, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los once días del mes de marzo del año dos mil tres.
+Fdo. GONZALO SANCHEZ DE LOZADA, Alfredo Seoane Flores Ministro Interino de RR. EE. y Culto, José Guillermo Justiniano Sandoval Ministro de la Presidencia e Interino de Justicia y Derechos Humanos, Yerko Kuckoc del Carpio, Freddy Teodovich Ortiz, Rubén Ferrufino Ministro Interino de Hacienda, Luis F. Peredo Rojas Ministro Interino de Desarrollo Económico e Interino de Comercio Exterior e Inversión, Hugo Carvajal Donoso, Javier Tórres Goitia Caballero, Juan Walter Subirana Suárez, Arturo Liebers Valdivieso, Moira Paz Estensoro, Carlos Morales Landivar, Fernando Illanes de la Riva.
