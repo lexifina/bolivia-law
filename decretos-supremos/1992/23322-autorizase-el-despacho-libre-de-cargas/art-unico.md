@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase el despacho libre de cargas tributarias, servicios prestados, recargos y rezago de ciento once (111) cajas conteniendo 999 unidades del “Manual de Preservación de Maderas” y cuatro (4) bultos con 500 “cartillas de la construcción a base de pórticos”, donados por la Junta del Acuerdo de Cartagena, en favor del Centro de Desarrollo Forestal, dependiente del Ministerio de Asuntos Campesinos y Agropecuarios.
