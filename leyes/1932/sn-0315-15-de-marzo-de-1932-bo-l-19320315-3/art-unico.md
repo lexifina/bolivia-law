@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De los fondos destinados a la construcción de caminos en los Yungas de La Paz, de conformidad a la ley de 6 de junio de 1931, se asignará la suma de diez mil bolivianos, tomándolos de la cuota correspondiente al camino de rodados de Nequehauira a Chulumani, para la apertura de una vía entre el cantón San Lorenzo de la provincia del Cercado del Beni, al punto de Huachi u otro lugar conveniente de la ruta Huachi-San Borja.
