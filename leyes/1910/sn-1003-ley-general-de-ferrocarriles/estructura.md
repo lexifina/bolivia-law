@@ -1,0 +1,12 @@
+# Estructura
+Capítulo I: Disposiciones Generales  [Artículo 1]
+Capítulo II: De las concesiones  [Artículo 6]
+Capítulo III: Privilegios de los ferrocarriles  [Artículo 18]
+Capítulo IV: De la garantía  [Artículo 24]
+Capítulo V: Obligaciones de las empresas  [Artículo 33]
+Capítulo VI: De las tarifas  [Artículo 42]
+Capítulo VII: De la conducción de pasajeros y transporte de la mercadería  [Artículo 48]
+Capítulo VIII: De los itinerarios y tráfico  [Artículo 57]
+Capítulo IX: Del servicio telegráfico  [Artículo 63]
+Capítulo X: De la inspección fiscal  [Artículo 67]
+Capítulo XII: Diversas disposiciones  [Artículo 77]
