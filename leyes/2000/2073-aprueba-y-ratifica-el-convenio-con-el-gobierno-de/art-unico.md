@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al artículo 59°, atribución 12º. de la Constitución Política del Estado, se aprueba y ratifica el Convenio entre el Gobierno de la República de Bolivia y el Gobierno de la República Federal de Alemania sobre Cooperación Financiera (Proyectos “Programa para la mejora de la Calidad de Educación”, “Alcantarillado en Potosí II”, “Sistema Financiero Rural”), suscrito en La Paz el 27 de noviembre de 1997.
