@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Poder Ejecutivo, la transferencia a título gratuito del inmueble de propiedad del Banco Minero de Bolivia, ubicado en la esquina formada por la calle “Arce” y avenida “Villazón” de la ciudad de Potosí, a favor de la Universidad Autónoma “Tomás Frías”, con destino a la facultad de Ingeniería Minera y sus carreras: Ingeniería de Minas y Procesos Mineros y para el curso de Post-grado a nivel de Maestría.
