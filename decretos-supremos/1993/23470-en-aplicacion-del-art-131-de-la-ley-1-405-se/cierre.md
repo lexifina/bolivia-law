@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de Planeamiento y Coordinación, de Finanzas y de Defensa Nacional, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de LA Paz, a los siete días del mes de abril de mil novecientos noventa y tres años.
+Fdo. JAIME PAZ ZAMORA, Ronald MacLean Abarca, Marcon A. Oviedo Huerta, Min. Interior, Migracion, Justicia y Defensa Social a. i., Gustavo Fernández Saavedra, Alberto Saenz Klinski, Roberto Peña Rodriguez, Samuel Doria Medina Auza, Pablo Zegarra Arana, Abigail Pérez Medrano Min. Educación y Cultura a. i., Carlos Aponte Pinto, Roberto Camacho Sevillano Min. Exportaciones a. i., Eusebio Gironda Cabrera, Carlos Dabdoub Arrien, Alvaro Rejas Villarroel, Oswaldo Antezana Vaca Diez, Herbert Muller Costas, Germán Velasco Cortez, José Luis Lupo Flores.
