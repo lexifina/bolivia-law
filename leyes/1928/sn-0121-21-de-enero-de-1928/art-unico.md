@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al concejo Municipal de Santa Cruz, para que venda en pública subasta las cinco casas que posee en las calles 21 de Mayo, Florida, Bolivar, René Moreno y Beni de la enunciada ciudad; debiendo emplear, primeramente, los fondos resultantes en las erogaciones a que se refiere la resolución tomada por dicho Concejo en 19 de agosto del año 1927. El resto que hubiere, ingresará a los Tesoros Municipal y de Instrucción respectivamente.
