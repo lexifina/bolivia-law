@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase la adjudicación que el H. Concejo Municipal del Departamento de La Paz, hizo en favor de la Prefectura del mismo, de los terrenos sobrantes del Malecón de Challapampa, para la prolongación de la calle "Ingavi" hasta su conjunción con la "Avenida Presidente Montes", así como la permuta de terrenos celebrada entre el señor Prefecto y el ciudadano Raymundo Guerra, cuyos derechos representa en la actualidad Víctor Laureano Maceda.
