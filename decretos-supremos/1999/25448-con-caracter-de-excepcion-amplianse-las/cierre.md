@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Relaciones Exteriores y Culto, queda encargado de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veinticinco días del mes de junio de mil novecientos noventa y nueve años.
+Fdo. HUGO BANZER SUAREZ, Javier Murillo de la Rocha, Franz Ondarza Linares, Walter Guiteras Denis, Jorge Crespo Velasco, Ramiro Cavero Uriona, Ministro Interino de Hacienda, Carlos Alberto Subirana Suárez, José Luis Lupo Flores, Tito Hoz de Vila Quiroga, José Alfredo Henicke Bruno, Ministro Interino de Salud y Previsión Social, Luis Vasquez Villamor, Walter Nuñez Rodríguez, Ministro Interino de Agricultura, Ganadería Y Desarrollo Rural, José Antonio Barriga Arroyo, Ministro Interino De Desarrollo Sostenible y Planificación, Carlos Saavedra Bruno, Rubén Poma Rojas, Jorge Landivar Roca.
