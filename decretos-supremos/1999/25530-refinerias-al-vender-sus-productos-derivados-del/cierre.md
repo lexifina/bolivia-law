@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de Hacienda y Desarrollo Económico, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz , a los treinta días del mes de septiembre de mil novecientos noventa y nueve años.
+Fdo. HUGO BANZER SUAREZ, Fernándo Mesmmer TrigoMINISTRO INTERINO DE RELACIONES EXTERIORES Y CULTO, Franz Ondarza Linares, Walter Guiteras Denis, Jorge Crespo Velasco, Marcelo Montero Nuñez del Prado MINISTRO INTERINO DE HACIENDA, Juan Antonio Chahín Lupo, José Luis Lupo Flores, Amalia Anaya Jaldín MINISTRA INTERINA DE EDUCACION, CULTURA Y DEPORTES, Jaime Delgadillo Velásquez MINISTRO INTERINO DE SALUD Y PREVISION SOCIAL, Luis Vasquez Villamor, Oswaldo Antezana Vaca Diez, Neysa Roca Hurtado MINISTRA INTERINA DE DESARROLLO SOSTENIBLE Y PLANIFICACION, Carlos Saavedra Bruno, Rubén Poma Rojas, Jorge Landivar Roca.
