@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Hacienda y de Desarrollo Económico, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los seis días del mes de abril de mil novecientos noventa y ocho años.
+Fdo. HUGO BANZER SUAREZ, Javier Murillo de la Rocha, Carlos Iturralde Ballivián, Guido Náyar Parada, Fernando Kieffer Guzmán, Edgar Millares Ardaya, Ana María Cortéz de Soriano, Ivo Kuljis Futchner, Tito Hoz de Vila Quiroga, Tonchy Marinkovic Uzqueda, Leopoldo López Cossio, Luis Freddy Conde López, Erick Reyes Villa Bacigalupi, Jorge Crespo Velasco, Javier Escóbar Salguero.

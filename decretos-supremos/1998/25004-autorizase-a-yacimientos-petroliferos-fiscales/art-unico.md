@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.-
+1. Autorízase a Yacimientos Petrolíferos Fiscales Bolivianos (YPFB) efectuar la transferencia documentada a favor del “Servicio de Encauzamiento de Aguas y Regularización del Río Piraí (SEARPI), de hasta 10.000. metros lineales de cañería de 10” en desuso, condición 2. Esta Transferencia es gratuita y con destino exclusivo a la construcción de defensivos en los márgenes del Río Piraí, como medida preventiva de las posibles contingencias del fenómeno climatológico de “El NIÑO”, uso del que SEARPI deberá informar a la Prefectura del Departamento de Santa Cruz, conforme al cumplimiento del cronograma de trabajo.
