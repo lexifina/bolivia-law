@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Cámbiese el nombre de Departamento de Literatura, Bibliotecas y Publicaciones, por el nombre de Departamento de Literatura, Bibliotecas, Archivos y Publicaciones. La Editorial e Imprenta del Estado pasa a depender directamente del Departamento de Literatura, Bibliotecas, Archivo y Publicaciones. Se derogan todas las disposiciones contrarias al presente Decreto Supremo.
