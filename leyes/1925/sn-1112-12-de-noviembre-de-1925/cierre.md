@@ -1,0 +1,10 @@
+# Cierre
+Comuníquese al Poder Ejecutivo, para los fines constitucionales.
+Sala de sesiones del H. Congreso Nacional.
+La Paz, 6 de noviembre de 1925.
+ADOLFO MIER.-
+FLAVIO ABASTOFLOR.
+Damián Z. Rejas, S. S.- Salomón A. Nogales, D. S.- Moscoso, D. S.
+Por tanto: la promulgo para que se tenga y cumpla como ley de la República.
+Palacio de Gobierno.- La Paz, a 12 de noviembre de 1925.
+F. GUZMÁN.- M. Mogro Moreno.
