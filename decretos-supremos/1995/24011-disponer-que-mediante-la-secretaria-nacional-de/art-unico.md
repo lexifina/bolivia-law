@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Disponer que mediante la Secretaría Nacional de Educación y mientras se encuentren las soluciones más adecuadas para el cumplimiento de los acuerdos Central Obrera Boliviana y Gobierno, se realicen los descuentos respectivos de: pulpería, préstamos del Fondo Complementario, Policlínicos del Magisterio Nacional, Cooperativas, Prodeudos, Provejez y cuota mortuoria a los maestros que se hagan acreedores a dichos descuentos por el período de noventa días a partir del mes de mayo de 1995.
