@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Con arreglo al artículo 5° de la ley de I9 de diciembre de I905, se destina el servicio de prestación vial de los cantones Chaunaca y Potolo, de la provincia del cercado del departamento de Chuquisaca y Tomoyo, Maragua y el Vicecantón Marcoma del departamento de Potosí, exclusivamente a la reparación y mejora del camino de herradura que cruza por los indicados cantones y se dirije a los minerales de Malmisa, Maragua, Ocuri y Colquechaca.
