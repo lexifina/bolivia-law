@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- La Sra. Edelmira Belzu de Córdova tiene derecho á que el Estado le restituya su capital íntegro, con el interes del seis por ciento anual, por todo el tiempo que duró el depósito forzoso. En su consecuencia, el Poder Ejecutivo le mandará abonar por el Tesoro público de la Paz, del producto del remate de la coca, todo el saldo que resulte á su favor, computándose el precio de las onzas á razon de veinte pesos, prévia liquidacion.
