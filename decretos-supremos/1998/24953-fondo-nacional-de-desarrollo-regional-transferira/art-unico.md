@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El Fondo Nacional de Desarrollo Regional, transferirá a la Prefectura del Departamento de Oruro, la suma de DOS MILLONES CIENTO NOVENTA Y OCHO mil SEISCIENTOS CUATRO 00/100 DOLARES AMERICANOS (US$.2.198.604.00), o su equivalente en otras monedas, proveniente de los recursos de la Privatización del Sistema de Transmisión Eléctrica de ENDE, destinado a financiar el proyecto denominado “Pavimentación Oruro Toledo”, de acuerdo a lo determinado por el Decreto Supremo Nº 24732 del 30 de julio de 1997.
