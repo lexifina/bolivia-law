@@ -1,0 +1,11 @@
+# Estructura
+Capítulo: 1  [Artículo 1]
+Capítulo 2: Del Presidente y Vice-presidente  [Artículo 3]
+Capítulo 3: De las comisiones  [Artículo 7]
+Capítulo 4: De los Secretarios  [Artículo 26]
+Capítulo 5: De las sesiones  [Artículo 28]
+Capítulo 6: De las Votaciones  [Artículo 54]
+Capítulo 7: De las interpelaciones  [Artículo 64]
+Capítulo 8: De los empleados de la Secretaria  [Artículo 67]
+Capítulo 9: De los Redactores  [Artículo 68]
+Capítulo 10: De la Policia de la Sala  [Artículo 72]
