@@ -1,0 +1,4 @@
+# Encabezado
+PRESIDENTE DE LA REPÚBLICA.- Se proclama al Dr. Frias
+LA ASAMBLEA NACIONAL
+DECRETA:
