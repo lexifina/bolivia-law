@@ -1,0 +1,12 @@
+# Estructura
+Capítulo I: Disposiciones generales  [Artículo 1]
+Capítulo II: Mercancías admitidas y tratamiento tributario  [Artículo 4]
+Capítulo III: Incorporación de las empresas al régimen  [Artículo 8]
+Capítulo IV: Admisión temporal y plazo de permanencia de las mercancÍas  [Artículo 13]
+Capítulo V: Exportación y cancelación de la admisión temporal  [Artículo 16]
+Capítulo VI: Retiro del régimen  [Artículo 20]
+Capítulo VII: Funciones del Ministerio de Comercio Exterior e Inversión  [Artículo 22]
+Capítulo VIII: Control y fiscalización aduanera  [Artículo 26]
+Capítulo IX: Obligaciones y responsabilidades de las Empresas RITEX y del Perito  [Artículo 28]
+Capítulo X: Ilícitos aduaneros y tributarios y acciones administrativas  [Artículo 31]
+Disposiciones  [Artículo transitorio 1]
