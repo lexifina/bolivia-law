@@ -1,0 +1,12 @@
+# Estructura
+Título I: De los principios procesales  [Artículo 1]
+Título II: Del procedimiento  [Artículo 3]
+  Capítulo I: Instrumentos con fuerza coactiva  [Artículo 3]
+  Capítulo II: Proceso de oficio  [Artículo 4]
+  Capítulo III: Proceso por demanda  [Artículo 6]
+  Capítulo IV: De las excepciones  [Artículo 8]
+  Capítulo V: De la nota de cargo  [Artículo 11]
+  Capítulo VI: Del pliego de cargo  [Artículo 17]
+  Capítulo VII: De la apelacion  [Artículo 21]
+  Capítulo VIII: Ejecucion de sentencia  [Artículo 25]
+  Disposición transitoria  [Artículo 29]
