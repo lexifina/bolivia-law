@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Las cooperativas eléctricas municipales y las de teléfonos automáticos, al igual que las empresas de servicios eléctricos y telefónicos, quedan incorporadas al régimen de la Caja Social de Ferroviarios, Tranviarios y Trabajadores de Ramas Anexas, correspondiendo a sus empleados y obreros cubrir sus contribuciones y obtener los condignos beneficios sociales conforme a las previsiones de la Ley de 29 de Abril de 1941.
