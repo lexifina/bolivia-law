@@ -1,0 +1,10 @@
+# Estructura
+Título I: Sistema Nacional Único de Suministro medicamentos e insumos  [Artículo 1]
+  Capítulo I: Disposicion general  [Artículo 1]
+  Capítulo II: Estructura del Sistema Nacional Único de Suministro  [Artículo 4]
+  Capítulo III: De la farmacia institucional municipal y botica comunal  [Artículo 7]
+  Capítulo IV: De la adquisicion de medicamentos e insumos  [Artículo 9]
+  Capítulo V: Del uso racional de medicamentos  [Artículo 12]
+  Capítulo VI: Del control de calidad  [Artículo 16]
+  Capítulo VII: Normas tecnicas  [Artículo 17]
+  Capítulo VIII: Disposiciones finales  [Artículo 18]
