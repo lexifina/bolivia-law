@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Libérase a la Junta Nacional de Solidaridad y Desarrollo Social del pago del gravamen aduanero consolidado (GAC), impuesto al valor agregado (IVA) e impuesto al consumo específico (ICE), concernientes a la importación de un vehículo marca Isuzu modelo WFR 12FBL, motor 804462, chasis 7/00097, destinado al servicio del Instituto Nacional de Desarrollo Infantil, I. N. D. I.
