@@ -1,0 +1,4 @@
+# Cierre
+La señora Ministro de Asunto Urbanos queda encargada de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, los dieciséis días del mes de noviembre de mil novecientos ochenta y nueve años.
+Fdo. JAIME PAZ ZAMORA, Javier Murillo de la Rocha Min. RR. EE. Culto a. i., Guillermo Capobianco Ribera, Gustavo Fernández Saavedra, Hector Ormachea Peñaranda, Davíd Blanco Zabala, Enrique García Rodriguez, Mariano Baptista Gumucio, Willy Vargas Vacaflor, Oscar Zamora, Medinacelli, Gonzalo Méndez Gutiérrez Min. Industria, Comercio Turismo a. i., Mario Paz Zamora, Walter Soriano Lea Plaza, Osvaldo Antezana Vaca diez Min. AA. CC. y Agropecuarios a. i., Angel Zannier Claros, Elena Velasco de Urresti, Manfredo Kempff Suárez, Luis Gonzales Quintanilla, Guillermo Fortún Suárez.
