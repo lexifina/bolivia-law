@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Los fondos destinados a los defensivos del río Tacata en Quillacollo, y del río Cliza en la provincia del mismo nombre, serán administrados por una junta formada por el Subprefecto, el Presidente Municipal, el Párroco y dos vecinos notables designados por las respectivas juntas comunales, en cada uno de los indicados distritos, debiendo proveerse a dichos trabajos previa convocatoria a propuestas.
