@@ -1,0 +1,10 @@
+# Encabezado
+CARLOS D. MESA GISBERT
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que el Artículo 7 de la Ley Nº 2627 de 30 de diciembre de 2003 - Ley del Presupuesto General de la Nación Gestión 2004, señala que el Resultado Fiscal en cada presupuesto institucional se calculará en base al resultado fiscal (superávit/déficit) y su participación e incidencia en el resultado fiscal global del Presupuesto General de la Nación 2004.
+- Que el Decreto Supremo Nº 27327 de 31 de enero de 2004, dentro del marco de austeridad y racionalización del gasto de las entidades públicas, establece que cualquier incremento en las partidas 25200 “Estudios e Investigaciones”, 25800 “Estudios de Investigaciones para Proyectos de Inversión” y 46200 “Estudios y Proyectos para Construcciones de Bienes de Dominio Público” deberá ser aprobado mediante Decreto Supremo.
+- Que dentro del Contrato de Donación Nº BO 009917 de 15 de abril de 2002, suscrito entre el Estado de los Países Bajos a nombre del Ministro Holandés de Cooperación para el Desarrollo y el Gobierno de Bolivia, representado por el Ministro de Desarrollo Sostenible y Planificación y el Ministro de Hacienda, denominado "Plan de Emergencia", hasta un monto de Euros 1.062.401,10.- (UN MILLON SESENTA Y DOS mil CUATROCIENTOS UN 10/100 EUROS), para la ejecución de este proyecto durante trece meses, es necesario asegurar la disponibilidad de estos recursos para que esta programación pueda ser ejecutada durante la presente gestión, por un monto total de Bs.40.280.- (CUARENTA mil DOSCIENTOS OCHENTA 00/100 BOLIVIANOS), presupuesto adicional a ser inscrito en favor del Programa "Plan de Emergencia" del Ministerio Sin Cartera Responsable de Participación Popular.
+- Que en cumplimiento al Artículo 7 de la Ley Nº 2627, el Consejo Nacional de Política Económica y Social - CONAPES, en fecha 30 de abril del presente año, mediante Resolución de CONAPES Nº 19/2004, aprueba la inscripción de recursos para el Programa Plan de Emergencia del Ministerio Sin Cartera Responsable de Participación Popular.
+EN CONSEJO DE GABINETE,
+DECRETA:

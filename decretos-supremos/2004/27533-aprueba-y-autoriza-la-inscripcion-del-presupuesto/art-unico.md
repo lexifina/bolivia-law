@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba y autoriza la inscripción del Presupuesto - Gestión 2004, por un monto de Bs.40.280.- (CUARENTA mil DOSCIENTOS OCHENTA 00/100 BOLIVIANOS), en favor del Programa Plan de Emergencia del Ministerio Sin Cartera Responsable de Participación Popular, financiado con recursos de donación externa del Gobierno de Holanda, para la contratación de la Auditoria Externa, trabajo que se realizará en la presente Gestión en sujeción a la norma vigente.
