@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Junta Municipal de Tiraque, segunda sección de la provincia de Arani, departamento de Cochabamba, para la venta de los terrenos que se han obtenido con el desvío del riachuelo que atravesaba aquella población de Norte a Sud. Los fondos provenientes de dicha venta, se destinan a la indemnización de las propiedades que deben expropiarse para la apertura de las nuevas calles proyectadas por la mencionada comuna de Tiraque.
