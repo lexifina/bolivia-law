@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59°, atribución 5º, de la Constitución Política del Estado, apruébase el Convenio de Crédito NDF Nº 291, suscrito entre la República de Bolivia y el Fondo Nórdico para el Desarrollo, el 26 de septiembre de 1999, en la ciudad de Washington D.C. Estados Unidos de Norteamérica, por la suma de hasta CINCO MILLONES 00/100 DERECHOS ESPECIALES DE GIRO) DEG's. 5.0 millones), destinados a co - financiar el Proyecto de la carretera Ventilla - Tarapaya, a ser ejecutado por el Servicio Nacional de Caminos.
