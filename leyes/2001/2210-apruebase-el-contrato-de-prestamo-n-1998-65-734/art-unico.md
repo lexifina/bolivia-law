@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59°, atribución 5º de la Constitución Política del Estado, apruébase el Contrato de Préstamo Nº 1998/65/734, suscrito entre la República de Bolivia y la República Federal de Alemania, el 31 de agosto de 200, por la suma de hasta CATORCE MILLONES QUINIENTOS MIL 00/100 MARCOS ALEMANES (DM 14.500.000.-), destinados a financiar el Proyecto Riego Agrícola Incahuasi (Desarrollo Alternativo).
