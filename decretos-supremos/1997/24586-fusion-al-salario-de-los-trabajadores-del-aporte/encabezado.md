@@ -1,0 +1,13 @@
+# Encabezado
+VICTOR HUGO CARDENAS CONDE
+PRESIDENTE CONSTITUCIONAL INTERINO DE LA REPUBLICA
+Considerando:
+- Que el artículo 62 de la Ley Nº 1732 de 29 de noviembre de 1996 (Ley de Pensiones), establece que a partir de la Fecha de Inicio de actividades de las Administradoras de Fondos de Pensiones (AFP), el aporte patronal existente para los seguros de invalidez, vejez y muerte del Sistema de Reparto, se fusiona al sueldo o salario de los Afiliados con un mínimo de cuatro punto cinco por ciento (4.5%), incrementando su monto en dicho porcentaje.
+- Que a partir de la Fecha de Inicio definida en la Ley de Pensiones, los empleadores deben actuar como agentes de retención y pagar a las AFP las cotizaciones, primas y comisiones, de los trabajadores bajo su dependencia laboral, establecidas en la Ley de Pensiones y en el Decreto Supremo Nº 24469 de 17 de enero de 1997 (Reglamento a la Ley de Pensiones) a las AFP.
+- Que el artículo 57 de la Ley de Pensiones, establece que a partir de la Fecha de Inicio, las personas que hubieran cumplido con los requisitos que exige el Sistema de Reparto para acceder a sus beneficios y que voluntariamente deseen mejorar sus rentas, continuarán cotizando las tasas que les corresponda sobre sus salarios, con el objeto de incrementar cada doce (12) cotizaciones en un dos por ciento (2%) el monto de sus futuras rentas o la fracción que corresponda.
+- Que con la finalidad de facilitar los procedimientos de pago de aportes al Seguro Social Obligatorio de Largo Plazo (SSO), es necesario establecer plazos y mecanismos uniformes para que los empleadores entreguen los aportes de sus trabajadores o empleados.
+- Que el artículo 59 de la Ley de Pensiones en su párrafo tercero, establece que a la Fecha de Inicio, la totalidad de las personas con Rentas en Curso de Pago o con Rentas en Curso de Adquisición por riesgos profesionales en el Sistema de Reparto, quedaran adscritas a las AFP que les corresponda, para la administración de dicha prestación y para el pago de sus rentas mediante el seguro de riesgo profesional.
+- Que es necesario aclarar la situación jurídica de las personas que a la Fecha de Inicio, cumplen con los requisitos previstos en las normas legales vigentes del Sistema de Reparto para acceder a sus beneficios, así como establecer los alcances de dicha situación.
+- Que en tanto los aportes destinados a la cobertura de riesgos comunes y riesgos profesionales pasen a ser administrados por las AFP. se debe aclarar la situación jurídica de dichos aportes en relación a las obligaciones tributarías establecidas por ley.
+EN CONSEJO DE MINISTROS,
+DECRETA:
