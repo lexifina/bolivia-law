@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El artículo 11 de la ley de 19 de diciembre de 1905, que ha abolido la prisión por deudas, no ha derogado el artículo 521, inciso 1° del Código Mercantil ni el artículo 634 del Código Penal. La libertad del quebrado, se ordenará en el acto en que de la calificación de la quiebra, resulte que ni hubo fraude ni alzamiento en ella. Igualmente procederá la libertad del quebrado fraudulento bajo fianza real, calificada y aprobada en proporción a la falla del activo para cubrir la totalidad de las acreencias.
