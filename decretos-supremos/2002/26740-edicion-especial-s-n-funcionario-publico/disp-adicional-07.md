@@ -1,0 +1,3 @@
+# Artículo adicional 7
+Artículo adicional 7°.- Se sustituye el texto del artículo 50 de las Normas Básicas de Administración de Personal aprobadas por Decreto Supremo Nº 26115 de 16 de marzo de 2001, con el siguiente texto:
+“Los aspirantes a la carrera administrativa que hubiesen cumplido con todas las condiciones y requisitos de ingreso establecidos en el Estatuto del Funcionario Público, las Normas Básicas del Sistema de Administración de Personal y demás disposiciones reglamentarias, serán considerados Funcionarios de Carrera para todos los efectos legales previstos en la Constitución Política del Estado y las señaladas disposiciones legales.”

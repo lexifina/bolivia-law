@@ -1,0 +1,2 @@
+# Artículo adicional 1
+Artículo adicional 1°.- La Superintendencia del Servicio Civil en el ámbito de su competencia, deberá emitir todas las Resoluciones Administrativas que sean necesarias para reglamentar las previsiones necesarias para la aplicación de la Ley Nº 2027 de 27 de octubre de 1999 (Ley del Estatuto del Funcionario Público). Igualmente, la Superintendencia del Servicio Civil reglamentará mediante resolución administrativa el trámite de incorporación de postulantes o aspirantes a la carrera administrativa.

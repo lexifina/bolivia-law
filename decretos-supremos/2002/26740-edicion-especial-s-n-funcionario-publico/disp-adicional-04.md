@@ -1,0 +1,2 @@
+# Artículo adicional 4
+Artículo adicional 4°.- En aquellas entidades que a la fecha de vigencia de la presente disposición legal existiesen consultores en puestos de línea de desarrollando funciones en cargos públicos previstos para la carrera administrativa, se deberá promover la sustitución gradual de éstos por funcionarios de carrera. Para el efecto, el Ministerio de Hacienda, como Órgano Rector de los Sistemas de Administración de Personal y Presupuesto, establecerá y aprobará los programas de desarrollo institucional correspondientes.
