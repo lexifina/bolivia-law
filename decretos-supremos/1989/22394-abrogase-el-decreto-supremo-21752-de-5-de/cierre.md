@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Finanzas, Industria, Comercio y Turismo, Previsión Social y Salud Publica, Trabajo y Desarrollo Laboral, Transportes y Comunicaciones así como Aeronáutica quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los dieciséis días del mes de diciembre de mil novecientos ochenta y nueve años.
+Fdo. JAIME PAZ ZAMORA, Javier Murillo de la Rocha Min. Relaciones Exteriores y Culto a. i., Guillermo Capobianco Ribera, Gustavo Fernández Saavedra, Héctor Ormachea Peñaranda, David Blanco Zabala, Enrique García Rodriguez, Mariano Baptista Gumucio, Willy Vargas Vacaflor, Guido Céspedes Argandoña, Oscar Zamora Medinacelli, Mario Paz Zamora, Wálter Soriano Lea Plaza, Mauro Bertero Gutiérrez, Angel Zannier Claros, Elena Velasco de Urresti, Manfredo Kempff Suárez, Luis Gonzáles Quintanilla, Guillermo Fortún Suárez.
