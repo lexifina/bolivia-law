@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba el Convenio interinstitucional de 16 de febrero de 1988 y su adendum de 28 de agosto de 1998, mediante los cuales se regulariza un pago a favor de la Confederación Sindical de Choferes de Bolivia, del 10% sobre el valor de la “ROSETA DE INSPECCIÓN TECNICA DE TRANSITO”, como comisión por los servicios prestados, de acuerdo con la Resolución Nº 057/88 de 17 de febrero de 1988, dictada por el Comando General de la Policía Nacional.
