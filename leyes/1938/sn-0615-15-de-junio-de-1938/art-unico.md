@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Por las Aduanas del Beni y Noroeste, y mientras subsista el actual estado critico por el que atraviesa esa región, se libera de derechos arancelarios los siguientes artículos; harina, azúcar, sal, manteca, charqui, kerosene, gasolina, leche condensada, salmón, medicamentos, género de algodón ordinario para vestidos de trabajadores, munición, pólvora y fulminantes.
