@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Modificase la Ley de 27 de noviembre de 1941 en los siguiente términos: "Se autoriza a la Municipalidad de Cochabamba, a ceder en propiedad y gratuitamente a la Federación Rural de dicha ciudad, un lote de terreno de 22.612 metros cuadrados de extensión, situado en la margen izquierda del Río Rocha, con todas sus edificaciones existentes, para la construcción de un local destinado a exposiciones agrícolas, ganaderas e industriales".
