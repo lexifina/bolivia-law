@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Hasta el 30 de julio del presente año, libérase de derechos aduaneros y otros impuestos, sean estos departamentales o municipales, todos los artículos y mercaderías, exceptuando los licores y artículos de lujo que se importen por la Aduana de Guayaramerin, para la ciudad de Trinidad y los pueblos del Cercado, bajo el control del Prefecto del Departamento y del Presidente Municipal, quedando así modificada la ley de 18 de febrero último.
