@@ -1,0 +1,8 @@
+# Cierre
+Comuníquese al Poder Ejecutivo para los fines constitucionales.
+Sala de sesiones del Congreso Nacional.- La Paz, 3 de enero de 1919.
+ISMAEL VAZQUEZ.- CARLOS CALVO
+Atiliano Aparicio, S. S.- Octavio Limpias S., D. S.- F. Gutiérrez Granier, D. S.
+Por tanto, la promulgo para que se tenga y cumpla como ley de la República.
+Palacio de Gobierno.- La Paz, a los seis días del mes de enero de 1919 años.
+JOSE GUTIERREZ GUERRA - D. S. Bustamante.
