@@ -1,0 +1,5 @@
+# Cierre
+Comuníquese al Poder Ejecutivo, para los fines constitucionales. Sala de sesiones del H. Congreso Nacional. La Paz, 2 de octubre de 1907.
+VALENTÍN ABECIA.- RAFAEL BERTHIN H. Andrés S. Muñoz.- S. S.- Zenón C. Orías.- D. S.- Quintín Rubín de Celis.- D. S.-
+Por tanto, la promulgo para que se tenga y cumpla como Ley de la República. Palacio de Gobierno.- La Paz, á diez días del mes de octubre de un mil novecientos siete años.
+ISMAEL MONTES. Aníbal Capriles.
