@@ -1,0 +1,13 @@
+# Estructura
+Capítulo I: De las Marcas  [Artículo 1]
+Capítulo II: De los propietarios de marcas y de su registro y extinción  [Artículo 4]
+Capítulo III: Formalidades para el registro de marcas  [Artículo 12]
+Capítulo IV: De la renovación del registro  [Artículo 18]
+Capítulo V: De las oposiciones, nulidades y jurisdicción  [Artículo 20]
+Capítulo VI: De las transferencias  [Artículo 26]
+Capítulo VII: De los derechos y del papel sellado  [Artículo 30]
+Capítulo IX: De los nombres y razones industriales y comerciales: de los rótulos, enseñas, etc  [Artículo 38]
+Capítulo X°: De las falsificaciones e imitaciones y su penalidad  [Artículo 47]
+Capítulo XI: Procedimientos para la represión de falsificaciones e imitaciones, etc  [Artículo 57]
+Capítulo XII: De la Oficina de Propiedad Industrial  [Artículo 63]
+Capítulo XIII: Disposiciones transitorias  [Artículo 66]
