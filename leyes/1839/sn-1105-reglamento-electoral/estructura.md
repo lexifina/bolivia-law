@@ -1,0 +1,12 @@
+# Estructura
+Sección PRIMERA: Del modo de proceder a las calificaciones  [Artículo 1]
+Sección SEGUNDA: De los voletos de calificacion  [Artículo 24]
+Sección TERCERA: De las elecciones directas  [Artículo 32]
+Sección CUARTA: De la eleccion de Representantes  [Artículo 33]
+Sección SEXTA: Del escrutinio  [Artículo 62]
+Sección SÉPTIMA: De la eleccion de compromisarios  [Artículo 71]
+Sección OCTAVA: De la elección de Senadores  [Artículo 79]
+Sección NOVENA: De la eleccion del Presidente de la República  [Artículo 95]
+Sección DÉCIMA: Disposiciones generales  [Artículo 104]
+Sección UNDÉCIMA: De la eleccion de las municipalidades de las capitales de departamento y de provincia  [Artículo 108]
+Sección DUODÉCIMA: Disposiciones transitorias  [Artículo 111]
