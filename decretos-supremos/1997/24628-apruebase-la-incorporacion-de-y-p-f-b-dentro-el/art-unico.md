@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase la incorporación de Yacimientos Petrolíferos Fiscales Bolivianos dentro el régimen de las generadoras termo eléctricas, debiendo inscribirse en el término de noventa días ante la Superintendencia de Electricidad, en cumplimiento de los artículo 23 y 25 de la Ley de Electricidad 1604 de 21 de diciembre de 1994, concordantes con el artículo 4 del Reglamento de Concesiones, Licencias y Licencias Provisionales aprobado por Decreto Supremo Nº 24043 de 28 de junio de 1995.
