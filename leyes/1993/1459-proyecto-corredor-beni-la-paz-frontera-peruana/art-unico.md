@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al artículo 59°, atribución 5º de la Constitución Política del Estado, apruébase el Contrato de Préstamo suscrito entre la República de Bolivia y la Corporación Andina de Fomento (CAF)del día 23 de noviembre de 1992 en La Paz Bolivia, por la suma de hasta VEINTICINCO MILLONES 00/100 DOLARES AMERICANOS ($us. 25.000.000.-), destinados a financiar el Proyecto “Corredor de integración Beni - La Paz - Frontera Peruana”.
