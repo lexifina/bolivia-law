@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- La importación de bandas de seguridad envases de supositorios y demás productos farmacéuticos que no produce la industria nacional de materias plásticas o artificiales clasificados bajo la partida arancelaria 39.07.3.10 del Arancel de Importaciones en vigencia, no se hallan comprendidos dentro de los alcances del Artículo 1° del Decreto Supremo Nº 08322 de 9 de Abril de 1968.
