@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba el incremento de Bs.339.844.- (TRESCIENTOS TREINTA Y NUEVE mil novecientos CUARENTA Y CUATRO 00/100 BOLIVIANOS) en la Partida 46200, en el presupuesto del “Proyecto de Medio Ambiente, Industria y Minería - PMAIN” - Créditos AIF 2805-BO y FND Nº 160 Partes D y E del Ministerio de Minería e Hidrocarburos, de conformidad a lo establecido en el Artículo 8 del Decreto Supremo Nº 27327.
