@@ -1,0 +1,4 @@
+# Cierre
+Los Señores Ministros de Estado en las carteras de Desarrollo Económico, Asuntos Campesinos y Agropecuarios, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz a los once días del mes de junio del año dos mil cuatro.
+Fdo. CARLOS D. MESA GISBERT, Juan Ignacio Siles del Valle, José Antonio Galindo Neder, Saul Lara Torrico Ministro Interino de Gobierno, Gonzalo Arredondo Millán, Javier Gonzalo Cuevas Argote, Gustavo Pedraza Mérida, Horst Grebe López, Carlos Romero Mallea Ministro Interino de Servicios y Obras Públicas, Guillermo Torres Orias, Maria Soledad Quiroga Trigo, Fernando Antezana Aranibar, Rodolfo Erostegui Torres Ministro Interino de Trabajo, Diego Montenegro Ernst, Roberto Barbery Anaya, Ricardo Calla Ortega.
