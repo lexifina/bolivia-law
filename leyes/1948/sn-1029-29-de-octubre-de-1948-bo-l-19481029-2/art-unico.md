@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- La planto eléctrica adquirida por Resolución Ministerial de 31 de diciembre de 1947, con destino a la capital de la Provincia de Zudáñez, del Departamento de Chuquisaca, pasará a propiedad de la Municipalidad de la misma ; debiendo proveer de alumbrado público y particular a la población, y cobrar las tarifas que estima conveniente, para sostener el servicio de referencia,
