@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Habiéndose llenado los requisitos previstos por la Constitución Política del Estado, se designa Ministros de la Corte Suprema de Justicia, a los ciudadanos: Roberto Zapata, Miguel Castro Pinto, Arcil Oliva D., Alfredo Jordán, Napoleón Gómez, Guillermo Liendo y Carlos de Cárdenas. Su posesión solemne será ministrada por el Cabildo Eclesiástico de la Capital de la República el día 18 del mes corriente a horas 15.
