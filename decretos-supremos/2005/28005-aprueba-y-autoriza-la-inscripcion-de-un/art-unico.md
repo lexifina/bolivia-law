@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido por el Artículo 8 del Decreto Supremo Nº 27327 de 31 de enero de 2004 y en concordancia con el Presupuesto General de la Nación Gestión 2005, vigente en el marco del Artículo 147 de la Constitución Política del Estado, se aprueba y autoriza la inscripción de un Presupuesto de Bs.1.669.090,34.- (UN MILLON SEISCIENTOS SESENTA Y NUEVE MIL, NOVENTA 34/100 BOLIVIANOS) en la Partida 25200 “Estudios e Investigaciones”, en el Presupuesto del Ministerio de la Presidencia, con destino al Programa de Fortalecimiento de la Gestión del Ministerio de la Presidencia - BID/ATN/SF-7823-BO, gestión 2005.
+II. El presente Decreto Supremo está compatibilizado y no vulnera lo establecido en el Presupuesto General de la Nación Gestión 2005 y se emite en cumplimiento del Artículo 8 del Decreto Supremo Nº 27327.
