@@ -1,0 +1,10 @@
+# Encabezado
+HUGO BANZER SUAREZ
+PRESIDENTE DE LA REPUBLICA
+CONSIDERANDO:
+- Que para apoyar a los pequeños productores campesinos para que sus productos se puedan vender de mejor manera, mediante Decreto Supremo Nº 25924 de 6 de octubre de 2000, se crea una comisión entre el Gobierno y los productores campesinos, para analizar y proponer un anteproyecto de Ley que permita transferir la administración y propiedad, de los mercados campesinos a los pequeños productores.
+- Que por la necesidad del tratamiento regional a través de mecanismos institucionales existentes en cada distrito mediante Decreto Supremo Nº 26147 de 12 de abril de 2001, se crean subcomisiones departamentales entre las Prefecturas, Alcaldías y los Productores Campesinos y la Federación Departamental de Campesinos, para que en el marco del Decreto Supremo Nº 21493 se den soluciones concretas y objetivas a la organización, transferencia y operación de los mercados campesinos, tomado en cuenta la legislación existente y siguiendo las regulaciones de la Ley Nº 1178 (SAFCO) y la Ley de Municipalidades.
+- Que en virtud del mencionado Decreto Supremo Nº 26147, el Gobierno mediante el Ministerio de Asuntos Campesinos y Pueblos Originarios y el Viceministerio de Desarrollo Rural, la Prefectura del Departamento de Chuquisaca, la C. S. U. T. C. B., y la propia Federación de Campesinos, han suscrito un documento de entendimiento de 12 de mayo, por el cual en su punto tercero acuerdan la entrega del mercado campesino a la Federación Sindical Unica de Trabajadores de Chuquisaca, hasta el día 25 de mayo del año en curso.
+- Que en tal sentido, el Consejo Regional de Abastecimiento y Mercadeo Agropecuario (CRAMA) de Chuquisaca, en uso de sus específicas atribuciones y dentro del marco legal de justicia, mediante Resolución Nº 10/2001 de 21 de mayo del año 2001, autoriza la entrega del mercado campesino de la ciudad de Sucre en favor de la Federación Sindical Unica de Trabajadores Campesinos Originarios de Chuquisaca.
+EN CONSEJO DE MINISTROS,
+DECRETA:
