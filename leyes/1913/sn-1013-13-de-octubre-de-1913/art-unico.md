@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- A efecto de rectificar la partida a que se refiere el ítem I, párrafo I°, sección segunda, servicio de justicia del Presupuesto Nacional vigente, se vota sobre fondos de la presente gestión la suma de mil cuatrocientos cuarenta bolivianos (Bs. 1,440), para el pago del haber anual de seis mil bolivianos (Bs. 6,000) que corresponde al Juez Superior del Beni, en lugar de Bs. 4,560 que figuran por error.
