@@ -1,0 +1,6 @@
+# Encabezado
+LUIS OSSIO SANJINES
+PRESIDENTE CONSTITUCIONAL INTERINO DE LA REPÚBLICA
+Por cuanto, El Honorable Congreso Nacional, ha sancionado la siguiente Ley:
+EL HONORABLE CONGRESO NACIONAL
+DECRETA:
