@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se reforma la Ley de Organización Política de 3 de diciembre de 1888, en sus artículos correspondientes, alterándose la ordenación de los artículos con arreglo a los aditamentos y modificaciones siguientes: "Artículo 2° y 3° Los negocios de la Administración Pública se despacharán por ocho Ministerios, cuyas atribuciones y distribución serán acordadas por el Presidente de la República. SECCIÓN UNDÉCIMA Del ramo de Salubridad Pública
