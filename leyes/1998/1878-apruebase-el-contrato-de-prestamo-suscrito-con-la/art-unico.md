@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al Artículo 59, Atribución 5a la Constitución Política del Estado, apruébase el Contrato de Préstamo de fecha 16 de febrero de 1998, suscrito entre la República de Bolivia y la Corporación Andina de Fornento por un monto de ONCE MILLONES NOVECIENTOS SESENTA Y SIETE MIL QUINIENTOS CUARENTA Y DOS 51/100 DOLARES AMERICANOS ($us. 11.967.542.51), destinados a financiar el Proyecto de Mejoramiento y Pavimentación de la Carretera Oruro - Toledo.
