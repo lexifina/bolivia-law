@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El Cura Rector de la Santa Iglesia Catedral de esta ciudad, Dr. Manuel Roman, continuará con el derecho de percibir la renta de ochocientos pesos anuales, de que antes del presupuesto general de 10 de Octubre de 1850, gozaba sobre el ramo de primicias, debiendo al efecto reintegrarle de los fondos del Culto é Instrucción pública, la cantidad que reclama desde el dia en que por dicho presupuesto se le dejó de abonar.
