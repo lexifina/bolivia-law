@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- No se considerará comprendido dentro del límite que fija el párrafo c) del inciso 6o, del articulo 53 de la Ley Orgánica del Banco Central de Bolivia la autorización concedida al Poder Ejecutivo para contratar un empréstito en el Banco Central de Bolivia, por Decreto Ley de 20 de octubre de 1937, hasta la suma de Bs. 8.000.000 destinado a obras públicas en la ciudad de Potosí.,
