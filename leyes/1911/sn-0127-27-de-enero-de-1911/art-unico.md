@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase el Tratado de Comercio y Navegación fluvial, entre Bolivia y los Estados Unidos del Brasil, suscrito en Río Janeiro, el 12 de agosto de 1910, por el señor don Claudio Pinilla, Enviado Extraordinario y Ministro Plenipotenciario de Bolivia y los Excelentísimos señores doctor José María da Silva Párannos do Río Branco, Ministro de Estado de Relaciones Exteriores y doctor Leopoldo de Bulhoes, Ministro de Estado en el ramo de Hacienda del Brasil. Debiendo canjearse las estipulaciones en la ciudad de Río Janeiro.
