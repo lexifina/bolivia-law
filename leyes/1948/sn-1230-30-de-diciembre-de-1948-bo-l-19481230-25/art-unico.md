@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Por el término de dos años, a partir de la publicación de la presente Ley, se exonera del pago del impuesto catastral rústico y de la contribución a la renta a las propiedades de los cantones de Jailia y Tárcana e Higuerayoc, de la Provincia Sud Cinti, Departamento Chuquisaca, que fueron totalmente destruidas por la granizada y riada del 30 de marzo del presente año.
