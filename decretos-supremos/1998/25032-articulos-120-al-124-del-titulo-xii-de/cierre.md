@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado, en los despachos de Hacienda, Comercio Exterior e Inversión y Desarrollo Económico, quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veintiocho días del mes de abril de mil novecientos noventa y ocho años.
+Fdo. HUGO BANZER SUAREZ, Javier Murillo de la Rocha, Mauro Bertero Gutiérrez, MINISTRO INTERINO DE LA PRESIDENCIA, Guido Náyar Parada, Fernando Kieffer Guzmán, Armando Méndez Morales, MINISTRO INTERINO DE HACIENDA, Edgar Montaño Pardo, MINISTRO INTERINO DE JUSTICIA Y DERECHOS HUMANOS, Ivo Kuljis Futchner, Tito Hoz de Vila Quiroga, Tonchy Marinkovic Uzqueda, Leopoldo López Cossio, Luis Freddy Conde López, Wigberto Rivero Pinto, MINISTRO INTERINO DE DESARROLLO SOSTENIBLE Y PLANIFICACION, Jorge Crespo Velasco, Javier Escóbar Salguero.
