@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- Modifícase la Ley Nº 2707 de 21 de mayo de 2004, quedando como texto los siguientes artículos:
+“Artículo 1º. De conformidad con el Artículo 59º, atribución 7º de la Constitución Política del Estado , se autoriza al Gobierno Municipal de la ciudad de Sucre transferir a título de compensación cuatro terrenos de propiedad municipal, ubicados en la zona San Antonio, registrados en Derechos Reales del Departamento de Chuquisaca, a fojas 86, Nº 153 de propiedades a la Capital - Sucre, el 11 de septiembre de 1986, Lote Nº 234 con una superficie de 441.00 m2, Lote V - 315 con superficie de 162 m2, Lote V-320 con superficie de 162 m2, en favor de la señora Juana Asunta Gonzales Murillo.”
