@@ -1,0 +1,2 @@
+# Artículo adicional 3
+Artículo adicional 3°.- (Causas pendientes) Los procedimientos y recursos en trámite a la entrada en vigencia de este Reglamento, para efectos legales y administrativos se sujetarán a las respectivas normas jurídicas con las que se iniciaron. DISPOSICION SEGUNDA.- (HECHOS ANTERIORES). Los hechos ocurridos con anterioridad a la vigencia del presente Reglamento, que no sean materia de un procedimiento o recurso pendiente, se sujetarán a las normas establecidas en este Reglamento.
