@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Derógase el párrafo Primero del Artículo Primero de la Ley Nº 1833 de 30 de marzo de 1998, referente a la expropiación de lote de terreno de 1.300.68 Mts. 2 de superficie, ubicado entre las calles Genaro Sanjinés Nº 488-476 y comercio Nº 920-944 de la zona de San Sebastián de la ciudad de La Paz, propiedad del Fondo Complementario de Yacimientos Petrolíferos Fiscales Bolivianos (Y.P.F.B).
