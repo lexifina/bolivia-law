@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59°, atribución 5ta., de la Constitución Política del Estado, apruébase el Convenio Financiero suscrito entre el Gobierno de la República de Bolivia y el Instituto Centrale Per il Crédito a Medio Termine MEDIOCREDITO CENTRALE, el 30 de abril de a990, por la suma de $us. 8.245.000.00 (OCHO MILLONES DOSCIENTOS CUARENTA Y CINCO MIL DOLARES AMERICANOS), destinados a cubrir el financiamiento para la adquisición de equipos para el Sistema de Control de Tráfico Aéreo.
