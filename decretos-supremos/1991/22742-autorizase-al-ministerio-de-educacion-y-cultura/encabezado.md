@@ -1,0 +1,9 @@
+# Encabezado
+JAIME PAZ ZAMORA
+PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+CONSIDERANDO:
+- Que la resolución 22 de 5 de marzo de 1,990 del Comité de apoyo al programa del Convenio de ayuda a la balanza de pagos, suscrito por los gobiernos de Bolivia y Suiza el 5 de diciembre de 1,986, en La Paz, aprobó en favor del Ministerio de Educación y Cultura, cumpliendo el procedimiento establecido en el citado convenio y conforme a la sección 1.4 del reglamento operativo pertinente para importaciones del sector público, la asignación de US$.324.000.- para la importación de insumos destinados a la segunda fase del proyecto “Todo niño con su texto”, cuya edición es prioritaria para la gestión escolar 1,991, a fin de entregarla oportunamente evitando reclamaciones de los padres de familia;
+- Que el artículo 47 del Decreto Supremo Nº 21060 de 29 de agosto de 1,985 dejó sin efecto las liberaciones de derechos y gravámenes aduaneros, excepto las establecidas en convenios internacionales, contratos con el Estado y la ley de inversiones, concordantemente con el artículo 37 del Reglamento de exenciones tributarias para importaciones aprobado por Decreto Supremo Nº 22225 de 13 de junio de 1,989 que permite la exención del gravamen aduanero consolidado, GAC, únicamente en ejecución de convenios marco internacionales, como sería el caso de la importación de los referidos insumos para el mencionado proyecto, máxime si el artículo 177 de la Constitución Política proclama que la educación es la más alta función del Estado;
+- Que el artículo 209-a, capítulo III, título VII del Decreto Supremo Nº 21660 de 10 de julio de 1,987 exceptúa del procedimiento de licitación mediante las agencias especializadas contratistas del Gobierno, las adquisiciones y servicios financiados por convenios bilaterales que establezcan el procedimiento de selección del proveedor a cargo del país financiador o donante.
+EN CONSEJO DE MINISTROS,
+DECRETA:
