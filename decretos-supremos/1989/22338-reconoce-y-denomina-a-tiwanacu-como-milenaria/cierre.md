@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Relaciones Exteriores y Culto, de la Presidencia de la República y de Educación y Cultura quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en la ciudad de La Paz a los catorce días del mes de octubre de mil novecientos ochenta y nueve años.
+Fdo. JAIME PAZ ZAMORA, Presidente Constitucional de la República, Carlos Iturralde Ballivián, Guillermo Capobianco Ribera, Gustavo Fernández Saavedra, Héctor Ormachea Peñaranda, David Blanco Zabala, Enrique García Rodríguez, Mariano Baptista Gumucio, Willy Vargas Vacaflor, Guido Céspedes Argandoña, Oscar Zamora Medinacelli, Mario Paz Zamora, Wálter Soriano Lea Plaza, Mauro Bertero Gutiérrez, Angel Zannier Claros, Enrique Prada Abasto, Manfredo Kemff Suárez, Luís Gonzáles Quintanilla, José Luís Roca Ministro sin cartera a. i.
