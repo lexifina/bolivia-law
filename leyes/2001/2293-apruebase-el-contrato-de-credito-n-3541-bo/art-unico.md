@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con la atribución conferida por el artículo 59°, numeral 5), de la Constitución Política del Estado, apruébase el Contrato de Crédito Nº 3541 - BO, suscrito entre la República de Bolivia y la Asociación Internacional de Desarrollo - Banco Mundial, el 31 de agosto de 2001, por la suma de hasta VEINTISIETE MILLONES SEISCIENTOS MIL 00/100 DERECHOS ESPECIALES DE GIRO (DEG's 27.600.000.-), destinados a financiar el Proyecto de Reforma del Sector Salud FASE II, a ser ejecutado por el Ministerio de Salud y Previsión Social.
