@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Exportaciones y Competitividad Económica, Planeamiento y Coordinación, Relaciones Exteriores y Culto, Asuntos Campesinos y Agropecuarios y Finanzas, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en Palacio de Gobierno de la ciudad de La Paz, a lo ocho días del mes de julio de mil novecientos noventa y dos años.
+Fdo. JAIME PAZ ZAMORA, Ronald MacLean Abaroa, Carlos A. Saavedra Bruno, Gustavo Fernández Saavedra, Alberto Saenz Klinsky, Jorge Landivar Roca, Samuel Doria Medina Auza, Hedim Céspedes Cossio, Jorge Quiroga Ramirez, Carlos Aponte Pinto, Fernando Campero Prudencio, Osear Zamora Medinacelli, Carlos Dabdoub Arrien, Alvaro Rejas Villarroel, Oswaldo Antezana Vaca Diez, Herbert Muller Costas, Fernando Kieffer Guzmán, Jaime Céspedes Toro.
