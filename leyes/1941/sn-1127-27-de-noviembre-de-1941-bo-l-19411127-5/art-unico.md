@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se crea dos cantones en la Segunda Sección de la Provincia Tomina, Departamento de Chuquisaca, el primero con la población "Chiguaillas" y el segundo la de "Rio Abajo". Se denominarán respectivamente "Mendoza" y "Urriolagoitia", en recuerdo de gratitud a la señora Luisa Mendoza que cedió su propiedad para la urbanización del pueblo "El Pescado", hoy Villa Serrano, y de los jóvenes patriotas chuquisaqueños Jaime y Eduardo Urriolagoitia que murieron valientemente en la guerra del Chaco.
