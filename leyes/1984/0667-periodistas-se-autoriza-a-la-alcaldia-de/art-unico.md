@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase a la Alcaldía Municipal de Cochabamba la adjudicación de 3.500 metros cuadrados de terreno situados en la zona de Alalay de la ciudad de Cochabamba, de acuerdo con la Resolución Nº 883 y la Ordenanza Municipal Nº 3021 de fechas 23 de julio y 7 de agosto del presente año, respectivamente, a favor de periodistas mencionados en esas disposiciones, previo pago de impuestos. Esta adjudicación está destinada a viviendas sociales que, por ese mismo carácter, serán inalienables e inembargables como patrimonio familiar.
