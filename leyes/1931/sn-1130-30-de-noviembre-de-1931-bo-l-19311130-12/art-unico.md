@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se modifica la ley de 12 de junio pasado, que autoriza un empréstito para la Universidad de Chuquisaca la siguiente forma: La última parte del artículo 1° dirá: "El tipo de amortización e interés no pasarán del 20% y 10 respectivamente" Se añade al artículo 2° lo siguiente: Se establece también como garantía para este empréstito la hipoteca del edificio en construcción de la Universidad de Chuquisaca y se autoriza a su Consejo Universitario para otorgar los instrumentos legales correspondientes.
