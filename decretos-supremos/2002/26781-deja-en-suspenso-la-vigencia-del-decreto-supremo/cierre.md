@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Hacienda, y el Superintendente General del Servicio Civil, son los encargados de la aplicación y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los tres días del mes de septiembre del año dos mil dos.
+Fdo. GONZALO SANCHEZ DE LOZADA, Carlos Saavedra Bruno, Carlos Sánchez Berzain, Alberto Gasser Vargas, Freddy Teodovich Ortiz, Gina Luz Méndez Hurtado, Ovidio Roca Avila MINISTRO INTERINO DE DESARROLLO SOSTENIBLE Y PLANIFICACION, Javier Comboni Salinas, Oscar Farfán Mealla, Arturo Liebers Baldivieso, Juan Carlos Virreira Méndez, Fernando Illanes de la Riva, Isaac Maidana Quisbert, Javier Torres Goitia Caballero, Jaime Navarro Tardio, Hernán Paredes Muñoz, Javier Suárez Ramírez, Silvia Amparo Velarde Olmos.
