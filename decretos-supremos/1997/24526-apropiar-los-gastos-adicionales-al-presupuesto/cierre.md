@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de Defensa Nacional, Hacienda, Desarrollo Humano y Sin Cartera Responsable de Desarrollo Económico, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los catorce días del mes de marzo de mil novecientos noventa y siete años.
+Fdo. GONZALO SANCHEZ DE LOZADA, Antonio Aranibar Quiroga, Carlos Sánchez Berzaín, Alfonso Erwin Kreidler Guillaux, José Guillermo Justiniano Sandoval MINISTRO DE LA PRESIDENCIA Y SUPLENTE DE DESARROLLO SOSTENIBLE Y MEDIO AMBIENTE, René Oswaldo Blattmann Bauer, Gonzalo Afcha de la Parra, MINISTRO SUPLENTE DE HACIENDA, Franklin Anaya Vásquez, Hugo San Martín Arzabe, Mauricio Balcazar G., Alfonso Revollo Thenier, Jaime Villalobos Sanjinés.
