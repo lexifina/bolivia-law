@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59°, Atribución 12º, de la Constitución Política del Estado, se aprueba y ratifica el Tratado Constitutivo del Parlamento Andino y el Protocolo Adicional al Tratado Constitutivo del Parlamento Andino, sobre Elecciones Directas y Universales de sus Representantes, suscritos en Sucre por las Repúblicas de Bolivia, Colombia, Ecuador, Perú y Venezuela, el 23 de abril de 1997.
