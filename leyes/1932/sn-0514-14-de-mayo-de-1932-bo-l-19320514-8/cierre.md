@@ -1,0 +1,11 @@
+# Cierre
+Comuníquese al Poder Ejecutivo, para los fines constitucionales.
+Sala de sesiones del H. Congreso Nacional.
+La Paz, 11 de mayo de 1932.
+J. L. Tejada S.- E. González Duarte.
+B. Navajas Trigo, S. S. ad-hoc.- Fernando López., D. S. ad-hoc.
+R. Gómez O, D. S. ad-hoc.
+Por tanto, : la promulgo para que se tenga y cumpla como ley de la República.
+Palacio de Gobierno, en la ciudad de La Paz, a los catorce días del mes de mayo de mil novecientos treinta y dos años.
+D. SALAMANCA.- G. Berríos.
+Es conforme: Oficial Mayor de Hacienda.
