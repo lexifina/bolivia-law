@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De los fondos del Comité Pro IV Centenario de la Fundación de la ciudad de La Paz, a que se refiere; el inciso a) del artículo 4° de la Ley de 17 de noviembre de 1947 y otros recursos del mismo Comité, destínase Diez Millones de bolivianos (Bs. 10.000.000.-- ) para la construcción de viviendas obreras en La Paz, más sus revertibles, que serán administrados por la Caja de Seguro y Ahorro Obrero, y Tres Millones de bolivianos (Bs. 3.000.000.-- ) para la construcción de la Escuela Nacional de Asistencia Social y Educación Popular
