@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El impuesto fiscal correspondiente a la herencia indirecta y legados de la testamentaría de doña Rosaura Rendón, fallecida en el cantón Río Blanco de la provincia de Nor Chichas, se destina a la construcción del Hospital de Cotagaita, la administración y responsabilidad de la H. Junta Municipal de dicha ciudad, a la cual se entregará el producto del referido impuesto.
