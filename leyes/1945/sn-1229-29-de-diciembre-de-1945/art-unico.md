@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Del porcentaje asignado a la capital Cobija, por concepto del impuesto del 3% ad- valorem a la goma extraída de los Departamentos de Pando y Beni, que dispone la Ley de 3 de noviembre de 1944 y que se halla depositado en el Banco Central de Bolivia, se destina la suma de ciento cincuenta mil bolivianos (Bs. 150.000.-- ) para la construcción de un edificio subprefectural y una escuela en la Capital de la Provincia Manuripi.
