@@ -1,0 +1,2 @@
+# Capítulo III: Disposiciones transitorias, Artículo 1
+Artículo 1°.- (Traspasos) Como consecuencia de la unificación del Poder Judicial, las Cortes Nacionales de Minería, de Trabajo y Seguridad Social y el Tribunal Fiscal de la Nación, con todo su personal, ceñidos a la presente- ley, pasarán a integrar y depender de las Cortes Superiores de Distrito, y todos los asuntos en trámite continuarán con las diligencias posteriores sin ningún otro requisito.

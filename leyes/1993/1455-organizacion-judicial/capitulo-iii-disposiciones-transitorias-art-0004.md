@@ -1,0 +1,2 @@
+# Capítulo III: Disposiciones transitorias, Artículo 4
+Artículo 4°.- (Traspasos de recursos y bienes) Las partidas consignadas en el Presupuesto General de la Nación para la atención de los tribunales que se integran por esta ley al Poder Judicial, con todo su patrimonio pasan al Poder Judicial. Las Cortes Superiores de Distrito con la participación de la Contraloría General de la República, levantarán el inventario valorado correspondiente. De igual manera se procederá en el traspaso de las notarías de gobierno y minería.
