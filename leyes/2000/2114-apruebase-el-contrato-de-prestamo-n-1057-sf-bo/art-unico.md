@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59°, atribución 5º, de la Constitución Política del Estado, apruébase el Contrato de Préstamo Nº 1057/SF-BO, suscrito entre la República de Bolivia y el Banco Interamericano de Desarrollo (BID), el 23 de mayo de 2000, en la ciudad de Washington, por la suma de hasta TREINTA Y CUATRO MILLONES 00/100 DOLARES AMERICANOS ($US. 34.000.000.-), destinados a financiar el Programa de Servicios Agropecuarios, a ser ejecutado por el Ministerio de Agricultura, Ganadería y Desarrollo Rural.
