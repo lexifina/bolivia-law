@@ -1,0 +1,10 @@
+# Encabezado
+CARLOS D. MESA GISBERT
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que en fecha 24 de abril de 2004 se suscribió un acuerdo con el Sistema Universitario, mediante el cual el Gobierno Nacional ratifica los preacuerdos realizados por el Ministerio de Hacienda, en relación a dar una solución efectiva a aspectos referidos a beneficios sociales, inversiones para equipamiento e infraestructura y deudas al Seguro Social Universitario, Administradoras de Fondos de Pensiones, ex - Fondo de Pensiones Básica (ex-FOPEBA) y Banca Privada.
+- Que el Decreto Supremo Nº 27598 de 25 de junio de 2004, tiene por objeto establecer los mecanismos necesarios para la recuperación de deudas por parte del Servicio Nacional de Patrimonio del Estado - SENAPE, de los entes gestores de seguridad social de corto y largo plazo y, la reprogramación de deudas del Sistema de Universidades Públicas.
+- Que el Parágrafo I del Artículo 5 del Decreto Supremo Nº 27598, autoriza al Tesoro General de la Nación traspasar a las Universidades Públicas, los recursos provenientes de la colocación de Bonos del Tesoro, hasta un monto de $us.10.000.000.- (DIEZ MILLONES 00/100 DE DOLARES AMERICANOS) para el pago exclusivo de deudas con las Administradoras de Fondos de Pensiones, la Banca Privada y beneficios sociales.
+- Que en el marco de los Convenios suscritos entre el Ministerio de Hacienda y las Universidades Públicas, en los que se acuerda el financiamiento para la sustitución de deuda con las Administradoras de Fondos de Pensiones y por beneficios sociales, condicionado a las posibilidades del Tesoro General de la Nación de colocar Bonos en el mercado, se requiere un monto mayor a $us.10.000.000.- (DIEZ MILLONES 00/100 DE DOLARES AMERICANOS) para poder atender los requerimientos de todas las Universidades Públicas, por lo que corresponde incrementar la asignación de recursos a favor de las mismas, provenientes de la emisión de Bonos del Tesoro General de la Nación.
+EN CONSEJO DE GABINETE,
+DECRETA:
