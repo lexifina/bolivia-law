@@ -1,0 +1,12 @@
+# Estructura
+Título I: Objeto y finalidades  [Artículo 1]
+Título II: Dotación comunidades campesinas e indígenas  [Artículo 4]
+  Capítulo I: De los derechos de las comunidades campesinas e indigenas  [Artículo 4]
+  Capítulo II: Del procedimiento de dotación sin más trámite por tierra insuficiente en comunidades campesinas e indígenas  [Artículo 5]
+  Capítulo III: De las demandas de dotación de las comunidades indígenas y campesinas durante el proceso de saneamiento  [Artículo 17]
+Título III: Recursos forestales no maderables  [Artículo 20]
+  Capítulo I: Derecho de acceso al aprovechamiento de recursos forestales no-maderables por personas individuales o colectivas  [Artículo 20]
+  Capítulo II: Del procedimiento de reconocimiento al derecho de acceso y aprovechamiento de recursos forestales no-maderables  [Artículo 25]
+Título IV: De la Comisión de Conciliacion, Arbitraje y Resolucion de Conflictos  [Artículo 26]
+Título V: De las tierras fiscales sobrantes en el Norte Amazonico  [Artículo 33]
+Título VI: Disposiciones finales  [Artículo 35]
