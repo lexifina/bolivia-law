@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Amplíase los efectos de la ley de 22 de noviembre de 1948 al Departamento de Cochabamba, en beneficio del Aéreo Club de dicha ciudad, para el sostenimiento de la Escuela de Aviación Civil que dirige, bajo las normas y demás prescripciones que contiene la citada ley, con la siguiente modificación: Bs. 0.50 sobre cada entrada a todo espectáculo publico y Bs. 0.50 sobre cada cajetilla de cigarrillos extranjeros que se consume en la misma jurisdicción departamental.
