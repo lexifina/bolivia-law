@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59°, atribución 5ta de la Constitución Política del Estado, apruébase el convenio de Crédito, suscrito entre la República de Bolivia y la Asociación Internacional de Fomento (AIF), el día 19 de julio de 1995, en el Distrito de Columbia, Estados Unidos de América, por un monto en varias monedas equivalentes a SEIS MILLONES OCHOCIENTOS MIL DERECHOS ESPECIALES DE GIRO (DEG. 6.800.000.-), destinados a financiar el proyecto de Asistencia Técnica a la Reforma y Capitalización del Sector de Hidrocarburos.
