@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Los saldos de párrafo 3o., capítulo 4°, del Presupuesto Departamental de Potosí de la actual gestión, desde la fecha de la promulgación de la presente ley, se destinan por esta vez, al establecimiento de un Consultorio Externo y Oficina de Vacunación Pública, anexos al Hospital de San Juan de Dios y dependientes de la misma administración de éste, quedando, en consecuencia, durante el año en curso, cancelado el servicio de Asistencia Pública contemplado anteriormente en el predicho párrafo.
