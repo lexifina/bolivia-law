@@ -1,0 +1,12 @@
+# Encabezado
+CARLOS D. MESA GISBERT
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que el Gobierno Nacional tiene la responsabilidad y la prioridad de informar a la población boliviana sobre el tema del gas en el marco del Contrato de Préstamo CAF Nº 2845 de 9 de diciembre de 2003 y el Referéndum vinculante sobre la política energética del país convocado a través del Decreto Supremo Nº 27449 de 13 de abril de 2004.
+- Que el Ministro de la Presidencia como responsable de la Campaña Informativa del Gas, aprobó un Proyecto para la realización de la misma, mediante Resolución Ministerial Nº 006/04 de 14 de enero de 2004, para ser ejecutada en el marco del Artículo 33 de la Ley Nº 1178 de 20 de julio de 1990 - Ley SAFCO, por un monto de $us.1.250.000.- (UN MILLON DOSCIENTOS CINCUENTA mil 00/100 DOLARES AMERICANOS).
+- Que el Contrato de Préstamo CAF Nº 2845, aprobado mediante la Ley Nº 2598 de 18 de diciembre de 2003, en su Segundo Componente establece la obligación que tiene el Gobierno Nacional de informar a la población boliviana acerca del gas natural, con la finalidad de lograr de la población una respuesta ajustada a la realidad.
+- Que el Decreto Supremo Nº 27396 de 10 de marzo de 2004, aprueba el registro de la partida presupuestaria 25200 “Estudios e Investigaciones” con recursos provenientes del Contrato de Préstamo CAF Nº 2845, con la finalidad de financiar el “Programa de Infraestructura Periurbana y Rural, Gas y Protección Social” y, establece la transferencia de $us.3.000.000.- (TRES MILLONES 00/100 DE DOLARES AMERICANOS) a favor de la Corte Nacional Electoral para cubrir los costos del Referéndum.
+- Que mediante el Convenio Interinstitucional de 26 de abril de 2004, suscrito entre el Ministerio de Desarrollo Económico y el Ministerio de la Presidencia, en el marco del Contrato de Préstamo CAF Nº 2845, se establece que el Ministerio de la Presidencia para ejecutar parte del Segundo Componente del referido Contrato, contará con $us.1.000.000.- (UN MILLON 00/100 DE DOLARES AMERICANOS).
+- Que es necesario asegurar el financiamiento por $us.250.000.- (DOSCIENTOS CINCUENTA mil 00/100 DOLARES AMERICANOS), con la finalidad de completar lo requerido para la Campaña Informativa del Gas; por lo que, se debe realizar ajustes al Decreto Supremo Nº 27396 y al Decreto Supremo Nº 27450 de 14 de abril de 2004, referido a los limites máximos de ejecución presupuestaria.
+EN CONSEJO DE GABINETE,
+DECRETA:
