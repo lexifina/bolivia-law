@@ -1,0 +1,7 @@
+# Sección: Disposiciones especiales, Artículo 3
+Artículo 3°.- (Complementaciones y Derogaciones)
+I. (Complementaciones). Compleméntase los artículos: 133, 135, 223, 231, 241, 262, 319 numeral 2 con los incisos d) y e), 491 con el parágrafo IV, 509 con el parágrafo III, 522 con el parágrafo II, 536 con el numeral 4.
+II. (Derogaciones). Derógase los artículos: 20 al 49, 191, 255 (numeral 1 en la mención que hace de los procesos ejecutivos), 490, 511, 520 parágrafo II, 521, 523, 524, 526, 527, 528, 543, 544, 548, 549 parágrafo I y 768 al 774. Código de Familia (Derogaciones) Derógase los artículos 428, 429, 430, 431, 432, 433, 434, 435 y 437. Cuarta Ley de Organización Judicial
+III. (Derogaciones). Derógase el numeral 3 del artículo 32, numeral 10 del artículo 103, numeral 4 del artículo 106 en la mención que se hace de los jueces de instrucción en materia penal, numerales 2 y 6 del artículo 107 y numeral 4 del artículo 109.
+IV. (Modificaciones). Modifícase los artículo 76, 84, 101 y 105 numeral 8 en los términos del Capítulo IV de la presente Ley referido a Recusaciones y Excusas.
+V. (Aclaración normativa). Emergente de la derogación del artículo 191 del Código de Procedimiento Civil, entiéndese la obligación contenida en el artículo 249 de la Ley de Organización Judicial, en el sentido de que el examen del proceso, en cuanto deber de los órganos jurisdiccionales de instancia, se realizará en los momentos procesales señalados en la Disposición Especial Segunda.
