@@ -1,0 +1,4 @@
+# Cierre
+El Señor Ministro de Estado en el Despacho de Servicios y Obras Públicas, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veintidós días del mes de septiembre del año dos mil tres.
+Fdo. GONZALO SANCHEZ DE LOZADA, Franklin Anaya Vásquez Ministro Interino de RR. EE y Culto, José Guillermo Justiniano Sandoval, Yerko Kukoc del Carpio, Carlos Sánchez Berzaín, Ruben Ferrufino Goitia Ministro Interino de Hacienda, Erick Reyes Villa Bacigalupi, Jorge Torres Obleas, Carlos Morales Landivar, Jorge Berindoague Alcocer, Mirtha Quevedo Acalinovic Ministra Sin Cartera Responsable de Participación Popular e Interina de Educación, Javier Tórres Goitia Caballero, Adalberto Kuajara Arandia, Guido Añez Moscoso, Dante Pino Archondo.
