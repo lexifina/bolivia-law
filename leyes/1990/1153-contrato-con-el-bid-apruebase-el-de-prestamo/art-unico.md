@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59 atribución 5ta. de la Constitución Política del Estado, apruébase el Contrato de Préstamo, suscrito entre la República de Bolivia y el Banco Interamericano de Desarrollo el día 18 de enero de 1990, en la ciudad de Washington, por la suma de CINCUENTA Y SEIS MILLONES NOVECIENTOS MIL DOLARES AMERICANOS ($us 56.900.000.-) destinados a financiar el Programa de Desarrollo de Campos Petrolíferos de propiedad de Y. P. F. B.
