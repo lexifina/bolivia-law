@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En cumplimiento a lo dispuesto por el artículo 59, inciso 5° de la Constitución Política del Estado, s autoriza y aprueba el contrato de préstamo BOL - 7/86, suscrito entre el Gobierno de Bolivia y el Fondo Financiero para el Desarrollo de la Cuenca del Plata, FONPLATA, por el equivalente a $US. 720.000.- (SETECIENTOS VEINTE MIL 00/100 DOLARES AMERICANOS), con destino al estudio del diseño final de la carretera “Challapata - Tarapaya”, en los departamentos de Oruro y Potosí.
