@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- (Adecuaciones tarifarias) Modifíquese el Artículo 68 del Reglamento de Precios y Tarifas de la Ley de Electricidad Nº 1604 de acuerdo al siguiente tenor:
+“A objeto de facilitar la adecuación tarifaria, a partir de lo establecido en el Titulo V del Código de Electricidad, hasta alcanzar lo establecido en el título V de la Ley de Electricidad, y el presente Reglamento, la Superintendencia establecerá mediante Resolución Administrativa, los procedimientos a aplicar para la determinación de los precios sujetos a regulación, en el marco de los principios establecidos en el artículo 3 de dicha Ley, dentro del período de transición determinado en el Decreto Supremo Nº 25786 de fecha 25 de mayo de 2000.”
