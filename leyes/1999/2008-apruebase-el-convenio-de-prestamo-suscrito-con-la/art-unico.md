@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59°, atribución 5º. de la Constitución Política del Estado, apruébase el Convenio de Préstamo, suscrito entre la República de Bolivia y la Corporación de Crédito para Mercancías, por un monto total de $us. 10.000.000.- (DIEZ MILLONES DE DOLARES AMERICANOS), destinados a financiar la compra de 60.000 Toneladas Métricas de producto agrícolas.
