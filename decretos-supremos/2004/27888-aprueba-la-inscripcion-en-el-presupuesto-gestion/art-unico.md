@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba la inscripción en el Presupuesto - Gestión 2004 del Centro de Promoción Bolivia - CEPROBOL, dentro de la Partida 25200 “Estudios e Investigaciones”, los fondos otorgados por la Corporación Andina de Fomento - CAF que ascienden al monto de $us.33.000.- (TREINTA Y TRES mil 00/100 DOLARES AMERICANOS), equivalentes en moneda nacional a Bs.265.320 (DOSCIENTOS SESENTA Y CINCO mil TRESCIENTOS VEINTE 00/100 BOLIVIANOS).
