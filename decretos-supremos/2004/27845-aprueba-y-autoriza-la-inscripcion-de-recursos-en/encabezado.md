@@ -1,0 +1,12 @@
+# Encabezado
+CARLOS D. MESA GISBERT
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que el Artículo 7 de la Ley Nº 2627 de 30 de diciembre de 2003 - Ley del Presupuesto General de la Nación Gestión 2004, establece que en cada presupuesto institucional se calculará el resultado fiscal (superávit/déficit) y su participación e incidencia en el resultado fiscal global del Presupuesto General de la Nación 2004 y, que la máxima autoridad de cada entidad pública será la directa responsable de mantener un resultado fiscal acorde a los límites fijados por dicha Disposición Legal.
+- Que las metas institucionales de resultados fiscales sólo podrán ser modificadas mediante Resolución expresa del Consejo Nacional de Política Económica y Social - CONAPES, cuando dicha modificación no vulnere el resultado fiscal global previsto en el Presupuesto General de la Nación 2004.
+- Que el Artículo 2 de Ley Nº 2684 de 12 de mayo de 2004, modifica el Segundo Párrafo del Artículo 7 de la Ley Nº 2627, estableciendo que las metas institucionales de resultados fiscales solo podrán ser modificadas mediante Resolución expresa del Consejo Nacional de Política Económica y Social - CONAPES.
+- Que el Decreto Supremo Nº 27327 de 31 de enero de 2004, en el marco de la política de austeridad y racionalización del gasto de las entidades públicas, establece que cualquier incremento de las partidas 25200 “Estudios e Investigaciones”, 25800 “Estudios e Investigaciones para Proyectos de Inversión” y 42000 “Estudios y Proyectos para Inversión para Construcciones de Dominio Público” deberá ser aprobado mediante Decreto Supremo.
+- Que el 17 de agosto de 2004, el Ministerio de Asuntos Campesinos y Agropecuarios - MACA y, el Viceministerio de Inversión Pública y Financiamiento Externo - VIPFE, han suscrito la Enmienda Nº 3 al Convenio CIF DGFE/CCC/008/2001, para la implementación del “Programa de Erradicación de la Fiebre Aftosa - Subproyecto de Erradicación de la Fiebre Aftosa en Beni y Pando”.
+- Que con la finalidad de dar continuidad al “Programa de Erradicación de la Fiebre Aftosa - Subproyecto de Erradicación de la Fiebre Aftosa en Beni y Pando”, que es ejecutado por el Servicio Nacional de Sanidad Agropecuaria e Inociudad Alimentaria - SENASAG, se requiere adicionalmente Bs.402.000.- (CUATROCIENTOS DOS mil 00/100 BOLIVIANOS), de los recursos de Contravalor.
+EN CONSEJO DE GABINETE,
+DECRETA:

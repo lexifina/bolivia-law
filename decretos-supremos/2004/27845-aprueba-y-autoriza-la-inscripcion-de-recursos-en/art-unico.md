@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba y autoriza la inscripción de recursos en el Presupuesto General de la Nación de la Gestión 2004, por un monto Total de Bs.402.000.- (CUATROCIENTOS DOS mil 00/100 BOLIVIANOS), de los recursos provenientes de Contravalor, Contrato de Financiamiento CIF/DGFE/CCC/008/2001, Enmienda Nº 3, en favor del Ministerio de Asuntos Campesinos y Agropecuarios, para el Servicio Nacional de Sanidad Agropecuaria e Inociudad Alimentaria - SENASAG, de acuerdo al Anexo adjunto.
