@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Hacienda y Desarrollo Económico así como de Desarrollo Sostenible y Medio Ambiente quedan encargados de la ejecución y cumplimiento de este decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, al primer día del mes de octubre de mil novecientos noventa y tres años.
+Fdo. VICTOR HUGO CARDENAS CONDE, Presidente Constitucional Interino de la Republica, Jorge Gumucio Granier Min. Suplente de RR. EE. y Culto, Germán Quiroga Gómez Min. Suplente de Justicia, Antonio Céspedes Toro, Carlos Sánchez Berzain Min. Suplente de Desarrollo Humano, Jaime Villalobos Sanjines Min. Suplente de Hacienda y Desarrollo Económico, Reynaldo Peterz Arzabe, Alfonso Kreidler Guillaux Min. Suplente de Desarrollo Sostenible y Medio Ambiente, Herman Antelo Laughlin.
