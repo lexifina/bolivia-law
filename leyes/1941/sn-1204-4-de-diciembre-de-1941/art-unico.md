@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se eleva a categoría de Ley el Decreto de 27 de Mayo de 1939, aprobándose la sesión y transferencia de un lote de terreno de un mil trecientos sesenta y seis metros cuadrados, hecha por la Alcaldía Municipal de Oruro, mediante escritura pública No. 42, extendida ante el Notario Municipal de dicha ciudad en 17 de junio de 1937, en favor del Club Atlético Nacional, quedando dicho terreno como propiedad exclusiva del indicado Club, mientras subsista éste.
