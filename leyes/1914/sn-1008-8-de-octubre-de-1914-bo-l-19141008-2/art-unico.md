@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Consejo Municipal de la ciudad de Cochabamba a invertir, sólo por este año, en el sostenimiento del Hospital "Viedma" y en obras de beneficencia de urgente e inaplazable atención, los fondos recaudados por el Tesoro de su dependencia en la presente gestión provenientes del impuesto sobre internación de mercaderías y que, conforme al artículo tercero de la ley de 26 de diciembre de 1913, se hallan destinados para el servicio de carros basureros, establecimiento de hornos de cremación y sostenimiento de la asistencia pública.
