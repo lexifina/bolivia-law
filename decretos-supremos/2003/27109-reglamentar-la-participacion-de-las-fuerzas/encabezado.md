@@ -1,0 +1,12 @@
+# Encabezado
+GONZALO SANCHEZ DE LOZADA
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que las Fuerzas Armadas de la Nación tienen el mandato Constitucional de cooperar con el desarrollo integral de la Nación, y están sujetas a sus Leyes y reglamentos militares.
+- Que la Ley Nº 1405 de 30 de diciembre de 1992 - Ley Orgánica de las Fuerzas Armadas de la Nación - LOFA, en el Artículo 13 y los incisos b), c) y j) del Artículo 57, establecen como misiones especificas de las Fuerzas Armadas de la Nación, garantizar la seguridad terrestre y coadyuvar en el mantenimiento del orden público; participar en la vertebración del territorio nacional mediante la construcción y apertura de caminos, carreteras, y otras vías; proteger las áreas y centros vitales del país, proteger las fuentes de producción y los servicios legalmente constituidos, así como, los recursos naturales y la preservación ecológica dentro del territorio nacional.
+- Que el Artículo 27 de la Ley Nº 1551 de 20 de abril de 1994, de Participación Popular, señala que las Fuerzas Armadas en cumplimiento de su misión constitucional de cooperar en el desarrollo integral del país, quedan incorporadas al proceso de la Participación Popular conforme con su Ley Orgánica.
+- Que de acuerdo a lo previsto por el inciso f) del Artículo 22 de la Ley Orgánica de las Fuerzas Armadas de la Nación, es responsabilidad y atribución del Ministerio de Defensa Nacional, planificar la participación de las Fuerzas Armadas en el Desarrollo Nacional, en coordinación con los Ministerios correspondientes para su funcionamiento y con el Comando en Jefe para su ejecución a través de los Comandos de Fuerza.
+- Que es necesario reglamentar la participación de las Fuerzas Armadas de la Nación en el Desarrollo Integral del país, en el marco de la Constitución Política del Estado, la Ley Orgánica de las Fuerzas Armadas, Ley de Participación Popular y Ley del Medio Ambiente.
+- Que las Fuerzas Armadas de la Nación además de sus funciones de seguridad y defensa nacional, en el marco de su participación en el desarrollo nacional, de acuerdo al Artículo 15 de la Ley Orgánica de las Fuerzas Armadas, a falta de recursos humanos para la producción nacional, en casos excepcionales, podrán ser utilizadas mediante disposición legal expresa para trabajos especiales de emergencia, tales como el levantamiento de cosechas, combate de plagas, siniestros y otros.
+EN CONSEJO DE GABINETE,
+DECRETA:
