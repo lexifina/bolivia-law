@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a lo establecido por el Artículo 59° atribución 5º, de la Constitución Política del Estado, se aprueba y ratifica el Convenio de Crédito, suscrito entre el Instituto de Crédito Oficial (ICO) del Reino de España y el Gobierno Boliviano, el día 20 de marzo de 2003 en La Paz y el 25 de marzo de 2003 en Madrid, por un monto de hasta Sus. 8.000.000.- (OCHO MILLONES 00/100 DOLARES AMERICANOS), destinado al Proyecto denominado “Fortalecimiento de la Actividad Agrícola Municipal”.
