@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- A partir del segundo semestre de 1953, las Compañías y Agencias de Seguros y las de Ahorro y Capitalización, contribuirán al sostenimiento del Departamento respectivo de la Superintendencia de Bancos con las siguientes acuotaciones: las primeras con el tres por ciento (3%) sobre las primas netas cobradas; las segundas con el tres por mil (3/1000) sobre la diferencia entre el promedio de sus activos semestrales.
