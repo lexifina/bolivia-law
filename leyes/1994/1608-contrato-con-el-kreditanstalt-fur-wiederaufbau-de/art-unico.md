@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atribución 5º de la Constitución Política del Estado, apruébase el Contrato de Préstamo, suscrito entre la República de Bolivia y el Kreditanstalt fur Wiederaufbau de Alemania en fecha 31 de mayo de 1994, por la suma de DM 2.000.000.oo (DOS MILLONES DE MARCOS ALEMANES), destinados a ampliar el financiamiento del Proyecto canal Ravelo - Sucre.
