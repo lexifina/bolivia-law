@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El día 27 de mayo, se rendirá especial homenaje a la Madre, en todos los colegios y establecimiento de instrucción, mediante conferencias, lecciones y visitas a monumentos conmemorativos. Las asociaciones de beneficencia y protección a los huérfanos podrán adherirse a este homenaje y organizar fiestas colectivas tendientes intensificar y amparar la virtual del sentimiento maternal.
