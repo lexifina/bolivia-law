@@ -1,0 +1,13 @@
+# Estructura
+Título I: Disposiciones generales  [Artículo 1]
+  Capítulo I: Del objeto, definiciones y principios  [Artículo 1]
+  Capítulo II: De las condiciones generales en la aplicacion de las sanciones  [Artículo 4]
+  Capítulo III: De las circunstancias de la infraccion en la aplicacion de las sanciones  [Artículo 11]
+Título II: De las sanciones  [Artículo 12]
+  Capítulo Único: De las sanciones aplicables, multas y sus efectos  [Artículo 12]
+Título III: De las infracciones  [Artículo 19]
+  Capítulo I: De las infracciones generales y de las infracciones especificas segun la sancion  [Artículo 19]
+  Capítulo II: De las infracciones por incumplimiento y retraso en el envio de informacion y de las infracciones por error o inconsistencia en reportes diarios de informacion  [Artículo 21]
+Título IV: Proceso administrativo  [Artículo 25]
+  Capítulo Único: Proceso administrativo  [Artículo 25]
+  DISPOSICION DEROGATORIA Y FINAL  [Artículo 27]
