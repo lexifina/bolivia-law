@@ -1,0 +1,11 @@
+# Cierre
+Comuníquese al Poder Ejecutivo, para los fines constitucionales.
+Sala de sesiones del Congreso Nacional.
+La Paz, 17 de noviembre de 1927.
+ROMÁN PAZ- Héctor Suárez.
+Aurelio Arauz S. S.- Ernesto Prudencio, D. S. ad. Hoc.- L. Méndez, D. S. ad hoc.
+Por lo tanto la promulgación para que se tenga y cumpla como ley de la Republica.
+Palacio de gobierno - La Paz. a 21 de noviembre de 1927.
+H. SILES.- J. Minor Gainsborg.
+Es conforme:
+F. Ostria Reyes.- Oficial Mayor de Gobierno.
