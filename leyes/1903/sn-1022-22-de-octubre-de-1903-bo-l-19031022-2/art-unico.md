@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébese el Tratado celebrado entre las Repúblicas de Bolivia y el Perú, en 23 de septiembre de mil novecientos dos, por medio de los señores Eliodoro Villazón, Ministro de Relaciones Exteriores y Felipe de Osma, Enviado Extraordinario y Ministro Plenipotenciario del Perú, con la modificación que en el Acta de canje de las ratificaciones se hará constar en los términos siguientes: en le artículo primero en lugar de decir "hasta los nevados de Palomani" se dirá "hasta el lugar en que la actual línea de frontera coincide con el río Suches. "
