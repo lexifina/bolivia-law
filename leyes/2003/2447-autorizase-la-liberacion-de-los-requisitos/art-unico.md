@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase la liberación de los requisitos referidos al Certificado de Crédito Público establecido en la Ley Nº 2235, la condición presupuestaria establecida en el Artículo 35°, de la Ley Nº 2042 y lo establecido en el Artículo 46° de la Ley Nº 2064, en referencia al Crédito PROSUB 987/SF-BO y a favor del Servicio de Agua Potable y Alcantarillado de Cochabamba (SEMAPA), para beneficiar a 17.000 familias.
