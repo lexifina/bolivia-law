@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se abroga el Decreto Supremo Nº 24701 de 7 de julio de 1997, referido a la contribución del Estado Boliviano por un monto de CIEN mil 00/100 DOLARES AMERICANOS ($us: 100.000.-), a la Fundación Guayasamin, y destinada al proyecto “La Capilla del Hombre” y se instruye al Ministerio de Hacienda a suspender todo trámite referido al mismo y tomar los recaudos pertinentes para considerar dicho aporte en el Presupuesto General de la Nación para 1998 y/o 1999.
