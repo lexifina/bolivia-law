@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Libérase de derechos aduaneros de importación y almacenaje 29 cajones que serán introducidos por la Aduana de Puerto Suárez, conteniendo objetos del culto católico y artículos de beneficencia, destinados al Vicario Apostólico de la Provincia Chiquitos, departamento de Santa Cruz, y una imagen de yeso para la iglesia de los Padres Carmelitas de la Ciudad de La Paz, la que será introducida por la vía de Guaqui.
