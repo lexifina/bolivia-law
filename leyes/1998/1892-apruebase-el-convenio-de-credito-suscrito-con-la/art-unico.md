@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al Artículo 59, atribución 5a. de la Constitución Política del Estado, apruébanse los Convenios de Préstamo con el aval exlusivo del Fondo de Garantías del Municipio suscritos entre la Honorable Alcaldía Municipal de Santa Cruz de la Sierra y la Corporación Andina de Fomento de $us 14.400.000.- DOLARES AMERICANOS) de fecha 4 de diciembre de 1997, destinados a financiar la construcción de la Carretera Doble Vía Santa Cruz- La Guardia.
