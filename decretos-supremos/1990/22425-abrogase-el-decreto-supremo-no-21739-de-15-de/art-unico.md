@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Abrógase el Decreto Supremo Nº 21739 de 15 de octubre de 1987, mediante el cual se declaraba la necesidad y utilidad pública y la consiguiente expropiación de un lote de terreno en el Plan de Urbanización de Villa Dolores de El Alto de La Paz, con una superficie de seis mil cuatrocientos metros cuadrados (6.400 M2) ubicado en el Manzano 367 - B, en favor de la Secretaría General de Deporte y Juventud.
