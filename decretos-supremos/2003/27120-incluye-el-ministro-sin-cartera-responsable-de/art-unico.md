@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- La conformación del Consejo Nacional de Política Económica y Social - CONAPES, establecida mediante el Artículo 49 del Decreto Supremo Nº 26973 de 27 de marzo de 2003 y el Artículo 14 del Decreto Supremo Nº 26990 de 11 de abril de 2003, se complementa con la inclusión del Ministro Sin Cartera Responsable de Servicios Financieros y el Ministro Sin Cartera Responsable de Participación Popular.
