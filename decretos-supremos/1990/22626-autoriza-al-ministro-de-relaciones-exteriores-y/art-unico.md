@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministro de Relaciones Exteriores y Culto o alternativa e indistintamente al Embajador de Bolivia en los Estados Unidos de América, suscribir un tratado entre ambos paises sobre fomento y protección recíprocos de la inversión, así como también formalizar la adhesión de Bolivia al Convenio sobre arreglo de diferencias relativas a inversiones entre estados y nacionales de otros estados, bajo auspicio del Banco Internacional de Reconstrucción y Fomento (Banco Mundial).
