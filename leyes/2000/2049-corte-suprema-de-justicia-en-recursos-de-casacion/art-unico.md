@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En aplicación del Artículo Segundo de las Disposiciones Transitorias del Código de Minería promulgado mediante Ley de la República Nº 1777 de 17 de marzo de 1997, se aclara que la Excelentísima Corte Suprema de Justicia, en su Sala Social y Administrativa, tiene competencia para conocer y resolver los recursos de casación interpuestos en procesos mineros y que hubiesen sido concedidos con anterioridad a la vigencia de la Ley Nº 1777.
