@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Del rendimiento que produce el impuesto sobre alcoholes y aguardientes en el Departamento de Chuquisaca, afectado por el artículo 3º del Decreto Supremo de 17 de octubre de 1939, se excluye el cuatro por ciento a que se refiere el inciso b) de la Ley de 5 de diciembre de 1940, destinándoselo al servicio del empréstito para aguas potables y luz de la ciudad de Camargo.
