@@ -1,0 +1,3 @@
+# Estructura
+DEL REGIMEN SALARIAL  [Artículo 7]
+DEL FONDO DE ESTIMULO TRIBUTARIO  [Artículo 10]
