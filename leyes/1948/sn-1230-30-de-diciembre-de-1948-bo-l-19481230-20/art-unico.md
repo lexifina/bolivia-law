@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase a la Alcaldía Municipal de la Provincia Quijarro del Departamento de Potosí, a flotar un empréstito de Veinte Millones de bolivianos (Bs. 20,000.000) en eI Banco Central de Bolivia; dentro del límite de crédito fiscal señalado por la Ley de 20 de mayo de 1947, o en cualquier otra institución de crédito, destinados a obras públicas en dicha Provincia, con la garantía de los recursos provenientes de la Lev de 17 de noviembre de 1947 que crea el impuesto de un boliviano sobre quintal de mineral extraído en la mencionada Provincia.
