@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En reconocimiento de los relevantes servicios prestados a la Patria, en tiempo de guerra y por haberse distinguido como héroes defensores del territorio y de la riqueza petrolera nacionales, se cuerda una pensión vitalicia, equivalente al haber mensual de un Diputado, en favor de los Generales en retiro don Bernardino Bilbao Rioja, Froilan Calleja y Coronel Manuel Marzana. Esta suma será imputada el ítem “Obligaciones del Estado” del presupuesto nacional.
