@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Prefectura de Cochabamba, para que invierta la cantidad de trescientos bolivianos, en los trabajos de captación de aguas en el cantón San Benito de la provincia Punata de dicho departamento, debiendo aplicar la erogación a la subvencion que reconece el Presupuesto Departamental de la presente gestión para la conclusión del templo en el cantón Pocoata de la provincia Arani, quedando modificados en esa forma los ítems respectivos.
