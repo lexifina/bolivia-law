@@ -1,0 +1,15 @@
+# Decreto Ley Nº 2787, 11 de octubre de 1951
+
+Promulgación: 1951-10-11. En vigor (fecha del registro): 1951-10-11 (promulgation).
+
+Apruébase en sus 7 Capítulos y 128 artículos el texto único del Seguro Social Obligatorio
+
+Texto tal como fue promulgado, de LexiVox: https://www.lexivox.org/norms/BO-DL-2787.html
+
+| Archivo | Disposición |
+| --- | --- |
+| [encabezado.md](encabezado.md) | Encabezado |
+| [art-0001.md](art-0001.md) | Artículo 1 |
+| [art-0002.md](art-0002.md) | Artículo 2 |
+| [art-0003.md](art-0003.md) | Artículo 3 |
+| [cierre.md](cierre.md) | Cierre |
