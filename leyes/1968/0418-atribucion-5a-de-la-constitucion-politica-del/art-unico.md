@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atribución 5ª de la Constitución Política del Estado, autórizase al Poder Ejecutivo a suscribir 974 acciones adicionales, de 10.000 dólares cada una, del capital exigible del Banco Interamericano de Desarrollo (BID), La suscripción de las acciones deberá hacerse de acuerdo a los términos y condiciones establecidos en la Resolución AG -10/68, aprobada por al Asamblea de Gobernadores del BID el 20 de junio de 1968.
