@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase a la Alcaldía Municipal de Cochabamba, conceder, a título de usufructo, por treinta años, treinta mil metros cuadrados de terrenos situados en el distrito 16 de la zona de Alalay, de esa ciudad, a favor del Club Deportivo Aurora, con destino a la construcción de un complejo deportivo para el uso de la comunidad local, el cual funcionará dentro de las condiciones establecidas en la resolución Nº 2117, de 1° de noviembre de 1983, dictada por la Municipalidad de Cochabamba.
