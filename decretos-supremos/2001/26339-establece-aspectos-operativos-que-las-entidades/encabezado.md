@@ -1,0 +1,10 @@
+# Encabezado
+JORGE QUIROGA RAMIREZ
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que la Ley Nº 2201 de 18 de mayo de 2001 condonó intereses corrientes y penales, multas, comisiones, costas judiciales, accesorios y capital de los créditos vencidos y en ejecución, otorgados con recursos públicos por las instituciones señaladas en el Artículo 2 de la misma Ley, a favor de pequeños agricultores y productores campesinos, cuyos saldos adeudados a capital a la fecha de publicación de la Ley sean iguales o menores a $US.5.000 (Cinco mil dólares de los Estados Unidos 00/100) o su equivalente en moneda nacional.
+- Que las entidades señaladas en el Artículo 2 de la citada Ley son: Banco Agrícola de Bolivia en Liquidación, Unidad BAB del Fondo de Desarrollo Campesino, Banco del Estado en Liquidación, Cartera Directa del Fondo de Desarrollo Campesino a comunidades campesinas; Unidades Crediticias Financieras y Fondos de las ex Corporaciones Regionales de Desarrollo; Cartera transferida a la Secretaría Ejecutiva del Programa PL-480, Título III, por los Bancos en Liquidación y entidades no bancarias con recursos de los Proyectos de Crédito para Cooperativas (C. P. C.) y Crédito Agrícola de Emergencia (C. A. E.); y Cartera otorgada por la Secretaría Ejecutiva del Programa PL-480, Título III para el Programa de Desarrollo Alternativo.
+- Que el Artículo 4 de la citada Ley dispone que, las instituciones o entidades públicas que tuviesen cartera correspondiente a pequeños agricultores y productores campesinos generada con recursos públicos provenientes de las instituciones señaladas en ésta Ley, quedan encargadas de realizar la condonación dispuesta, así como de realizar los trámites necesarios de liberación de la deuda condonada y de las garantías gravadas.
+- Que es necesario realizar precisiones sobre los alcances de la Ley Nº 2201 con la finalidad de lograr sus objetivos en beneficio de los pequeños agricultores y productores campesinos del país.
+EN CONSEJO DE MINISTROS,
+DECRETA:
