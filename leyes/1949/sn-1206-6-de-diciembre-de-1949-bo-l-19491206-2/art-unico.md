@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De acuerdo con la atribución 13 del Artículo 58 de la Constitución Política del Estado, se aprueba la Resolución Suprema Nº 31270 de 15 de diciembre de 1948 que prorroga por el término de cinco años la obligación de Bolivia para someter, sin necesidad de convención especial, toda controversia de orden jurídico internacional a la jurisdicción de la Corte internacional de justicia y ello en virtud de compromisos solemnes establecidos en Leyes vigentes.
