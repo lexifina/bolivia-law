@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Banco Industrial de La Paz, á aumentar su capital con un millón más de bolivianos, sobre el monto á que tiene derecho según la Ley de 15 de enero de 1900, pudiendo en su consecuencia, dicho Banco, emitir billetes hasta el ciento por ciento de su capital efectivo, en la forma, en la proporción, y en las épocas designadas por las leyes de 31 de marzo de 1900, 28 de septiembre de 1901 y por las demás referentes; quedando obligado á sujetarse á las leyes que en los sucesivo se dictaren.
