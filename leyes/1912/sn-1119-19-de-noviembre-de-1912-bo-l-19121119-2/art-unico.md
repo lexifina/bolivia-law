@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- La venta, arrendamiento o alquiler de bienes públicos, las obras o trabajos del mismo carácter, las empresas sostenidas por el Estado, los Departamentos o la Municipalidades, y en general, todos los servicios nacionales, departamentales o municipales que no sean directamente administrados, serán puestos en licitación y adjudicados, con garantías suficientes, al mejor postor o mediante propuestas en pliego cerrado, previa autorización legislativa correspondiente para los casos de venta de propiedad.
