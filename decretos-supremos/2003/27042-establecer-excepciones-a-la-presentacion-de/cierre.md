@@ -1,0 +1,4 @@
+# Cierre
+El Señor Ministro de Estado en el Despacho de Hacienda y el Contralor General de la República, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veintiún días del mes de mayo del año dos mil tres.
+Fdo. GONZALO SANCHEZ DE LOZADA, Isaac Maidana Quisbert Ministro Interino de RR. EE. y Culto, José Guillermo Justiniano Sandoval Ministro de la Presidencia e Interino de Minería e Hidrocarburos, Yerko Kukoc del Carpio, Freddy Teodovich Ortiz, Javier Comboni Salinas, Moira Paz Estenssoro, Jorge Torres Obleas, Hugo Carvajal Donoso, Oscar Larrain Sánchez Ministro Interino de Salud y Deportes, Juan Walter Subirana Suárez, Luis Carlos Sánchez Escobar Ministro Interino de Asuntos Campesinos, Indígenas y Agropecuarios.
