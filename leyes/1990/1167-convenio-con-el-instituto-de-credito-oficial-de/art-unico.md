@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Aprobar el Convenio de Crédito de 8 de junio de 1989, suscrito entre el Gobierno de España, representado por el Instituto de Crédito Oficial de España y el Gobierno de Bolivia representado por el Banco Central de Bolivia, por el cual España otorgó un préstamo de $us 3.400.000 (TRES MILLONES CUATROCIENTOS MIL 00/100 DOLARES AMERICANOS), autorizando mediante Decreto Supremo Nº 22211, de 2 de junio de 1989.
