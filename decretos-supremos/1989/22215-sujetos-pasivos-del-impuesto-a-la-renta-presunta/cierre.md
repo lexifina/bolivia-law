@@ -1,0 +1,3 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Finanzas y Asuntos Campesinos y Agropecuarios quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Fdo. VICTOR PAZ ESTENSSORO, Mary Carrasco Monje Min. Relaciones Exteriores a. i., Eduardo Pérez Beltrán, Alfonso Revollo Thenier, Fernando Romero Moreno, Ramiro Cabezas Masses, Enrique Ipiña Melgar, Alfonso Balderrama Maldonado, Luis Palenque Cordero Min. Energía e Hidrocarburos a. i., Luis A. Peña Rueda, Joaquin Arce Lema, Jaime Villalobos Sanjinés, José G. Justiniano Sandoval, , Roberto Roca Iriarte, Herman Antelo Laughlin, Walter Zuleta Roncal, Jaime Zegada Hurtado.
