@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Por causa de necesidad y utilidad públicas, autorízase a la Prefectura de Chuquisaca a expropiar la casa perteneciente a Teresa viuda de Sarabia y demás copropietarios, ubicada en la esquina formada por la calle Sucre y Plaza Mariano Serrano de Villa Serrano, capital de la Provincia Belisario con destino a la instalación de la Casa de Gobierno. El valor de la expropiación en el Presupuesto Departamental de Chuquisaca, encomendándose el trámite de la expropiación al Subprefecto de la misma Provincia.
