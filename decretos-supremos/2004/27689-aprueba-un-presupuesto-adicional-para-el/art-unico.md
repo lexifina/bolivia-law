@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se aprueba un presupuesto adicional para el Ministerio de Educación con recursos de crédito externo de Bs.30.291.200.- (TREINTA MILLONES DOSCIENTOS NOVENTA Y UN mil DOSCIENTOS 00/100 BOLIVIANOS), correspondiente a la Partida 25800 “Estudios e Investigaciones para Proyectos de Inversión”, para cumplir con las obligaciones contractuales que dicho Ministerio ha asumido con anterioridad, de conformidad a lo establecido en el Artículo 8 del Decreto Supremo Nº 27327.
+II. Los fondos utilizados para el cumplimiento de las obligaciones establecidas en el Parágrafo anterior, deberán enmarcarse a lo establecido en la Ley Nº 1178 - SAFCO, las normas vigentes a tiempo de contraer las obligaciones, y en su caso, a la normativa de los organismos financiadores, al Decreto Supremo Nº 27040 y al Decreto Supremo Nº 27328 relativo a los Procesos de Contratación de Bienes, Obras, Servicios Generales y de Consultoría.
