@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Empresa Nacional de Transporte Automotor ENTA, transferir la propiedad del camión Scania, modelo 112-H, con chasis 03352114 y motor 3040937 en favor de la Municipalidad de Yotala, departamento de Chuquisaca, gratuitamente sin ningún costo, con participación de la Dirección de Bienes de la Contraloria General de la República, que registrará ademas la transferencia conforme a ley.
