@@ -1,0 +1,5 @@
+# Cierre
+Comuníquese al Poder Ejecutivo para los fines constitucionales. Sala de sesiones del H. Congreso Nacional. La Paz, 17 de noviembre de 1947.
+M. Urriolagoitia.- A. Landivar Ribera.- A. Sarti, Senador Secretario. P. Saucedo Barbery, Senador Secretario.- P. Montaño, Diputado Secretario.- A. Camacho Pórcelr Diputado Secretario.
+Por tanto: en ejercicio de la facultad conferida por el Artfculo 79 de la Constitucion Politica del Estado, la promulgo para que se tenga y cumpla como Ley de la Républica. Palacio del Congreso Nacional, en la ciudad de La Paz, a los veinticuatro dias del mes de julio de mil novecientos cuarenta y ocho años.
+M. Urriolagoitia.- M. Mogro Moreno, Congresal Secretario.- A. Camacho Pórcel, Congresal Secretario.
