@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Concédese con arreglo al artículo 5°, atribución 6ª de la Constitucion, el pase al breve pontificio restituyendo la fiesta de la Bienaventurada Virjen María, Patrona de esta República, bajo el título del Carmelo el día propio, con observacion de ambos preceptos, i el diploma de induljencias suscrito por el Prior Jeneral del órden en la Capilla rotunda de esta Capital, con todas las induljencias i gracias espirituales.
