@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Elévase a rango de ley el Decreto Supremo Nº 19492, de 25 de mayo de 1983, que amplía los alcances del Decreto Supremo Nº 17350, de 21 de abril de 1980, a favor de la Confederación Sindical de Trabajadores en Radio y Televisión de Bolivia (COSTRATEB), estableciendo el recargo del 2% sobre facturación de avisos y publicidad difundidos por radio y televisión del país, con destino a la construcción de sedes sociales y campos deportivos.
