@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se fija en el Presupuesto Departamental de Cochabamba la siguiente partida:- Para la continuación de la obra de la cárcel pública en la ciudad de Cochabamba, el total del producto del impuesto sobre exportación de cueros no curtidos de ganado vacuno, que se calcula en Bs. 6,000 debiendo figurar la misma suma, en la sección de ingresos conforme á la ley sancionada.
