@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros quedan encargados en sus respectivos Despachos de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los once días del mes de diciembre de mil novecientos noventa y dos años.
+Fdo. JAIME PAZ ZAMORA, Ronald MacLean Abaroa, Carlos A. Saavedra Bruno, Gustavo Fernández Saavedra, Alberto Saenz Klinsky, Roberto Peña Rodriguez, Samuel Doria Medina Auza, Pablo Zegarra Arana, Olga Saavedra de Querejazu, Carlos Aponte Pinto, Roberto Camacho Sevillano Min. Export. y Competitividad Económica a. i., Eusebio Gironda Cabrera, Guillermo Cuentas Yañez Min. Previsión Social y S. Pública a. i., Alvaro Rejas Villarroel, Oswaldo Antezana Vaca Diez, Javier Villa Alvarez Min. Energía e Hidrocarburos a. i., Oscar Daza Márquez Min. Asuntos Urbanos a. i., José Luis Lupo Flores.
