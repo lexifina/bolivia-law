@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se destinan tres mil pesos de los productos de la aduanilla de Pelechuco para la construccion de un puente sobre el rio de Humanata, para que desde el 1° de noviembre próximo, se principie en el lugar mas adecuado que se designará en concurrencia del Gobernador de la provincia de Muñecas.
