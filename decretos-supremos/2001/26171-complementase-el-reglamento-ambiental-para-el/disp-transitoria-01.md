@@ -1,0 +1,2 @@
+# Artículo transitorio único
+Artículo transitorio Único.- Las empresas petroleras capitalizadas que a la fecha no hayan suscrito los respectivos Convenios para Pasivos Ambientales, tienen un plazo perentorio de dos meses a partir de la promulgación del presente Decreto Supremo para la suscripción de los mismos, pasados los cuales el Estado Boliviano tomará las medidas que el caso aconseje, a fin de asegurar que las empresas petroleras capitalizadas apliquen criterios homogéneos para la remediación de los pasivos ambientales.
