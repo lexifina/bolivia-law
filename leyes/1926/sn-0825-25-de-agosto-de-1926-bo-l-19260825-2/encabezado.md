@@ -1,0 +1,4 @@
+# Encabezado
+EL CONGRESO NACIONAL
+DECRETA:
+9
