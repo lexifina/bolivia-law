@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El producto del remate de la internacion de mercaderias de la República Arjentina al Departamento de Tarija, que según disposicion Suprema, debe hacerse en aquella Capital, se adjudica a la Junta Municipal de la de Concepcion, para que con su producto se proceda á la apertura de un camino por la vía mas cómoda y directa a la Provincia del Oran de aquella República.
