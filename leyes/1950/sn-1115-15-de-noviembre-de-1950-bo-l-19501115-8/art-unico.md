@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De los fondos provenientes del impuesto a la cerveza de la Ley de 19 de octubre de 1945 y recursos creados por Ley de 30 de diciembre de 1948 y otros impuestos que recauda la Prefectura del Departamento de La Paz, de la cuota parte que le corresponde a la Provincia Bautista Saavedra, de la gestión de 1950, destínase la suma de Bs. 400.000.-- (Cuatrocientos mil bolivianos), para la adquisición de un inmueble para Casa Municipal de la capital Charazani, así como para la refacción o reconstrucción de dicho inmueble que debe adquirirse.
