@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El Comité de Obras Públicas del Departamento del Beni queda autorizado para contratar empréstitos, con el aval del Banco Central de Bolivia en caso necesario, destinados a la ejecución de los planes y proyectos de desarrollo de este departamento bajo la garantía de los recursos creados mediante Decreto Supremo Nº 08794 de 11 de junio de 1969, elevado a Ley el 8 de septiembre del mismo año, previo informe favorable del Consejo Nacional de Desarrollo y Estabilización y presentación de los planes de trabajo.
