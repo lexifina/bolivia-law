@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Modifícase el artículo 13 de la ley de 4 de agosto del año en curso, en la siguiente forma: "Artículo 1° Se autoriza al Tesoro Departamental de Cochabamba para consignar en el presupuesto de la presente gestión, la partida de Bs. 250,000, - que se destina Bs. 200,000-- para obras de edificación y mejoras en los baños termales de Liriuni y Bs. 50,000.- para la construcción de puentes y refacción del camino, cantidades que serán tomadas del párrafo "C" Empréstito Ulen y Erlanger".
