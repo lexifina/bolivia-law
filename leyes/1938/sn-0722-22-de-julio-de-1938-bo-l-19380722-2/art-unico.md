@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se modifica el artículo 69 de la ley de 17 de febrero de 1932, en los siguientes términos: Los subsidios señalados en el artículo 1° y los que anualmente vote la municipalidad con destino al servicio de amortización e intereses del préstamo que se negocie conforme a esta ley, se depositarán en la institución bancaria que conceda dicho préstamo, y con ellos se atenderán los desembolsos correspondientes, con la sola intervención de la municipalidad de Tupiza.
