@@ -1,0 +1,11 @@
+# Artículo único
+Artículo Único.- Imputándose a las rentas generales de la presente gestión, se vota un crédito suplementario de dieciseis mil doscientos setenta y tres bolivianos, veintiseis centavos, destinado a reintegrar las siguientes partidas del servicio de Instrucción Pública del Presupuesto Nacional vigente: Capítulo 4° PÁRRAFO 3° Colegio Nacional "Sucre".
+| Por clases suplementarias de Instrucción Secundaría | Bs. 6,400. |
+| Para el pago de sueldos a los profesores de Contabilidad, Francés e Inglés | Bs. 6,000.-- - |
+| Para cubrir la deficiencia de sueldo fijado al profesor titular de gimnasia, conforme a la Suprema Resolución de 15 de septiembre de 1911 | " 700.-- - |
+| Sobresueldo de Bs. 33 33 al profesor titular Juan L. Galindo, por sus años de servicio | " 399.26 |
+| 2° sobresueldo a los profesores titulares Julio Paz, Wilge Rodríguez y Abel Aranibar por sus años de servicio, 40% a cada uno | " 1,440.-- -- |
+| CAPÍTULO 5°, PÁRRAFO 2° |
+| Colegio "Pichincha" |
+| Para pago de sueldo a los profesores de Francés e Inglés en los meses que desde la fecha faltan para terminar la gestión del presente año | " 1,333.-- -- |
+| Total | . .. .. .. .. Bs. 16,273.20 |
