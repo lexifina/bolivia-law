@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a lo establecido por el Artículo 59°, atribución 12a, de la Constitución Política del Estado, se aprueba la ratificación de Bolivia del Acuerdo sobre Extradición entre los Estados Parte del MERCOSUR, (Argentina, Brasil. Paraguay y Uruguay), la República de Bolivia y la República de Chile, suscrito en la ciudad de Río de Janeiro, Brasil, el 10 de diciembre de 1998.
