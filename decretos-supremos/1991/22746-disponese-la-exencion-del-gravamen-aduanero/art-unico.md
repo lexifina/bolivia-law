@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Dispónese la exención del gravamen aduanero consolidado, GAC, a toda importación de bienes que se efectúe para el cumplimiento específico del Convenio de cooperación técnica no reembolsable, suscrito por el Ministerio de Minería y Metalurgia con el Banco Interamericano de Desarrollo, BID, el 28 de febrero de 1990 para el programa de adiestramiento en la investigación de recursos auro argentíferos en rocas volcánicas.
