@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59°, atribución 5º, de la Constitución Política del Estado, apruébase el Contrato de Crédito 749-P, suscrito entre la República de Bolivia y el Banco Mundial el 22 de abril de 1999, en la ciudad de Viena, Austria, por la suma de hasta CINCO MILLONES 00/100 DOLARES AMERICANOS ($US. 5.000.000.-), para financiar el Proyecto Inversión Rural Participativa, a ser ejecutada por el Fondo de Desarrollo Campesino.
