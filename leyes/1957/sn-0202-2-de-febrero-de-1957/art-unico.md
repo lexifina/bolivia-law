@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Elévase a rango de ley el Decreto Supremo Nº 4162 dictado en fecha 7 de septiembre de 1955, por el que se autoriza a la Prefectura del Departamento de Cochabamba la expropiación de la casa de propiedad del señor Fructuoso Ramos, ubicada en la calle Perú Nº 128 de dicha capital, con destino a Sede Social y Hogar del Sindicato de Canillitas. Comuniquése al Poder Ejecutivo para los fines constitucionales.
