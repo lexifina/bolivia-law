@@ -1,0 +1,3 @@
+# Cierre
+Es dado en el Palacio de Gobierno de la ciudad de La Paz veintiséis días del mes de julio del año dos mil dos.
+Fdo. ENRIQUE TORO TEJADA, PRESIDENTE INTERINO DE LA REPUBLICA, Ana Maria Solares Gaité MINISTRO INTERINO DE RR. EE. Y CULTO, Alberto Leytón Avilés, José Luis Lupo Flores, Oscar Guilarte Luján, Jacques Trigo Tejada, Carlos Alberto Goitia Caballero, Abel Martínez Mrden MINISTRO INTERINO DE DESARROLLO ECONOMICO, Amalia Anaya Jaldín, Enrique Paz Argandoña, Juan Antonio Chahin Lupo, Walter Núñez Rodríguez, Ramiro Cavero Uriona, Claudio Mansilla Peña, Xavier Nogales Iturri, Hernán Terrazas Ergueta, Tomasa Yarhui Jacome.
