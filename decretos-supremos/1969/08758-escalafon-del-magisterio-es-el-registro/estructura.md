@@ -1,0 +1,11 @@
+# Estructura
+Capítulo PRIMERO: Generalidades  [Artículo 1]
+Capítulo SEGUNDO: Categorías, clases y períodos  [Artículo 7]
+Capítulo TERCERO: Inscripción e el escalafón  [Artículo 15]
+Capítulo CUARTO: Docencia y cargos jerárquicos  [Artículo 18]
+Capítulo CUARTO: Evaluación y promociones  [Artículo 29]
+Capítulo QUINTO: Organismos de evaluacion  [Artículo 33]
+Capítulo SEXTO: Remuneraciones  [Artículo 34]
+Capítulo SEPTIMO: Disposiciones transitorias  [Artículo 36]
+Nivel pre - primario y primario  [Artículo 42]
+Nivel medio  [Artículo 42]
