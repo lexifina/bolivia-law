@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase a la prefectura del departamento de La Paz para que, en conformidad a la ley de 19 de noviembre de 1912, venda en pública subasta los terrenos que hubieren quedado sobrantes de la compra que se hizo efectiva para la urbanización de la villa de obrajes, capital de la provincia Murillo; debiendo emplear su producto, exclusivamente, en la provisión del servicio de aguas potables para dicha capital.
