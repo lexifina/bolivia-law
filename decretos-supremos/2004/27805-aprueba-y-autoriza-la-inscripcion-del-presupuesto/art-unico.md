@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba y autoriza la inscripción del Presupuesto Adicional de la Partida 25200 “Estudios e Investigaciones”, por Bs.- 496.700.- (CUATROCIENTOS NOVENTA Y SEIS mil novecientos 00/100 BOLIVIANOS), a favor del Programa de Apoyo a la Gestión Descentralizada - DANIDA del Ministerio Sin Cartera Responsable de Participación Popular, financiado con recursos de Cooperación de la Embajada Real de Dinamarca.
