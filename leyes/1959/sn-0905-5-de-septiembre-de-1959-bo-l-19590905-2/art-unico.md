@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se complementa el Artículo 212 de la Ley Orgánica del Ejército de 22 de enero de 1927, con un tercer inciso que dirá: “c) A falta de los herederos anteriormente enumerados, la pensión recaerá también en el padre, siempre que éste por razones de edad o inhabilidad física se encuentre imposibilitado de trabajar y carezca de bienes, rentas o deudos obligados a su mantención conforme a Ley”
