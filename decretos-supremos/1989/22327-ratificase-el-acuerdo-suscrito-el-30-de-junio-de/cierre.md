@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Minería y Metalurgia así como de Planteamiento y Coordinación quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en la ciudad de La Paz, a los veintiocho días del mes de septiembre de mil novecientos ochenta y nueve años.
+Fdo. LUIS OSSIO SANJINES, Presidente Constitucional Interino de la República, Carlos Iturralde Ballivián, Guillermo Capobianco Rivera, Mario Catacora Landivar Min. de la Presidencia de la República a. i., Enrique García Rodríguez, Hector Ormachea Peñaranda, L. Fernando Terrazas Salas Min. Finanzas a. i., Mariano Baptista Gumucio, Guido Céspedes Argandoña. Willy Vargas Vacaflor, Mario Paz Zamora, Oscar Zamora Medinacelli, Mauro Bertero Gutiérrez, Walter Soriano Lea Plaza, Enrique Prada Abasto, Angel Zannier Claros, Luis González Quintanilla, Manfredo Kempff Suárez, Guillermo Fortún Suárez.

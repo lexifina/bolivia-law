@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Ratifícase el acuerdo suscrito el 30 de junio de 1989 por el Ministro de Minería y Metalurgia con el Fondo Rotatorio de las Naciones Unidas para la exploración de los Recursos Naturales, UNRFNRE, con el número BOL/88/NO1, con objeto que este último realice labores de exploración de los recursos mineros dentro las concesiones de la Corporación Minera de Bolivia, COMIBOL, ubicadas en el área de Ulla Ulla Suches en la provincia Franz Tamayo, departamento de La Paz.
