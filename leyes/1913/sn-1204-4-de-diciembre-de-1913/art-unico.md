@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con los dispuesto por el artículo 52, atribución 13.a de la Constitución Política del Estado; amnistíase a las personas que han sido enjuiciadas por el choque político que tuvo lugar en el pueblo de Tapacarí, del Departamento de Cochabamba, el 20 de abril del año próximo pasado, con motivo de la elección de representantes, efectuada en mayo del indicado año.
