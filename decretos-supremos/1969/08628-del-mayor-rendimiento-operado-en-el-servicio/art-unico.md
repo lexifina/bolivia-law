@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Del mayor rendimiento operado en el Servicio Postal durante la gestión de 1968, destínase la suma de CIENTO OCHENTA mil novecientos SETENTA Y DOS PESOS BOLIVIANOS ($b.180.972.-) para la concesión de una compensación a favor del personal de Correos de la República que presta servicios en las oficinas centrales, en forma análoga a reconocimientos de pago efectuados en gestiones anteriores, por trabajo extraordinario realizado con motivo de las fiestas de Navidad y Año Nuevo.
