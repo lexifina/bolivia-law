@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aclara y complementa el Artículo 1º de la Ley de 2 de noviembre de 1950, disponiendo que el impuesto de diez centavos sobre pie cuadrado de madera extranjera que se importa al Departamento de La Paz, comprende a las maderas no manufacturadas y sin cepillar, enchapes y venestas del Grupo 16 de Arancel Aduanero de Importaciones vigente, comprendiendo expresamente los párrafos 189, 191, 193 y 194.
