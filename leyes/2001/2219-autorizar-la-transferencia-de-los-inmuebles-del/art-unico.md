@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En aplicación del Artículo 59°, inc. 7° de la Constitución Política del Estado, y al estar bajo la tuición del Ministerio de Hacienda autorizar la transferencia, a título gratuito, de los inmuebles del ex Banco del Estado, a favor de los Gobiernos Municipales de Tupiza, Primera Sección Municipal de la Provincia de Sud Chichas y Villazón, Primera Sección de la Provincia Modesto Omiste del Departamento de Potosí.
