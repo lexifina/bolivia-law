@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59°, atribución 5º de la Constitución Política del Estado, apruébase el Contrato de financiamiento reembolsables en forma de adelantos, a ser suscrito entre la República de Bolivia y la Asociación Internacional de Fomento (AIF), por un monto global agregado de hasta $us. 10.000.000.- destinados a consolidar el financiamiento de la fase inicial de la preparación de Proyectos. Dicho monto incluye operaciones individuales que pueden ascender hasta $us. 1.500.000.-
