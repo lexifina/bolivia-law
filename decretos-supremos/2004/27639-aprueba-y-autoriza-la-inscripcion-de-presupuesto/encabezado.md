@@ -1,0 +1,11 @@
+# Encabezado
+CARLOS D. MESA GISBERT
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que el Artículo 7 de la Ley Nº 2627 de 30 de diciembre de 2003, señala que el Resultado Fiscal en cada presupuesto institucional se calculará en base al resultado fiscal (superávit/déficit) y su participación e incidencia en el resultado fiscal global del presupuesto General de la Nación 2004.
+- Que según el Artículo 8 del Decreto Supremo Nº 27327 de 31 de enero de 2004, se establece la reducción del gasto en consultorías independientemente de la fuente de financiamiento, especificando que corresponde un 10% de reducción para las partidas 25200 “Estudios e Investigaciones”, 25800 “Estudios e Investigaciones para Proyectos de Inversión” y 46200 “Estudios y Proyectos para Inversión para Construcciones de Bienes de Dominio Público” del PGN, aprobado para la presente gestión fiscal, debiéndose cualquier incremento en las referidas partidas aprobarse mediante Decreto Supremo.
+- Que en fecha 3 de diciembre de 2003, se ha suscrito el Convenio Marco entre la Embajada Real de los Países Bajos y los Ministerios de Desarrollo Sostenible y de Hacienda con el objetivo de fortalecer al Ministerio de Desarrollo Sostenible, adecuando su organización a los recientes cambios y desarrollar su capacidad para implementar una política de desarrollo sostenible que transversalice los temas de sostenibilidad y equidad de género en las políticas nacionales y sectoriales del Gobierno Nacional, Departamental y Municipal.
+- Que el Convenio establece dos fases la Fase I - De Arranque por un monto de $us.483.500.- y la Fase II por un monto de $us.5.016.500.-, para lo cual el Ministerio de Desarrollo Sostenible, debe proceder a inscribir un presupuesto por Bs.3.827.649,76.-, de los cuales Bs.2.470.881.- corresponden a la partida 25200 “Estudios e Investigaciones”, en favor del Proyecto de Fortalecimiento “Programa de Fortalecimiento Institucional del MDS”, financiado con recursos de donación externa provenientes del Gobierno de Holanda.
+- Que en cumplimiento al Artículo 7 de la Ley Nº 2627, el Consejo Nacional de Política Económica y Social - CONAPES, en fecha 15 de julio del presente año, mediante Resolución Nº 44/2004, aprueba la inscripción de presupuesto adicional para el Ministerio de Desarrollo Sostenible.
+EN CONSEJO DE GABINETE,
+DECRETA:
