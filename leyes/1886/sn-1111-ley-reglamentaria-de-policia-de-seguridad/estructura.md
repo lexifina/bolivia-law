@@ -1,0 +1,10 @@
+# Estructura
+Capítulo 1: Disposiciones generales  [Artículo 1]
+Capítulo 2: De los funcionarios de policía  [Artículo 4]
+Capítulo 3: Atribuciones generales de policía  [Artículo 7]
+Capítulo 4: Atribuciones generales de los agentes de policía  [Artículo 8]
+Capítulo 5: De la policía de garantía personal  [Artículo 14]
+Capítulo 6: De la policía de seguridad real  [Artículo 36]
+Capítulo 7: De la policía de las cárceles  [Artículo 47]
+Capítulo 8: De las penas de policía  [Artículo 57]
+Capítulo 9: Disposiciones comunes  [Artículo 63]
