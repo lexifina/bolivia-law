@@ -1,0 +1,2 @@
+# Título V: De las disposiciones transitorias y finales, Artículo 12
+Artículo 12°.- Se abroga el Código de Minería de 7 de mayo de 1965, la Ley Nº 1243 de 11 de abril de 1991 y la Ley Nº 1297 de 27 de noviembre de 1991. Derógase los artículos 154º, 155º y 156º y en lo concerniente a asuntos relacionados con actividades mineras los artículos 33o, 37o, 55o inciso 4), 60, 108, 277, 283 y 284 de la Ley de Organización Judicial. Quedan abrogadas también todas las leyes, decretos leyes, decretos supremos y demás disposiciones contrarias al presente Código.

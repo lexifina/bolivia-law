@@ -1,0 +1,2 @@
+# Título V: De las disposiciones transitorias y finales, Artículo 9
+Artículo 9°.- El Poder Ejecutivo establecerá mediante reglamento la fecha de aplicación, no más tarde del 1° de octubre de 1997, los formularios de declaración impositivos adecuados a la naturaleza de sus operaciones y las deducciones adicionales a las establecidas con carácter general en las disposiciones legales vigentes, aplicables al Impuesto sobre las Utilidades de las Empresas, para aquellos pequeños productores mineros, cuya determinación será establecida en reglamento.
