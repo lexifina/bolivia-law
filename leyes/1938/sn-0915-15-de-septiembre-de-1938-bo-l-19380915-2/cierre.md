@@ -1,0 +1,9 @@
+# Cierre
+Comuníquese al Poder Ejecutivo para los fines constitucionales.
+Sala de sesiones de la H. Convención Nacional. Paz, 12 de septiembre de 1938.
+P. Riverín.- A. Landivar Z.- J. Lijerón Rodríguez, Convencionales Secretarios.
+Por tanto, : la promulgo para que se tenga y cumpla como ley de la república.
+Palacio de Gobierno de la ciudad de La Paz, a los 15 días del mes de septiembre de 1938 años.
+Tcnl. G. Busch.- F. M. Rivera.
+Es conforme:
+Ayudante Gral.
