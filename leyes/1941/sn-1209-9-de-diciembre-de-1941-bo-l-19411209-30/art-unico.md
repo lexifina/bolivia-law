@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- A partir de la fecha de la promulgación de la presente ley, las importaciones de cemento Romano Portland, Hidráulico, Clinker y análogo de la partida 230 del Arancel de importaciones vigente, quedan liberados de todo impuesto, mientras las fábricas nacionales puedan abastecer las necesidades del consumo, autorizándose al Poder Ejecutivo para suspender los efectos de esta ley cuando la producción nacional legue a cubrir dicha demanda.
