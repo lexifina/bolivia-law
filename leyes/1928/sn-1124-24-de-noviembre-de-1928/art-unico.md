@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Sobre fondos generales de la presente gestión económica se vota la suma de cuatro mil bolivianos(Bs. 4.000.-- -) para la reparación del puente sobre el río Morochaca, en la provincia de Chayanta y dos mil bolivianos (Bs. 2.000.-- -) para terminar la construcción del puente sobre el río de Lope -Mendoza, a fin de facilitar el servicio permanente de automóviles entre Cochabamba y Totora por la vía de Montepunco.
