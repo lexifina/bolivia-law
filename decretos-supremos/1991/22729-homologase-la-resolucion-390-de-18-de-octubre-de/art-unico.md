@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Homológase la resolución 390 de 18 de octubre de 1,985 de la Junta Superior de Decisiones de la Corporación del Seguro Social Militar, COSSMIL, aprobándose las diligencias cumplidas y la compra definitiva del referido inmueble de Maria Lino Mérida efectuada por COSSMIL con destino a su Hospital militar en la ciudad de Santa Cruz de la Sierra e inscrita en el Registro de Derechos Reales bajo la partida 92, folio 92, libro primero de propiedad de esa capital, año 1,989.
