@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Tesoro General de la Nación a desembolsar recursos financieros para proyectos de inversión e infrestructura económica y social inscritos en el presupuesto general de la nación, a cuenta de los recursos netos resultantes de la venta de Yacimientos Petrolíferos Fiscales Bolivianos residual, durante el periodo fiscal de 1999. Una vez obtenidos los recursos netos de la venta de YPFB, éstos deben compensar los recursos financieros desembolsados por el Tesoro General de la Nación, señalados anteriormente.
