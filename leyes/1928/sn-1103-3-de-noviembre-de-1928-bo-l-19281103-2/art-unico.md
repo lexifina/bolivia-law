@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Sobre fondos generales del Presupuesto Departamental de Santa Cruz vigente, se vota la suma de un mil bolivianos (Bs. 1.000.- ), destinados a subvencionar la exhibición de las películas filmadas por don Antonio Velasco Franco, sobre las regiones orientales de la República. Estas exhibiciones se realizarán en las ciudades de Cochabamba, Oruro, Potosí, Tarija, la Paz y Sucre.
