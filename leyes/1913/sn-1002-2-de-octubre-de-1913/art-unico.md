@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase el Protocolo suscrito en 17 de junio del presente año, por el Enviado Extraordinario y Ministro Plenipotenciario de Bolivia, señor Severo F. Alonso, y el Excmo. Ministro de Relaciones Exteriores de la República Argentina, señor Ernesto Bosch, relativo a dejar sin efecto las convenciones ferroviarias de 30 de junio de 1904, II de diciembre de 1902, 16 de febrero de 1906 y 18 de mayo de 1907.
