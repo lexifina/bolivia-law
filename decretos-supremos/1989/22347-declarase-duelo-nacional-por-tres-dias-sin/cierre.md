@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de la Presidencia de la República y Desarrollo Laboral, quedan encargados de la ejecución y cumplimiento del presente Decreto.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veinticinco días del mes de octubre de mil novecientos ochenta y nueve años.
+Fdo. JAIME PAZ ZAMORA, Carlos Iturralde Ballivián, Gustavo Fernández Saavedra, Héctor Ormachea Peñaranda, Juan Carlos Rivero Min. de Planeamiento a. i., José Vasquez Blacud Min. Transportes a. i., Oscar Zamora Medinacelli, Wálter Soriano Lea Plaza, Angel Zannier Claros, Elena Velasco de Urresti, Luís Gonzáles Quintanilla, Raúl Loayza Montoya Min. Interior a. i., Edgar Schwarz de Achá Min. Finanzas a. i., Renato Rodríguez Min. Educación a. i., Guido Céspedes Argandoña, Mario Paz Zamora, David Montecinos H. Min. AA. CC. a. i., Manfredo Kampff Suárez, Guillermo Fortún Suárez.
