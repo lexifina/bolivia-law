@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Finanzas, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los treinta días del mes de julio de mil novecientos noventa y tres años.
+Fdo. LUIS OSSIO SANJINES PRESIDENTE CONSTITUCIONAL INTERINO DE LA REPÚBLICA, Roberto Peña Rodriguez Min. RR. EE. y Culto, a. i., Carlos A. Saavedra Bruno, Alberto Saenz Klinsky, Mario Catacora Landívar Min. Presidencia de la República a. i., Samuel Doria Medina Auza, Pablo Zegarra Arana, Emma Navajas de Alandia, Carlos Aponte Pinto, Fernando Campero Prudencio, Eusebio Gironda Cabrera, Carlos Dabdoub Arrien, Alvaro Rejas Villarroel, Oswaldo Antezana Vaca Diez, Herbert Muller Costas, José Luis Lupo Flores, Germán Velasco Cortéz.
