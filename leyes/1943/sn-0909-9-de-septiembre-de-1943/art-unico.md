@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se libera de todo impuesto y derechos nacionales, departamentales y municipales la internación de materiales de construcción destinados a la restauración de la Casa Nacional de Moneda de Potosí declarada por ley "Monumento Nacional", a cargo de la Sociedad Geográfica y de Historia "Potosí". El Ministro de Hacienda intervendrá en cada caso, ejerciendo estricta vigilancia.
