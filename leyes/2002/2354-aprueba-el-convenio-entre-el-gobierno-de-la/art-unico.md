@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con la atribución conferida por el Artículo 59º, numeral 12º, de la Constitución Política, del Estado, se aprueba el “Convenio entre el Gobierno de la República de Bolivia y el Gobierno de la República de Colombia para la recuperación de Bienes Culturales y Otros Específicos, Robados, Importados o Exportados Ilícitamente”, suscrito en la ciudad de La Paz, el 20 de Agosto de 2001.
