@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59, atribución 51ava. de la Constitución Política del Estado, apruébase el Convenio de Crédito suscrito entre la República de Bolivia y la Asociación Internacional de Fomento (AIF), el día 27 de abril de 1998 en la ciudad de París, Francia, por un monto de varias monedas equivalentes a DIECIOCHO MILLONES QUINIENTOS MIL DERECHOS ESPECIALES DE GIRO (DEG. 18.500.000.-) destinados al Proyecto de Asistencia de Emergencia “El Niño”.
