@@ -1,0 +1,6 @@
+# Encabezado
+JUAN LECHÍN OQUENDO
+VICEPRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA Y PRESIDENTE DEL H. CONGRESO NACIONAL
+Por cuanto, el Honorable Congreso Nacional ha sancionado la siguiente Ley:
+EL CONGRESO NACIONAL,
+DECRETA:
