@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Superintendencia de Hidrocarburos a otorgar Licencia de Operación a la Empresa Air BP Bolivia S. A., para que preste el servicio de provisión de jet fuel y gasolina de aviación a las Agencias responsables que desarrollan actividades de lucha contra el narcotráfico de acuerdo a los Fondos Suplementarios de Asistencia Extranjera, previo el cumplimiento de los requisitos legales, técnicos y administrativos que sean requeridos por la entidad reguladora, mediante Resolución Administrativa.
