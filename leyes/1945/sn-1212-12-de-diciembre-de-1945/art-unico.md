@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Con cargo al fondo destinado a Publicaciones en el Servicio de Educación del Presupuesto General de la Nación para 1946, el Supremo Gobierno reeditará el libro "El Dorado Boliviano" del escritor nacional don Medardo Chávez y "Moxos y Chiquitos" de don Gabriel René Moreno, debiendo dicha obra ser distribuída a los establecimientos e instituciones educacionales y culturales de todo el país.
