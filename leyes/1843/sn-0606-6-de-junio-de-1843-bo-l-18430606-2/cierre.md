@@ -1,0 +1,3 @@
+# Cierre
+En fé de lo cual, nos los infrascritos ministros mediador de la República de Chile y ministros Plenipotenciarios de las partes contratantes, firmamos el presente tratado de paz y amistad, refrendado por nuestros Secretarios y sellado con nuestros sellos respectivos, en la ciudad de Puno á los siete dias del mes de Junio del año del Señor de mil ochocientos cuarenta y dos - Lugar del sello -
+Ventura Lavalle, Manuel Romero, Secretario de la Legacion mediadora.- Lugar del sello, Hilarion Fernandez, Manuel Buitrago, Secretario de la Legacion Boliviana - Lugar del sello - Francisco Javier Mariátegui, José María Seguin - Secretario de la Legacion Peruanas.
