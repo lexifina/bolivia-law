@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al artículo 59, atribución 12º de la Constitución Política del Estado, se aprueba y ratifica la adhesión al Convenio sobre Arreglo de diferencias Relativas a Inversiones entre Estados y Nacionales de otros Estados suscrito el 18 de marzo de 1965 en Washington por los Estados Miembros del Banco Internacional de Reconstrucción y Fomento, al cual Bolivia se adhirió en fecha 3 de mayo de 1991.
