@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Cuando se solicite posesión en la forma establecida por el artículo 47 de la Ley de 27 de Diciembre de 1882, se señalará día y hora para la diligencia. Cuando alguno se opusiere alegando la posesión actual, á título de dueño o usufructuario, el Juez Instructor recibirá la causa á prueba con el término perentorio de ocho días, común á las partes; vencido el cual pronunciará sentencia al tercero día, ministrando la posesión al que la solicitó, ó manteniendo en ella al que justificare mayor derecho.
