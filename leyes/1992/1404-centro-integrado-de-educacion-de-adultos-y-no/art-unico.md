@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Poder ejecutivo, la transferencia con carácter gratuito, del inmueble (galpones) de propiedad del Banco Minero de Bolivia ubicado en la Avenida Sud Chichas del departamento de Potosí, a favor del Ministerio de Educación y Cultura, con destino al funcionamiento del Centro Integrado de educación de Adultos y No Formal “JUAN JUSTO ARANO”, dependiente de la Dirección Regional de Educación Urbana de Tupiza.
