@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- La suma de veinte mil bolivianos consignada en el ítem 2, párrafo 7o, capítulo único del Servicio de Fomento del Presupuesto Nacional de 1918, que no ha sido erogada en dicha gestión, se destina al trabajo del camino entre Achacachi y Sorata. Estos fondos se entregarán a la Prefectura del departamento de La Paz, para su inversión conforme a la ley de 24 de noviembre de 1913.
