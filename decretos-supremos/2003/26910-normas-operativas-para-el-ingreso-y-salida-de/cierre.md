@@ -1,0 +1,4 @@
+# Cierre
+Los Señores Ministros de Estado en los Despachos de Defensa Nacional; Hacienda; Desarrollo Económico y; Comercio Exterior e Inversión, quedan encargados de ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de Sucre, a los tres días del mes de enero del año dos mil tres.
+Fdo. GONZALO SANCHEZ DE LOZADA, Carlos Saavedra Bruno, Manuel Suarez Avila Ministro Interino de la Presidencia, Alberto Gasser Vargas, Freddy Teodovich Ortiz, Gina Luz Mendez Hurtado, José Guillermo Justiniano Sandoval, Julio Loayza Cossio Ministro Interino de Hacienda, Oscar Farfán Mealla, Arturo Liebers Baldivieso, Luis Fernando Peredo Ministro Interino de Comercio Exterior e Inversión, José Barragán Bauer Ministro Interino de Vivienda y Servicios Básicos, Isaac Maidana Quisbert, Javier Torres Goitia Caballero, Jaime Navarro Tardio, Fernando Illanes de la Riva, Hernán Paredes Muñoz, Javier Suárez Ramírez, Silvia Amparo Velarde Olmos.
