@@ -1,0 +1,15 @@
+# Cierre
+Comuníquese al Poder Ejecutivo, para los fines constítucionales.
+Sala de seciones del Congreso Nacional.
+La paz, 13 de abril de 1929.
+A. S. SAAVEDRA.
+CONSTANTINO CARRIÓN V.
+Antonio L. Velasco, S. S.
+Octavio O'Connor d'Árlach. D. S.
+Ernesto Prudencio, D. S.
+Por tanto, la promulgo para que se tenga y cumpla como ley de la República.
+Palacio de Gobierno, en la ciudad de La Paz, a los 23 días del mes de abril de 1929 años.
+H. SILES.
+V. Sánchez Peña.
+Es conforme:
+R. Parada Suárez, Oficial Mayor de Hacienda.
