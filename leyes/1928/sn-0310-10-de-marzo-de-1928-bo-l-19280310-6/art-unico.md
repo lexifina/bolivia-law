@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Elévase a la categoría de ley la resolución suprema de 23 de febrero de 1928, referente a computar los plazos establecidos en la concesión otorgada mediante resolución suprema de 2 de junio de 1923 a The Bolivia Oil & Land Syndicate Limited, desde el 19 de abril de 1926, fecha del depósito de garantía de cien mil bolivianos efectuado por la Compañía en la Legación de Bolivia en Londres.
