@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se dispone que el Tesoro General de la Nación asumirá el pasivo del Banco Minero de Bolivia hasta la suma de TRESCIENTOS NOVENTA Y TRES mil SEISCIENTOS SETENTA Y CINCO 29/100 DOLARES AMERICANOS ($US.393.675.29), valor del avalúo pericial, por concepto de cobertura de la transferencia del inmueble mencionado de propiedad del Banco Minero de Bolivia, en liquidación, ubicado en la ciudad de Oruro, en favor de la Universidad Técnica de la citada ciudad.
