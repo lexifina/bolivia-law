@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba las Modificaciones Presupuestarias Gestión 2004, por un total de Bs.1.740.051.- (UN MILLON novecientos CUARENTA mil CINCUENTA Y UN 00/100 BOLIVIANOS) de recursos provenientes del incremento de Regalías, a favor de la Prefectura del Departamento de Tarija para incrementar las Partidas 25800 “Estudios e Investigaciones para Proyectos de Inversión” y 46200 “Estudios y Proyectos para Inversión para Construcciones de Bienes de Dominio Público”, de acuerdo al anexo adjunto y, de conformidad al Artículo 8 del Decreto Supremo Nº 27327.
