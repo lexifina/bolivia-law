@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase a la Junta Municipal de Mizque, para que pueda vender en pública subasta los sitios solares que posee en la plaza "Independencia" y en la calle "6 de agosto" y "Lucas Mendoza de la Tapia", aplicando su producto a la reparación de la casa consistorial y del cementerio público de la ciudad de Mizque. Igual autorización se le concede para la venta de la propiedad "Miraflores", cuyo producto se empleará en la reparación del edificio del Hospital de la misma ciudad.
