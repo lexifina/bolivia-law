@@ -1,0 +1,11 @@
+# Estructura
+Capítulo I: Finalidades y principios rectores de la defensa publica  [Artículo 1]
+Capítulo II: Disposiciones generales  [Artículo 4]
+Capítulo III: Estructura y atribuciones  [Artículo 13]
+Capítulo IV: De los defensores publicos  [Artículo 20]
+Capítulo V: De la Secretaria General  [Artículo 24]
+Capítulo VI: Del personal auxiliar tecnico  [Artículo 26]
+Capítulo VII: De las personas que tienen derecho a la defensa publica  [Artículo 28]
+Capítulo VIII: Del regimen disciplinario  [Artículo 35]
+Capítulo IX: Disposiciones finales  [Artículo 38]
+Capítulo X: Disposiciones transitorias  [Artículo 41]
