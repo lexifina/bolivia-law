@@ -1,0 +1,12 @@
+# Estructura
+Título I: Generalidades  [Artículo 1]
+  Capítulo I: Objetivo y ámbito de aplicación  [Artículo 1]
+  Capítulo II: Ejecución presupuestaria  [Artículo 4]
+Título III: Régimen presupuestario en servicios personales y deuda pública  [Artículo 30]
+  Capítulo I: Régimen presupuestario en servicios personales  [Artículo 30]
+  Capítulo II: Régimen presupuestario de la deuda pública  [Artículo 33]
+Título III: Régimen de evaluación, cierre presupuestario, elaboracion y presentación de los estados financieros de la administración central  [Artículo 37]
+  Capítulo I: Evaluación de la ejecución presupuestaria  [Artículo 37]
+  Capítulo II: Cierre de ejecucion presupuestaria y contable  [Artículo 40]
+  Capítulo III: Elaboración y presentación de los estados financieros de la administración central  [Artículo 42]
+Título IV: Otras normas  [Artículo 45]
