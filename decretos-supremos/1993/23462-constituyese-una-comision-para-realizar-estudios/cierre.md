@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Trabajo y Desarrollo Laboral, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en Palacio de Gobierno de la ciudad de La Paz, al primer día del mes de abril de mil novecientos noventa y tres años.
+Fdo. LUIS OSSIO SANJINES, Presidente Constitucional Interino de la Republica, Roberto Pacheco Hertzog Min. RR. EE. y Culto a. i., Marco Antonio Oviedo Huerta Min. Interior Migración Justicia y Defensa Social a. i. Gustavo Fernández Saavedra, Alberto Saenz Klinsky, Roberto Peña Rodriguez, Flavio Escóbar Llanos Min. Planeamiento y Coordinación a. i. Mario Requena Min. Finanzas a. i., Abigail Pérez Medrano Min. de Educación y Cultura a. i., Carlos Aponte Pinto, Fernando Campero Prudencio, Eusebio Gironda Cabrera, Carlos Dabdoub Arrien, Alvaro Rejas Villarroel, Oswaldo Antezana Vaca Diez, Herbert Muller Costas, Fernando Kieffer Guzmán, José Luis Lupo Flores.
