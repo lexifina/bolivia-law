@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Relaciones Exteriores y Culto, Finanzas, Planeamiento y Coordinación, Asuntos Urbanos, Asuntos Campesinos y Agropecuarios y Energía e Hidrocarburos, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los trece días del mes de septiembre de mil novecientos ochenta y nueve años.
+Fdo. JAIME PAZ ZAMORA, Carlos Iturralde Ballivian, Guillermo Capobianco R., Gustavo Fernandez Saavedra, Hector Ormachea Peñaranda, David Blanco Zabala, Enrique Garcia Rodríguez, Mariano Baptista Gumucio, Willy Vargas Vacaflor, Guido Céspedes Argandoña, Oscar Zamora Medinacelli, Mario Paz Zamora, Walter Soriano Lea Plaza, Hernán Zeballos Ministro de Asuntos Campesinos a. i., Angel Zannier Claros, Enrique Prada Abasto, Manfredo Kempff Suárez, Luís Gonzáles Quintanilla, Guillermo Fortún Suárez.
