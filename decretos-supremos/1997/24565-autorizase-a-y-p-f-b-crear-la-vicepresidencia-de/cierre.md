@@ -1,0 +1,3 @@
+# Cierre
+Es dado en el Palacio de Gobierno de la ciudad de La Paz a los nueve días del mes de abril de mil novecientos noventa y siete años,
+FDO. GONZALO SANCHEZ DE LOZADA, Victor Rico Frontaura, MIN. SUPLENTE DE RR. EE Y CULTO, Victor Hugo Canelas Zannier, Alfonso Erwin Kreidler Guillaux, Rudy Araujo Medinacelli, MINISTRO SUPLENTE DE LA PRESIDENCIA, René Oswaldo Blattmann Bauer, Gonzalo Afcha de la Parra, MINISTRO SUPLENTE DE HACIENDA. Oscar Sandoval Morón, MINISTRO SUPLENTE DE DESARROLLO HUMANO, Moisés Jarmúsz Levy, Alberto Vargas Covarrubias. Mauricio Antezana Villegas, Alfonso Revollo Thenier, Jorge Berindougue Alcocer. MINISTRO SUPLENTE SIN CARTERA RESPONSABLE DE DESARROLLO ECONOMICO.
