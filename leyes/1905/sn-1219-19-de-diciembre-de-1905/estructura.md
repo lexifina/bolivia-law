@@ -1,0 +1,5 @@
+# Estructura
+PROCEDIMIENTO CIVIL  [Artículo 8]
+APELACIONES  [Artículo 16]
+PROCEDIMIENTO CRIMINAL  [Artículo 25]
+CÓDIGO PENAL  [Artículo 28]
