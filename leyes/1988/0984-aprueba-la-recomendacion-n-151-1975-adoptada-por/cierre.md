@@ -1,0 +1,7 @@
+# Cierre
+Comuníquese al Poder Ejecutivo para fines constitucionales.
+Es dada en la Sala de Sesiones del Honorable Congreso Nacional, a los ocho días del mes de febrero de mil novecientos ochenta y ocho años.
+Fdo. H. Ciro Humboldt Barrero.- PRESIDENTE HONORABLE SENADO NACIONAL.- H. Walter Soriano Lea Plaza.- PRESIDENTE HONORABLE CAMARA DE DIPUTADOS.- H. Oscar Lazcano Henry.- SENADOR SECRETARIO.- H. Alfredo Cuellar Vargas.- SENADOR SECRETARIO.- H. Gonzalo Simbrón García.- DIPUTADO SECRETARIO.- H. Fernando Kieffer G.- DIPUTADO SECRETARIO.-
+Por tanto la promulgo para que se tenga y cumpla como Ley de la República.
+Palacio de Gobierno de la ciudad de La Paz, a los dos días del mes de marzo de mil novecientos ochenta y ocho años.
+Fdo. VICTOR PAZ ESTENSSORO.- Guillermo Bedregal Gutiérrez.- Ministro de Relaciones Exteriores y Culto. Dr. Alfredo Franco Guachalla.- Ministro de Trabajo.
