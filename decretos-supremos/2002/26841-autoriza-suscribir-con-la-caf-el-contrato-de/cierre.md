@@ -1,0 +1,4 @@
+# Cierre
+El Señor Ministro de Estado en el Despacho de la Hacienda queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los once días del mes de noviembre del año dos mil dos
+Fdo. CARLOS D. MESA GISBERT, PRESIDENTE INTERINO DE LA REPUBLICA, Alfredo Seoane Flores Ministro Interino de RR. EE. y Culto, Carlos Sánchez Berzaín, Alberto Gasser Vargas, Freddy Teodovich Ortiz, Gina Luz Méndez Hurtado, José G Justiniano Sandovál , Rubén Mario Ferrufino Goitia Ministro Interino de Hacienda, Oscar Farfán Mealla, Arturo Liebers Baldivieso, Juan Carlos Virreira Méndez, Carlos Morales Landivar, Isaac Maidana Quisbert, Javier Torrez Goitia Caballero, Jaime Navarro Tardío, Fernando Illanes de la Riva, Hernán Paredes Muñoz, Javier Suárez Ramírez, Silvia Amparo Velarde Olmos.
