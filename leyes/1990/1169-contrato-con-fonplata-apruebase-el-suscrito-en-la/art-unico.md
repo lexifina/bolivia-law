@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atribución 5ta, de la Constitución Política del Estado, apruébase el Contrato de Préstamo, suscrito entre la República de Bolivia y el Fondo Financiero para el Desarrollo de la Cuenca del Plata (FONPLATA), el día 16 de febrero de 1990, en la ciudad de La Paz, por la suma de OCHO MILLONES OCHOCIENTOS MIL DOLARES AMERICANOS ($us. 8.800.000.-) destinados a cofinanciar el Proyecto Accesos Chimore-Yapacaní.
