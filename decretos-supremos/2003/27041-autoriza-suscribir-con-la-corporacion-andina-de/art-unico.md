@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministro de Hacienda suscribir con la Corporación Andina de Fomento - CAF en nombre del Gobierno de Bolivia, el Contrato de Préstamo por un monto de hasta $us.25.000.000.- (Veinticinco millones 00/100 de Dólares de los Estados Unidos de América), destinados al financiamiento parcial del programa de Infraestructura Social en Apoyo al Plan Nacional de Empleo de Emergencia - PLANE.
