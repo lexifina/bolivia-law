@@ -1,0 +1,8 @@
+# Cierre
+Comuníquese al Poder Ejecutivo, para los fines constitucionales. Sala de sesiones del Congreso Nacional.- La Paz, 20 de septiembre de 1909.
+MACARIO PINILLA
+ISAAC ARANIBAR.
+Ad. Trigo Achá, S. S.
+A. Vásquez, D. S. .-- Serapio Medina, D. S.
+Por tanto: la promulgo, para que se tenga y cumpla como ley de la República. Palacio de Gobierno, - La Paz, á los veintitrés días del mes de septiembre de mil novecientos nueve años.
+ELIODORO VILLAZÓN B. Saavedra.
