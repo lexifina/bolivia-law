@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atribución 5ta, de la Constitución Política del Estado, apruébase el Convenio Financiero suscrito entre el Gobierno de la República de Bolivia y el Instituto Centrale Per II Crédito a Medio Termine MEDIOCREDITO CENTRALE, el 30 de abril de 1990, por la suma de (Li. 14.765.000.000) CATORCE MIL SETECIENTOS SESENTA Y CINCO MILLONES LIRAS ITALIANAS, para financiar la adquisición de una turbina a gas y equipo auxiliar, para la generación de energía eléctrica, a instalarse en Cochabamba.
