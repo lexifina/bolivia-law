@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de Desarrollo Económico, de Desarrollo Sostenible y Medio Ambiente y de Hacienda, quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los diecinueve días del mes de octubre de mil novecientos noventa y cinco años.
+Fdo. VICTOR HUGO CARDENAS CONDE, Presidente Constitucional Interino de la República, Eduardo Trigo O’Connor d’Arlach, MINISTRO SUPLENTE DE RELACIONES EXTERIORES Y CULTO, Carlos Sánchez Berzaín, Jorge Otasevic Toledo, José G. Justiniano Sandóval, René Oswaldo Blattmann Bauer, Fernando Candia Castillo, Freddy Teodovich Ortíz, Moisés Jarmúsz Levy, Reynaldo Peters Arzabe, Irving Alcaráz del Castillo, Alfonso Revollo Thenier, Jaime Villalobos Sanjinés.
