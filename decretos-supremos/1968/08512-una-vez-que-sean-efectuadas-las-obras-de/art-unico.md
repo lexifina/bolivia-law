@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Una vez que sean efectuadas las obras de servicios públicos de carácter urbano en las Provincias del Departamento de Santa Cruz conforme dispone la Ley de 29 de Diciembre de 1962, el Comité de Obras Públicas de Santa Cruz, podrá programar, como próxima prioridad, la inversión de recursos en obras de desarrollo económico más convenientes a cada comunidad provincial.
