@@ -1,0 +1,13 @@
+# Encabezado
+HUGO BANZER SUAREZ
+PRESIDENTE DE LA REPUBLICA
+CONSIDERANDO:
+- Que el Decreto Supremo Nº 11252 del 20 de diciembre de 1973 creó bajo una reserva integral de gea, flora y fauna de vida silvestre, bajo la denominación de Reserva Nacional Amazónica Manuripi Heath;
+- Que la Ley Nº 1333 del Medio Ambiente de 27 de abril de 1992 declara de interés público y social a las áreas protegidas como patrimonio del Estado, debiendo ser administradas según sus categorías, zonificación y reglamentación con base en planes de manejo;
+- Que la declaratoria de áreas protegidas es compatible con la existencia de comunidades tradicionales y pueblos indígenas, considerando los objetivos de la conservación y sus planes de manejo;
+- Que el plan de uso del suelo aprobado mediante Decreto Supremo Nº 24368 de 23 de septiembre de 1996, instrumento técnico normativo del ordenamiento territorial, que delimita espacios geográficos y asigna usos al suelo para optimizar los beneficios que éste proporciona, a fin de alcanzar el uso sostenible de los recursos, recomienda la redefinición de límites de la Reserva Manuripi Heath así como la revisión de su categoría;
+- Que la definición de categorías de áreas protegidas, normas de manejo y conservación son atribuciones del Servicio Nacional de Areas Protegidas, SERNAP, instancia operativa desconcentrada del Ministerio de Desarrollo Sostenible y Planificación creada por Ley Nº 1788 del 16 de septiembre de 1997 de Organización del Poder Ejecutivo, para administrar el régimen de áreas protegidas, servicio que ha sido organizado por el Decreto Supremo Nº 25158 de 4 de septiembre de 1998;
+- Que en atención a la recomendación efectuada por el Plan de uso del suelo para el departamento Pando, PLUS - Pando, el SERNAP promovió una evaluación técnica que confirma la recomendación de redefinir límites de la reserva y mantener la categoría de manejo de Reserva Nacional de Vida Silvestre por las particularidades del área, fundamentalmente desde el punto de vista social y de conservación;
+- Que el Reglamento General de Areas Protegidas, aprobado por Decreto Supremo Nº 24781 del 31 de julio de 1997, reconoce dentro de sus categorías de manejo a la reserva nacional de vida silvestre, cuya finalidad es proteger, manejar y utilizar sosteniblemente, bajo vigilancia oficial, la vida silvestre, previéndose para el efecto, usos intensivos y extensivos tanto de carácter no extractivo o consuntivo, como de carácter extractivo, de acuerdo a su zonificación, este último sujeto a estricto control y monitoreo referido exclusivamente a manejo y aprovechamiento de vida silvestre.
+EN CONSEJO DE MINISTROS,
+DECRETA:
