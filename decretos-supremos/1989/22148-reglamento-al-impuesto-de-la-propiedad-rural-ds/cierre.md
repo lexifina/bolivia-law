@@ -1,0 +1,3 @@
+# Cierre
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los tres días del mes de marzo de mil novecientos ochenta y nueve años.
+Fdo. VICTOR PAZ ESTENSSORO, Guillermo Bedregal Gutierrez, Juan Carlos Duran Saucedo, Alfonso Revollo Thenier, Ramiro Cabezas Masses, Fernando Romero Moreno, Enrique Ipiña Melgar, Andres Petricevic Raznatovic, Luis F. Palenque Cordero, Luis Alfonso Peña Rueda, Joaquin Arce Lema, Jaime Villalobos Sanjines, José Guillermo Justiniano Sandoval, Fernando Illanes de la Riva, Franklin Anaya Vasquez, Walter H. Zuleta Roncal, Herman Antelo Laughlin, Jaime Zegada Hurtado.
