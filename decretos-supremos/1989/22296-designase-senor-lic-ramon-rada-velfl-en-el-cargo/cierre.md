@@ -1,0 +1,3 @@
+# Cierre
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los catorce días del mes de agosto de mil novecientos ochenta y nueve años.
+Fdo. JAIME PAZ ZAMORA, Carlos Iturralde Ballivián, Guillermo Capobianco Rivera, Gustavo Fernandez Saavedra, Héctor Ormachea Peñaranda, David Blanco Zabala, Enrique García Rodriguez, Mariano Baptista Gumucio, Willy Vargas Vacaflor, Guido Céspedes Argandoña, Oscar Zamora Medinacelli, Mario Paz Zamora, Wálter Soriano Lea Plaza, Mauro Bertero Gutiérrez, Angel Zannier Claros, Enrique Prada Abasto, Manfredo Kemoff Suárez, Luís Gonzalez Quintanilla, Guillermo Fortún Suárez.
