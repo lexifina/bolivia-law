@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Los poseedores de fincas del Estado en los ramos de Hacienda, Beneficencia, ó cualesquiera otras, por contrato enfitéutico, podrán consolidar el dominio directo, oblando en vales del crédito público, documentos del descuento temporal y dinero, en la proporcion que establece el artículo 2° de la ley de 17 de Octubre de 1844, y una tercera parte mas sobre el valor actual de dichas fincas, prévia tasacion.
