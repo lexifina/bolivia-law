@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se reagrava con el 6% el Arancel Aduanero de Importaciones sobre artículos suntuarios para servir los gastos de conclusión de las obras de regadío de la Angostura, para la prosecución de los trabajos de la Represa Tacagua y para obras de regadío en el Altiplano de La Paz, sucesivamente. Además, el Gobierno proveerá en el Presupuesto Nacional de 1950 recursos suficientes para la prosecución de las mismas obras.
