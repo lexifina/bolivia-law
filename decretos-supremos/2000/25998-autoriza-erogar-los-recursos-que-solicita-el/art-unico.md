@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Hacienda erogar los recursos que solicita el Servicio Nacional de Defensa Civil en la suma de Bs.1.000.000.- (UN MILLON 00/100 BOLIVIANOS) para la adquisición directa de alimentos en la atención inmediata de las necesidades ante emergencias que se presenten en el ámbito del país. Los señores Ministro de Estado en el despacho de Hacienda y de Defensa quedan encargado de la ejecución y cumplimiento del presente Decreto Supremo.
