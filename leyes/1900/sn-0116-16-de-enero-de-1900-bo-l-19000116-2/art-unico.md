@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Continúan como ingreso nacional los impuestos que gravan la exportación de la goma elástica y sernambí por las aduanas establecidas y por establecerse en el Norte y Noroeste de la República, con exclusión de un 25% de los que se cobran en Villa Bella, suma que se asigna como ingreso departamental del Beni, quedando como igual ingreso departamental de La Paz el que pagan en su totalidad las gomas que se exportan por Mollendo; y de Santa Cruz, el de las que tienen salida por puerto Pérez, San Matías o la Gaiba.
