@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de Planeamiento y Coordinación y de Finanzas quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en Palacio de Gobierno de la ciudad de La Paz, a los dieciocho días del mes de marzo de mil novecientos noventa y tres años.
+Fdo. JAIME PAZ ZAMORA, Ronald MacLean Abaroa, Carlos A. Saavedra Bruno, Gustavo Fernández Saavedra, Alberto Saenz Klinski, Roberto Peña Rodriguez, Samuel Doria Medina Auza, Pablo Zegarra Arana, Abigail Pérez Medrano Min. educación y Cultura a. i., Carlos Aponte Pinto, Fernando Campero Prudencio, Eusebio Gironda Cabrera, Guillermo Cuentas Yáñez Min. Previsión Social y Salud Pública a. i., Alvaro Rejas Villarroel, Oswaldo Antezana Vaca Diez, Herbert Muller Costas, Fernando Kieffer Guzmán, José Luis Lupo Flores.
