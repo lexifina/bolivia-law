@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se libera de derechos de aduana la importación de un lote de mil colecciones de fotografías de Santa Cruz y el Beni, reproducidas en el exterior, destinadas a hacer conocer la situación actual y riquezas naturales de aquellas regiones, previa presentación de las facturas consular y comercial respectivas. El importador Antonio Velasco Franco, entregará al Ministerio de Relaciones Exteriores las ochenta colecciones que ofrece para su distribución conveniente en el interior y en los consulados de la República.
