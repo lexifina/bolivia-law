@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Previsión Social y Salud Pública, Finanzas asi como Trabajo y Desarrollo Laboral quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz a los once días del mes de marzo de mil novecientos noventa y tres años.
+Fdo. JAIME PAZ ZAMORA, Ronald MacLean Abaroa, Carlos A. Saavedra Bruno, Gustavo Fernández Saavedra, Alberto Saenz Klinsky, Roberto Peña Rodriguez, Samuel Doria Medina Auza, Pablo Zegarra Arana, Olga Saavedra de Querejasu, Carlos Aponte Pinto, Roberto Camacho Sevillano Min. Exportaciones y Competitividad Económica a. i., Eusebio Gironda Cabrera, Fernando Campero Prudencio, Carlos Dabdoub Arrien, Alvaro Rejas Villaroel, Oswaldo Antezana Vaca Diez, Javier Villa Alvarez Min. Energía e Hidrocarburos a. i., Fernando Kieffer Guzmán, José Luis Lupo Flores.
