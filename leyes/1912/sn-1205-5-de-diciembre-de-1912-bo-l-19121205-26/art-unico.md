@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Modifícanse las partidas que rigen el avalúo de sombreros en la Tarifa vigente y sus adiciones, en la siguiente forma: Nº 3638.-- Sombreros de fieltro de castor o pelo de conejo, horma suelta, para hombres, mujeres y niños. Docena Bs. 36 al 40%. Nº 2630.-- Sombreros de fieltro de lana y borra de lana para hombres y mujeres. Docena Bs. 12.50 al 4%. Nº 2639 b. Los de hule, género de lino o de algodón para hombres y mujeres. Docena Bs. I0 al 40%. Nº 2639 c. Los de las dos partidas anteriores para niños. Docena Bs. 6.27 al 40%.
