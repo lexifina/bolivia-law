@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de la Presidencia y de Hacienda, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz a los veintitrés días del mes de junio de mil novecientos noventa y siete años.
+FDO. VICTOR HUGO CARDENAS CONDE, Eduardo Trigo O'Connor D'Arlach. MINISTRO SUPLENTE DE RELACIONES EXTERIORES Y CULTO. Victor Hugo Canelas Zannier, Alfonso Erwin Kreidler Guillaux. José Guillermo Justiniano Sandoval MINISTRO DE LA PRESIDENCIA Y SUPLENTE DEDESARROLLO SOSTENIBLE Y MEDIO AMBIENTE. René Oswaldo Blattmann Bauer, Fernando Candia Castillo. MINISTRO DE HACIENDA Y SUPLENTE DE CAPITALIZACION, Franklin Anaya Vásquez, Alberto Vargas Covarrubias, Cathia Rodríguez Clavijo, MINISTRO SUPLENTE DE COMUNICACION SOCIAL. Bernd Abendroth Heigl. MINISTRO SUPLENTE DE DESARROLLO ECONOMICO.
