@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con la Atribución Séptima del Artículo 59° de la Constitución Política del Estado, se autoriza a la Prefectura del Departamento de Oruro, la transferencia a título gratuito y en compensación a la enajenación de 105 héctarias de terreno, de dos tractores marca “MASEY FERGUSON” en estado de funcionamiento, modelos MF-265 y MF-290 y Chasis Nos. 2151-039753 y 2287-011333, a favor de la Comunidad Sora de la Provincia Pantaleón Dalence del Departamento de Oruro.
