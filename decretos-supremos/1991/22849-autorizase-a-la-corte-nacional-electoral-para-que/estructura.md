@@ -1,0 +1,4 @@
+# Estructura
+De:  [fin]
+(en bolivianos)  [fin]
+A:  [fin]
