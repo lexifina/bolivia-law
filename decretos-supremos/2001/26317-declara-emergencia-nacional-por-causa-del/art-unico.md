@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se declara Emergencia Nacional por causa del Desempleo y Subempleo, puesto que los mismos crean condiciones que afectan la estabilidad social y atentan al desarrollo normal de las actividades económicas del país; para lo cual el Directorio Único de Fondos elaborará el “Plan Nacional de Empleo de Emergencia” en un plazo no mayor a quince días, que deberá ser aprobado mediante decreto supremo.
