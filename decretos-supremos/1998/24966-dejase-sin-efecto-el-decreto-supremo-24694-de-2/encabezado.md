@@ -1,0 +1,9 @@
+# Encabezado
+HUGO BANZER SUAREZ
+PRESIDENTE DE LA REPUBLICA
+Considerando:
+- Que se ha reglamentado la ley Ley Nº 565 de Reforma Educativa, por Decreto Supremo Nº 23968 de 24 de febrero de 1995, en lo referente a las carreras en el servicio de Educación Pública. Que el artículo 46 del citado decreto supremo prohíbe los descuentos por planillas en los salarios de docentes o administrativos del ramo por contribuciones especiales, pagos a proveedores, amortizaciones de préstamos, servicio de pulperías. cuotas para sindicatos o asociaciones y otros que no sean los establecidos por su artículo 23 y los que dispone la ley;
+- Que se autorizó ala exSecretaria Nacional de Educación, mediante Decreto Supremo Nº 24694 de 2 de julio de 1997, efectuar descuentos por planillas en un monto del 1% sobre el haber básico mensual, a todo el personal perteneciente a la carrera docente del sector urbano del Magisterio, como aportes destinados a sus organizaciones sindicales, a partir del mes de junio de 1997.
+- Que el Ministerio de Educación Cultura y Deportes ha recibido solicitudes de maestros para que se suspenda dicho descuento, que deben ser voluntarios, de conformidad con la Constitución Política del Estado y las leyes de la República que establecen la libertad de asociación y sindicalización.
+EN CONSEJO DE MINISTROS,
+DECRETA:
