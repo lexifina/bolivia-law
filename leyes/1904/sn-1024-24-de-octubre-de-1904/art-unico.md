@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Artículo 1,033.- (sic) Ningún Jefe ni Capitán del Ejército podrá contraer matrimonio sin previa licencia del Ministerio de la Guerra. Los generales y coroneles solo estarán obligados á dar parte anticipada. Artículo 1, 034.- (sic) Es prohibido á los tenientes y subtenientes solicitar licencia para matrimonio, el que quiera contraerlo, pedirá antes su retiro final del Ejército.
