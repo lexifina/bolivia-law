@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de Relaciones Exteriores y Culto, Finanzas y Exportaciones y Competitividad Económica, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en Palacio de Gobierno de la ciudad de La Paz, a los treinta días del mes de junio de mil novecientos noventa y tres años.
+Fdo. JAIME PAZ ZAMORA, Ronald MacLean Abaroa, Carlos Saavedra Bruno., Gustavo Fernández Saavedra, Alberto Saenz Klinsky, Roberto Peña Rodriguez, Samuel Doria Medina Auza, Pablo Zegarra Arana, Emma Navajas de Alandia, Carlos Aponte Pinto, Fernando Campero Prudencio, Jaime Vega Quiroga Min. Trabajo y Desarrollo Laboral a. i., Carlos Dabdoub Arrien, Alvaro Rejas Villarroel, Oswaldo Antezana Vaca Diez, Herbert Muller Costas, Germán Velasco Cortés, José Luis Lupo Flores.
