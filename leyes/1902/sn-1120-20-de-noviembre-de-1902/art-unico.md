@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- La percepción y administración del impuesto creado por la ley de 6 de octubre de 1892 y ampliado por la de 8 de noviembre de 1894, de un boliviano por quintal de harina que se interne de la República Argentina, para la construcción de una cárcel y Palacio de Gobierno en San Lorenzo, correrá directamente á cargo de la H. Junta Municipal de la Provincia "Mendez, " debiendo abrirse una cuenta especial en los libros respectivos de su Tesoro.
