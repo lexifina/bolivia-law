@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Créase el bono de cumplimiento de la gestión escolar, al que tendrán derecho los maestros y personal administrativo de las unidades educativas que cumplan con dicha obligación. El bono tendrá un valor de Bs 300.- (TRESCIENTOS 00/100 BOLIVIANOS) para la gestión 2000, y será reajustado anualmente en función a la inflación del año correspondiente. Será cancelado una vez concluído el año escolar, previa certificación de la Junta Escolar de la unidad educativa en la que presta servicios el maestro y el personal administrativo.
