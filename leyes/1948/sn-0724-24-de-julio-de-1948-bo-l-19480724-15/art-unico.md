@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Los fondos destinados a la Provincia Campero por disposición del Art. 3° de la Ley de 20 de mayo del presente año, se emplearán en su integridad en obras públicas de la Provincia, en la siguiente proporción: 50% para el cambio de la tubería del servicio de aguas pobles de Aiquile. 30% para la edificación de un local destinado al Colegio Secundario de Aiquile. 20% para la captación de aguas potables en Pasorapa.
