@@ -1,0 +1,10 @@
+# Estructura
+Título I: Disposiciones generales  [Artículo 1]
+  Capítulo Único: Objeto y alcance de la Ley  [Artículo 1]
+Título II: Marco institucional  [Artículo 3]
+  Capítulo I: Instituciones públicas  [Artículo 3]
+  Capítulo II: Servicio Nacional de Riego  [Artículo 7]
+  Capítulo III: Fundación Nacional de Riego  [Artículo 18]
+Título III: Gestión de los Sistemas de Riego  [Artículo 19]
+  Capítulo Único: Derechos sobre la infraestructura de riegos  [Artículo 19]
+  Capítulo Único: Disposiciones transitorias y finales  [Artículo 21]
