@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- Modifícase el artículo 8 del Decreto Supremo Nº 23660 de 12 de octubre de 1993 en los siguientes términos:
+“Artículo 8.- Los ministerios contarán con un Secretario General de Ministerio que ejercerá funciones de coordinación, administrativas, deservicios y otras de carácter representativo u operativo encomendadas o delegadas por el ministro. La Secretaría General del Ministerio podrá desconcentrarse en unidades administrativas a nivel de las secretarías nacionales del ministerio. En los ministerios con dos o más secretarías nacionales el secretario general tendrá calidad de secretario nacional. La organización y funciones de la Secretaría General del Ministerio serán establecidas por resolución ministerial.”
