@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Libérase de derechos aduaneros ochenta y cuatro mesas de mármol importadas por la casa Elías Gatsaui para el mercado de Santo Domingo de Oruro, diez mil tubos de crema dental "Walte Anti-pi-O", consignados al H. Congreso Municipal de Oruro, para su distribución gratuita en los colegios y establecimientos públicos en general y material importado para la construcción de los bancos existentes en plazas y paseos públicos de Oruro que fueron donados por la colonia Siria.
