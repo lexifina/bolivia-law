@@ -1,0 +1,13 @@
+# Encabezado
+HUGO BANZER SUAREZ
+PRESIDENTE DE LA REPUBLICA
+CONSIDERANDO:
+- Que el artículo 16 de la Ley Nº 1788 de Organización del Poder Ejecutivo de 16 de septiembre de 1997 (LOPE), faculta al Poder Ejecutivo reordenar la dependencia de las instituciones y empresas públicas y de economía mixta siguiendo las previsiones legales de la propia ley;
+- Que fue promulgado, en cumplimiento de la citada norma, el Decreto Supremo Nº 24855 de 22 de septiembre de 1997, bajo la denominación de “Reglamento de la Ley de Organización del Poder Ejecutivo”;
+- Que la Ley Nº 1008 de 19 de julio de 1988 y el Decreto Supremo Nº 22099 de 28 de diciembre de 1988, que reglamenta esta ley, asignan responsabilidades en materia de desarrollo alternativo y control de la producción de la hoja de coca a la Subsecretaría de Desarrollo Alternativo y al Fondo Nacional de Desarrollo Alternativo (FONADAL) con dependencia a cargo de la exSecretaría Nacional de Defensa Social, bajo tuición del Ministerio de Gobierno;
+- Que el Ministerio de Agricultura, Ganadería y Desarrollo Rural, dentro sus específicas funciones, está encargado de establecer y regular las políticas nacionales del sector agrícola y del desarrollo rural;
+- Que la nueva estructura del Poder Ejecutivo ha creado el Viceministerio de Desarrollo Alternativo, con la responsabilidad de establecer políticas y normas para el desarrollo alternativo, como elemento complementario de la lucha nacional e internacional contra el uso indebido de drogas; convirtiendo a este órgano e instancia institucional en nexo natural con las actividades de la interdicción y de la prevención, a cargo del Ministerio de Gobierno;
+- Que el Viceministerio de Desarrollo Alternativo debe enmarcar sus actividades en la Política Nacional de la Lucha contra el Narcotráfico y la Política Nacional del Sector Agropecuario y del Desarrollo Rural, en virtud a que el desarrollo alternativo entre otras cosas busca la sustitución de la economía de la coca y derivados por otra que genere empleo e ingresos dentro de la economía legal, dada la vocación agropecuaria de las zonas productoras de coca;
+- Que el Viceministerio de Desarrollo Alternativo, por mandato de la ley y las características peculiares de su accionar y consiguiente relacionamiento internacional, está facultado para representar al país en todo lo inherente al desarrollo alternativo y manejo de recursos económicos y financieros, en forma autónoma y en coordinación con los organismos nacionales e internacionales competentes y en concordancia con la normatividad jurídica vigente.
+EN CONSEJO DE MINISTROS,
+DECRETA:
