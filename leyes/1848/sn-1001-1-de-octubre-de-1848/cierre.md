@@ -1,0 +1,6 @@
+# Cierre
+Comuníquese al Poder Ejecutivo para su publicacion y cumplimiento.
+Sala de sesiones del Congreso, á 1 de Octubre de 1848
+José María Linares, Presidente, Hilarion Fernandez, Vice - Presidente, José Manuel Loza, Cleto Marcelino Galdo, Luis Velasco, Juan José Escalier, Urbano Franco, José María Orihuela, Eduardo M. Cavallero, Francisco Arriaza, Miguel Antonio Lopez, Manuel Nicolas Cuellar, Pedro N. Caballero, José María Arzabe, Policarpio Eyzaguirre, Fermnin Eyzaguirre, Manuel Bustillo, Mauricio Alzérreca, Manuel M. Urcullo, Nicolas de Cárdenas, Mariano Montoya, Pantaleon Dalence, Fermin Barrero, Francisco M. Sempértegui, M. G. de Céspedes, Manuel Macedonio Salinas, Manuel de la Lastra, José Manuel Castro, Melchor Urquidi, J. M. Osio, Luis Soriano, Zacarias Tristan, Salvo mi voto en cuanto al segundo artículo José Miguel de Arze, Mariano Dorado, Juan de Linares, Martin de Gardon, Manuel Buitrago, José Ignacio Leon, José R. Lopez, José A. de la Tapia, Manuel Otero, Braulio Quevedo, J. M. Agreda, Mateo Lopez Videla, Damian Santa-Cruz, Mateo Araoz, Antonio G. Ortega, Feliz Romero, Secretario, Ruperto Fernandez, Secretario.
+Palacio del Supremo Gobierno en Sucre á 1 de Octubre 1848 - Ejecútese -
+José Miguel de Velasco - El Ministro del Interior - Casimiro Olañeta
