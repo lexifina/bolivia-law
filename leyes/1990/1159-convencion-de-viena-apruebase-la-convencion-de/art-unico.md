@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al artículo 59, inciso 12 de la Constitución Política del Estado, se APRUEBA Y RATIFICA la Convención de las Naciones Unidas Contra el Tráfico Ilícito de Estupefacientes y Sustancias Sicotrópicas, adoptada por la Conferencia de las Naciones Unidas en su sexta sesión plenaria celebrada en Viena - Austria - del 25 de noviembre al 20 de diciembre de 1988.
