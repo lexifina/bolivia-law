@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- La suma de ocho mil bolivianos que fué consignada en el párrafo 2°, Capítulo 3° del Presupuesto Departamental de Oruro de 1914, y que no ha sido invertida, se destina en la siguiente forma: Dos mil bolivianos para gastos complementarios de edición del "Boletín Departamental" en el presente año; Seis mil bolivianos para la continuación del adoquinado en las calles de la ciudad de Oruro, en la presente gestión, a cargo de la Junta Impulsora indicada en el Presupuesto económico de 1915.
