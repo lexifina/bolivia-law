@@ -1,0 +1,9 @@
+# Encabezado
+JAIME PAZ ZAMORA
+PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+CONSIDERANDO:
+- Que el cristalizador electrotérmico YT-CR 30A, fabricado con tecnología propia únicamente por Yunan Tin Corporation, República China, y comprado con autorización del Decreto Supremo Nº 22049 de 18 de octubre de 1988 por la Empresa Metalúrgica Vinto directamente de China National Latin América Trading Corporatión, representantes exclusivos de los fabricantes, por el precio de US$.324.000.-, con opción de adquirir un segundo con la rebaja del 15 por ciento, ha tenido un funcionamiento óptimo desde su instalación en junio de 1989 a la fecha, satisfaciendo plenamente las expectativas de producción, calidad y costos, en substitución ventajosa de los hornos de refinación al vacío y el proceso electrolítico, complejos y con altos costos;
+- Que la producción excedió en 1990 a la capacidad de tratamiento del cristalizador, obligando a recurrir periódicamente al horno al vacío con elevado costo de tratamiento, lo que ha inducido al directorio de la Empresa Metalúrgica Vinto acordar, mediante resolución 9/91 de 26 de febrero de 1991, la compra de un segundo eficiente cristalizador YT-CR 30A para la refinación de estaño, en substitución de procesos más onerosos como la refinación al vacío, dentro una sana política de reactivación y reducción de costos de tratamiento, aprovechando además la opción de rebaja de precio que el beneficiará en esta segunda adquisición;
+- Que se justifica la compra directa del cristalizador, sin recurrir al procedimiento ordinario de adquisición instituido por los artículos 205 y siguientes del Decreto Supremo Nº 21660 de 10 de julio de 1987, setenta la circunstancia decisiva que los vendedores son sus fabricantes y proveedores únicos en el mundo.
+EN CONSEJO DE MINISTROS,
+DECRETA:

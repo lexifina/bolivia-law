@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Minería y Metalurgia, Planeamiento y Coordinación asi como Finanzas quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los diecinueve días del mes de julio de mil novecientos noventa y un años.
+Fdo. JAIME PAZ ZAMORA, Carlos Iturralde Ballivián, Carlos A. Saavedra Bruno, Héctor Ormachea Peñaranda, Gustavo Fernández Saavedra, Marcelo Zalles Barriga Min. Planeamiento y Coordinación a. i., David Blanco Zabala, Guillermo Fortún Suárez, Mariano Baptista Gumucio, Willy Vargas Vacaflor, Guido Céspedes Argandoña, Mario Uria Portocarrero Min. Trabajo y Desarrollo Laboral ai., Mario Paz Zamora, Wálter Soriano Lea Plaza, Mauro Bertero Gutiérrez, Angel Zannier Claros, Elena Velasco de Urresti, Mario Rueda Peña.
