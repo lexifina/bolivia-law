@@ -1,0 +1,9 @@
+# Encabezado
+JAIME PAZ ZAMORA
+PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+CONSIDERANDO:
+- Que es necesario actualizar las normas y procedimientos para el tratamiento arancelario y otros aspectos de carácter operativo, así como la modificación de la legislación aduanera sobre importaciones, con la incorporación de las normas y reglas principales del Código de Valoración del Acuerdo General sobre Aranceles Aduaneros y Comercio (GATT) a la legislación nacional, y de la nueva nomenclatura denominada “Sistema armonizado de designación y codificación de mercancías” (Sistema armonizado), en cumplimiento de acuerdos suscritos en el ámbito multilateral, este último ya adoptado como nomenclatura oficial de los países miembros del Acuerdo Subregional Andino de Integración, con la sigla de NANDINA;
+- Que es preciso también actualizar la parte normativa del régimen arancelario de importaciones y los aspectos operativos del despacho aduanero, por el ingreso en vigencia del nuevo procedimiento de trámite de despacho aduanero mediante un formulario único de la póliza de importación para el pago unificado y el control computarizado de las recaudaciones del gravamen aduanero consolidado (GAC), así como de los impuestos al valor agregado (IVA) y a los consumos específicos (ICE), aplicables a las importaciones;
+- Que Bolivia es país miembro del Acuerdo de Cartagena y el GATT, correspondiéndole asumir los respectivos compromisos ante los mencionados organismos internacionales; Que se debe facultar al Ministro de Finanzas a fin que efectúe las acciones pertinentes, a objeto de establecer las medidas administrativas para la adopción y aplicación del Acuerdo sobre el valor en aduanas del GATT y ponga además en vigencia la nomenclatura arancelaria establecida en el “Sistema Armonizado de designación y codificación de mercancías.
+EN CONSEJO DE MINISTROS,
+DECRETA:
