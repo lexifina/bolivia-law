@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Aprobar el convenio de pago suscrito en 8 de enero de 1969 por el señor Ministro de Hacienda, en representación del Supremo Gobierno de Bolivia, y la Compañía Francesa de Seguros para el Comercio Exterior “COFACE”, legalmente representada por el presidente de la delegación francesa señor Henri Pezant. El Ministro de Estado en el Despacho de Hacienda, queda encargado de la ejecución y cumplimiento de presente Decreto.
