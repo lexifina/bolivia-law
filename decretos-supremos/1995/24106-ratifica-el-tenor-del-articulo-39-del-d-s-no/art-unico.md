@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se ratifica el tenor del artículo 39 del Decreto Supremo Nº 21377 de 25 de agosto de 1986, debiendo en consecuencia los representantes de la Corporación Minera de Bolivia (COMIBOL) y de la Empresa Nacional de Ferrocarriles (ENFE) suscribir los contratos de transferencia a título gratuito del Ferrocarril Machacamarca - Uncía, así como proceder a la regularización legal y contable de la misma.
