@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- A partir de la fecha de este Decreto Supremo se deroga el articulo 36 del Decreto Supremo Nº 22126 de 15 de febrero de 1989, quedando sin efecto el despacho de Pólizas de Oficio en toda importación de mercaderías hacia Bolivia, debiendo efectuarse los Despachos en forma normal mediante Agencias Despachantes de Aduana y previa verificación a cumplirse por las empresas verificadoras del comercio exterior.
