@@ -1,0 +1,12 @@
+# Estructura
+Título I: Evaluacion de la gestion institucional  [Artículo 1]
+  Capítulo I: Disposiciones generales  [Artículo 1]
+  Capítulo II: De la reforma institucional  [Artículo 3]
+Título II: Marco institucional  [Artículo 7]
+  Capítulo I: Direccion General de Supervision de la Gestion Publica del Ministerio de la Presidencia  [Artículo 7]
+  Capítulo II: Unidades de gestion y reforma  [Artículo 9]
+  Capítulo III: Consejo Interinstitucional de Reforma - CIR  [Artículo 11]
+Título III: Del Sistema de Seguimiento y Evaluacion de la Gestion Publica por Resultados  [Artículo 19]
+Título IV: Disposiciones adicionales y finales  [Artículo 30]
+  Capítulo I: Disposiciones adicionales  [Artículo 30]
+  Capítulo II: Disposiciones finales  [Artículo 32]
