@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Elévese a rango de Ley el Decreto Supremo Nº 27702, que autoriza al Ministro de Hacienda suscribir con el Fondo Financiero para el Desarrollo de la Cuenca del Plata - FONPLATA, en nombre del Gobierno de Bolivia y se aprueba, el Contrato de Préstamo BOL.18/2004, por un monto de $us. 40.000.000.- (CUARENTA MILLONES 00/100 DE DOLARES AMERICANOS), destinado a financiar el Proyecto denominado “Obras para la Pavimentación de la Carretera Guabirá - Chané - Aguaices - Colonia Pirai”
