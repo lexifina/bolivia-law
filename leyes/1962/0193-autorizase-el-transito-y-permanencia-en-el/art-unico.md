@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con la atribución 9º del artículo 57 de la Constitución Política del Estado, autoriza el tránsito y permanencia en el territorio nacional de delegaciones del Ejercito, Marina y Aviación de la República Argentina, por el tiempo que duren las ceremonias de inauguración del monumento erigido en la ciudad de La Paz, en homenaje al Libertador José de San Martín.
