@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase al Ministerio sin Cartera Responsable de Capitalización a efectuar negociaciones con la Empresa Eléctrica Corani S.A., hasta convenir un contrato que tenga por objeto el suministro de agua cruda para su potabilización y para riego, el cual deberá ser suscrito en forma definitiva entre la Empresa Eléctrica Corani S.A. y el concesionario que sea seleccionado mediante la licitación pública internacional a cargo del Ministerio sin Cartera Responsable de Capitalización.
