@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se suspende el cálculo de los Márgenes de Transportes Diferentes y su aplicación en la cadena de precios, establecido en el Articulo 4 del Decreto Supremo Nº 25535 de 6 de octubre de 1999. Esta suspensión tendrá efecto hasta que se emita un Decreto Supremo que especifique los costos que deben estar incluidos dentro del Costo Total Anual de Transportes Diferentes, Neto de IVA - CTTD, señalado en el Articulo 4 del Decreto Supremo Nº 25535.
