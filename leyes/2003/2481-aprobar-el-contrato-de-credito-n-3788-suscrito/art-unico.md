@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a lo establecido por el Artículo 59°, atribución 5º, de la Constitución Política del Estado, aprobar el Contrato de Crédito Nº 3788, suscrito en fecha 23 de junio de 2063, entre la República de Bolivia y la Asociación Internacional de Fomento (Banco Mundial), por la suma de DEG Ley Nº 5.000.000 (QUINCE MILLONES DE DERECHOS ESPECIALES DE GIRO) destinados al financiamiento del programa de Infraestructura Descentralizada para la Transformación Rural.
