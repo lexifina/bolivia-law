@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En sujeción a lo previsto por el Artículo 59°, atribución 7°, de la Constitución Política del Estado, se autoriza a FONVIS en Liquidación a disponer la cesión a título gratuito, del lote Nº 25 del manzano “R”, Plan 52 de la Urbanización 1ro. de Mayo, a favor del Gobierno Municipal de El Alto, con destino al funcionamiento de la Casa Comunal de la citada Urbanización.
