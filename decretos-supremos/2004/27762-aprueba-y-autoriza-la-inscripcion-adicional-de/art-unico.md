@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba y autoriza la inscripción adicional de recursos en la Partida 25800 “Estudios e Investigaciones para Proyectos de Inversión” del presupuesto de inversión del Ministerio de Educación, con recursos externos por un monto de Bs.15.194.776.- (QUINCE MILLONES CIENTO NOVENTA Y CUATRO mil novecientos SETENTA Y SEIS 00/100 BOLIVIANOS), financiados con recursos de Crédito Externo provenientes del Convenio 3096-BO - Banco Mundial, de acuerdo al anexo adjunto.
