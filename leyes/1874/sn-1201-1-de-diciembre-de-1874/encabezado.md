@@ -1,0 +1,4 @@
+# Encabezado
+TOMÁS FRIAS
+PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+La Asamblea Nacional - Decreta.
