@@ -1,0 +1,2 @@
+# Título IV: De la escala salarial y de la distribucion del grupo 10000 “Servicios personales”, Artículo 18
+Artículo 18°.- (Del programa de servicio civil y proyecto de reforma institucional) El personal comprendido en el Programa del Servicio Civil y en el Proyecto de Reforma Institucional, debe estar incluido en la planilla presupuestaria y escala salarial del personal permanente de la entidad adscrita al programa, según el cargo y nivel salarial que el corresponda.

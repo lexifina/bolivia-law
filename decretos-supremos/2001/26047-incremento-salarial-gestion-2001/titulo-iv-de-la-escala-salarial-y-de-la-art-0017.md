@@ -1,0 +1,2 @@
+# Título IV: De la escala salarial y de la distribucion del grupo 10000 “Servicios personales”, Artículo 17
+Artículo 17°.- (De los contratos de trabajo eventual) Las remuneraciones de los trabajadores no permanentes o eventuales, se sujetarán a los términos establecidos en los respectivos contratos, a cuyo efecto las autoridades contratantes deben observar lo dispuesto por el artículo 28º de las Normas Básicas del Sistema de Administración de Personal.
