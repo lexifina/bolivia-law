@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59 atribución 5º. de la Constitución Política del Estado, apruébase el acuerdo de Préstamo Nº BV-CI, suscrito por el Gobierno de Bolivia con el Fondo de Cooperación Económica de Ultramar del Japón, el 21 de diciembre de 1988 por la suma de SIETE MIL DOSCIENTOS CINCUENTA MILLONES DE YENS JAPONESES (. 7.250.000.000) para un programa de aporte a la reactivación económica de los sectores de transportes y energía del Estado de Bolivia.
