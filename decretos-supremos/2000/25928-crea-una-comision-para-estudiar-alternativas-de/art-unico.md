@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se crea una comisión entre el Gobierno y los productores campesinos, bajo la coordinación del Ministerio de Agricultura, Ganadería y Desarrollo Rural, y con la participación de la secretaría ejecutiva de la PL 480, para estudiar alternativas de productos de la donación Japonesa, así como para estudiar mecanismos que permitan un mejor sistema de venta de los mismos con el objetivo que estos fertilizantes lleguen de mejor manera a los pequeños productores campesinos.
