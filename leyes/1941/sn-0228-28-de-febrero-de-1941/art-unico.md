@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Reconócese en favor de Victoria Sagárnaga, viuda del doctor Belisario Díaz Romero, el derecho a percibir, desde la fecha en que se produjo el deceso y con carácter vitalicio, el equivalente de la pensión acordada a éste por el H. Senado Nacional, para lo que se inscribirán las partidas correspondientes en el Presupuesto Nacional, capítulo de Obligaciones del Estado, de la gestión de 1941.
