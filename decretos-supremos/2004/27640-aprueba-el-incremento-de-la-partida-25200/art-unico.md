@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba el incremento de la Partida 25200 Estudios e Investigaciones del Presupuesto de la Administración de Servicios Portuarios de Bolivia - ASP-B, por un monto Global de Bs.553.000.-, mediante el traspaso de las partidas presupuestarias 22100 “Pasajes”, 22200 “Viáticos”, 22500 “Seguros”, 23100 “Edificios”, 34100 “Combustibles y Lubricantes”, 34300 “Llantas y Neumáticos” y 63100 “Pago deudas Comerciales”, de acuerdo a anexo adjunto.
