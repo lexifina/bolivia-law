@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Concédese pensión vitalicia de un mil quinientos bolivianos mensuales en favor de la señora Asunta Ch. viuda de Vidal, por los eminentes servicios prestados al país por el que fué su esposo Coronel Elías Vidal, en las campañas del Pacífico y del Acre. La erogación se imputará al servicio de Defensa Nacional del Presupuesto General de la Nación, a partir de enero de 1945.
