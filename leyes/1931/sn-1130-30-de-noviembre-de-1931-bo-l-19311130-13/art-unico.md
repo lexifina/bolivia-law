@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Las economías hechas por los respectivos funcionarios, de los fondos consignados en las partidas: capítulo noveno del presupuesto ordinario y capítulo 14 del presupuesto suplementario N9 2 del ramo de instrucción, distrito de Santa Cruz y de la presente gestión, destínanse a la compra de muebles para los planteles educacionales de provincias del mismo distrito de Santa Cruz.
