@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase el ingreso, sin armas, al territorio nacional, de tres aviones de caza T-37 y uno de sostén C-46 con sus respectivas tripulaciones militares, pertenecientes a la Fuerza Aérea Peruana, y que deben permanecer en Bolivia desde el 11 hasta el 15 de octubre del presente año, con objeto de entregar 2 aviones de entrenamiento cedidos a la FAB y sumarse a los actos conmemorativos del 45º aniversario de la creación de la aviación boliviana
