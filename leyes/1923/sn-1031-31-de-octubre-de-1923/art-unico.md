@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Habiéndose inaugurado la Escuela Nacional de Aviación, marcando una fecha de progreso para la defensa nacional, se autoriza una emisión extraordinaria de estampillas conmemorativas de correos con dibujos alusivos al caso. Dicha emisión no excederá de un total de Bs. 250,000 de los tres tipos de 15 y 30 centavos, previa convocatoria a propuestas, con las seguridades que determine el Ejecutivo.
