@@ -1,0 +1,2 @@
+# Capítulo: Disposiciones transitorias, Artículo 3
+Artículo 3°.- El Estado, en el marco de la Tutela Superior, a través de las instancias correspondientes, reinsertará a niños, niñas y adolescentes que viven en las calles, al seno de su propia familia y, en caso de que ésta no exista o no se conozca su domicilio, en el seno de una familia sustituta. Asimismo, deberá desarrollar campañas de información y sensibilización para prevenir que niños, niñas y adolescentes hagan de la calle su habitat.
