@@ -1,0 +1,5 @@
+# Encabezado
+JOSE LUIS TEJADA SORZANO,
+Presidente Constitucional de la República.
+Por cuanto el Congreso Nacional ha sancionado la siguiente ley:
+DECRETA:
