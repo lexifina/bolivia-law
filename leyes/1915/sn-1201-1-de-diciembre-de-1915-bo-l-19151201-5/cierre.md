@@ -1,0 +1,7 @@
+# Cierre
+Comuníquese al Poder Ejecutivo, para los fines constitucionales.
+Sala de sesiones del Congreso Nacional.- La Paz, 25 de noviembre de 1915.
+José Carrasco.- José Gutiérrez Guerra.- Ad. Trigo Achá, S. S. Bernardo Trigo, D. S.- Guillermo Añez, D. S.
+Por tanto: la promulgo para que se tenga y cumpla como ley de la República.
+Palacio de Gobiernoen la ciudad de La Paz, a primero de diciembre del año mil novecientos quince.
+ISMAEL MONTES.- V. E. Sanjinés.
