@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al artículo 59°, atribución 5º, de la Constitución Política del Estado, apruébase el Protocolo Financiero, suscrito entre la República de Bolivia y la República de Francia, en fecha 29 de mayo de 1992, por la suma de Fr. F. 45.000.000.- (CUARENTA Y CINCO MILLONES DE FRANCOS FRANCESES), de los cuales Fr. F. 35.000.000.000.- como crédito, cuyo destino es el financiamiento del Proyecto Agua Potable para Cochabamba a ser ejecutado por SEMAPA.
