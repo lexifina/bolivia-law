@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Banco Central de Bolivia efectuar el pago de aportes a la Agencia Multilateral de Garantía de Inversiones, MIGA, dependiente del Banco Internacional de Reconstrucción y Fomento, por cuenta de la República de Bolivia, de acuerdo al siguiente detalle: 10% en efectivo, según cuota de participación US$ 135.250 10% mediante suscripción de pagarés, según cuota de participación US$ 135.250
