@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al Artículo 59°, Atribución 5º., de la Constitución Política del Estado, se aprueba la suscripción del Contrato de Préstamo entre la República de Bolivia y Kreditanstalt Fur Wiederaufbau de la República Federal de Alemania, por un monto de OCHO MILLONES DE MARCOS ALEMANES 00/100 (DM 8.000.000.-) destinado al Proyecto “Financiamiento de la Pequeña y Micro Empresa)”.
