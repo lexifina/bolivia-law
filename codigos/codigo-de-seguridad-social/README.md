@@ -2,9 +2,7 @@
 
 Promulgación: 1956-12-14. En vigor (fecha del registro): 1956-12-14 (promulgation).
 
-Texto tal como fue promulgado, de LexiVox: https://www.lexivox.org/norms/BO-COD-L19561214.html
-
-Gaceta / origen según LexiVox: http://www.programamujerescdh.cl/media/documentacion/archivos/codigo%20seguridad%20social%20Bolivia.pdf
+Texto tal como fue promulgado, de LexiVox: https://www.lexivox.org/norms/BO-L-19561214-2.html
 
 | Archivo | Disposición |
 | --- | --- |
