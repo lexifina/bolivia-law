@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase el tratado de extradicion celebrado entre Bolivia y la república Arjentina, a 1° de marzo del presenta año 1889, en esta ciudad de La Paz, por el enviado extraordinario y ministro plenipotenciario del excelentísimo gobierno de la república Arjentina don Agustin Arroyo y el ministro de relaciones exteriores de Bolivia don Mariano Baptista. Procédase al canje de las ratificaciones.
