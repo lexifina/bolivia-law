@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Aclárase la Ley de 3 de mayo de 1947, relativa a los recursos creados con destino a la prosecución de las obras de alcantarillado y pavimentación de Tarija, cuyo inciso b) del artículo 3° queda redactado en los siguientes términos: “b) El gravamen del tres por mil sobre el valor venal de las propiedades beneficiadas con la red pública de alcantarillado de Tarija, desde el momento a que se hagan efectivos dichos servicios.”
