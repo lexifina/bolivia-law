@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Previa conciliación de cuentas entre YACIMIENTOS PETROLIFEROS FISCALES BOLIVIANOS y TRANSREDES S. A., aprobada por el directorio de YPFB y como consecuencia del proceso de capitalización de la Unidad de Transportes de YPFB, se autoriza a Yacimientos Petrolíferos Fiscales Bolivianos (YPFB) a ceder y transferir a favor de la Empresa TRANSREDES S. A. el Oleoducto Carrasco-Valle Hermoso (O. C. C.), en el estado en que se encuentre a la fecha, con todas sus instalaciones conexas.
