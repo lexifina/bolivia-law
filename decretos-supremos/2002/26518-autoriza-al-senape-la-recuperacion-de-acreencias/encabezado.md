@@ -1,0 +1,12 @@
+# Encabezado
+JORGE QUIROGA RAMIREZ
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que mediante Decreto Supremo Nº 21060 del 29 de agosto de 1985, se dispuso la disolución de la Corporación Boliviana de Fomento (CBF), con la transferencia de sus activos industriales y acciones a las Corporaciones de Desarrollo según su ubicación departamental y sus pasivos al Tesoro General de la Nación.
+- Que mediante Decreto Supremo Nº 21888 del 8 de marzo de 1988, se dispuso la transferencia mediante el Tesoro General de la Nación de todos los activos fijos de la ex Corporación Boliviana de Fomento que no son objeto de enajenación a las Corporaciones Regionales de Desarrollo dispuesta por el Decreto Supremo Nº 21060, otorgándole además al Ministerio de Finanzas personería legal por subrogación de todos los procesos judiciales que tenía dicha Corporación hasta su satisfactoria conclusión.
+- Que la Ley Nº 1788 de 16 de septiembre de 1997, de Organización del Poder Ejecutivo, crea el Servicio Nacional de Patrimonio del Estado - SENAPE, y por Decreto Supremo Nº 24855 de 22 de septiembre de 1997 se determina su dependencia funcional del Viceministro de Tesoro y Crédito Público del Ministerio de Hacienda.
+- Que mediante Decreto Supremo Nº 25152 de 4 de septiembre de 1998, se establece la organización y funcionamiento del Servicio Nacional de Patrimonio del Estado, así como la administración, supervisión y control de los procesos de entidades estatales en liquidación entre ellas la ex Corporación Boliviana de Fomento.
+- Que el Ministerio de Hacienda, así como el Servicio Nacional de Patrimonio del Estado, recibieron solicitudes de ofertas de pago del capital con condonación de intereses corrientes, penales, gastos, costas y otros, por algunos deudores de la ex Corporación Boliviana de Fomento.
+- Que a efecto de considerar las solicitudes de ofertas de pago, se hace necesario otorgar al Servicio Nacional de Patrimonio del Estado como entidad encargada de la administración, supervisión y control de los procesos de entidades en liquidación, facultades para considerar las ofertas de pago, con criterio de costo beneficio a favor del Estado y resueltas buscando una eficaz recuperación de los adeudos de la citada entidad en liquidación, sin ocasionar gastos adicionales al Ministerio de Hacienda, tomando en cuenta el tiempo en que se encuentran los trámites y el estado de las garantías otorgadas por los deudores.
+EN CONSEJO DE MINISTROS,
+DECRETA:
