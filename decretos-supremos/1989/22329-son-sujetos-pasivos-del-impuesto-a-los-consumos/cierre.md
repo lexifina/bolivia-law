@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de estado en el despacho de Finanzas queda encargado de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los tres días del mes de octubre de mil novecientos ochenta y nueve años.
+Fdo. JAIME PAZ ZAMORA, Carlos Iturralde Ballivian, Guillermo Capobianco Ribera, Mario Catacora Landivar Min. de la Presidencia a. i., Héctor Ormachea Peñaranda, Enrique García Rodríguez, David Blanco Zabala, Mariano Baptista Gumucio, Willy Vargas Vacaflor, Guido Céspedes Argandoña, Oscar Zamora Medinacelli, Mario Paz Zamora, Carlos Alberto Zamora Piñeiro Min. Minería y Metalurgia a. i., Mauro Bertero Gutiérrez, Angel Zannier Claros, Enrique Prada Abasto, Manfredo Kempff Suárez Luis Gonzáles Quintanilla, José Luís Roca Min. sin cartera a. i.
