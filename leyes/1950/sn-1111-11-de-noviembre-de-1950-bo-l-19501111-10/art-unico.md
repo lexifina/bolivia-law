@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Habiéndose construído el Colegio Secundario "Antonio Vaca Diez" de la ciudad de Cobija, con fondos propios del Departamento Pando, y faltando la suma de Quinientos mil bolivianos (Bs. 500.000.- ) para su terminación, se destina dicha suma de Quinientos mil bolivianos, imputable a los fondos del impuesto adicional con destino a construcciones escolares, sobre venta de giros internacionales. La remesa será efectuada al Subtesoro de Cobija, en la presente gestión económica, a efecto de evitar el deterioro de la obra realizada.
