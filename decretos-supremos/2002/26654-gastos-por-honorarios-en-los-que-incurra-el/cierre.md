@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de la Presidencia y de Hacienda, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los diecisiete días del mes de junio del año dos mil dos.
+Fdo. JORGE QUIROGA RAMIREZ, Gustavo Fernández Saavedra, Alberto Leytón Avilés, José Luis Lupo Flores, Augusto Arévalo Dorado MINISTRO INTERINO DE DEFENSA NACIONAL, Jacques Trigo Loubiere, Carlos Alberto Goitia Caballero , Carlos Kempff Bruno, Amalia Anaya Jaldín, Enrique Paz Argandoña , Mario Galindo Soza MINISTRO INTERINO DE TRABAJO Y MICROEMPRESA, Alan Bojanic Helbingen MINISTRO DE AGRICULTURA, GANADERIA Y DESARROLLO RURAL, Hernán Cabrera, MINISTRO INTERINO DE DESARROLLO, SOSTENIBLE Y PLANIFICACION, Gonzalo Bernal Brito MINISTRO INTERINO DE COMERCIO EXTERIOR E INVERSION, Xavier Nogales Iturri, Hernán Terrazas Ergueta, Tomasa Yarhui Jacome.
