@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al artículo 59, atribución 12a. de la Constitución Política del. Estado, se aprueba y ratifica el Convenio de Reconocimientos de Certificados y Títulos de estudio de Nivel Primarios y Secundarios o sus denominaciones equivalentes, entre el Gobierno de la República Argentina, suscrito en la ciudad de la Paz, a los 19 días del mes de noviembre de 1996.
