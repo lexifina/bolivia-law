@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se adiciona á la ley de 30 de octubre de 1908 el siguiente: Artículo.- Los adjudicatarios á título oneroso ó gratuito de lotes urbanos de cultivo, ubicados dentro del radio mayor de Riberalta, á mérito de adjudicaciones hechas por el Supremo Gobierno ó la Delegación Nacional, quedan sujetos á las obligaciones de edificación y cultivo, impuestas por los artículos 4° y 5°, y á las ordenanzas municipales que reglamentan su ejecución.
