@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase al Poder Ejecutivo para adjudicar en propiedad definitiva a Nicolas Calabria y Alberto Bress, el lote de cincuenta hectáreas en el lugar denominado Tamarinero, cantón Puerto Suárez donde han establecido un saladero previo pago de cinco pesos bolivianos por hectárea al Tesoro de la Delegación del Oriente, siempre que afecte esta cesión a los terrenos destinados al establecimiento de un puerto o de una población en dicho lugar.
