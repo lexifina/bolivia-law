@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Para los efectos de las leyes sociales relativas a pago de pensiones, desahucios, montepíos, jubilaciones, etc., se consolidan como sueldo único, los sueldos bonificaciones legales - bonificaciones voluntariamente acordados por los patronos y, en general, todas las remuneraciones que perciban los empleados y obreros. Quedan derogadas todas las disposiciones en contrario.
