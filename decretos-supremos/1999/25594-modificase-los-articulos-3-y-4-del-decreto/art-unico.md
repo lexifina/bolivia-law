@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.- Modifícase los artículos 3 y 4 del Decreto Supremo Nº 25450 de 29 de junio de 1999 de la siguiente manera:
+“Artículo 3º Con la factura original, YPFB solicitará ante el Servicio Nacional de Impuestos Internos (SI) la emisión de un CERTIFICADO DE CREDITO FISCAL correspondiente a la devolución del IVA consignado en la factura emitida por GTB, de conformidad con el artículo 1 del presente decreto supremo. Esos valores fiscales serán emitidos a nombre de Gas Transboliviano S.A., en un plazo no mayor a treinta (30) días a partir de la fecha de solicitud por parte de YPFB.”
+“Artículo 4º El certificado de crédito fiscal se emitirá a nombre de GTB y será entregado por YPFB en compensación por el IVA incorporado en la tarifa por el servicio de transporte realizado por GTB, valor fiscal que tendrá la característica de ser negociable.”
