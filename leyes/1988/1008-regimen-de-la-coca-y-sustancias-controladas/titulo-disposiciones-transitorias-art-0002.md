@@ -1,0 +1,2 @@
+# Título: Disposiciones transitorias correspondientes al Título Segundo: sustancias controladas, Artículo 2
+Artículo 2°.- En tanto entren en funcionamiento los organismos jurisdiccionales creados por la presente ley, proseguirán en el conocimiento de los procesos por delitos de sustancias controladas los Jueces de Partido en lo Penal, con plena competencia y conforme a los procedimientos anteriores.
