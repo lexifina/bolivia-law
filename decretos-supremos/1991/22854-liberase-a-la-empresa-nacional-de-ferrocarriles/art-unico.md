@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Libérase a la Empresa Nacional de Ferrocarriles (ENFE) del pago del gravamen aduanero consolidado, derechos arancelarios y servicios prestados por la Administración Autónoma de Almacenes Aduaneros (AADAA) a la importación de repuestos, accesorios y material ferroviario, con cargo al financiamiento donado por el Gobierno del Japón, con destino a la ejecución del proyecto de rehabilitación de las Locomotoras Diesel Eléctricas de la Empresa Nacional de Ferrocarriles.
