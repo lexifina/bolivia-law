@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase la Notas Revérsales de 30 de abril y de 28 de agosto de este año en curso, que introducen modificaciones al Convenio Boliviano- Argentino sobre Cooperación Económica, Financiera y Cultural, suscrito en esta ciudad de La Paz, el 28 de marzo del propio año, entendiéndose que las cláusulas contenidas en dichas Notas forman un todo indivisible con el Convenio, como partes integrantes del mismo.
