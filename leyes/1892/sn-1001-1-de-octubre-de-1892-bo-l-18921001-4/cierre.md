@@ -1,0 +1,12 @@
+# Cierre
+Comuníquese al poder ejecutivo para los fines constitucionales.
+Sala de sesiones del honorable congreso nacional.- Oruro, á 1° de octubre de 1892.
+EMETERIO CANO.
+J. EUSEBIO HERRERO.
+E. Borda--S. Secretario.
+Claudio Q. Barrios, D. Secretario,
+S. Achá (h. )--D. Secretario.
+Por tanto: la promulgo para que se tenga y cumpla como ley de la república.
+Es dado en la ciudad do Oruro, á 1° de octubre de 1892.
+M. BAPTISTA.
+Severo F. Alonso.
