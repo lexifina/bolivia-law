@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se libera de todo impuesto, carga o gravamen, sea de carácter nacional, departamental o municipal sin excepción alguna, la importanción de la cañería, accesorio y materiales de construcción que se interne por la Aduana de La Paz para el establecimiento del servicio de aguas potables en Chulumani y Huancané. Se concede, además, el cincuenta por ciento de rebaja en los fletes para su transporte en ferrocarriles.
