@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con la atribución conferida por el Artículo 59º, numeral 12, de la Constitución Política del Estado, se aprueba el Convenio, de Cooperación y Coordinación en Materia de Sanidad Agropecuaria entre el Servicio Nacional de Sanidad Agropecuaria e Inocuidad Alimentaría del Ministerio de Agricultura, Ganadería y Desarrollo Rural de la República de Bolivia y el Servicio Nacional de Sanidad Agraria del Ministerio de Agricultura de la República del Perú, suscrito en Lima, el 5 de noviembre de 2001.
