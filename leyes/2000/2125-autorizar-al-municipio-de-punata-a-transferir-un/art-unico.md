@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al Artículo 59°, atribución 7º, de la Constitución Política del Estado, autorizar al Municipio de Punata, a transferir a título oneroso en correspondencia a su Ordenanza Municipal Nº 58/97, un total de 18.368.94 m2. de terreno de su propiedad, ubicado en la zona, Pampa Cantu al precio convenido de $us. 1.- el m2., actualizado en Bolivianos al día de pago, a favor de 81 empleados del Municipio, con destino a la construcción de viviendas sociales.
