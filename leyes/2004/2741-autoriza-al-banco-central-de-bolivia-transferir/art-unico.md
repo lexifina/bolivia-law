@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con lo establecido por el Artículo 59°, atribución 7a, de la Constitución Política del Estado, se autoriza al Banco Central de Bolivia transferir, a título oneroso y de acuerdo al valor catastral, el inmueble ubicado en la calle España No 74 de la ciudad de Sucre, en favor del Honorable Congreso Nacional y con destino al funcionamiento de la Brigada Parlamentaria de Chuquisaca.
