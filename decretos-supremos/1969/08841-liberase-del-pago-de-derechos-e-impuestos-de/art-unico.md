@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Líberase del pago de derechos e impuestos de carácter nacional, departamental, municipal y universitario sobre transferencia plus valía, así como a la provisión y uso de papel sellado y timbres de ley a todos los contratos que celebre el Estado con los particulares afec ados con la expropiación de terrenos e inmuebles dispuesta por Decreto Supremo Nº 05814 de 2 de junio de 1961, respecto al pago de mejoras, cambios o permutas y demás actos traslativos de dominio a que hace referencia la Resolución Suprema Nº 120679, de 10 de mayo de 1963.
