@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.- Modifícase el artículo 2°, inciso 50, de la Ley Nº 1768 de 10 de marzo de 1997, que sustituyó el artículo 261° del Código Penal, en la siguiente forma:
+“Artículo 261º (HOMICIDIO Y LESIONES GRAVES Y GRAVISIMAS EN ACCIDENTE DE TRANSITO) El que resulte culpable de la muerte o producción de lesiones graves o gravisimas de una o más personas ocasionada con un medio de transporte motorizado, será sancionado con reclusión de uno a tres años. Si el hecho se produjera estando el autor bajo la dependencia de alcohol o estupefacientes, la pena será de reclusión de uno a cinco años y se impondrá al autor del hecho, inhabilitación para conducir por un periodo de uno a cinco años.
+En caso de reincidencia se aplicará el máximo de la pena prevista.
+Si la muerte o lesiones graves o gravísimas se produjeren como consecuencia de una grave inobservancia de la ley, el código y el reglamento de tránsito que establece los deberes de cuidado del propietario, gerente o administrador de una empresa de transporte, éste será sancionado con reclusión de uno a dos años.”
