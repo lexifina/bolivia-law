@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59, Atribución 5º., de la Constitución Política del Estado, apruébase el Contrato de Préstamo Nº 987/SF-BO, suscrito entre la República de Bolivia y el Banco Interamericano de Desarrollo (BID), el 7 de diciembre de 1996, en la ciudad de Santa Cruz de la Sierra, por la suma de hasta SETENTA MILLONES 00/100 DOLARES AMERICANOS ($US. 70.000.000.-) destinados a financiar el programa de Saneamiento Básico Urbano a ser ejecutado por el Fondo de Desarrollo Regional (FNDR).
