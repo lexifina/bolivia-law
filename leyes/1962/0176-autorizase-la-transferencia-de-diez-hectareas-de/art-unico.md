@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza la transferencia de diez hectáreas de terrenos urbanos, ubicados en la zona de Sarco de la ciudad de Cochabamba, de propiedad de los hermanos Gutiérrez, a favor de la Federación de Maestros de esa ciudad. El valor de los terrenos será el determinado por la ley de Reforma Urbana, exceptuándose, para este caso, el cumplimiento de las otras formalidades contenidas en esa disposición.
