@@ -1,0 +1,8 @@
+# Cierre
+Comuniqúese al Poder Ejecutivo, para los fines Constitucionales.
+Sala de sesiones del H. Congreso Nacional.
+La Paz, 27 de agosto de 1957.
+(Fdo. ) Federico Alvarez P., Presidente del H. Senado Nacional.- Juan Sanjinés Ovando, Presidente de la Cámara de Diputados, - Ciro Humboldt B., Senador Secretario.- Heberto Añez, Senador Secretario.- Joel Balderrama, Diputado Secretario.- Gil Coimbra, Diputado Secretario.
+Por tanto: La promulgo para qué se tenga y cumpla como Ley de la República.
+Palacio de Gobierno, en la ciudad de La Paz, a los un días del mes de septiembre de mil novecientos cincuenta y siete años.
+(Fdo. ) HERNAN SILES ZUAZO.- José Cuadros Quiroga, Ministro de Gobierno, Justicia e Inmigración.
