@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El monto del impuesto fiscal correspondiente a la testamentaría del que fué Benjamín Prado, se destina a la construcción del ramal Vallegrande-Palo, de empalme con el camino de autos Aiquile-Santa Cruz. Los fondos percibidos por tal concepto se depositaran en la oficina del Banco Central, sucursal Santa Cruz, a la orden de la junta impulsora organizada al efecto en la ciudad de Vallegrande, la que correrá con la administración de ellos.
