@@ -1,0 +1,3 @@
+# Cierre
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los diez días del mes de octubre de mil novecientos ochenta y nueve años.
+Fdo. JAIME PAZ ZAMORA, Carlos Iturralde Ballivian, Guillermo Capobianco Rivera, Gustavo Fernández Saavedra, Héctor Ormachea Peñaranda, David Blanco Zabala, Enrique García Rodríguez, Mariano Baptista Gumucio, Willy Vargas Vacaflor, Guido Céspedes Argandoña, Oscar Zamora Medinacelli, Mario Paz Zamora, Alberto Zamora Piñeiro Min. Minería y Metalurgia a. i., Gerardo Aguirre Ulloa Min. Asuntos Campesinos y Agropecuarios a. i., Angel Zannier Claros, Enrique Prada Abasto, Manfredo Kempff Suárez, Luís González Quintanilla, José Luis Roca García Min. sin Cartera a. i.
