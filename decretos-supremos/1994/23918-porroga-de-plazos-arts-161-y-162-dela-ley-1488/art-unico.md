@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Prorróganse los plazos establecidos en los artículos 161 y 162 de la Ley de Bancos y Entidades Financieras No.1488 de 14 de abril de 1993, de conformidad con lo establecido por el Decreto Supremo Nº 23914 de 16 de diciembre de 1994, en favor de las entidades Mutuales de Ahorro y Préstamo para la Vivienda y las Cooperativas de Ahorro y Crédito, hasta que el H. Congreso Nacional establezca los plazos de adecuación y cumplimiento definitivos.
