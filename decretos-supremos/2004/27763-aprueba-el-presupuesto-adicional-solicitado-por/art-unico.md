@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba el presupuesto adicional solicitado por el Instituto Nacional de Estadística - INE, para la realización de la Encuesta Continua de Hogares MECOVI 2002 - 2003, por un monto de Bs 3.792.000.- (TRES MILLONES novecientos NOVENTA Y DOS mil 00/100 BOLIVIANOS), de acuerdo al anexo adjunto al presente Decreto Supremo, según lo establecido en el Artículo 8 del Decreto Supremo Nº 27327.
