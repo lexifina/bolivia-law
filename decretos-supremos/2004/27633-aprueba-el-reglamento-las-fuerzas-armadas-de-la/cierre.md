@@ -1,0 +1,5 @@
+# Cierre
+Los Señores Ministros de Estado en los despachos de Defensa Nacional, Hacienda, Desarrollo Sostenible, Desarrollo Económico, Educación, Salud y Deportes, Asuntos Campesinos y Agropecuarios, Sin Cartera Responsable de Participación Popular, Sin Cartera Responsable de Asuntos Indígenas y Pueblos Originarios, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la Ciudad de La Paz, a los diecinueve días del mes de julio del año dos mil cuatro.
+Fdo. CARLOS D. MESA GISBERT, Juan Ignacio Siles del Valle, José Antonio Galindo Neder, Alfonso Ferrufino Valderrama, Gonzalo Arredondo Millán, Javier Gonzalo Cuevas Argote, Gustavo Pedraza Mérida, Horst Grebe López, Jorge Urquidi Barrau, Guillermo Torres Orias, Maria Soledad Quiroga Trigo, Fernando Antezana Aranibar, Rodolfo Erostegui Torres Ministro Interino de Trabajo, Diego Montenegro Ernst, Roberto Barbery Anaya, Ricardo Calla Ortega.
+“Las Fuerzas Armadas de la Nación en la Participación Popular”
