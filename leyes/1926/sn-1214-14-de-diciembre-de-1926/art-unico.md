@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En la provincia Velasco del departamento de Santa Cruz, se crean los siguientes cargos públicos: Intendencia con seis gendarmes en el cantón "Las Petas"; Intendencia con cuatro gendarmes en el cantón "San Miguel"; Receptoría de correos en "Las Petas"; Un preceptor auxiliar para la escuela fiscal de "San Miguel"; Una preceptora auxiliar para la escuela fiscal de "Las Petas"; En el Presupuesto Nacional de 1927, se fijarán las partidas correspondientes.
