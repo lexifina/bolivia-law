@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Concluido sea, el edificio modelo que actualmente se construye en la capital de la provincia Arani, Departamento de Cochabamba, con destino a la Escuela "Sócrates G. Torrico" de dicha localidad, en terrenos cedidos por la Municipalidad, el inmueble que actualmente ocupa dicho establecimiento educacional, volverá a ser propiedad del mencionado Municipio; quedando éste obligado a ceder posteriormente medio manzano de terrenos, como compensación total, para construir local destinado a la escuela de niñas de ese vecindario.
