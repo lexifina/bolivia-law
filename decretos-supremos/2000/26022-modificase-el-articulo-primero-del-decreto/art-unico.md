@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.-
+I. Modificase el artículo primero del Decreto Supremo Nº 25943 de 20 de octubre de 2000, disponiéndose que la Unidad de Fortalecimiento Informático (UFI) creada por dicha norma especial, pase a la dependencia del Ministerio de Desarrollo Sostenible y Planificación con las atribuciones determinadas para el Ministro de Hacienda. II.-Se substituye “Ministro de Hacienda” por “Ministro de Desarrollo Sostenible y Planificación” y “Ministerio de Hacienda” por “Ministerio de Desarrollo Sostenible y Planificación” en todos los artículos que corresponden del Decreto Supremo Nº 25943.
