@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase la Convención ampliatoria del Tratado de Derecho Procesal de Montevideo de 11 de enero de 1889, suscrita en fecha 27 de Abril de 1917, por el Enviado Extraordinario y Ministro Plenipotenciario de Bolivia, Excelentísimo señor Ricardo Mujía, y el Ministro de Relaciones Exteriores de la República del Uruguay, Excelentísimo señor Baltasar Brum, para simplificar y facilitar la tramitación de las comisiones rogatorias.
