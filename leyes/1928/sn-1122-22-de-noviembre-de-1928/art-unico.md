@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se eleva a la categoría de ley, el supremo decreto de 27 de febrero del presente año, que reconoce al "Instituto Médico Sucre" la propiedad exclusiva y definitiva de la casa que se compró para dicho instituto, el que la ocupa, debiendo en consecuencia efectuarse las trami -taciones legales, tendientes a la efectividad de esta ley, quedando suprimidos los incisos b) y d) del decreto de 27 de febrero último.
