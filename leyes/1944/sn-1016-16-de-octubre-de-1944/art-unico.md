@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Libérase del pago de derechos e impuestos nacionales, departamentales y municipales, la importación de maquinaria, implementos y materiales destinados a la captación de aguas potables, instalación de luz eléctrica, construcción del Estadio y Hospital en la ciudad de Totora, así como para las poblaciones de Pojo y Pocona, de la Provincia Carrasco del Departamento de Cochabamba.
