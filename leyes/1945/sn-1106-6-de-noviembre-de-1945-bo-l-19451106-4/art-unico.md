@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Declárase de necesidad y utilidad pública la expropiación del solar denominado "Cairoco" en el Cantón Calacoto de la Provincia Pacajes, de propiedad de Hiram Jiménez, con destino a la construcción del nuevo local de la Escuela Fiscal de dicha localidad y Granja Experimental Agropecuaria. La Prefectura de La Paz hará los trámites de dicha expropiación, de conformidad a disposiciones legales vigentes.
