@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase a la Corporación Minera de Bolivia, para que ceda y transfiera a título gratuito, un lote de terreno de 1,498 metros cuadrados, en la margen del río San Marcos de Uncía, en favor del Poder Judicial, representado por la Excelentísima Corte Suprema de Justicia, con destino a la construcción de una cárcel pública en la ciudad de Uncía Provincia Bustillo del Departamento de Potosí
