@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al H. Concejo Municipal de santa Cruz, para constituir en hipoteca hasta la suma de cuarenta mil bolivianos, el mercado público que se construye en dicha ciudad, destinándose el producto del préstamo a la terminación de la indicada obra. Al servicio de intereses y amortización del préstamo que se contraiga, quedan afectadas las rentas del referido mercado.
