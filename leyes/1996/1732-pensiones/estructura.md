@@ -1,0 +1,11 @@
+# Estructura
+Capítulo I: Disposiciones generales  [Artículo 1]
+Capítulo II: Prestaciones y beneficios  [Artículo 7]
+Capítulo III: Financiamiento  [Artículo 14]
+Capítulo IV: Afiliacion y registro  [Artículo 24]
+Capítulo V: Administradoras de Fondos de Pensiones (AFP)  [Artículo 27]
+Capítulo VI: Entidades Aseguradoras y Entidades Clasificadoras de Riesgo Profesional  [Artículo 37]
+Capítulo VII: Inversiones  [Artículo 40]
+Capítulo VIII: Sistema de Regulación Financiera (SIREFI)  [Artículo 44]
+Capítulo IX: Superintendencia de Pensiones  [Artículo 46]
+Capítulo X: Disposiciones finales y transitorias  [Artículo 52]
