@@ -1,0 +1,5 @@
+# Estructura
+LIQUIDACIÓN Y PAGO  [Artículo 7]
+DISPOSICIONES GENERALES  [Artículo 8]
+ABROGACIONES Y DEROGACIONES  [Artículo 12]
+VIGENCIA  [Artículo 13]
