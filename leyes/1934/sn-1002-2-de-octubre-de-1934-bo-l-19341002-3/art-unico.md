@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Por no haberse previsto el cargo a que se refiere la partida 1254 del presupuesto nacional de la presente gestión, que dispone el mantenimiento de un párroco en el Puerto de Guayaramerín, párrafo B, Capítulo I, Servicio del Culto, se la destina a la obra del templo en el mencionado Puerto, comisionándose al Vicario Apostólico del Beni, la gestión para la efectividad de la presente ley.

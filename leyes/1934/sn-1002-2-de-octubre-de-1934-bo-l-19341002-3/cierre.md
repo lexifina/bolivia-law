@@ -1,0 +1,12 @@
+# Cierre
+Comuníquese al Poder Ejecutivo, para los fines constitucionales.
+Sala de sesiones del H. Congreso Nacional.
+La Paz, primero de octubre de mil novecientos treinta y cuatro años.
+José M. Cuadros.- F. Tamayo.
+J. Barrero, Senador Secretario ad-hoc.- R. Gómez,
+Diputado Secretario.- Fco. Cors (h), Diputado Secretario.
+Por tanto, : la promulgo para que se tenga y cumpla como ley de la República.
+Palacio de Gobierno, en la ciudad de La Paz, a los dos días del mes de octubre de mil novecientos treinta y cuatro años.
+D. Salamanca.- Joaquín Espada.
+Es conforme:
+Jorge Zarco Kramer, Oficial Mayor de Hacienda.
