@@ -1,0 +1,12 @@
+# Estructura
+Capítulo I: Disposiciones generales  [Artículo 1]
+Capítulo II: Rentas provenientes de servicios personales prestados como dependiente  [Artículo 5]
+Capítulo III: Renta proveniente de servicios personales prestados en forma independiente.  [Artículo 13]
+Capítulo IV: De escala del impuesto a la renta de servicios personales prestados como dependiente o independiente  [Artículo 23]
+Capítulo V: Rentas provenientes de trabajos transitorios u ocasionales  [Artículo 24]
+Capítulo VI: Declaración y pago de impuestos  [Artículo 27]
+  Sección I: De las definiciones  [Artículo 27]
+  Sección II.: De los contribuyentes dependientes  [Artículo 32]
+  Sección III.: De los contribuyentes independientes.  [Artículo 35]
+  Sección IV.: De los trabajadores ocasionales.  [Artículo 36]
+Capítulo VII: Disposiciones especiales  [Artículo 37]
