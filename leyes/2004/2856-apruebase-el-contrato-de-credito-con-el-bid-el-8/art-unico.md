@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59°, atribución 5º, de la Constitución Política del Estado, apruébase el Contrato de Crédito, suscrito entre la República de Bolivia y el Banco Interamericano de Desarrollo, el 8 de julio de 2004, por la suma de hasta $us. 28.500.000.- (Veintiocho Millones Quinientos Mil 00/100 DOLARES AMERICANOS), destinados a financiar el “Programa de Revitalización y Desarrollo Urbano de La Paz”.
