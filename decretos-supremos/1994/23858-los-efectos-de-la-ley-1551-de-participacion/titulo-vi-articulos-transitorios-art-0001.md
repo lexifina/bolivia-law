@@ -1,0 +1,2 @@
+# Título VI: Articulos transitorios, Artículo 1
+Artículo 1°.- (Registro de Organizaciones Territoriales Base en jurisdicción distinta) Las Organizaciones Territoriales Base que no cuenten con un Gobierno Municipal constituido legalmente en su jurisdicción Seccional, podrán requerir su registro ante el Concejo Municipal más próximo a su jurisdicción o en el Gobierno Municipal de la Capital de Provincia, entretanto se constituya el Gobierno Municipal de su jurisdicción.
