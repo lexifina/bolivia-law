@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se destina el impuesto catastral de la provincia del Sara de los años 1930, 31, 32, y 33 a la constrcción de un edificio para escuelas fiscales en la ciudad de Portachuelo. Dichos fondos serán depositados en el Banco de la Nación Boliviana y se administrarán por una junta compuesta del Subprefecto, Presidente Municipal y tres vecinos designados por la municipalidad de la localidad indicada.
