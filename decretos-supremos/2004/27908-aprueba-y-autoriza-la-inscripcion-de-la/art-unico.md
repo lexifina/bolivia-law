@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba y autoriza la inscripción de la modificación intrainstitucional, transfiriendo recursos de la partida de gasto 57100 “Incremento de Caja y Bancos” por un monto de Bs.5.439.200.- (CINCO MILLONES CUATROCIENTOS TREINTA Y NUEVE mil DOSCIENTOS 00/100 BOLIVIANOS), a la partida 25200 “Estudios e Investigaciones” en el Presupuesto del FONVIS en Liquidación, correspondiente a la Gestión 2004, financiado con recursos propios, de acuerdo a Anexo Presupuestario adjunto.
