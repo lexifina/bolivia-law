@@ -1,0 +1,2 @@
+# Artículo adicional 1
+Artículo adicional 1°.- El Directorio del ICB, dentro del plazo de sesenta (60) días a partir de la fecha de publicación del presente Decreto Supremo, elaborará el Estatuto de Funcionamiento del Directorio dentro de lo establecido en el presente Decreto Supremo. El indicado Estatuto será aprobado por el Ministro de Agricultura, Ganadería y Desarrollo Rural mediante resolución ministerial.

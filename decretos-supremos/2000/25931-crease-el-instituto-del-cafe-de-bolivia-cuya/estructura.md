@@ -1,0 +1,12 @@
+# Estructura
+Capítulo I: Disposiciones generales  [Artículo 1]
+Capítulo II: Atribuciones y estructura orgánica y funcional  [Artículo 4]
+Capítulo III: Estructura orgánica y funcional  [Artículo 5]
+Capítulo IV: Directorio  [Artículo 7]
+Capítulo V: Nivel de Dirección Ejecutiva  [Artículo 13]
+Capítulo VI: Nivel de coordinación  [Artículo 18]
+Capítulo VII: Nivel de control  [Artículo 19]
+Capítulo VII: Nivel técnico  [Artículo 20]
+Capítulo VIII: Sistema de Desconcentración  [Artículo 22]
+Capítulo IX: Regimen economico  [Artículo 23]
+Capítulo X: Régimen administrativo  [Artículo 25]
