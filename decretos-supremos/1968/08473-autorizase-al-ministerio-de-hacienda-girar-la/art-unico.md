@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase al Ministerio de Hacienda girar la suma de $b.200.000.00 al Subtesoro Nacional de Cochabamba con destino a la construcción del edificio que servirá para el funcionamiento de la Jefatura del Distrito Escolar y sea con cargo a la cuenta “Fondos para Edificaciones Escolares” del presupuesto ordinario de la presente gestión, en el rubro de “Mantenimiento de locales escolares”.
