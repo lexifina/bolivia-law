@@ -1,0 +1,13 @@
+# Cierre
+Comuníquese al Poder Ejecutivo.
+Sala de sesiones del Congreso Nacional en Sucre, 15 de noviembre de 1886.
+M. BAPTISTA.
+FEDERICO ZUAZO.
+Belisario Santiestéban, Senador Secretario.
+Sántos M. Justiniano. Diputado Secretario-.
+E. A. Delgadillo, Diputado Secretario.
+Casa del Supremo Gobierno en Sucre, a 16 de noviembre de 1886.
+Cúmplase con arreglo a la Constitución.
+G. PACHECO.
+El Ministro de Justicia, Instrucción pública y Culto--
+J. Pol.
