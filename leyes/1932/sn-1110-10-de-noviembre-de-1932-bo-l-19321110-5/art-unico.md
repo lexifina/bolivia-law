@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Los empleados públicos que hubiesen sido movilizados, no podrán acogerse a los beneficios que acuerda la ley de 23 de agosto del corriente año, si en su incorporación al Ejército resultan beneficiados con una asimilación sujeta a sueldo; en atención a que dicha ley fué sancionada exclusivamente para favorecer a los reservistas que no tengan grado de jefes u oficiales.
