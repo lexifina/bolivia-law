@@ -1,0 +1,2 @@
+# Artículo transitorio 3
+Artículo transitorio 3°.- En las Elecciones Municipales de diciembre de 2004, el registro de adherentes y/o simpatizantes que se encuentren en los libros de registro en respaldo de las Agrupaciones Ciudadanas para cumplir con el requisito del 2%, implica renuncia tácita a su militancia político partidaria. Por esta única vez, la documentación requerida para tramitar la personalidad jurídica, no deberá ser protocolizada por Notario de Fe Pública.

@@ -1,0 +1,2 @@
+# Artículo transitorio 5
+Artículo transitorio 5°.- Para las Elecciones Municipales de diciembre de 2004, no se contemplará lo prescrito en el segundo párrafo del numeral 1) del artículo 112º. Una vez concluida la elección y para recabar las respectivas credenciales, los ciudadanos electos presentarán, a la Corte Nacional Electoral y las Cortes Departamentales Electorales, la documentación requerida en el artículo 106°.

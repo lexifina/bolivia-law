@@ -1,0 +1,2 @@
+# Artículo transitorio 2
+Artículo transitorio 2°.- En las Elecciones Municipales de diciembre de 2004, los pueblos indígenas acreditarán su calidad, ante el órgano electoral correspondiente, con la personalidad jurídica que me otorgada como emergencia de la creación de Organizaciones Territoriales de Base; no estando obligados a registrar firmas en los libros de registro de Agrupaciones Ciudadanas y Pueblos Indígenas.
