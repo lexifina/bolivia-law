@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- Quedan vigentes las leyes, decretos y reglamentos de imprenta, con las modificaciones siguientes: El artículo 8° del decreto reglamentario de 26 de octubre de 1863, se sustituirá con el siguiente:
+Artículo 8º Los funcionarios públicos que sean injuriados o calumniados por la prensa, tendrán el derecho potestativo de querellarse ante el jurado o ante los tribunales ordinarios. En la misma forma, podrán los fiscales, ya en virtud de denuncia o simplemente de oficio, instaurar la accion pública o penal en todos los delitos públicos. El ministro de justicia mandará compaginar la lei de imprenta imprimiendo todos los artículos modificados o derogados, y revisado ese trabajo por el fiscal general, se publicará por la prensa.
