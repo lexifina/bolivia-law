@@ -1,0 +1,13 @@
+# Estructura
+Capítulo PRIMERO: Generalidades  [Artículo 1]
+Capítulo SEGUNDO: Nivel Primario  [Artículo 16]
+Ciclos: básico e intermedio  [Artículo 19]
+Capítulo TERCERO: Nivel Medio  [Artículo 29]
+Compensación  [Artículo 37]
+Tránsito horizontal  [Artículo 42]
+Capítulo CUARTO: Vencimiento por suficiencia  [Artículo 44]
+Capítulo QUINTO: Examenes de Grado  [Artículo 50]
+Capítulo SEXTO: Inscripciones asistencia y certificados  [Artículo 52]
+Capítulo QUINTO: Libros y registros  [Artículo 57]
+Certificados  [Artículo 63]
+Medidas transitorias  [Artículo 66]
