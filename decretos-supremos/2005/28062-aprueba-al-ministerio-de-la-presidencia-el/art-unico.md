@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. Se aprueba al Ministerio de la Presidencia en el marco del Artículo 8 del Decreto Supremo Nº 27327 de 31 de enero de 2004, el registro de la Partida 25200 “Estudios e Investigaciones” por Bs.3.725.100,00.- (TRES MILLONES novecientos VEINTICINCO mil CIEN 00/100/ BOLIVIANOS) para el Viceministerio de Coordinación Gubernamental del Ministerio de la Presidencia, financiado con recursos transferidos provenientes de Fuente10 Tesoro General de la Nación, Organismo Financiador 111 Tesoro General de la Nación.
+II. En el marco del Artículo 5 del Decreto Supremo Nº 28045 de 16 de marzo de 2005, se aprueban las modificaciones presupuestarias que incrementan el límite de gasto institucional, en el Viceministerio de Coordinación Gubernamental del Ministerio de la Presidencia, por un monto total de Bs.4.180.000,00.- (CUATRO MILLONES CIENTO OCHENTA mil 00/100/ BOLIVIANOS)
+III. El Viceministro de Coordinación Gubernamental reconducirá mediante nuevos contratos la continuidad de los consultores que trabajaban con financiamiento externo a la nueva fuente establecida en el presente Decreto Supremo.
