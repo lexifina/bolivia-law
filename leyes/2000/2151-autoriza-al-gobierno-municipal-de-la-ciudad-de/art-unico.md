@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al Artículo 59°, atribución 7º., de la Constitución Política del Estado, se autoriza al Gobierno Municipal de la ciudad de Tarija - Provincia Cercado a transferir a título oneroso y en correspondencia a su Ordenanza Municipal No. 167/98, pequeñas extensiones de terreno de propiedad municipal como son: 63.59, 40.12 y 54.70 m2., a favor de los señores Marino Armella G., Marcelino Catari y Justo y Cándido Villa Armella, situadas en el Barrio “Eduardo Abaroa” y la Plaza “Gran Chaco” de esa ciudad.
