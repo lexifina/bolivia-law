@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se prorogan las sesiones ordinarias del congreso por ocho días útiles, para ocuparse preferentemente del presupuesto de la república, de fijar la fuerza armada, leyes iniciadas por el ejecutivo, leyes en revision, sobre colonizacion del Chaco, las referentes al departamento del Beni, sobre aduana, creacion de una provincia y garantías; ferrocarriles; codificación de la instruccion pública y cancelacion del tribunal supremo de instruccion.
