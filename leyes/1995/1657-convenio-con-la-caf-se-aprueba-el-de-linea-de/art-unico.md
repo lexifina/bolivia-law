@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atribución 5º de la Constitución Política del Estado, apruébase el Convenio de Línea de Crédito, suscrito entre la República de Bolivia y la Corporación Andina de Fomento, el 27 de marzo de 1995, por un monto que asciende a $us. 9.238.178.--destinado a financiar el Proyecto de Seguridad Aérea y Aeroportuaria, a ser ejecutada por AASANA.
