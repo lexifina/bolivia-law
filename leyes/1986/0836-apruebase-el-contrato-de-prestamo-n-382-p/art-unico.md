@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase el Contrato de Préstamo Nº 382 P, suscrito por el Fondo OPEP para el desarrollo Internacional y el Gobierno de Bolivia, por la suma de $us. 3.000.000.- (TRES MILLONES DE DOLARES AMERICANOS), en atención a sus condiciones favorables para el interés nacional, de fecha 9 de septiembre de 1985, con destino a la implementación del Proyecto de Desarrollo Agropecuario Cotagaita, san Juan del Oro, cuya ejecución está a cargo de la Corporación Regional de Desarrollo de Potosí.
