@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba y autoriza la inscripción del Presupuesto - Gestión 2004, por un monto total de Bs.259.001.- (DOSCIENTOS CINCUENTA Y NUEVE mil UN 00/100 BOLIVIANOS) a favor del Proyecto “Manejo de Residuos Sólidos Industriales y Peligrosos” del Ministerio de Servicios y Obras Públicas, financiados con recursos provenientes de la Asistencia Internacional Danesa para el Desarrollo - DANIDA, de acuerdo al Anexo adjunto y, de conformidad a lo establecido por el Artículo 7 de la Ley Nº 2627 y el Artículo 8 del Decreto Supremo Nº 27327.
