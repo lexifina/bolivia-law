@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Las sumas consignadas en los ítems 1.o y 2.o, párrafo 10 del capítulo 7° del Presupuesto Departamental de Potosí, correspondiente a la presente gestión económica, se destinan a los gastos que demande la inauguración de los trabajos del ferrocarril Potosí - Sucre, las que serán administradas por los señores Prefecto del Departamento, Presidente del Concejo Municipal y Presidente del Comité de Fiestas Patrias, con cargo de cuenta.
