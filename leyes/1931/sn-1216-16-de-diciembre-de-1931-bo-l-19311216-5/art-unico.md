@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se Autoriza al Poder Ejecutivo el traspaso de la cantidad de seiscientos bolivianos de la partida 2789 a) del Capítulo I, párrafo D, del Presupuesto del servicio de Agricultura y Ganadería vigente, a la partida 2789 del mismo Presupuesto, con destino a la compra de vacunas y desinfectantes, materiales sanitarios y pago de servicios en la campaña, contra la fiebre aftosa que se ha presentado en el ganado vacuno de la provincia Arce del departamento de Tarija.
