@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Modificase el artículo 7° del Decreto Supremo Nº 08285, de 6 de marzo de 1968, en los siguientes términos: Para los fines de calificación del estado de incapacidad de los trabajadores de la minería nacionalizada, el Tribunal Médico Calificador de incapacidades se integrará con miembros del Instituto Nacional de Salud Ocupacional y de la Caja Nacional de Seguridad Social debiendo suscribir al efecto un convenio de coordinación de servicios.
