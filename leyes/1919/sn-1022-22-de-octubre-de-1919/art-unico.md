@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se exime a la Sociedad Católica de Socorros Mútuos de San Vicente de Paúl, del pago del impuesto fiscal sobre las donaciones de dos mil bolivianos y seis mil bolivianos, que le han hecho respectivamente, la señora Bárbara Q. v. de Jimenez y el señor Canónigo J. Maximiliano Rodríguez, para sostener becas de niños pobres en el plantel de instrucción que dirije aquella sociedad.
