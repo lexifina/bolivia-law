@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado, en los despachos de Hacienda, sin Cartera Responsable de Desarrollo Económico y sin Cartera Responsable de Capitalización, quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los treinta días del mes de octubre de mil novecientos noventa y cinco años.
+Fdo. GONZALO SANCHEZ DE LOZADA, Antonio Aranibar Quiroga, Carlos Sánchez Berzaín, Jorge Otasevic Toledo, Rudy Araujo Medinacelli, Ministro Suplente de la Presidencia, René Oswaldo Blattmann Bauer, Fernando Candia Castillo, Freddy Teodovich Ortíz, Moisés Jarmusz Levy, Reynaldo Peters Arzabe, Irving Alcaraz del Castillo, Alfonso Revollo Thenier, Douglas Ascarrunz Eduardo, Ministro Suplente sin Cartera Responsable de Desarrollo Económico.
