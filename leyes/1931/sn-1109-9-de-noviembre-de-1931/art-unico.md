@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Los fondos ya recaudados y los que se recaudaren hasta el fenecimiento de la gestión corriente, con destino a la construcción de la ciudad Universitaria de La Paz, se aplicarán durante el presente ejercicio económico a las construcciones, reparaciones y alquileres de edificios escolares del mismo distrito de La Paz. Esta aplicación tendrá el carácter de un préstamo, que el Tesoro Nacional reembolsará a la Ciudad Universitaria en los años de 1932 y 1933.
