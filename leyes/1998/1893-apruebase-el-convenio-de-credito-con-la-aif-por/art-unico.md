@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al Artículo 59, atribución 5º. De la Constitución Política del Estado, apruébase el Convenio de Crédito suscrito entre la República de Bolivia y la Asociación Internacional de Fomento (AIF), el día 20 de mayo de 1998 en el Distrito de Columbia, Estados Unidos de América, por un monto de varias monedas equivalente a CUARENTA Y SEIS MILLONES QUINIENTOS MIL DERECHOS ESPECIALES DE GIRO (DEG. 46.500.000.-), destinados al Proyecto de Infraestructura Rural Participativa.
