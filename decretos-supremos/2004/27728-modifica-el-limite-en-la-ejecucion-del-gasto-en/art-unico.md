@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se modifica el Límite en la Ejecución del Gasto en la Partida 25800 “Estudios e Investigaciones para Proyectos de Inversión”, con fuente de financiamiento TGN y Crédito Externo para el Contrato de Préstamo1006/SF-BO del Ministerio de Desarrollo Económico, de acuerdo al siguiente detalle: FuenteTGN: Bs.142.689.- (CIENTO CUARENTA Y DOS mil SEISCIENTOS OCHENTA Y NUEVE 00/100 BOLIVIANOS). FuenteCrédito Externo: Bs.5.778.800.- (CINCO MILLONES novecientos SETENTA Y OCHO mil novecientos 00/100 BOLIVIANOS).
