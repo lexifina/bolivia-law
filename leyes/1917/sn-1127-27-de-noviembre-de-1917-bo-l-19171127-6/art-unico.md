@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Visto en Consejo de Gabinete apruébase el Protocolo suscrito en esta ciudad, el 25 del corriente, por el Excelentísimo señor doctor Víctor E. Sanjinés, Ministro de Relaciones Exteriores y el Excelentísimo señor doctor Felipe de Osma, Enviado Extraordinario y Ministro Plenipotenciario del Perú estableciendo que las demandas de extradición que recíprocamente interpongan ambos Gobiernos, deben ceñirse a lo establecido en el Tratado de Canacas de 18 de julio de 1911 y articula 20 del igual de derecho penal de Montevideo de 23 de enero de 1889.
