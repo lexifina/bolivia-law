@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59°, atribución 5º de la Constitución Política del Estado, apruébase el Contrato de Crédito Nº 3507 - BO, suscrito entre la República de Bolivia y la Asociación Internacional de Fomento del Banco Mundial el 22 de mayo de 2001, por la suma de hasta CUARENTA Y SEIS MILLONES SETECIENTOS MIL 00/100 DERECHOS ESPECIALES DE GIRO (DEG's 46.700.000), destinados a financiar el PROYECTO DE AJUSTE ESTRUCTURAL PROGRAMATICO PARA LA DESCENTRALIZACION, a ser ejecutado por el Ministerio de Hacienda.
