@@ -1,0 +1,2 @@
+# Artículo final único
+Artículo final Único.- Se deroga el Artículo 2 del Decreto Supremo Nº 26144 de 6 de abril de 2001, que modifica el texto de las Normas Básicas del Sistema de Administración de Bienes y Servicios aprobadas por el Decreto Supremo Nº 25964 de 21 de octubre de 2000 en la parte que modifica el Artículo 18.- (CONTRATACION DE LA MICRO Y PEQUEÑA EMPRESA. Numeral II el cual señala: “emitida por el Ministerio de Trabajo y Microempresa”.
