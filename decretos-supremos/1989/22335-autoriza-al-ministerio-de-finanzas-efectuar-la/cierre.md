@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el despacho de Finanzas queda encargado de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los diez días del mes de octubre de mil novecientos ochenta y nueve años.
+Fdo. LUIS OSSIO SANJINES, Presidente Constitucional Interino de la Republica, Carlos Iturralde Ballivián, Guillermo Capobianco Ribera, Gustavo Fernández Saavedra, Héctor Ormachea Peñaranda, David Blanco Zabala, Enrique García Rodríguez, Mariano Baptista Gumucio, Willy Vargas Vacaflor, Guido Céspedes Argandoña, Oscar Zamora Medinacelli, Mario Paz Zamora, Wálter Soriano Lea Plaza, Gerardo Aguirre Min Asuntos Campesinos y Agropecuarios a. i, Angel Zannier Claros, Enrique Prada Abasto, Manfredo Kemff Suárez, Luís Gonzáles Quintanilla, José Luís Roca Ministro sin cartera a. i.
