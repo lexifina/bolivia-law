@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros del Interior, Justicia, y Defensa Social y de Asuntos Campesinos y Agropecuarios, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en Palacio de Gobierno de la ciudad de La Paz, el día nueve de mayo de mil novecientos noventa y un años.
+Fdo. JAIME PAZ ZAMORA, Carlos Iturralde Ballivián, Carlos A. Saavedra Bruno, Mario Catora Landivar, Héctor Ormachea Peñaranda, Guillermo Fortún Suárez, Marcelo Zalles Barriga Min. Planeamiento y Coordinación a. i., Luis Fernando Terrazas Min. Finanzas a. i., Mariano Baptista Gumucio, Willy Vargas Vacaflor, Guido Céspedes Argandoña, Oscar Zamora Medinacelli, Guillermo Cuentas Yañez Min. Prev. Social y Salud Pública a. i., Wálter Soriano Lea Plaza, Mauro Bertero Gutiérrez, Angel Zannier Claros, Elena Velasco de Urresti, Mario Rueda Peña.
