@@ -1,0 +1,11 @@
+# Estructura
+Capítulo I: Sistema financiero y sector productivo  [Artículo 1]
+  Sección I: Reprogramación de cartera  [Artículo 1]
+  Sección II: Apoyo y financiamiento al sector productivo  [Artículo 4]
+  Sección III: Incentivos para el sector financiero  [Artículo 10]
+Capítulo II: Fortalecimiento y reestructuracion de empresas  [Artículo 13]
+  Sección Unica: Programa de fortalecimiento, acuerdos y fondo de restructuracion  [Artículo 13]
+Capítulo III: Proyectos de ley para la recuperacion productiva  [Artículo 18]
+  Sección Unica: Proyectos de Ley  [Artículo 18]
+Capítulo IV: Adecuaciones y derogaciones  [Artículo 20]
+Anexo: Anexo al Decreto Supremo Nº 26838  [fin]
