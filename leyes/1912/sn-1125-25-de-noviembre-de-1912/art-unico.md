@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Vótase un crédito suplementario de ochenta y tres mil ochocientos tres bolivianos, veintitres centavos, para los gastos indicados en el mensaje Especial de 30 de agosto de 1912, relativo a los ramos de Instrucción y Agricultura, y otro crédito de novecientos noventa y siete mil, cuatrocientos catorce bolivianos, seis centavos, para los gastos detallados en el mensaje Especial de 25 de octubre de 1912, concernientes a los demás ramos de la Administración Pública
