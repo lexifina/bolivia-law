@@ -1,0 +1,13 @@
+# Encabezado
+GONZALO SANCHEZ DE LOZADA
+PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+CONSIDERANDO:
+- Que la República de Bolivia inicio a partir de 1980 el proceso de renegociación de la deuda externa pública con la banca internacional, de conformidad con lo dispuesto por el Decreto Supremo Nº 17235 de 3 de marzo de1980 y los decretos Nº 17544 de 8 de agosto de 1980, Nº 17579 de 26 de agosto de 1980, Nº 17863 de 24 de diciembre de 1980 y Nº 18166 de 2 de abril de 1981;
+- Que entidades del gobierno central, empresas públicas, sector bancario y otros deudores originales hicieron pagos de su deuda externa a sus respectivos vencimientos ante el Banco Central de Bolivia, en la cuenta denominada Fondo de Amortización de la Deuda Externa (FADE), sin que estos pagos se hubiera transferido al exterior como resultado de restricciones existentes en la economía y posteriormente, a consecuencia de la renegociación con la banca comercial en el programa de Reducción de la Deuda Comercial;
+- Que el Decreto Supremo Nº 22194 de 17 de mayo de 1989 dispone la subrogación de las obligaciones externas directas del Banco del Estado, correspondiendo que los costos en los que incurrió por este concepto también sean cubiertos por el propio Tesoro General de la Nación;
+- Que el Banco del Estado ha ingresado a un proceso de liquidación, en cumplimiento del Decreto Supremo Nº 23729 de 11 de febrero de 1,994, a cuyo fin se ha fijado un cronograma de trabajo que contempla la recuperación de su cartera total en un plazo perentorio, siendo necesario definir los montos que deben cobrarse y que provienen de la renegociación de la deuda directa y contingente.
+- Que los gastos en que incurrió el supremo Gobierno, en la renegociación de la deuda externa, no fueron oportunamente debitados al tipo de cambio vigente, dando lugar a que esos costos financieros y gastos resulten incobrables, debido a que la mayoría de las empresas públicas y privadas deudoras del Banco del Estado, efectuaron en unos casos consignaciones judiciales de sus obligaciones y en otros, se acogieron a los alcances previstos en el artículo 2 de la Ley Nº 926 de 25 de marzo de 1987, o cerraron sus actividades;
+- Que la comisión interinstitucional creada por Decreto Supremo Nº 22194 de 17 de mayo de 1989, no ha considerado en sus resoluciones los costos financieros y gastos provenientes de la renegociación de la deuda externa, debido a que ésta se concretó globalmente, sin discriminar deudores específicos;
+- Que es necesario, habiendo concluido el proceso de reducción de la deuda con la banca comercial en junio de1993, en todas sus fases, ratificar y ampliar el tratamiento a los deudores originales para que sean liberados de sus obligaciones.
+EN CONSEJO DE MINISTROS,
+DECRETA:
