@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza á los honorables Claudio Q. Barrios y Jermán Miranda, para que puedan llevar á cabo una nueva compilación de las leyes del procedimiento civil, variando la numeración de los artículos, intercalando las reformas sancionadas con posterioridad á la compilación "Loaiza", en los capítulos correspondientes, enriqueciendo la edición con referencias y comentarios, y garantizando la fidelidad del texto de las leyes mediante la revisión previa del fiscal jeneral de la república, y la aprobación correspondiente del poder ejecutivo.
