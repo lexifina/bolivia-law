@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Libérase a la Empresa Nacional de Ferrocarriles ENFE el levantamiento de Abandono y servicios prestados por AADAA para sus mercaderías, como ser repuestos, equipos y materiales, que se encuentran almacenados en las diferentes aduanas del país, que fueron importados bajo el crédito 1703-BO, 1828-BO, Reino Unido, K. F. W. KREDITANS TALT FUR WIEDERAUFBAU GmbH REPUBLICA DE ALEMANIA y O. E. C. F. THE OVERSEAS ECONOMIC COOPERATION FUND, del JAPON.
