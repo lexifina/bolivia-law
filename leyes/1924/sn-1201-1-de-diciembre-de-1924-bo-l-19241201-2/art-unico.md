@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Libérase de derechos de aduana las muestras de mercaderías y productos en general que importe al país el señor J. Adolfo González, Gerente de la Exposición Mercantil Permanente, con motivo de la celebración del Centenario. Las referidas muestras no excederán de un doble ejemplar de cada artefacto, que no podrán ser vendidos, debiendo el interesado correr los documentos de Aduana respectivos.
