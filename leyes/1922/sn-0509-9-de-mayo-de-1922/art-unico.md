@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Poder Ejecutivo para elevar los derechos de importación sobre los siguientes artículos: Muebles de madera, puertas y ventanas hasta un veinte por ciento; calzado en general hasta un diez por ciento; monturas y artículos de cuero hasta un veinte por ciento; ropa cosida para hombres, confecciones de seda y otros artículos de lujo para señoras hasta un diez por ciento.
