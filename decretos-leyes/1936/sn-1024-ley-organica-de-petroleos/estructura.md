@@ -1,0 +1,10 @@
+# Estructura
+Capítulo I: Ley Orgánica de Petróleos  [Artículo 1]
+Capítulo II: Del periodo de explotación.  [Artículo 9]
+Capítulo III: Del período de explotación.  [Artículo 21]
+Capítulo IV: Derechos de los Concesionarios  [Artículo 47]
+Capítulo V: Obligaciones de los Concesionarios.  [Artículo 49]
+Capítulo VI: De las concesiones en sociedad con el Estado.  [Artículo 58]
+Capítulo VII: De la Sección Petróleos de la Dirección General de Minas.  [Artículo 60]
+Capítulo VIII: De las concesiones en agrupación.  [Artículo 63]
+Capítulo IX: Disposiciones Generales.  [Artículo 67]
