@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Defensa Nacional, queda encargado del cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los seis días del mes de junio del año dos mil tres.
+Fdo. GONZALO SANCHEZ DE LOZADA, Franklin Anaya Vásquez Ministro Interino de RR. EE. y Culto, José Guillermo Justiniano Sandoval, Yerko Kukoc del Carpio, Freddy Teodovich Ortiz, Javier Comboni Salinas, Moira Paz Estenssoro, Jorge Torres Obleas, Carlos Morales Landivar, Jorge Berindoague Alcocer, Hugo Carvajal Donoso, Javier Torres Goitia Caballero, Guido Meruvia Gutiérrez Ministro Interino de Trabajo, Arturo Liebers Baldivieso.
