@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El artículo 1° de la ley de 15 de diciembre de 1915, queda modificado en los siguientes términos: Se faculta al Poder Ejecutivo para imponer a los exportadores la obligación de entregar al Tesoro Nacional, en buenas letras sobre el exterior una cantidad hasta el 25% del valor de sus productos en los mercados extranjeros, teniendo en cuenta la ley y composición de los productos exportados sin deducción por concepto de gastos, de maquila, fletes marítimos, terrestres, etc.
