@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El Servicio Nacional de Caminos, institución pública descentralizada bajo la tuición del Ministerio de Desarrollo Económico, tendrá la siguiente estructura jerárquica; Un Directorio, integrado por cinco directores designados por Resolución Suprema que será presidido por el Viceministro de Transporte, Comunicaciones y Aeronáutica Civil. Un Director Ejecutivo, designado por Resolución Suprema, que estará apoyado por las unidades técnicas y administrativas que establecen sus normas internas y estatuto.
