@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza en favor de la Confederación Sindical de Colonizadores de Bolivia, la importación e internación al territorio nacional de un mil (1000) vehículos automotores tipo camión de las marcas Mercedes Benz y Magirus Deutz procedentes de la República Federal de Alemania, con una antigüedad mayor a cinco (5) años con carga máxima de 5 Tn. debidamente reacondicionados, para su adjudicación exclusiva a los campesinos colonizadores del país.
