@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de La Presidencia, Hacienda, Desarrollo Humano, Desarrollo Sostenible y Medio Ambiente, Sin Cartera Responsable de Capitalización y Sin Cartera Responsable de Desarrollo Económico, quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los diez días del mes de abril de mil novecientos noventa y cinco años.
+Fdo. GONZALO SANCHEZ DE LOZADA, Antonio Aranibar Quiroga, Carlos Sánchez Berzaín, Raúl Tovar Piérola, José G. Justiniano Sandoval Y MIN. SUPLENTE DE JUSTICIA, Fernando Alvaro Cossio, Enrique Ipiña Melgar, Luis Lema Molina, Reynaldo Peters Arzabe, Ernesto Machicao Argiró, Edgar Saravia Durnick, MIN. SUPLENTE SIN CARTERA RESPONSABLE DE CAPITALIZACION, Jaime Villalobos Sanjinés.,
