@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba y autorizar la inscripción de Presupuesto Adicional de la Partida 25200 “Estudios e Investigaciones” por Bs.93.000.- (NOVENTA Y TRES mil 00/100 BOLIVIANOS), a favor del Proyecto de Fortalecimiento “Control de Calidad Ambiental” del Ministerio de Desarrollo Sostenible, financiado con recursos de crédito externo de la Agencia Internacional de Fomento - AIF.
