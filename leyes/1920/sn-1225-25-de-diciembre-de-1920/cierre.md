@@ -1,0 +1,8 @@
+# Cierre
+Comuníquese a la H. Junta de Gobierno para los fines consiguientes.
+Sala de sesiones de la H. Convención Nacional.
+La Paz, 25 de diciembre de 1920,
+JOSE Q. MENDOZA.- J. R. Estenssoro, Senador Secretario.- Flavio Abastoflor, Diputado Secretario.
+Palacio de Gobierno de La Paz, a 25 de diciembre de 1920.
+Cúmplase.
+J. M. ESCALIER.- B. Saavedra.- J. MI. Ramírez, --Abel Iturralde.
