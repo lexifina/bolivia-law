@@ -1,0 +1,6 @@
+# Artículo único
+Artículo Único.-
+I. Se constituye el Fondo Minero de Inversión - FOMIN, creado por el Decreto Supremo Nº 27205, como una Institución Pública Descentralizada, que tiene por objeto impulsar la reactivación económica y transformación productiva de la Minería Cooperativa, a través de la promoción de mecanismos de financiamiento, sistemas gerenciales en la administración de sus operaciones, generación de valor agregado, mejoras en la gestión tecnológica, ampliación de áreas productivas y, un adecuado manejo ambiental.
+II. El Directorio del FOMIN, de acuerdo a lo establecido en el Decreto Supremo Nº 27501, deberá proceder a la contratación de la Entidad Administradora de Recursos Financieros del Fondo, de una terna de Instituciones Financieras reconocidas por la Superintendencia de Bancos y Entidades Financieras y, presentada por la Federación Nacional de Cooperativas Mineras de Bolivia - FENCOMIN. Se excluye del Directorio del FOMIN al Viceministro de Inversión Pública y Financiamiento Externo dependiente del Ministerio de Hacienda.
+III. Se derogan los Artículos 2,3, 5 y 6 del Decreto Supremo Nº 27334 de 31 de enero de 2004.
+IV. Se abroga el Decreto Supremo Nº 27730 de 15 de septiembre de 2004.
