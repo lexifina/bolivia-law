@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- Se incluye en el Artículo 6 del Decreto Supremo Nº 27059, el siguiente inciso:
+“c) El Director General de Ceremonial del Estado del Ministerio de Relaciones Exteriores y Culto, cuando viaje acompañando al Presidente de la República, al exterior o interior de la República, percibirá el 70% de los viáticos que el corresponda según la escala vigente, pero se hospedará en el mismo Hotel en el que se hospede el Primer Mandatario de la República, corriendo a cuenta del Ministerio de Relaciones Exteriores y Culto, los gastos de hospedaje en que los que éste incurra.”
