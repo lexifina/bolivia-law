@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Con la finalidad de contratar los servicios necesarios para concretar los objetivos planteados por el Programa de Financiamiento de Vivienda - PFV, se autoriza incrementar la Partida Presupuestaria 25800 “Estudios e Investigaciones para Proyectos de Inversión” en el Presupuesto del Viceministerio de Desarrollo Urbano y Vivienda, Proyecto de Implementación del PFV, dependiente del Ministerio de Desarrollo Económico, por un monto Bs.112.085.- (CIENTO doce mil OCHENTA Y CINCO 00/100 BOLIVIANOS).
