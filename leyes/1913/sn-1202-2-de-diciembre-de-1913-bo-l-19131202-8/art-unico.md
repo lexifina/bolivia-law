@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Añádese a la Ley General de Ferrocarriles, en la sección respectiva el siguiente: Artículo.- Cuando para los ferrocarriles en construcción sea necesario transportar locomotoras o carros armados, por las líneas en actual explotación, las empresas propietarias de ésta no podrán cobrar fletes ni derechos de tránsito, a título de derecho de vía, ni a ningún otro título. Ese material rodante sólo podrá hacer uso de las dichas líneas por una vez.
