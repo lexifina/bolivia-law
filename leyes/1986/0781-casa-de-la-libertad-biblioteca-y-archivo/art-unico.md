@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.- Elévase a rango de Ley el Decreto Supremo Nº 19718, de fecha 3 de agosto de 1983, en sus once artículos, con la sola modificación y ampliación del artículo 1° que dirá:
+“Se encomienda al Banco Central de Bolivia la administración y sostenimiento de la Casa de la Libertad, Biblioteca y Archivo Nacionales, en la ciudad de Sucre; la Casa de la Moneda en la ciudad de Potosí y el Museo Nacional de Etnografía y Folklore en la ciudad de La Paz, repositorios nacionales cuyos patrimonios culturales guardan tesoros invalorables; y se ratifican las denominaciones usadas en el presente artículo como las únicas oficiales de las cuatro instituciones culturales referidas.
+El Ministerio de Educación y Cultura ejercerá tuición sobre los repositorios nacionales mencionados, por intermedio del Instituto Boliviano de Cultura, con fines de orientación, cooperación y coordinación de sus actividades.”
