@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59°, Atribuciones 5º y 12º, de la Constitución Política del Estado, apruébase el Contrato de Préstamo suscrito entre la República de Bolivia y la Corporación Andina de Fomento por un monto de hasta VEINTICINCO MILLONES DE DOLARES AMERICANOS ($us. 25.000.000.) destinados a financiar el “III Programa de Cofinanciamiento para la Proyectos de la Red Fundamental”.
