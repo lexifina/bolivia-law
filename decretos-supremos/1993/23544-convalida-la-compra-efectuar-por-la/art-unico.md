@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se convalida la compra efectuada por la Superintendencia de Bancos, mediante subasta pública, del lote de terreno de propiedad del Banco Agrícola de Bolivia en Liquidación, ubicado en la Av. Mariscal Santa Cruz esquina Yanacocha de la ciudad de La Paz, con destino a la construcción de un edificio para instalar sus oficinas, debiendo el Banco Agrícola de Bolivia en liquidación, girar la minuta de transferencia correspondiente.
