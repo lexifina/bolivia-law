@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Modifícase el artículo segundo del Decreto Supremo Nº 08562, de 20 de noviembre de 1968, en cuanto a la representación legal de la Universidad Mayor de San Andrés, ante el Centro Nacional de Familia, la que deberá ser acreditada por el señor Rector de dicha Casa Superior de Estudios, nominando a catedráticos de la Facultad de Medicina que estén directamente relacionados con el estudio de importantes problemas de maternidad, aborto y población.
