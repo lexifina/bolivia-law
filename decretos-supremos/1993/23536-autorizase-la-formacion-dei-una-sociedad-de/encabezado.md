@@ -1,0 +1,11 @@
+# Encabezado
+JAIME PAZ ZAMORA
+PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+CONSIDERANDO:
+- Que la política económica adoptada por el Gobierno Nacional busca la racionalización de la participación estatal en el área productiva de la economía, procurando una mayor participación del capital privado, a fin de mejorar la eficacia y competitividad de la economía, desarrollar el mercado de capitales y democratizar la propiedad, principios establecidos en la Ley de Inversiones, Ley de Privatización y otras normas reglamentarias contenidas en los decretos supremos Nº 22407, Nº 22836, Nº 23170 y Nº 23287.
+- Que la Corporación Regional de Desarrollo de Santa Cruz, mediante Resolución de Directorio de 2 de febrero de 1993, autorizó la constitución de una sociedad de economía mixta a ser conformada por los trabajadores del Ingenio Azucarero Guabirá, los productores de caña proveedores del Ingenio Azucarero Guabirá, agrupados en la sociedad UNICA S.A. y la Corporación Regional de Desarrollo de Santa Cruz (CORDECRUZ), decisión que fue ratificada mediante Resoluciones de 21 de abril y 20 de mayo de 1993 respectivamente por el Directorio de la nombrada Corporación.
+- Que la Comisión de Evaluación de la Empresa Pública (CEEP), mediante Resolución de 11 de mayo de 1993, recomendó al Consejo Nacional de Economía y Planeamiento (CONEPLAN) la aprobación de la conformación de la sociedad, el tratamiento preferencial de rebaja del 25% a los trabajadores del Ingenio Azucarero Guabirá de las acciones que adquieran, en cumplimiento del artículo 5to. de la Ley Nº 1330, beneficio adicional al bono de privatización que el Gobierno Nacional reconoce a los trabajadores de las empresas privatizadas, aspectos ratificados por Resolución del CONEPLAN No.056/93 de 26 de mayo de 1993.
+- Que la Ley Nº 1330 y el Decreto Supremo Nº 22836 autoriza a las instituciones, entidades y empresas del sector público a aportar con activos, bienes, derechos, acciones y valores de su propiedad a la constitución y/o transformación de sociedades de economía mixta, de acuerdo a las disposiciones legales en vigencia y en especial al Código de Comercio.
+- Que de conformidad al artículo 424 y siguientes del Código de Comercio, corresponde autorizar la conformación de la sociedad de economía mixta mediante decreto supremo.
+EN CONSEJO DE MINISTROS,
+DECRETA:
