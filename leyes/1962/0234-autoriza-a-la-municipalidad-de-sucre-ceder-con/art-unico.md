@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En uso de la atribución 14º del artículo 57 de la Constitución Política del Estado se autoriza a la Municipalidad de Sucre, para ceder con carácter gratuito, a la “Asociación de Ex Combatientes del Destacamento 111”, la extensión de 120 metros cuadrados en el Cementerio General de dicha ciudad, con destino a la construcción de su Mausoleo, en la forma y condiciones a que se refiere la Ordenanza Municipal de 13 de septiembre de 1962.
