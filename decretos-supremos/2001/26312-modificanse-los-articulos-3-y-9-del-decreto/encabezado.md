@@ -1,0 +1,13 @@
+# Encabezado
+JORGE QUIROGA RAMIREZ
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que la Ley Nº 1330, de 24 abril 1992, autoriza a las instituciones, entidades y empresas del sector público enajenar sus bienes, activos, valores, acciones y derechos y transferidos a personas individuales o colectivas, nacionales, ó extranjeras o aportar los mismos a la constitución de nuevas Sociedades Anónimas Mixtas.
+- Que por Decreto Supremo Nº 23991, de 10 de abril de 1995, se reglamentó la Ley Nº 1330, disponiendo que todas las empresas y entidades públicas, propietarias de unidades económicas, activos, bienes, valores, acciones y derechos, se deben someter a procesos de reordenamiento, de acuerdo a sus propias normas.
+- Que por Decreto Supremo Nº 24855, de 22 de septiembre 1997, se reglamentó la Ley Nº 1788, de 16 de septiembre de 1997 y encargó al Ministerio de Comercio Exterior e Inversión, las funciones de formular y ejecutar las políticas y normas de privatización de las empresas del sector público, en coordinación con los Ministerios sectoriales.
+- Que el Decreto Supremo Nº 24873, de 20 de octubre 1997 dispuso que el Consejo Nacional de Política Económica - CONAPE, cumplirá las funciones concedidas al CONEPLAN y CODENA, en tanto que las funciones del ex Ministerio sin Cartera, Responsable de Capitalización, serán cumplidas por el Ministerio de Comercio Exterior e Inversión.
+- Que las empresas de las Fuerzas Armadas bajo tuición del Ministro de Defensa Nacional, deben someterse al proceso de reordenamiento en cumplimiento de la Ley de Privatización y, que por las características de las indicadas empresas, se debe emplear en la privatización de ellas, un tratamiento que asegure la intervención directa de organismos estratégicos del Estado.
+- Que el Decreto Supremo Nº 25694, de 3 marzo de 2000, establece que el Ministerio de Defensa Nacional debe someterse al proceso de reordenamiento a cuyo efecto dispuso la creación de la Unidad de Empresas del Ministerio de Defensa Nacional y otorga responsabilidades a dicho Portafolio de Estado, relativas a la ejecución del reordenamiento de acuerdo a definiciones del Consejo Nacional de Política Económica.
+- Que, en razón a las actividades relacionadas con la privatización de empresas del Estado, es necesario que el Ministerio de Comercio Exterior e Inversión tenga mayor participación en los procesos de privatización y reordenamiento de las empresas y otros bienes de las Fuerzas Armadas, debiendo modificarse para el efecto, el Decreto Supremo Nº 25694, a través de un instrumento legal similar.
+EN CONSEJO DE MINISTROS,
+DECRETA:
