@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.- Autorízase al Poder Ejecutivo, para que amplíe en el Banco Central de Bolivia, los siguientes empréstitos:
+a) Prefectura de Potosí.- Por ocho millones de bolivianos (Bs. 8.000.000) con garantía del mayor rendimiento de los impuestos comprometidos, según leyes de 20 de octubre de 1937 y 17 de octubre de 1938, destinando cinco millones de bolivianos (Bs. 5.000.000) a obras de pavimentación y el saldo a captación de aguas potables; y
+b) Prefectura de Cochabamba.- Por veinticuatro millones de bolivianos (Bs. 24.000.000) con garantía del mayor rendimiento de los impuestos afectados al empréstito otorgado por el Banco Central de Bolivia, a cuyo objeto se delimitarán en porcentajes fijos respecto de cada servicio, y con destino a la captación de aguas potables, construcción de defensivos en el río Rocha, ampliación de instalaciones sanitarias y pavimentación.
