@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- A partir del 1° de enero de 1968, y con cargo al presupuesto ordinario de la Corporación Boliviana de Fomento, instalaráse una oficina regional dependiente de la citada Institución en la ciudad de Tarija, con la finalidad de preparar planes de desarrollo económico, realizar estudios d prefactibilidad y factibilidad de los mismos; financiarlos, ejecutarlos y prestar asesoramiento técnico y económico a la iniciativa privada.
