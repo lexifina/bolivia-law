@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Previsión Social y Salud Pública, Relaciones Exteriores y Culto, Interior Migración Justicia y Defensa Nacional, Planeamiento y Coordínación, Finanzas, Asuntos Campesinos y Agropecuarios, Educación y Cultura, y Defensa Nacional, quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el palacio de gobierno de la ciudad de La Paz, a los veinte días del mes de diciembre de mil novecientos noventa y un años.
+Fdo. JAIME PAZ ZAMORA, Carlos Iturralde Ballivián, Carlos A. Saavedra Bruno, Gustavo Fernández Saavedra, Alberto Sainz Klinski, Jorge Landívar Roca, Samuel Doria Medina Auza, David Blanco Zabala, Hedim Céspedes Cossio, Willy Vargas Vacaflor, Leopoldo López Cossio, Oscar Zamora Medinacelli, Mario Paz Zamora, Gonzalo Valda Cárdenas, Mauro Bertero Gutiérrez, Herbert Muller Costas, Fernando Kieffer Guzmán, Mario Rueda Peña.
