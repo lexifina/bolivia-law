@@ -1,0 +1,2 @@
+# Título: Disposiciones adicionales, Artículo 1
+Artículo 1°.- (Desaparición Forzada) La privación de libertad de una o más personas, cualquiera que fuera su forma, cometida individualmente o por un grupo que actúe por orden superior, con el apoyo de órganos de represión, dando lugar a que se desconozca el paradero de la víctima y de la información sobre su existencia, se reputará como desaparición forzada.
