@@ -1,0 +1,2 @@
+# Artículo transitorio 2
+Artículo transitorio 2°.- La Convención Nacional durará en sus funciones hasta el seis de agosto de mil ochocientos ochenta y uno, pudiendo en este período, ser convocada por el Poder Ejecutivo, cuantas veces sea necesario. También podrá reunirse siempre que lo solicite la mitad de sus miembros al Presidente, o, en defecto de éste, al Vicepresidente que hubiese clausurado sus sesiones.

@@ -1,0 +1,2 @@
+# Artículo transitorio 1
+Artículo transitorio 1°.- El período constitucional del Presidente y Vicepresidente nombrados por la actual Convención, durará hasta el seis de agosto de mil ochocientos ochenta y cuatro; quedando eliminada en las elecciones de ese año, para esas magistraturas, la candidatura del actual Presidente y la del Vicepresidente o Vicepresidentes que llegaren a ejercer dicho cargo, a fin de realizar en toda su amplitud el principio de alternabilidad.
