@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59, Atribución 12º de la Constitución Política del Estado, se aprueba y ratifica el Convenio para Establecer un Mecanismo de Cooperación entre la República de Bolivia y el Gobierno de los Estados Unidos de América, para la Provisión de Servicios Técnicos del Cuerpo de Ingenieros del Ejército de los Estados Unidos para actividades efectuadas por el Departamento de Estado de los Estados Unidos de América en Bolivia, suscrito en la ciudad de La Paz, el 21 de julio de 1998.
