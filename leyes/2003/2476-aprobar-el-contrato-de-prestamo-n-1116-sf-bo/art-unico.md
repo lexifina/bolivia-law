@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a lo establecido por el Artículo 59°, atribución 5º, de la Constitución Política del Estado, aprobar el Contrato de Préstamo Nº 1116 SF - BO, suscrito entre la República de Bolivia y el Banco Interamericano de Desarrollo B.I.D., por la suma de Sus. 2.500.000. (DOS MILLONES QUINIENTOS MIL 00/100 DOLARES AMERICANOS), destinados al financiamiento del Proyecta de Apoyo para la Recuperación de Agua en la Reserva Biológica de la Cordillera SAMA - TARIJA.
