@@ -1,0 +1,4 @@
+# Cierre
+Los Señores Ministros de Estado en las Carteras de Comercio Exterior e Inversión y de Hacienda quedan encargados de la ejecución y cumplimiento de las normas del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la Ciudad de La Paz, a los veinte días del mes de mayo del año dos mil dos.
+Fdo. JORGE QUIROGA RAMIREZ, Gustavo Fernández Saavedra, Alberto Leytón Avilés, José Luis Lupo Flores, Oscar Guilarte Luján, Jacques Trigo Loubiere, Carlos Alberto Goitia Caballero , José Abel Martínez Mrden, MINISTRO INTERINO DE DESARROLLO ECONOMICO, Iván Tavel Torres MINISTRO INTERINO DE EDUCACION, CULTURA Y DEPORTES, Enrique Paz Argandoña, Juan Antonio Chahín Lupo, Walter Núñez Rodríguez, Ramiro Cavero Uriona, Claudio Mansilla Peña, Xavier Nogales Iturri, Hernán Terrazas Ergueta, Tomasa Yarhui Jacome.
