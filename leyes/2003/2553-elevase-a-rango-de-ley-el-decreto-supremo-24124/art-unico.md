@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Elévase a rango de Ley el Decreto Supremo Nº 24124, que aprueba el Plus - Santa Cruz, Plan de Uso de Suelo - Santa Cruz, como instrumento técnico normativo del ordenamiento territorial que delimita los espacios geográficos y asigna lisos al suelo para optimizar los beneficios que este proporcione y tiene por objeto alcanzar el uso y manejo sostenible de los recursos naturales renovables.
