@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Estando vijente en la República el Código Militar publicado en 15 de Febrero de 1843, y hallándose designado por su artículo 84 el sueldo que deben gozar los Jefes y Oficiales retirados del servicio, según la graduacion que el mismo artículo establece; remítanse al Ejecutivo las solicitudes, para que obre con arreglo á dicha disposicion y á las demás de la seccion 8.ª Capítulo 4° Tomo 1° de aquel Código.
