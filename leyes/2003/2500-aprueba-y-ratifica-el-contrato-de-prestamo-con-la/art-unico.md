@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a lo establecido por el Artículo 59°, atribución 5º, de la Constitución Política del Estado, se aprueba y ratifica el Contrato de Préstamo, suscrito entre la República de Bolivia y la Corporación Andina de Fomento CAF, el 14 de julio de 2003, por la suma de hasta CIEN MILLONES 00/100 DOLARES AMERICANOS (Sus 100.000.000.-) destinados a financiar el Programa de Apoyo al Sector Transportes.
