@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atribución 5ta, de la Constitución Política del Estado, apruébase el Contrato de Préstamo, suscrito entre la República de Bolivia y el Banco Interamericano de Desarrollo (BID) el día 7 de mayo del presente año en la ciudad de Washington D. C., por la suma de CINCUENTA MILLONES NOVECIENTOS MIL DOLARES AMERICANOS ($us. 50.900.000.-), destinados a financiar el Proyecto de Construcción de la Carretera Patacamaya - Tambo Quemado.
