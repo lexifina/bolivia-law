@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se dispone la vigencia administrativa del Acuerdo para la promoción Turística de América del Sur y su Estatuto, así como su Protocolo Modificatorio, suscrito por los Gobiernos de las Repúblicas de Argentina, Bolivia, Brasil, Colombia, Chile, Ecuador, Paraguay, Perú, Uruguay y Venezuela en 30 de agosto de 1990 y 26 de septiembre de 1991 respectivamente, que tendrá una duración de cuatro años prorrogables automáticamente por períodos iguales, y que en anexo forman parte del presente decreto supremo.
