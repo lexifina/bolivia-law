@@ -1,0 +1,14 @@
+# Ley de 24 de septiembre de 1928
+
+Promulgación: 1928-09-24. En vigor (fecha del registro): 1928-09-24 (promulgation).
+
+Municipalidades.-- Elévase a rango de tercera sección municipal el cantón San Lucas (Chuquisaca).
+
+Texto tal como fue promulgado, de LexiVox: https://www.lexivox.org/norms/BO-L-19280924-1.html
+
+| Archivo | Disposición |
+| --- | --- |
+| [encabezado.md](encabezado.md) | Encabezado |
+| [art-0001.md](art-0001.md) | Artículo 1 |
+| [art-0002.md](art-0002.md) | Artículo 2 |
+| [cierre.md](cierre.md) | Cierre |
