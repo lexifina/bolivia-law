@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De los fondos asignados para caminos por el inciso g de la ley de empréstitos de 21 de junio de 1928, se depositará en el Banco de la Nación Boliviana de la Capital de la República la cantidad necesaria para la construcción del camino de Sucre a Lagunillas, a la orden del Comité de Vialidad compuesto por el Prefecto del Departamento, del Presidente del Concejo Municipal y de tres Administradores de Bancos de esa ciudad.
