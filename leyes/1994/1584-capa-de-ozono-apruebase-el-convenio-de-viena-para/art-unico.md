@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a los artículos 59°, atribución 12º de la Constitución Política del Estado, se aprueba la adhesión a los Convenios sobre la Capa de Ozono: - Convenio de Viena para la Protección de la Capa de Ozono, suscrito en Viena el 22 de marzo de 1985. - Protocolo de Montreal relativo a las Sustancias Agotadoras de la Capa. - Enmienda de Londres de 1990 al Protocolo de Montreal. - Enmienda de Copenhague de 1992 al Protocolo de Montreal.
