@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59°, atribución 5º y 12º, de la Constitución Política del Estado, se aprueba el Convenio de la Línea de Crédito CAF-NAFIBO, suscrito entre el Gobierno de Bolivia y la Corporación Andina de Fomento, el 27 de diciembre de 1999, en la ciudad de La Paz, por la suma de hasta Cinco millones 00/100 Dólares Americanos ($us.5.000.000.-), destinados al financiamiento de actividades del sector productivo en el país.
