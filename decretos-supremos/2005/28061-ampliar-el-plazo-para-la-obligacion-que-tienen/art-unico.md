@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El presente Decreto Supremo tiene por objeto ampliar el plazo para la obligación que tienen los sujetos pasivos de los Regímenes Especiales de inscribirse en el Nuevo Padrón Nacional de Contribuyentes del Servicio de Impuestos Nacionales y obtener el Número de Identificación Tributaria - NIT, establecido en el Artículo Unico del Decreto Supremo Nº 28028 de 7 de marzo de 2005, hasta el 1 de agosto de 2005.
