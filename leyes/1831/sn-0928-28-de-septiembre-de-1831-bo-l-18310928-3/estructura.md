@@ -1,0 +1,12 @@
+# Estructura
+Título 1: De los Prefectos  [Artículo 1]
+  Capítulo 1: Seccion de Gobierno  [Artículo 1]
+  Capítulo 2: Seccion de Gobierno  [Artículo 17]
+  Capítulo 3: Seccion de Policía  [Artículo 37]
+  Capítulo 4: Seccion de Guerra  [Artículo 46]
+Título 2: De los Gobernadores  [Artículo 57]
+  Capítulo Único  [Artículo 57]
+Título 3: De los Correjidores  [Artículo 80]
+  Capítulo Único  [Artículo 80]
+Título 4: De los Alcaldes  [Artículo 94]
+  Capítulo Único  [Artículo 94]
