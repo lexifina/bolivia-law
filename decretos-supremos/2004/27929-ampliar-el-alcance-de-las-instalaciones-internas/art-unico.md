@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. El presente Decreto Supremo tiene por objeto ampliar el alcance de las instalaciones internas domiciliarias de Gas Natural en los domicilios de toda la ciudad de El Alto; para lo cual, se autoriza a Yacimientos Petrolíferos Fiscales Bolivianos - YPFB realizar dichas conexiones. Para llevar a cabo estas conexiones, se implementará un Plan Estratégico de Desarrollo de Redes de Gas en la ciudad de El Alto.
+II. Para efectuar la elaboración del Plan Estratégico, se conformará una Comisión integrada por funcionarios del Ministerio de Minería e Hidrocarburos, Ministerio de Hacienda y YPFB, en coordinación con representantes de FEJUVE y del Municipio de la ciudad de El Alto. El Plan Estratégico elaborado por esta Comisión contemplará: la cantidad de instalaciones, los tiempos y las posibles fuentes de financiamiento de las nuevas instalaciones. Una vez concluido el Plan, el mismo será presentado al Poder Ejecutivo para su aprobación.
