@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con lo dispuesto por el Artículo 5º de la Ley de 5 de febrero de 1941 y la atribución 19 del Artículo 58 de la Constitución Política del Estado, se autoriza a la Universidad Mayor de "San Andrés", la contratación de un empréstito hasta la suma de CIEN MILLONES DE BOLIVIANOS (Bs. 100.000.000.-- ), en cualesquiera instituciones bancarias del país, con garantía de sus rentas o hipoteca de sus bienes y con destino a la ampliación y terminación de su plan de construcciones.
