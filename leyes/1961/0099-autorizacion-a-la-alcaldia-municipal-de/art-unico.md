@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Alcaldía Municipal de Cochabamba, la cesión de cuatro mil novecientos metros cuadrados de terreno (4.900 m2), situado en la zona denominada “Tejería” en la ciudad de Cochabamba, al Ministerio de Educación, para edificar la Escuela “Estados Unidos de América”, bajo las especificaciones y delimitaciones acordadas en la escritura No. 89 suscrita ante el Notario Mariano Claure, en 30 de mayo de 1960, la misma que queda aprobada en los términos de su redacción.
