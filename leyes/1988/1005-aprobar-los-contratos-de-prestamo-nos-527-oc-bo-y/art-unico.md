@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Aprobar los contratos de préstamo Nos. 527/OC-BO y 815/SF-BO, suscritos por el Gobierno de Bolivia con el Banco Interamericano de Desarrollo, por las sumas de $us. 77.000.000 y $us. 3.700.000, respectivamente, con destino a la rehabilitación de los tramos entre Cochabamba-Chimoré y Yapacaní-Guabirá, al mantenimiento de la nueva ruta Cochabamba-Santa Cruz y a la protección de los recursos naturales renovables entre Villa Turanari y el río Piraí.
