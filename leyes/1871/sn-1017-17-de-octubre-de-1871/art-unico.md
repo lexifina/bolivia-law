@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorizase la exportacion de barras fundidas en la casa de moneda de Potosí, vendiéndolas a razon de 9 Bs. por marco, de lei de 9 décimos; cuya base servirá virtualmente a deducir el precio de la lei suprema, la que será marcada en cada barra. Asimismo se marcará la procedencia de la barra, para que pueda ser exportada libremente. El rescate de pastas continuará sujeto a los reglamentos vijentes; y se hará con la moneda circulante en la proporcion que guarda en el boliviano de cinco a cuatro.
