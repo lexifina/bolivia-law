@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Modifícase el inciso a) del Artículo Tercero de la Ley de 22 de Diciembre de 1956 que dirá: “a) Un Juez que será Abogado con título en provisión nacional; licenciado en Derecho con título académico o práctico jurista que se habilite mediante examen ante el Consejo Nacional de Reforma Agraria, designado por el Presidente de la República a propuesta en terna del Consejo Nacional de Reforma Agraria.”
