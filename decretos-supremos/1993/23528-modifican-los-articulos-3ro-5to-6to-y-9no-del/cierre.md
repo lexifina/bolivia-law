@@ -1,0 +1,4 @@
+# Cierre
+Los Ministros de Estado en los Despachos de Planeamiento y Coordinación, de Finanzas y de Trabajo y Desarrollo Laboral, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en Palacio de Gobierno de la ciudad de La Paz, a los diecisiete días del mes de junio de mil novecientos noventa y tres años.
+Fdo. JAIME PAZ ZAMORA, Ronald MacLean Abaroa, Carlos Saavedra Bruno., Gustavo Fernández Saavedra, Alberto Saenz Klinsky, Roberto Peña Rodriguez, Samuel Doria Medina Auza, Pablo Zegarra Arana, Abigail Pérez Medrano Min. Educación y Cultura a. i., Carlos Aponte Pinto, Fernando Campero Prudencio, Jaime Vega Quiroga Min. Trabajo y Desarrollo Laboral a. i., Carlos Dabdoub Arrien, Alvaro Rejas Villarroel, Javier Villa Alvarez, Min. Energía e Hidrocarburos a. i., Herbert Muller Costas, Germán Velasco Cortés, José Luis Lupo Flores.
