@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se modifica y substituye la palabra "aval" usada en los tres artículos del Decreto Supremo Nº 23644 de 21 de septiembre de 1993, por la frase "garantía sobre sus cuentas corrientes fiscales", manteniéndose la plena vigencia y validez legales de todo el tenor del decreto supremo mencionado, especialmente de sus tres artículos, con la única excepción del vocablo substituido.
