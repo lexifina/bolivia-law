@@ -1,0 +1,10 @@
+# Estructura
+Capítulo I: Objeto  [Artículo 1]
+Capítulo II: Prestaciones de invalidez y muerte en el seguro social obligatorio  [Artículo 2]
+  Sección I: Calificación  [Artículo 2]
+  Sección II: Cobertura, recargos y convenio de pago de recargos  [Artículo 10]
+Capítulo III: Formularios y base de datos  [Artículo 15]
+Capítulo IV: Total ganado, interés por mora y sanciones  [Artículo 18]
+Capítulo V: Compensación de cotizaciones en el Seguro Social Obligatorio y retiros mínimos  [Artículo 22]
+Capítulo VI: BONOSOL y gastos funerarios  [Artículo 27]
+Capítulo VII: Disposiciones finales  [Artículo 30]
