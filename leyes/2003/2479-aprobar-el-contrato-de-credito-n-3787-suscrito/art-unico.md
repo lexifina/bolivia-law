@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a lo establecido por el Artículo 59°, atribución 5º, de la Constitución Política del Estado, aprobar el Contrato de Crédito Nº 3787, suscrito en fecha 23 de junio de 2003, entre la República de Bolivia y la Asociación Internacional de Fomento (Banco Mundial); por la suma de DEG 25.400.000 (VEINTICINCO MILLONES CUATROCIENTOS MIL DERECHOS ESPECIALES DE GIRO), destinados al financiamiento del Programa de Ajuste Estructural de Apoyo a la Red de Protección Social.
