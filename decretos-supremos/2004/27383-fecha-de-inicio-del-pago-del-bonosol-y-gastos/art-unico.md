@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- La fecha de inicio del pago del BONOSOL y Gastos Funerarios, para las personas comprendidas en el ámbito de aplicación de los Artículos 1 y 2 de la Ley Nº 2427, correspondientes a la Gestión 2004, establecida en el Artículo 14 del Decreto Supremo Nº 27293 de 20 de diciembre de 2003, queda postergada hasta que el Congreso de la República sancione la ley que determine la nueva estructura de financiamiento, el monto y los mecanismos de pago del Bonosol y Gastos Funerarios.
