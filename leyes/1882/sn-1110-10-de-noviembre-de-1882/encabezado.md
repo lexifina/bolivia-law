@@ -1,0 +1,6 @@
+# Encabezado
+NARCISO CAMPERO,
+PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA.
+Por cuanto al congreso nacional ha sancionado la siguiente ley:
+LA CÁMARA DE DIPUTADOS Y LA DE SENADORES HAN DICTADO LA
+SIGUIENTE LEY.
