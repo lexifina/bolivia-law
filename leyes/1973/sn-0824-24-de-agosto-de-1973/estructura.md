@@ -1,0 +1,13 @@
+# Estructura
+Capítulo I: OBJETIVOS Y ESTRUCTURA DEL SISTEMA  [Artículo 1]
+Capítulo II: ORGANOS DE APLICACIÓN DE LA LEY  [Artículo 7]
+Capítulo III: DIRECCIÓN DEL SISTEMA NACIONAL DE PERSONAL  [Artículo 10]
+Capítulo IV: OFICINAS DE PERSONAL  [Artículo 13]
+Capítulo V: CARRERA ADMINISTRATIVA  [Artículo 16]
+Capítulo VI: CLASIFICACIÓN DE CARGOS  [Artículo 23]
+Capítulo VII: RÉGIMEN DE REMUNERACIONES  [Artículo 28]
+Capítulo VIII: SELECCIÓN DE PERSONAL  [Artículo 34]
+Capítulo IX: EVALUACIÓN DE SERVICIOS.  [Artículo 39]
+Capítulo X: CAPACITACIÓN DE PERSONAL  [Artículo 44]
+Capítulo XI: REGISTRO Y CONTROL  [Artículo 48]
+Capítulo XII: DISPOSICIONES TRANSITORIAS  [Artículo 53]
