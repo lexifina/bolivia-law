@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase al Ministerio de Finanzas, conceder en favor del Ministerio de Defensa Nacional, la liberación de derechos y gravámenes arancelarios y otros de carácter nacional, departamental y municipal, a la importación de harina de trigo y arroz aprobados mediante Decretos Supremos Nos.19344 y 19350 de 16 y 22 de diciembre de 1982, con excepción de los señalados en el artículo 3o del decreto supremo No 17184 de 18 de enero de 1980.
