@@ -1,0 +1,9 @@
+# Encabezado
+JORGE QUIROGA RAMIREZ
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO
+- Que para apoyar a los pequeños productores campesinos para que sus productos se puedan vender de mejor manera, mediante Decreto Supremo Nº 25924 de 6 octubre de 2000, se crea una comisión entre el Gobierno y los productores campesinos, para analizar y proponer un anteproyecto de Ley que permita transferir la administración y propiedad de los mercados campesinos a los pequeños productores.
+- Que por necesidad de tratamiento regional a través de mecanismos institucionales existentes en cada distrito mediante Decreto Supremo Nº 26147 de 12 de abril de 2001, se crean subcomisiones departamentales entre las Prefecturas, Alcaldías, Productores Campesinos y la Federación Departamental de Campesinos, para que en el marco del Decreto Supremo Nº 21493 se den soluciones concretas y objetivas a la organización, transferencia y operación de los mercados campesinos, tomando en cuenta la legislación existente y siguiendo las regulaciones de la Ley Nº 1178 - SAFCO y la Ley de Municipalidades.
+- Que en virtud del mencionado Decreto Supremo Nº 26147, la Prefectura del Departamento del Beni, solicita al Gobierno Nacional se promulgue el Decreto Supremo que permita la transferencia de la Administración del Mercado Campesino de Trinidad a la Federación Sindical Única de Trabajadores Campesinos del Beni - FSUTCB, de manera definitiva.
+EN CONSEJO DE MINISTROS,
+DECRETA:
