@@ -1,0 +1,13 @@
+# Cierre
+Comuníquese al poder ejecutivo para los fines constitucionales.
+Sala de sesiones en Oruro, á 14 de octubre de 1891.
+J. M. DEL CARPIO
+Lisandro Quiroga.
+Roberto Téllez, Senador Secretario.
+M. Murillo Dorado, D. Secretario.
+J. Rodolfo Avila, D. Secretario.
+Por tanto: la promulgo para que se tenga y cumpla como ley de la república.
+Casa de gobierno en Sucre, á los dos dias del mes de diciembre de mil ochocientos noventa y un años.
+ANICETO ARCE.
+Emeterio Cano,
+Ministro de Hacienda é Industria.
