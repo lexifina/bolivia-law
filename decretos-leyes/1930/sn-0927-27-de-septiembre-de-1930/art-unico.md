@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De las fondos recaudados conforme a las leyes de 4 de marzo y 6 de diciembre de 1927, se destinan hasta la suma de Bs. 50,000.- para proseguir los trabajos de edificación de la Prefectura de Tarija, debiendo la Compañía Recaudadora Nacional, entregar las cantidades percibidas hasta la fecha y las que mensualmente obtenga por los conceptos señalados en dichas leyes, al Tesoro Público de ese departamento, hasta completar la suma indicada.
