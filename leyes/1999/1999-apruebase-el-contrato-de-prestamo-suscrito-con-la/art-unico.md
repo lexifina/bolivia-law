@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59°, Atribuciones 5º y 12º, de la Constitución Política del Estado, apruébase el Contrato de Préstamo suscrito entre la República de Bolivia y la Corporación Andina de Fomento por un monto de hasta DIEZ MILLONES DE DOLARES AMERICANOS ($us. 10.000.000.-), destinados a financiar el “IV Programa de Cofinanciamiento para la Pavimentación de la Carretera Cotapata - Santa Bárbara y Construcción del Puente del Río Pilcomayo”.
