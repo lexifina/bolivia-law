@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Instrúyese al Servicio Nacional Técnico de Minas, modificar el cronograma de ejecución del catastro minero, elaborado en cumplimiento del Decreto Supremo Nº 25261 de 30 de diciembre de 1998, ampliándose hasta el 31 de octubre del año 2000, como último plazo en que los peritos del Servicio Nacional Técnico de Minas puedan realizar las operaciones de campo del catastro minero.
