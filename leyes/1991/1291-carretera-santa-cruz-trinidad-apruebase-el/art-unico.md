@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59°, atribución 5º de la Constitución Política del Estado, apruébase el Contrato de Préstamo, suscrito entre la República de Bolivia y el Fondo Financiero para el Desarrollo de la Cuenca del Plata el día 5 de julio de 1991, en Montevideo - Uruguay, por la suma de hasta NUEVE MILLONES SETECIENTOS MIL 00/100 DOLARES AMERICANOS ($US. 9.700.000) destinados a financiar el Proyecto de Pavimentación de la Carretera Santa Cruz - Trinidad, por el Servicio Nacional de Caminos.
