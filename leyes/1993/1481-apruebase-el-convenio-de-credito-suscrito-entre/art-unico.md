@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59°, atribución 5º, de la Constitución Política del Estado, apruébase el Convenio de Crédito, suscrito entre la República de Bolivia y la Corporación Andina de Fomento (CAF) el día 23 de marzo de 1993, en la ciudad de La Paz, por la suma de hasta VEINTITRÉS MILLONES QUINIENTOS MIL 00/100 DÓLARES AMERICANOS ($us. 23.500.000.-) destinados a financiar el Programa de Cofinanciamiento de Proyectos de Inversión con Organismos Multilaterales.
