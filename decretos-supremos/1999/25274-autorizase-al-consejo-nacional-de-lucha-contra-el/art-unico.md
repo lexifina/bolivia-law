@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase al Consejo Nacional de Lucha Contra el Tráfico Ilícito de Drogas (CONALTID) a disponer el uso de los recursos provenientes del 10% asignado por el Decreto Supremo Nº 24196, inclusive para cubrir la diferencia existente en la planilla de haberes de salarios del personal de la Dirección General de Bienes Incautados, suma que asciende a Bs.269.600.- (doscientos sesenta y nueve mil seiscientos 00/100 Bolivianos).
