@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con la atribución conferida por el Artículo 59º, numeral 5), de la Constitución Política del Estado, apruébase el Contrato de Préstamo suscrito entre la República de Bolivia y la Corporación Andina de Fomento, el 6 de abril de 2002, en la República de Bolivia por la suma de hasta CIEN MILLONES DE DOLARES AMERICANOS ($us. 100.000.000,00), destinados a financiar el Proyecto Corredor de Integración Vial Santa Cruz - Puerto Suárez.
