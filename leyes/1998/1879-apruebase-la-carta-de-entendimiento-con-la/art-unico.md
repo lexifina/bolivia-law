@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al Artículo 59, Atribución 5a. de la Constitución Política del Estado, apruébase la Carta de Entendimiento con la Secretaria de Estado de España para la Cooperación Internacional y para Iberoamérica, Suscrita el 16 de marzo de 1998, por un monto hasta de DOCE MILLONES 00/100 DOLARES AMERICANOS ($US. 12.000.0, 00.-), destinado a la ejecución de un Programa de Microcrédito en Bolivia.
