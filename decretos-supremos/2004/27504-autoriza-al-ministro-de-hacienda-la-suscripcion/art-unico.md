@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministro de Hacienda la suscripción del Convenio de Reintegro con la Corporación Andina de Fomento - CAF, por el que la CAF otorga su aval para que la República de Bolivia suscriba el Convenio Ampliatorio de Crédito con la República Federativa del Brasil a través de su agente Banco Do Brasil - PROEX, por $us.120.000.000.- (CIENTO VEINTE 00/100 MILLONES DE DOLARES AMERICANOS).
