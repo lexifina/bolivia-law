@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Concédese pensión educativa de cinco mil bolivianos anuales, en favor del menor Ricardo Octavio Gandarillas, hijo del que fué Capitán del Ejército Octavio Gandarillas Q., hasta que concluya sus estudios o pase al Colegio Militar y se gradúe. La Partida correspondiente se fijará en el Item "Obligaciones del Estado" del Presupuesto General de la Nación a partir de 1945.
