@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Créase en la Tarifa de Avalúos vigente, los siguientes números: 843 b. Cintas o películas cinematográficas alquiladas, con envuelta, comprendiéndose en la envuelta la cubierta de lata o cartón, kilo Bs. 4. 30% 2134 b. Paja en trenzas, preparad para formar sombreros, con envuelta, kilo Bs. I. 20 30% 2, 828 b. Acido carbónico líquido, en tubos para la industria, peso neto, kilo Bs. 2.25, 30%
