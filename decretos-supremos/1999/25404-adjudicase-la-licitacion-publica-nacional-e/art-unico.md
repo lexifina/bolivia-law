@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.- Adjudícase la Licitación Pública Nacional e Internacional Ref. MCEI/MD-COFADENA/UR/LIC-OO2/99, “venta de 602.675 acciones equivalentes al 15.483% del paquete accionario de la Fábrica Nacional de Explosivos (FANEXA S.A. M.) de propiedad de COFADENA y la suscripción de nuevas acciones hasta el monto del capital autorizado”, en favor de la empresa Unión Española de Explosivos S.A., en los siguientes montos:
+a) Por la “Venta de 602.675 acciones de COFADENA en FANEXA S.A.M.”, la suma de UN MILLON CIENTO SESENTA Y UN mil DOSCIENTOS veintitrés 50/100 DOLARES DE LOS ESTADOS UNIDOS DE AMERICA ($US.1.161.223.50)
+b) Por la suscripción de nuevas acciones hasta el monto del capital autorizado en FANEXA S.A. M., la suma de DOS MILLONES SEISCIENTOS SESENTA Y TRES mil novecientos SETENTA Y SEIS 50/100 DOLARES DE LOS ESTADOS UNIDOS DE AMERICA ($US.2.663.776.50)
