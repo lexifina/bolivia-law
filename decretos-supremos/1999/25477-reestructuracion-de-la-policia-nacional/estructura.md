@@ -1,0 +1,10 @@
+# Estructura
+Capítulo I: Reincorporacion  [Artículo 1]
+Capítulo II: Ascenso  [Artículo 2]
+Capítulo III: Examen de excepcion para ascenso  [Artículo 5]
+Capítulo IV: Racionalizacion de personal  [Artículo 6]
+Capítulo V: Tribunal disciplinario  [Artículo 10]
+Capítulo VI: Redaccion de una nueva ley organica  [Artículo 11]
+Capítulo VII: Plan de carrera  [Artículo 12]
+Capítulo VIII: Formacion y capacitacion  [Artículo 13]
+Capítulo IX: Medidas organicas administrativas  [Artículo 14]
