@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Al final del inciso d) del artículo 3° de la ley de 7 de diciembre de 1923, relativa a la construcción de un Stadium en Cochabamba, se agrega lo siguiente: La cobranza de este impuesto se verificará exclusivamente en las fábricas de alcohol y cerveza y en las casas rescatadoras; quedando prohibido en los mercados, casas particulares y en los caminos, bajo la sanción legal.
