@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase el Protocolo adicional al Tratado de Paz de Versalles, suscrito el 28 de junio de 1919, por los delegados plenipotenciarios al Congreso de La paz de los Estados Unidos de América, Imperio Británico, Francia, Italia, Japón, Bélgica, Bolivia, Brasil, China, Cuba, Ecuador, Grecia, Guatemala, Haití, Hedjaz, Honduras, Liberia, Nicaragua, Panamá, Perú, Polonia, Portugal, Rumania, el Estado Serviocroatoesloveno, Siam, Checo - Eslovaquia y Uruguay, por una parte, y Alemania por otra.
