@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de Finanzas, del Interior, Migración Justicia y Defensa Social y de la Presidencia de la República, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veintisiete días del mes de septiembre de mil novecientos noventa y un años.
+Fdo. JAIME PAZ ZAMORA, Carlos Iturralde Ballivián, Carlos A. Saavedra Bruno, Gustavo Fernández Saavedra, Alberto Sainz Klinski, Jorge Landívar Roca, Samuel Doria Medina Auza, David Blanco Zabala, Edim Céspedes Cossio, Willy Vargas Vacaflor, Leopoldo López Cossio, Oscar Zamora Medinacelli, Guillermo Cuentas Yañez Min. Previsión Social y Salud Pública a. i., Gonzalo Valda Cárdenas, Oswaldo Antezana Vaca Diez Min. Asuntos Campesinos y Agropecuarios a. i., Herbert Muller Costas, Fernando Kieffer Guzmán, Mario Rueda Peña.
