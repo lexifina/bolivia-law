@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Libérase al Ministerio de Asuntos Campesinos y Agropecuarios del pago del 0, 5 por ciento tributable para AADAA, almacenaje y rezago, por ingreso al país de las maquinarias, equipos e insumos provenientes de las donaciones de Japón, Holanda y China, así como cualquier otra que reciba el mencionado ministerio, liberación extensiva retroactivamente, a la XI donación japonesa y la IV donación holandesa.
