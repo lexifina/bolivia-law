@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al artículo 59°, atribución 1ra DE LAConstitución Política del Estado, derógase la Ley Nº 1598 de 12 de agosto de 1994, mediante la cual se dispuso la ratificación del Acuerdo Bilateral de Complementación Económica, suscrito con la República del Paraguay el 15 de marzo de 1994, el mismo qwue ha sido sustituido por el acuerdo Multilateral de Alcance de Complementación Económica con los Gobiernos de las Repúblicas de Argentina, Brasil, Paraguay y Uruguay, estados partes del MERCOSUR, firmado el 7 de diciembre de 1995.
