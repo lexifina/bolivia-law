@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Los fondos destinados por Vivienda Obrera para la edificación del Barrio Obrero en Trinidad y que se encuentran depositados en la Agencia del Banco Central de Bolivia, de aquella capital así como los que están fijados en el Presupuesto de la Caja de Seguro y Ahorro Obrero para el mismo objeto, no podrán ser revertidos ni empleados en otros fines distintos y el hacerlo implicará malversación de fondos públicos con las responsabilidades y castigos que determinan las leyes vigentes.
