@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en las carteras de Desarrollo Sostenible y Medio Ambiente, Hacienda y Desarrollo Económico y Defensa Nacional, quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los ocho días del mes de julio de mil novecientos noventa y cuatro años.
+Fdo. VICTOR HUGO CARDENAS CONDE. Presidente Constitucional Interino de la Republica, Eduardo Trigo O’Connor D’Arlach MIN SUPLENTE DE RR. EE. Y CULTO, Germán Quiroga Gómez, Raúl Tovar Piérola, Carlos Sánchez Berzaín, René O. Blattmann Bauer, Ricardo Rojas Harrison MIN. SUPLENTE DE HACIENDA Y DESARROLLO ECONOMICO, Enrique Ipiña Melgar, José G. Justiniano Sandoval, Marcelo Céspedes Gutiérrez MIN. SUPLENTE DE TRABAJO, Ernesto Machicao Argiró, Alfonso Revollo Thenier.
