@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Otórgase la concesión de dos mil hectáreas de terrenos baldíos solicitada en compra por Eliodoro y Raimundo Castro con la denominación de "San Severino", en la provincia Chapare del departamento de Cochabamba; debiendo, el Poder Ejecutivo presidir los trámites de la concesión hasta su perfeccionamiento y expedir el título ejecutorial con arreglo a las leyes pertinentes.
