@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Hacienda y Desarrollo Económico que, a través de la Secretaria Nacional de Industria y Comercio, proceda a la contratación de los Servicios de Consultoría de la Empresa Monitor Company, asociada al Profesor Michael Porter, para realizar el análisis de la Competitividad del Sector Exportador Boliviano, de acuerdo a lo establecido por la Cláusula Primera y siguientes del Convenio de Cooperación Técnica no Reembolsable suscrito con la CAF en fecha 18 de abril de 1994.
