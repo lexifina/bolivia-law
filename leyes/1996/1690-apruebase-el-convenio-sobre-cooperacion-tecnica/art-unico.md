@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59°, atribución 5º, de la Constitución Política del Estado, apruébese el Convenio sobre Cooperación Técnica de Recuperación Contingente, suscrito entre la República de Bolivia y el Fondo Financiero para el Desarrollo de la Cuenca del Plata (FONPLATA) el día 1° de marzo de 1996, por al suma de hasta TRESCIENTOS CUARENTA Y CUATRO MIL TRESCIENTOS VEINTE 00/1000 DOLARES AMERICANOS ($us. 344.320.-).
