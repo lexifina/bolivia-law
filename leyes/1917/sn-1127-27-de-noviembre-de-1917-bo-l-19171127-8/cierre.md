@@ -1,0 +1,5 @@
+# Cierre
+En fe de lo cual, S. E. el Ministro de Relaciones Exteriores de Bolivia y S. E. el Enviado Extraordinario y Ministro Plenipotenciario del Perú, extienden esta Convención en dos ejemplares firmándolos y sellándolos con sus sellos respectivos, en La Paz, a los 21 días del mes de enero de 1917. (L. del S. ) - Plácido Sánchez. (L. del S. ) - Felipe de Osma.
+La Paz, 23 de enero de 1917.
+Vistos: en Consejo de Gabinete apruébase la Convención de Tráfico Comercial por Mollendo, suscrita el 21 del corriente mes y año, por el señor doctor Plácido Sánchez, Ministro de Relaciones Exteriores y Culto y por el señor Doctor Felipe de Osma, Enviado Extraordinario y Ministro Plenipotenciario de la República del Perú, en cumplimiento del artículo 7° del Tratado de Comercio y Aduanas de 27 de Noviembre de 1905 y sustitución de la Convención complementaria de aquél, celebrada el 30 de Enero de 1908.
+MONTES.- P. Sánchez.- Néstor Cueto V.- A. Molina Campero.- A. Iturricha.- Luis Zalles.- Fermín Prudencio.
