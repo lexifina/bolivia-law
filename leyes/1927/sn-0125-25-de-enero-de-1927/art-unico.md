@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébense los protocolos para la fijación de la línea de frontera entre el marco de Cuatro Hermanos y las nacientes del río Verde; para la distribución de las islas e islotes situados en el Río Madera; el complementario del acuerdo de 10 de febrero de 1911, para la demarcación de la frontera en la hoya del Amazonas, suscrito simultáneamente en La Paz y Río de Janeiro en 3 de septiembre de 1925; así como el Acta protocolizada de 18 de junio de 1926, suscrita en Río de Janeiro.
