@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Para la aplicación del impuesto a la propiedad rural creado por el Capítulo I Titulo IV de la Ley Nº 843 de 20 de mayo de 1986, constituye mínimo no imponible el solar campesino y las pequeñas propiedades agrícolas y ganaderas definidas como tales por los artículos 6, 7, 15, y 21 del Decreto Ley Nº 3464 de 2 agosto de 1953 elevado a Ley el 29 de octubre de 1956 (Ley de Reforma Agraria). El mínimo no imponible no es deducible para el cómputo del impuesto de la propiedad mediana, empresa agrícola y ganadera.
