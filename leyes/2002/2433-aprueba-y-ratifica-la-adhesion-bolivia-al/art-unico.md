@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con la atribución conferida por el Artículo 50, numeral 12, de la Constitución Política del Estado, se aprueba y ratifica la adhesión de Bolivia al Contrato suscrito entre el Gobierno de Costa Rica y el Instituto Interamericano de Cooperación para la Agricultura (IICA), sobre el Centro Agronómico Tropical de Investigación y Enseñanza (CATIE), de 3 de diciembre de 1999.
