@@ -1,0 +1,10 @@
+# Estructura
+Capítulo I: Disposiciones generales  [Artículo 1]
+Capítulo II: Procedimiento para reestructuración voluntaria  [Artículo 4]
+Capítulo III: Junta de acreedores  [Artículo 20]
+Capítulo IV: Oposicion al acuerdo de transaccion  [Artículo 31]
+Capítulo V: Homologacion del acuerdo de transaccion  [Artículo 34]
+Capítulo VI: Liquidacion voluntaria  [Artículo 37]
+Capítulo VII: Sindico de reestructuracion  [Artículo 44]
+Capítulo VIII: Disposiciones finales  [Artículo 54]
+Capítulo IX: Disposiciones finales  [Artículo 62]
