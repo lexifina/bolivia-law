@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El inciso b) del artículo 2° de la ley sancionada en 11 de febrero del presente año, relativa a la creación de recursos para servir el empréstito destinado al alcantarillado de la ciudad de Oruro, queda modificado en los siguientes términos: "Con un recargo sobre pasajes en los ferrocarriles de Machacamarca a Paso de Bombo y en la sección Oruro-Sevaruyo de la línea de Antofagasta en la siguiente proporción".
