@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Hacienda, gestione y tramite ante el Banco Central de Bolivia la concesión de un crédito para la atención de las necesidades impostergables derivadas de la conmoción internacional y nacional que ha sufrido el país, de acuerdo a lo previsto por el artículo 22, inciso a), de la Ley Nº 1670 del Banco Central de Bolivia, del 31 de octubre de 1995.
