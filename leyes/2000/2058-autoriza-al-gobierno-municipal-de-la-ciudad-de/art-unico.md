@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En uso de la atribución conferida por el artículo 59°, Numeral 7) de la Constitución Política del Estado, se autoriza al Gobierno Municipal de la ciudad de Sucre transferir a título oneroso nueve lotes que conforman el proyecto de Ordenamiento de Lotes de la Zona de El Tejar, sector Villa Fátima, a favor de los propietarios adyacentes que figuran en la Resolución Municipal Nº 162/91 de 27 de diciembre de 1991.
