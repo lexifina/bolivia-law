@@ -1,0 +1,2 @@
+# DISPOSICIONES TRANSITORIAS, Artículo 3
+Artículo 3°.- En el caso de las empresas capitalizadas, YPFB como contratista global deberá certificar las exportaciones de gas a partir del 11 de abril de 1997 y el día anterior a la fecha de vigencia del presente Decreto Supremo. Para las empresas que operan bajo Contrato de Riesgo Compartido Convertido, YPFB certificará sus exportaciones a partir del 1º de enero de 1997.
