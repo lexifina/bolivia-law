@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a lo establecido en la atribución séptima del artículo 59°, de la Constitución Política del Estado, y según lo acordado en el Convenio Adendum, suscrito entre el Ministerio de Hacienda y la Universidad Técnica de Oruro, se autoriza al Poder Ejecutivo la transferencia, a título oneroso, del bien inmueble en la calle Caro s/n, entre 6 de Agosto y Velasco Galvarro, de la ciudad de Oruro, a favor de la Universidad Técnica de Oruro.
