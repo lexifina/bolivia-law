@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se recarga por dos años el impuesto de almacenaje que se cobra en la Aduana Nacional de esta ciudad, autorizándose al Ejecutivo para que lo pueda elevar á la graduación de 5 a 10 centavos, y el producto de este recargo se destina á los gastos que ocasionare el trabajo de la techumbre del patio de dicha oficina, y á la construcción de una línea carrilera del sistema Decauville, desde las estaciones urbanas de las Empresas Carreteras, hasta el local de la Aduana Nacional.
