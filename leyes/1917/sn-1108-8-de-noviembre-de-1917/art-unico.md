@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se subvenciona al presupuesto departamental de Tarija, en la gestión de 1918, con la suma de diez y ocho mil bolivianos (Bs. 18,000, que se empleará en la rectificación del impuesto predial rústico de las provincias, Aviles, Arce, O'Connor, Gran Chaco, Méndez y Cercado de dicho departamento, mediante comisiones especiales, destinándose la suma de tres mil bolivianos para cada una de ellas.
