@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con la atribución conferida por el Artículo 59, numeral 5), de la Constitución Política del Estado, apruébase el Contrato de Crédito Nº 3630-BO, suscrito entre la República de Bolivia y la Asociación Internacional de Fomento - Banco Mundial, el 22 de abril de 2002, por la suma de hasta SESENTA Y DOS MILLONES 00/100 DERECHOS ESPECIALES DE GIRO (DEG's 62.000.000.-), destinados a financiar el Proyecto de Rehabilitación y Mantenimiento de Carreteras, a ser ejecutado por el Servicio Nacional de Caminos.
