@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase el Convenio de Cooperación Científico - Técnica en al Area de la Salud, suscrito en la Habana el 17 de julio de 1985, entre el Gobierno de la República de Bolivia y el Gobierno de la República de Cuba, de acuerdo a las siguientes acciones: Capacitación de Recursos Humanos. Medicamentos Esenciales. Infraestructura física y equipos médicos. Transferencia de tecnología en áreas prioritarias.
