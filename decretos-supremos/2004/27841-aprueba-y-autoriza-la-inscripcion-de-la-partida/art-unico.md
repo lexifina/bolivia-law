@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba y autoriza la inscripción de la Partida 46200 “Estudios y Proyectos para Inversión para Construcciones de Bienes de Dominio Público” por un monto total de Bs.2.457.504.- (DOS MILLONES CUATROCIENTOS CINCUENTA Y siete mil QUINIENTOS CUATRO 00/100 BOLIVIANOS), a favor del proyecto de inversión “Medio Ambiente, Industria y Minería Componentes A & B - PMAIM”, con cargo a recursos de Crédito Externo del Fondo Nórdico para el Desarrollo - NFD.
