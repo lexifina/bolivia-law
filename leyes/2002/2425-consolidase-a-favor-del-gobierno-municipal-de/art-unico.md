@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Consolidase a favor del Gobierno Municipal de Potosí, eluso de la totalidad de las aguas termales que fluyen de la fuente denominada “Ojo del Inca” o “Uchu Laguna”, cuyas coordenadas geométricas corresponden al Norte 7482200 y al Este 206750, ubicadas en el camino carretero Potosí --. Miraflores para destinarlas exclusivamente al Complejo Recreacional “Tarapaya” de propiedad municipal, garantizando con ellas el funcionamiento de éste en favor de la. comunidad.
