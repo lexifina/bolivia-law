@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Votase un crédito suplementario de tres mil bolivianos para socorrer a los pueblos de la provincia Arce del Departamento de Tarija, que son atacados de la epidemia grave que se ha presentado en ellos, la Dirección de Sanidad Departamental enviará una comisión a atender su estado sanitario. El envió de los fondos se hará de inmediato al Subprefecto y Presidente Municipal de Arce.
