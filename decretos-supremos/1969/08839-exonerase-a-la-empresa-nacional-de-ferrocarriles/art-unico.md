@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Exonérase a la Empresa Nacional de Ferrocarriles del pago de impuesto de carácter nacional, departamental, municipal y universitario sobre transferencia, plus valía, de propiedad inmueble, referentes a las ventas que deben efectuarse en subasta pública, de los terrenos, construcciones y mejoras de la Estación an ígua de Cliza, Provincia Jordán del Departamento de Cochabamba, de conformidad a la Ley de 19 de Septiembre de 1945.
