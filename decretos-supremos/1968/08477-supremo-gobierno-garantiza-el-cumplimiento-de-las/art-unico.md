@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El Supremo Gobierno garantiza el cumplimiento de las obligaciones emergentes del crédito que otorga el Export Import Bank de los Estados Unidos de Norte América al Lloyd Aéreo Boliviano por la suma de $us.9.910.450.- y autoriza al señor Embajador de Bolivia en los Estados Unidos de Norte América suscribir conjuntamente con el Presidente del L. A. B. el respectivo contrato de crédito.
