@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a lo dispuesto por el Artículo 59°, atribución 7a de la Constitución Política del Estado, autorízase al Poder Ejecutivo transferir, a titulo gratuito, el bien inmueble (Lote de Terreno) con una extensión superficial de 4.800 m2, de propiedad de la ex Corporación Boliviana de Fomento (CBF), ubicado en la zona Norte de la ciudad de Oruro, Barrio Kantuta, a favor del Gobierno Municipal de Oruro, con destino a campos deportivos de la Junta de Vecinos Integrado “Kantuta”.
