@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El artículo 1° de la Ley de 7 de noviembre de 1894, queda reformado en los siguientes términos: "el impuesto de corambre, que grava con un boliviano cincuenta centavos, cada cabeza de ganado vacuno, destinado al consumo público en el departamento de Santa Cruz, se mantiene en el ganado macho y se eleva á dos bolivianos en el hembra, continuando como impuesto municipal.
