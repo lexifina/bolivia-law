@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atribución 5ta. de la Constitución Política del Estado, apruébase el Convenio de Préstamo y su Enmienda suscritos entre la República de Bolivia y la Corporación de Crédito para Mercancías, por un monto total de DIEZ MILLONES DE DOLARES AMERICANOS, ($us. 10.000.000.-) destinados a financiar la compra de 65.000 toneladas métricas de productos Agrícolas.
