@@ -1,0 +1,11 @@
+# Encabezado
+CARLOS D. MESA GISBERT
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que el Decreto Supremo Nº 27327 de 31 de enero de 2004, dentro del marco de austeridad y racionalización del gasto de las entidades públicas, establece que cualquier incremento en las partidas 25200 “Estudios e Investigaciones”, 25800 “Estudios e Investigaciones para Proyectos de Inversión” y 46200 “Estudios y Proyectos para Inversión para Construcciones de Bienes de Dominio Público”, deberá ser aprobado mediante Decreto Supremo.
+- Que emergente de las obligaciones establecidas en el Decreto Supremo Nº 25053 de 23 de mayo de 1998, referidas a la realización de Auditoria Especial a los Regímenes Especiales de los 27 Fondos Complementarios de Seguridad Social en Liquidación, se hace necesario contratar el servicio de Auditoria Externa, a fin de dar cumplimiento a los acuerdos arribados con el Fondo Complementario de Seguridad Social del Magisterio Fiscal en Liquidación.
+- Que es importante la ejecución eficiente de los procesos de contratación tendientes a facilitar y agilizar la ejecución de los Programas Operativos y los Programas Anuales de Contrataciones de las distintas entidades del sector público cumpliendo y aplicando las normas, reglamentos e instrumentos emitidos por el Organo Rector en materia de contrataciones estatales.
+- Que el Artículo 8 de la Ley Nº 2042 de 21 de diciembre de 1999 - Ley de Administración Presupuestaria, autoriza al Poder Ejecutivo que las donaciones y créditos externos no contemplados en el Presupuesto General de la Nación aprobado anualmente, sean incorporados por el Ministerio de Hacienda, debiendo informar de estos hechos al Honorable Congreso Nacional semestralmente.
+- Que la Ley Nº 2627 de 30 de diciembre de 2003, aprueba el Presupuesto General de la Nación para la gestión fiscal 2004, estableciendo en su Artículo 7, que las metas institucionales de resultados fiscales sólo podrán ser modificadas mediante Resolución expresa del Consejo Nacional de Política Económica y Social - CONAPES, cuando dicha modificación no vulnere el resultado fiscal global previsto en el Presupuesto General de la Nación para la gestión 2004.
+EN CONSEJO DE GABINETE,
+DECRETA:
