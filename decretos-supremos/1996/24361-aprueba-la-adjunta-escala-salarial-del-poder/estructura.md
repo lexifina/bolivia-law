@@ -1,0 +1,3 @@
+# Estructura
+Anexo: Decreto Supremo Nº 24361  [fin]
+ESCALA SALARIAL DEL PODER JUDICIAL EN SUS HABERES BASICOS - PARTIDA 117  [fin]
