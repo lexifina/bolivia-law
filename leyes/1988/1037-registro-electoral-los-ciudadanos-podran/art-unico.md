@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Con carácter de excepción el texto del artículo 63 de la Ley Electoral, reformada por la Ley Nº 857 de 20 de mayo de 1986, no será aplicado en las elecciones generales convocadas para mayo de 1989, pudiendo los ciudadanos inscribirse legalmente en el Registro Electoral presentando indistintamente uno de los siguientes documentos: cédula de identidad, certificado de nacimiento expedido por un Oficial de Registro Civil de la República, certificado de bautismo para los nacidos antes de 1940 o libreta de servicio militar.
