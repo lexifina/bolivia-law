@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el despacho de Transportes Comunicaciones y Aeronáutica Civil queda encargado de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en Palacio de Gobierno de la ciudad de La Paz a los dieciséis días del mes de junio de mil novecientos noventa y dos años.
+Fdo. JAIME PAZ ZAMORA, Ronald Mac Lean Abaroa, Carlos A. Saavedra Bruno, Gustavo Fernández Saavedra, Alberto Saenz Klinksi, Jorge Landívar Roca, Samuel Doria Medina Auza, Jorge Quiroga Ramírez, Hedim Céspedes Cossio, Carlos Aponte Pinto, Fernando Campero Prudencio, Jaime Vega Quiroga Min. Trabajo y Desarrollo Laboral a. i., Guillermo Cuentas Yañes Min. Previsión Social y Salud Pública a. i., Alvaro Rejas Villarroel, Oswaldo Antezana Vaca Diez, Herbert Muller Costas, Fernando Kieffer Guzmán, Jaime Céspedes Toro.
