@@ -1,0 +1,7 @@
+# Cierre
+Pase al Poder Ejecutivo para fines constitucionales.
+Es dado en la Sala de Sesiones del Honorable Congreso Nacional a los quince días del mes de septiembre de mil novecientos noventa y tres años.
+Fdo. H. JUAN CARLOS DURAN SAUCEDO, Presidente del H. Senado Nacional.- H. GUILLERMO BEDREGAL GUTIERREZ, Presidente de la H. Cámara de Diputados.- H. Walter Zuleta Roncal, Senador Secretario.- H. Luis Lema Molina, Senador Secretario.- H. Georg Prestel Kern, Diputado Secretario.- H. Raúl Tovar Piérola, Diputado Secretario.
+Por tanto, la promulgo para que se tenga y cumpla como Ley de la República.
+Palacio de Gobierno de la ciudad de La Paz, a los diecisiete días del mes de septiembre de mil novecientos noventa y tres años.
+GONZALO SANCHEZ DE LOZADA, Presidente Constitucional de la República.- Dr. Carlos Sánchez Berzain, Ministro de la Presidencia de la República.- Lic. Germán Quiroga Gómez, Ministro de Gobierno.- Dr. Antonio Céspedes Toro, Ministro de Defensa Nacional.- Dr. Reynaldo Peters Arzabe, Ministro de Trabajo y DL - Fernando Romero M, Ministro de Desarrollo Humano.- Lic. Fernando Illanes de la Riva, Ministro de Hacienda y Desarrollo Económico.- Lic. José Guillermo Justiniano, Ministro de Desarrollo Sostenible.- Emb. Jorge Gumucio Granier, Ministro de Relaciones Exteriores y Culto a.i.- Lic. Hernan Antelo L., Ministro de Comunicación Social.- Carlos Morales Guillen, Ministro Sin Cartera Responsable de Justicia.
