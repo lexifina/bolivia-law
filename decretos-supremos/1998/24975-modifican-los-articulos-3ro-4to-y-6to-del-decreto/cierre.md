@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de la Presidencia, de Gobierno, Vivienda y Servicios Básicos, Educación Cultura y Deportes, Trabajo y Microempresa, Hacienda y Desarrollo Económico y el Prefecto del Departamento de La Paz, quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de la ciudad de La Paz, a los cinco días del mes de marzo de mil novecientos noventa y ocho años.
+Fdo. HUGO BANZER SUAREZ, Javier Murillo de la Rocha, Carlos Iturralde Ballivián, Guido Náyar Parada, Fernando Kieffer Guzmán, Edgar Millares Ardaya, Ana María Cortéz de Soriano, Ivo Kuljis Futchner, Tito Hoz de Vila Quiroga, Tonchy Marinkovic Uzqueda, Leopoldo López Cossio, Luis Freddy Conde López, Erick Reyes Villa Bacigalupi, Jorge Crespo Velasco, Javier Escóbar Salguero.
