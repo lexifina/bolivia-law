@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase la Convención suscrita en Washington del 1º al 22 de Junio de 1946 por los representantes de Bolivia, Nicaragua, Ecuador, República Dominicana, Guatemala, México, Venezuela, Perú, Haití, Panamá, Colombia, Chile, Brasil, Costa Rica, Honduras, Argentina, Estados Unidos de Norte América, Uruguay, Paraguay, El Salvador, Cuba y la Unión Panamericana, reunidos en Conferencia Internacional para la protección de los derechos de autor.
