@@ -1,0 +1,4 @@
+# Cierre
+Los Señores Ministros de Estado en los Despachos de Hacienda y Responsable de Hidrocarburos y Energía, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los once días del mes de febrero del año dos mil tres.
+Fdo. GONZALO SANCHEZ DE LOZADA, Carlos Saavedra Bruno, Carlos Sánchez Berzaín, Alberto Gasser Vargas, Freddy Teodovich Ortiz, Gina Luz Mendez Hurtado, José Guillermo Justiniano Sandoval, Javier Comboni Salinas, Oscar Farfán Mealla, Luis Carlos Sánchez E. Ministro Interino de Agricultura Ganaderia y Desarrollo Rural, Juan Carlos Virreira Méndez, Carlos Morales Landivar, Isaac Maidana Quisbert, Javier Torres Goitia Caballero, Jaime Navarro Tardío, Jhonny Nogales Viruez Ministro Interino de Hidrocarburos y Energía, Hernán Paredes Muñoz, Javier Suárez Ramírez, Silvia Amparo Velarde Olmos.
