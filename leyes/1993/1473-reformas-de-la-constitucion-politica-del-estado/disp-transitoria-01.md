@@ -1,0 +1,2 @@
+# Artículo transitorio único
+Artículo transitorio Único.- Quedan modificadas en la forma que corresponda todos los artículos de la Constitución que resultaren alterados por cambio del número, denominaciones, facultades, e instituciones contenidos en la presente Ley, debiendo efectuarse las adecuaciones y concordancias correspondientes en la Ley de la Reforma de la Constitución Política del Estado. A los efectos de la presente Ley se entiende por modificación la incorporación, supresión, reubicación y fusión de textos de los artículos correspondientes
