@@ -1,0 +1,12 @@
+# Estructura
+Capítulo I: Objeto del Decreto Supremo  [Artículo 1]
+Capítulo II: Estructura organizacional  [Artículo 2]
+Capítulo III: Nivel de control  [Artículo 5]
+Capítulo IV: Viceministro de Coordinacion Gubernamental  [Artículo 6]
+Capítulo V: Viceministro de Asuntos Parlamentarios  [Artículo 10]
+Capítulo VI: Coordinador de la gestion de la Presidencia de la Republica  [Artículo 12]
+Capítulo VII: Regimen economico y financiero  [Artículo 15]
+Capítulo VIII: Regimen administrativo  [Artículo 17]
+Capítulo IX: Disposiciones adicionales  [Artículo 19]
+Capítulo X: Disposiciones transitorias  [Artículo 21]
+Capítulo XI: Modificaciones y derogaciones  [Artículo 24]
