@@ -1,0 +1,4 @@
+# Cierre
+Los Señores Ministros de Estado en los Despachos de Hacienda y Sin Cartera Responsable de Capitalización, quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz a los treinta días del mes de junio de mil novecientos noventa y siete años.
+FDO. GONZALO SANCHEZ DE LOZADA, Antonio Aranibar Quiroga, Victor Hugo Canelas Zannier, Alfonso Erwin Kreidler Guillaux, José Guillermo Justiniano Sandoval, Ren Oswaldo Blattmann Bauer, Fernando Candia Castillo, Franklin Anaya Vásquez Moisés Jarmúsz Levy, Alberto Vargas Covarrubias, Mauricio Antezana Villegas, Alfonso Revollo Thenier, Jaime Villalobos Sanjinés.
