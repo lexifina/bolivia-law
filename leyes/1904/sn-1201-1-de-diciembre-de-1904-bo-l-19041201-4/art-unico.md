@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Adjudícase á la Junta Municipal de la 2da. Sección de la Provincia Arque: A - Los terrenos fiscales situados en el cantón Quirquiavi y que llevan los nombres de Canchones Sud y Norte, para su venta pública subasta, con cuyo producto se atenderá a la construcción de los puentes Huamachuarco y Colcha y defensivos del pueblo de Arque. B --- Los terrenos que están inmediatos al actual pueblo de Quirquiavi, para la formación de otro nuevo, donde debe trasladarse aquél, previo levantamiento del respectivo plano.
