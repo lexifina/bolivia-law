@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59°, atribución 5º. De la Constitución Política del Estado, apruébase el Convenio de Crédito Nº 3245/BO, suscrito entre la República de Bolivia y el Banco Mundial, el 17 de junio de 1999, en la ciudad de La Paz, por la suma de hasta VEINTITRES MILLONES OCHOCIENTOS MIL 00/100 DERECHOS ESPECIALES DE GIRO (DEG's 23.800.000.-), destinados a financiar el Proyecto de Reforma Institucional a ser ejecutado por la Vicepresidencia de la República.
