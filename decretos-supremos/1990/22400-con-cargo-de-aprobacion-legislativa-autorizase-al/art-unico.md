@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Con cargo de aprobación legislativa, autorízase al Banco Central de Bolivia efectuar el canje de cheques de gerencia y pesos bolivianos que hubieren aún quedado en poder del público en las áreas rurales, hasta el 31 de enero de 1990. El canje deberá efectuarse en las oficinas del Banco Central de Bolivia y de los corresponsales que establezca sin que represente ampliar la vigencia de su poder liberatório.
