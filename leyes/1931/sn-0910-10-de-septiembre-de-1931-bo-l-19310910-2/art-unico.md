@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Libérase de derechos aduaneros incluyendo recargo municipal, excepto estadística, movilización y almacenaje: Tres cajones con factura consular de Hamburgo número 708/159 conteniendo aparatos de madera y hierro para gimnasia; y cuatro cajones con factura consular de Burdeos número 50/19 conteniendo artículos de sport y billar, consignados a Gómez y Mier, mediante la Aduana del Centro-Oruro y destinados al Club Social de Cochabamba (Sección Juniors).
