@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Declárese a la UNIVERSIDAD TECNICA DEL BENI, al cumplir el 18 de noviembre del 2000, 33 años de su fundación, “INSTITUCION MERITORIA Y PIONERA DEL DESARROLLO, PROGRESO TECNICO, CIENTÍFICO Y CULTURAL DEL DEPARTAMENTO DEL BENI”.
