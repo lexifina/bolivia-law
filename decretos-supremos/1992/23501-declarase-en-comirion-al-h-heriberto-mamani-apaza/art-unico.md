@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Declárase en comisión al H. Heriberto Mamani Apaza, de su fuente de trabajo en la Fábrica de Calzados “MANACO” de la ciudad de Cochabamba a partir del 13 de octubre de 1989, sin goce de haberes, mientras dure su mandato constitucional del Diputado Nacional, por no haber desaparecido la relación laboral y no ser incompatible con las funciones de Parlamentario y de trabajador fabril.
