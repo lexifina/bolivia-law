@@ -1,0 +1,3 @@
+# Cierre
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veintidós días del mes de agosto del año dos mil dos.
+Fdo. GONZALO SANCHEZ DE LOZADA, Carlos Saavedra Bruno, Carlos Sánchez Berzain, Alberto Gasser Vargas, Freddy Teodovich Ortiz, Gina Luz Méndez Hurtado, José Guillermo Justiniano Sandoval, Javier Comboni Salinas, Oscar Farfán Mealla, Arturo Liebers Baldivieso, Juan Carlos Virreira Méndez, Carlos Morales Landivar MINISTRO DE VIVIENDA Y SERVICIOS BASICOS E INTERINO RESPONSABLE DE HIDROCARBUROS, Isaac Maidana Quisbert, Javier Torres Goitia Caballero, Jaime Navarro Tardio, Hernán Paredes Muñoz, Javier Suárez Ramírez, Silvia Amparo Velarde Olmos.
