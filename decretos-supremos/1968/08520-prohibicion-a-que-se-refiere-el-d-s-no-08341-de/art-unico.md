@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- La prohibición a que se refiere el Decreto Supremo Nº 08341, de fecha 17 de abril 1968, no alcanza a las concesiones petrolíferas solicitatadas por Y. P. F. B. con anterioridad a la dictación de la norma legal que se menciona, siendo su relación la que sigue: ‘COPAQUILLA III- c-2 y III-c3’, COLQUEPATA II-1’, ‘CALACOTO II-c-1’, UMALA III-c-2”, “POOPO III-c-1”, “IÑAU I-1”, “CANDUA I-1 y I-2”, IRENDA I-1”, “CURUYUQUI I-1”, “HUACHACALLA III-c-1 y III-c2”, “CHAPARE II-1” y “CUATRO OJOS I-1”.
