@@ -1,0 +1,4 @@
+# Cierre
+El Señor Ministro de Estado en el Despacho de Defensa Nacional, queda encargado de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los once días del mes de octubre del año dos mil tres.
+Fdo. GONZALO SANCHEZ DE LOZADA, Franklin Anaya Vásquez Ministro Interino de RR. EE. y Culto, Alberto Vargas Covarrubias Ministro Interino de la Presidencia, Yerko Kukoc del Carpio, Carlos Sánchez Berzaín, Rubén Ferrufino Goitia Ministro Interino de Hacienda, Erick Reyes Villa Bacigalupi, Jorge Torres Goitia, José V Barragán Bauer Ministro Interino de Servicios y OO. PP. Jorge Berindoague Alcocer, Hugo Carvajal Donoso, Javier Torres Goitia Caballero, Adalberto Kuajara Arandia, Guido Añez Moscoso, Dante Pino Archondo, Mirtha Quevedo Acalinovic
