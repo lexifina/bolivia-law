@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase el convenio celebrado entre los Gobiernos de Bolivia, de Chile y del Perú en la capital de Santiago a 7 de Octubre de mil ochocientos cuarenta y cinco, y ratificado por el Gobierno nacional en once de Noviembre del mismo año. El ejecutivo queda autorizado para tomar las medidas que estime convenientes, a efecto de que se devuelvan a D. Andres Santa Cruz las fincas de Chincha y Anquioma, o su valor estimado, en tiempo oportuno, y siempre que el estado del Erario lo permita.
