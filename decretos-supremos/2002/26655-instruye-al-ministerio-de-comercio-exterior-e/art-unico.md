@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se instruye al Ministerio de Comercio Exterior e Inversión a través de la Unidad de Reordenamiento entregar en forma provisional el inmueble ubicado en la calle Colón Nº 58 de la ciudad de Santa Cruz, a la Universidad Gabriel René Moreno en calidad de depositarios del mismo, mientras concluyan los trámites legales de modificación de la Ley Nº 2254, transferencia, protocolización e inscripción en Derechos Reales.
