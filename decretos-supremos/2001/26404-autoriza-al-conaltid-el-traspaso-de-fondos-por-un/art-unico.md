@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Consejo Nacional de Lucha Contra el Tráfico Ilícito de Drogas, el traspaso de fondos por un monto de $us 60.000 (Sesenta mil 00/100 dólares americanos), al Ministerio de Gobierno, para cubrir los costos que emergieron del tratamiento y atención médica en el Hospital “DIPRECA” de Carabineros de Chile, del Tte. Alberto Rogelio Navia Gutiérrez, por tratarse de un caso excepcional y al haber sido herido en un operativo antinarcóticos en la localidad de Yacuiba.
