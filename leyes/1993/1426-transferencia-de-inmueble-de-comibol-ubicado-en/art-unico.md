@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Poder ejecutivo, transferir con carácter gratuito la superficie de 123 mst2 (CIENTO VEINTITRÉS METROS CUADRADOS), del inmueble propiedad de la Corporación Minera de Bolivia (COMIBOL) ubicado en la esquina formada por la calle “Camacho” y la avenida “Ferroviaria” de la ciudad de Uyuni, a favor de la Asociación de Ex Trabajadores rentistas Mineros de Uyuni.
