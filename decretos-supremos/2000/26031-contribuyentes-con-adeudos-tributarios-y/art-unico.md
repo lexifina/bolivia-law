@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Los contribuyentes con adeudos tributarios y arancelarios nacionales o municipales que tengan demandas contencioso tributarias o recursos de revocatoria, para acogerse al Programa Transitorio de Pago Voluntario de Tributos establecido en la Ley Nº 2152, deberán proceder al retiro de sus demandas o a la presentación de desistimiento en los recursos o acciones interpuestas contra las administraciones tributarias, hasta el 12 de enero de 2001.
