@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba la inscripción en el Presupuesto del Ministerio de Desarrollo Económico para la Unidad de Productividad y Competitividad, de Bs.3.502.226.- (TRES MILLONES QUINIENTOS DOS mil DOSCIENTOS veintiséis 00/100 BOLIVIANOS), de acuerdo al Anexo adjunto, de conformidad a lo establecido por el Artículo 7 de la Ley Nº 2627 y el Artículo 8 del Decreto Supremo Nº 27327, en el marco de la donación hecha por el Reino Unido de Gran Bretaña e Irlanda del Norte.
