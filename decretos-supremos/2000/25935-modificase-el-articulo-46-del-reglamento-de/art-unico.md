@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.- Modificase el artículo 46 del Reglamento de Transporte de Hidrocarburos por Ductos, aprobado mediante Decreto Supremo Nº 24398 de 31 de octubre de 1996, en la forma que se indica a continuación:
+“Artículo 46.- Las revisiones se sujetarán a los párrafos siguientes:
+I.- La revisión tarifaria de los términos, condiciones y tarifas de transporte de la unidad de transporte resultante del proceso de capitalización, serán realizados por la Superintendencia cada CUATRO (4) años. La primera revisión será realizada NOVENTA (90) días antes de finalizado el período transitorio y aprobado TREINTA (30) días antes de fenecido el mismo. La Superintendencia mediante resolución fundada podrá modificar los plazos anteriormente mencionados. Las restantes revisiones se sujetarán a lo dispuesto en el siguiente parágrafo.
+II.- Los términos, condiciones y tarifas de transporte, serán revisados por la Superintendencia cada CUATRO (4) años. Esta revisión será realizada CIENTO OCHENTA (180) días antes de finalizado este período y aprobado TREINTA (30) días antes de fenecido el mismo.”
