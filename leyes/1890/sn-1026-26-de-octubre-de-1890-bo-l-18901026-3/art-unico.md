@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Desde el 1° de enero de 1891, las instituciones de crédito, que pagaban directamente á los delegados del gobierno, el haber mensual de su dotación, contribuirán en esta forma al servicio del delegado jeneral, creado por la ley de 30 de septiembre último: los bancos de emisión con una cuota del 1/8 por ciento anual, sobre su capital efectivo; los bancos hipotecarios con la misma con que contribuyen actualmente: ambas se pondrán á órden del gobierno.
