@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con la atribución conferida por el Artículo 59° atribución 7a, de la Constitución Política del Estado, se autoriza a la Prefectura del Departamento de Tarija la transferencia, a título gratuito, de la infraestructura de la unidad Educativa “Octavio Campero Echazú”, constituida por terrenos, edificaciones y equipamiento, con una superficie total de 12.295.50 m2; ubicada en la ciudad de Bermejo, Provincia Arce del Departamento de Tarija, en favor del Gobierno Municipal de Bermejo.
