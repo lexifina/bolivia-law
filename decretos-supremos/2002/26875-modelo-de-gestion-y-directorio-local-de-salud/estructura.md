@@ -1,0 +1,12 @@
+# Estructura
+Título I: Modelo de gestion y directorio local de salud  [Artículo 1]
+  Capítulo I: Sistema Nacional de Salud  [Artículo 1]
+  Capítulo II: Red social  [Artículo 13]
+  Capítulo III: Planificacion participativa  [Artículo 15]
+  Capítulo IV: De los medicamentos e insumos medicos  [Artículo 16]
+  Capítulo V: Recursos humanos  [Artículo 17]
+  Capítulo VI: Financiamiento del sistema  [Artículo 21]
+  Capítulo VII: Sistema de informacion  [Artículo 22]
+  Capítulo VIII: Disposiciones transitorias  [Artículo 23]
+  Capítulo IX: Disposiciones finales  [Artículo 24]
+  Capítulo X: Disposiciones finales  [Artículo 27]
