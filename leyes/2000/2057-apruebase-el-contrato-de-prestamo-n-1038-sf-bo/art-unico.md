@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59°, atribución 5º, de la Constitución Política del Estado, apruébase el Contrato de Préstamo Nº 1038/SF-BO, suscrito entre la República de Bolivia y el Banco Interamericano de Desarrollo (BID), el 27 de septiembre de 1999, en la ciudad de Washington, por la suma de hasta DOS MILLONES SETECIENTOS MIL 00/100 DOLARES AMERICANOS ($US. 2.700.000.-), para financiar el programa de Sociedad Civil y Acceso a la Justicia, a ser ejecutada por el Ministerio de Justicia y Derechos Humanos.
