@@ -1,0 +1,3 @@
+# Encabezado
+EL CONGRESO DE BOLIVIA
+DECRETA:
