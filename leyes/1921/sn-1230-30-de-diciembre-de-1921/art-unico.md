@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se agrega al artículo 40 de la ley de 19 de septiembre de 1911, sobre pensiones, montepíos y jubilaciones de los funcionarios del ramo judicial, el siguiente segundo inciso: Serán igualmente acreedores a la devolución del descuento de sus haberes, sin interés, los funcionarios indicados en el artículo 2° de la referida ley, que hubieran renunciado sus cargos, dentro de los diez primeros años de servicios, siempre que no pese ningún cargo sobre ellos de los señalados en el artículo 28 de la ley.
