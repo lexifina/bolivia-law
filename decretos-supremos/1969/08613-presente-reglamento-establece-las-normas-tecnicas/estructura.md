@@ -1,0 +1,11 @@
+# Estructura
+Capítulo I: Normas generales  [Artículo 1]
+Capítulo II: Obligatoriedad de yodación de la sal  [Artículo 5]
+Capítulo III: De las fábricas de sal enriquecida  [Artículo 9]
+Capítulo IV: De los envases y rotulaciones  [Artículo 17]
+Capítulo V: Normas técnicas  [Artículo 20]
+Capítulo VI: De la elaboración, fraccionamiento, almacenamiento transporte y comercialización de la sal enriquecida  [Artículo 30]
+Capítulo VII: De las campañas educativas  [Artículo 40]
+Capítulo VIII: De la importación de aditivos, reactivos y materiales de laboratorio  [Artículo 42]
+Capítulo IX: De la represión del expendio de sal no enriquecida  [Artículo 43]
+Capítulo X: De las modificaciones del reglamento  [Artículo 46]
