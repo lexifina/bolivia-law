@@ -1,0 +1,13 @@
+# Estructura
+Título I: Principios fundamentales, definiciones y requisitos  [Artículo 1]
+  Capítulo I: Principios y definiciones  [Artículo 1]
+  Capítulo II: Requisitos para la creación y supresión de unidades político - administrativas  [Artículo 5]
+Título II: Normas procedimentales  [Artículo 9]
+  Capítulo I: Creación, reposición o supresión de unidades político - administrativas  [Artículo 9]
+  Capítulo II: Delimitación de unidades político - administrativas  [Artículo 14]
+Título III: Recursos  [Artículo 24]
+  Capítulo I: Apelación  [Artículo 24]
+  Capítulo II: Revisión de oficio  [Artículo 27]
+Título IV: Disposiciones finales y transitorias  [Artículo 29]
+  Capítulo I: Disposiciones finales  [Artículo 29]
+  Capítulo II: Disposiciones transitorias  [Artículo 31]
