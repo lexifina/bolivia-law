@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59, Atribución 12º., de la Constitución Política del Estado, se aprueba y ratifica las Convenciones Interamericanas sobre Obligaciones Alimentarías y Restitución Internacional de Menores, adoptadas en la Cuarta Conferencia Especializada Interamericana sobre Derecho Internacional Privado (CIDIP IV), realizada en la ciudad de Montevideo, Uruguay del 9 al 15 de julio de 1996.
