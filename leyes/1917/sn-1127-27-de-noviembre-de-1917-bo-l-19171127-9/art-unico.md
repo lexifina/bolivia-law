@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase la Convención de Tráfico comercial suscrita en La Paz el 21 de enero del corriente año por el Ministro de Relaciones Exteriores de Bolivia, señor Plácido Sánchez y el Enviado Extraordinario y Ministro Plenipotenciario del Perú, señor Felipe de Osma, en ejecución del Tratado de Co- mercio y Aduanas de 27 de noviembre de 1905. Comunique al Poder Ejecutivo para los fines constitucionales.
