@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- Modifícase el Artículo 3 del Decreto Supremo Nº 25359 de 22 de abril de 1999 en la forma que a continuación se indica:
+“Artículo 3.- La autorización para la importación o tránsito de los productos de origen agropecuario y agroindustrial de las partidas mencionadas en el artículo 1 por parte de la Aduana Nacional, estará condicionada a la presentación necesaria y obligatoria de los certificados fito y zoosanitarios emitidos por las autoridades nacionales competentes. Para la obtención de los certificados nacionales se requiere de las respectivas certificaciones sanitarias otorgadas por las autoridades competentes del país de origen.”
