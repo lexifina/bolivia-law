@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El impuesto fiscal de la sucesión indirecta del que fué Miguel Natusch, abierta en el cantón de Santa Rosa de la provincia Yacuma, departamento del Beni, que asciende a la suma de Bs. 1,611.08 se destina a lo siguiente: a)--Bs. 1,011.08 para las más urgentes necesidades de los edificios fiscales que existen en la ciudad de Trinidad. b)--Bs. 600.-- , que deberá agregarse a los fondos destinados por ley especial en beneficios de la Escuela Fiscal de Santa Ana, capital de la provincia Yacuma.
