@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase a la Alcaldía de Oruro, para ceder en favor de la Asociación de Basket Ball de la indicada capital de Departamento, el lote terreno ubicado en el manzano comprendido entre las "La Paz", "Belzu", "Soria Galvarro" y "Lira" de las siguientes dimensiones: al Norte 49.30 metros; al Este 27 metros y al Oeste 29 metros y en el que actualmente se está construyendo el estadio oficial de Basket Ball.
