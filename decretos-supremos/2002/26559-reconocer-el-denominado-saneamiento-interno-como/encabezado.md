@@ -1,0 +1,12 @@
+# Encabezado
+JORGE QUIROGA RAMIREZ
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que la Ley Nº 1715 de 18 de octubre de 1996 en su Artículo 17, dispone la creación del Instituto Nacional de Reforma Agraria - INRA, como entidad descentralizada del Ministerio de Desarrollo Sostenible y Planificación, encargado de dirigir, coordinar y ejecutar las políticas del Servicio Nacional de Reforma Agraria.
+- Que mediante Decreto Supremo Nº 25763 de 5 de mayo de 2000, se aprobó el Reglamento de la Ley Nº 1715, que en su Artículo 293, parágrafo IV, establece que los acuerdos conciliatorios que se celebren en las colonias o comunidades campesinas, indígenas y originarias en el ejercicio de la normatividad tradicional comunitaria, sus usos y costumbres serán reconocidos y avalados por el Instituto Nacional de Reforma Agraria, para fundar en ellos las resoluciones de saneamiento en cuanto corresponda en derecho.
+- Que en fecha 16 de febrero del año 2000, mediante Resolución Administrativa Nº RES-ADM-Nº 025/2000, la Dirección Nacional del Instituto Nacional de Reforma Agraria, reconoce como mecanismo de conciliación al interior de colonias y comunidades campesinas, indígenas y originarias, el denominado “saneamiento interno”.
+- Que dicho proceso de conciliación y resolución de conflictos al interior de las comunidades y colonias, tiene el respaldo de la Constitución Política del Estado, que en su Artículo 171, parágrafo III, reconoce a las autoridades de las comunidades indígenas y campesinas, facultades de administración y aplicación de normas propias como solución alternativa de conflictos, en conformidad a sus costumbres y procedimientos, siempre que no sean contrarias a la Constitución y a las Leyes.
+- Que de conformidad al Artículo 18, numeral 9 de la Ley Nº 1715, el INRA tiene la facultad de promover la conciliación de conflictos emergentes de la posesión y derecho de propiedad agraria, por lo que en ese ámbito corresponde el reconocimiento de los acuerdos internos en comunidades y colonias, en aplicación de normas propias, usos y costumbres, siempre que no vulneren la normativa vigente y no afecten legítimos derechos de terceros.
+- Que en ese sentido corresponde reconocer el “saneamiento interno” a través de un instrumento de mayor jerarquía, para que su aplicación se consolide como parte del proceso de saneamiento de la propiedad agraria, creado mediante Ley Nº 1715 y reglamentado a través del Decreto Supremo Nº 25763 de 5 de mayo de 2000.
+EN CONSEJO DE MINISTROS,
+DECRETA:
