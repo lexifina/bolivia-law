@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se concede plazo hasta el 30 de junio de 1948 para el pago de las obligaciones al Estado, sean ellas de carácter nacional, departamental o municipal, provenientes de impuestos, licitaciones o garantías, que hubieren dejado pendientes las victimas de noviembre de 1944, las que podrán ser canceladas en dicho plazo, sin recargos, multas ni intereses, quedando suspendidos lo tramite de los juicios coactivos hasta el vencimiento de dicho término.
