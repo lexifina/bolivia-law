@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atribución 5º de la Constitución Política del Estado, apruébase el Convenio de Cooperación Técnica Reembolsable Nº 895/SF-BO, suscrito entre la República de Bolivia y el Banco Interamericano de Desarrollo (BID) el día 10 de junio de 1993, por la suma de UN MILLON DE DOLARES de los Estados Unidos de América ($us. 1.000.000.oo), destinado a financiar reorganización y puesta en funcionamiento del nuevo Sistema de Aduanas y la implantación de los Sistemas de Gestión Automatizada del Comercio Exterior del País.
