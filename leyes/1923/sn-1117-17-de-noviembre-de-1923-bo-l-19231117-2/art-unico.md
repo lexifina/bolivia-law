@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Adjudícase a las Hijas de Santa Ana el local del Colegio de Educandas d Sucre, útiles y muebles, con cargo:- 1° de sujetarse a los fines y condiciones establecidas por el fundador, Ilustrísimo arsobispo de la Plata Fray Joseph Antonio de San Alberto;-2° de aceptar dos alumnas internas en el establecimiento; y dos externas por cada curso del mismo con carácter gratuito.
