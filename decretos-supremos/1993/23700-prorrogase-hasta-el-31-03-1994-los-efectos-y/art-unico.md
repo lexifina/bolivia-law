@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Prorrógase hasta el 31 de marzo de 1994 los efectos y alcances del Decreto Supremo Nº 23637 de 8 de septiembre de 1993, concerniente a la ampliación del plazo de vigencia de los contratos suscritos entre el exMinisterio de Finanzas con las empresas verificadoras de comercio exterior Societe Generale de Surveillance S.A.(S. G. S.) e Inspectorate Griffith Ltda. en 24 de agosto de 1990.
