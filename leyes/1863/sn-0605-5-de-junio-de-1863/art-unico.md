@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Poder Ejecutivo para declarar la guerra al Gobierno de la República de Chile, siempre que agotados los medios conciliatorios de la diplomacia, no obtuviere la reivindicación del territorio usurpado ó una solución pacífica, compatible con la dignidad nacional. Una ley especial determinará las facultades dé que deba investirse al ejecutivo, para la salvación de la integridad del Estado.
