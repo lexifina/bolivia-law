@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Gobierno Municipal de La Paz la enajenación, a título gratuito, de la propiedad municipal Casa “JUANCITO PINTO”, ubicada en la calle Jiménez entre las calles Nicasio Cardoso y Graneros de la zona El Rosario, con una superficie de 884, 75 m2, a favor de la Federación Departamental de Trabajadores por Cuenta Propia y de la Asociación Gremial de Vivanderos de la calle Jiménez para el único fin de construir un centro materno infantil, una biblioteca y un comedor popular.
