@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase al Comando en Jefe de las Fuerzas Armadas de la Nación con cargo de ratificación legislativa, para que designe una Comisión integrada por cinco Oficiales y treinta Cadetes, a fin de que viajen a la ciudad de Bogotá República de Colombia por el término de quince días, a partir del 2 de agosto del presente año aceptando una invitación formulada por el Gobierno del indicado país.
