@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al artículo 59°, atribución 5º, de la Constitución Política del Estado, apruébase el Protocolo Financiero, suscrito entre la República de Bolivia y la República de Francia, en fecha 24 de diciembre de 1992, por la suma de Fr. F. 8.000.000.- (OCHO MILLONES DE FRANCOS FRANCESES), destinados a financiar el Proyecto Teleférico La Paz - El Alto, a ser ejecutado por la Honorable alcaldía Municipal de La paz.
