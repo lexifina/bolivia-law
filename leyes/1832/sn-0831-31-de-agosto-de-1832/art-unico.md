@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase el tratado de paz y de amistad concluido con el Gobierno Peruano por el Poder Ejecutivo, en 12 de febrero del presente año, en virtud de la autorización que se le dio por las leyes de 20 julio, y de 1° de septiembre del año pasado de 1831; y el artículo de los adicionales de 4 de enero de este año, referente al mismo tratado, y declarado en la ratificación por parte integrante de este.
