@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59, atribución 5º de la Constitución Política del Estado, apruébase el Contrato de Préstamo suscrito entre la República de Bolivia y la Corporación Andina de Fomento (CAF) el día 24 de noviembre de 1994, por la suma de OCHO MILLONES 00/100 DOLARES AMERICANOS ($us. 8.000.000.--) destinados a financiar parcialmente los gastos de construcción y supervisión de la Carretera Ruta de Los Libertadores, Tramo Puente Méndez - Potosí.
