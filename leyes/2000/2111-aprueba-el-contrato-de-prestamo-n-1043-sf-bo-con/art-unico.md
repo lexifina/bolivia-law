@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59°, atribución 5º y 12º, de la Constitución Política del Estado, se aprueba Contrato de Préstamo Nº 1043 SF-BO, entre el Gobierno de Bolivia y el Banco Interamericano de Desarrollo (BID), el 6 de marzo de 2000, en la ciudad de Washington, por la suma de hasta Tres Millones Doscientos Mil 00/100 Dólares Americanos ($us.3.200.000.-) destinados a financiar el Programa de Fortalecimiento Institucional del Servicio Nacional de Impuestos Internos (SNII), a ser ejecutado por el Servicio Nacional de Impuestos.
