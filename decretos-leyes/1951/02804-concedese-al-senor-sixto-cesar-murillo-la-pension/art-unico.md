@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Concédese al señor Sixto César Murillo la pensión vitalicia de Bs. 1.500. mensuales, que se hará efectiva a partir del presente mes de octubre. El pago por los meses de octubre, noviembre y diciembre de 1951 se imputará al ítem 42 del Servicio de Obligaciones del Estado, del Presupuesto Nacional vigente, debiendo inscribirse partida especial para el objeto en los presupuestos de las próximas gestiones.
