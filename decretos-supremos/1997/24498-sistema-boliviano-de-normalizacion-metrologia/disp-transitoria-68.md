@@ -1,0 +1,2 @@
+# Artículo transitorio 68
+Artículo transitorio 68°.- En virtud del artículo anterior, en forma temporal y coyuntural y con la finalidad de prestar los servicios de acreditación en el país hasta lograr institucionalizar el Organismo Boliviano de Acreditación, se establece la Comisión Nacional de Acreditación que estará formada por dos representantes de la Secretaria Nacional de Industria y Comercio y dos representantes del IBNORCA Tendrá como máximo un periodo de vida de cinco años.

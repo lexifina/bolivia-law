@@ -1,0 +1,11 @@
+# Estructura
+Capítulo I: Objetivos del sistema  [Artículo 1]
+Capítulo II: Del Consejo Nacional de la Calidad  [Artículo 3]
+Capítulo III: Comision Ejecutiva del Sistema NMAC  [Artículo 11]
+Capítulo IV: De la normalización  [Artículo 15]
+Capítulo V: De los reglamentos tecnicos  [Artículo 21]
+Capítulo VI: De la metrologia  [Artículo 31]
+Capítulo VII: De la acreditación  [Artículo 42]
+Capítulo VIII: De la certificación  [Artículo 55]
+Capítulo IX: Aspectos generales  [Artículo 61]
+Artículos transitorios  [Artículo transitorio 67]
