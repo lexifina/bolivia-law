@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se interpreta que los Programas Transitorio, Voluntario y Excepcional, establecidos por la Disposición Transitoria Tercera de la Ley Nº 2492, “Código Tributario Boliviano”, y por la Ley Nº 2626, de 22 de diciembre de 2003, alcanzan a los impuestos devueltos por el Servicio de Impuestos Nacionales (SIN) mediante Certificados de Devolución Impositiva (CEDEIM's), entregados a los exportadores hasta el 30 de junio de 2003, inclusive.
