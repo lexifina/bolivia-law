@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De la suma consignada en el item 192 del Presupuesto Departamental de Cochabamba, se destinan veinte mil bolivianos (Bs. 20.000.-- ), para el estudio y construcción de un camino de herradura, con el minimum de dos metros de ancho, del punto denominado Aguirre (Cuchicancha) a Itiripampa, en la provincia del Chapare, siguiendo el trazo propuesto por Alberto Letelier.
