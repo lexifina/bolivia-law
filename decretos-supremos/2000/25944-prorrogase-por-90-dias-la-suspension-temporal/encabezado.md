@@ -1,0 +1,12 @@
+# Encabezado
+HUGO BANZER SUAREZ
+PRESIDENTE DE LA REPUBLICA
+CONSIDERANDO:
+- Que el Decreto Supremo Nº 25784 de 25 de mayo de 2000 dispuso la suspensión por el plazo de noventa (90) días computables a partir de su publicación, el pago del tres por ciento (3%) del valor CIF-frontera o CIF-aduana, por concepto de levantamiento de abandono de las mercancías caídas en rezago, en depósito aduanero o temporal;
+- Que se determinó también que los propietarios o consignatarios de las mercancías caídas en rezago ejerzan su derecho de levantamiento dentro de ese plazo, previa presentación de la declaración de mercancías, con el pago total de los tributos aduaneros de importación y demás formalidades aduaneras exigidas por ley;
+- Que el período de vigencia del Decreto Supremo Nº 25784 no fue suficiente para que los importadores de vehículos automotores legalmente establecidos en el país, puedan proceder al levantamiento del abandono y someter sus vehículos a un régimen aduanero de importación;
+- Que la Aduana Nacional ha convocado a licitación pública, para la concesión de los servicios de remate de mercancías abandonadas en depósito aduanero a empresas del sector privado;
+- Que la Ley Nº 2047 de 28 de enero de 2000, al modificar la alicuota del impuesto a los consumos específicos (ICE), dificultó el levantamiento y la importación de las mercancías abandonadas en los depósitos aduaneros del país;
+- Que es necesario prorrogar el periodo de suspensión del pago del tres por ciento (3%) por el levantamiento de abandono de vehículos automotores de las empresas legalmente establecidas en el país, a fin de facilitar las operaciones de comercio exterior y como parte de la política de reactivación económica que el Gobierno nacional implementa.
+EN CONSEJO DE MINISTROS,
+DECRETA:
