@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase el Convenio Constitutivo de la Organización Latinoamericana de Desarrollo Pesquero (ODEL - PESCA), suscrito por el Gobierno de Bolivia, en México, el 29 de octubre de 1982, conjuntamente con los Gobiernos de Costa Rica, Ecuador, El Salvador, Guatemala, Haití, Honduras, México, Nicaragua, panamá y Perú, en el marco del Sistema Económico Latinoamericano (SELA).
