@@ -1,0 +1,5 @@
+# Estructura
+ZONA DEL ALTIPLANO Y PUNA  [Artículo 12]
+ZONA DE VALLES  [Artículo 12]
+ZONA TROPICAL  [Artículo 12]
+ZONA TROPICAL AGRÍCOLA  [Artículo 12]
