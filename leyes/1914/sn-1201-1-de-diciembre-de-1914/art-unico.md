@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El artículo 44 del Código Penal queda reformado en los siguientes términos: "Las penas que tengan tiempo determinado y que deban cumplir los reos condenados por sentencia ejecutoriada, se computarán desde el día de su detención o prisión. Para los efectos de estas condenas los días serán completos de veinticuatro horas, los meses de treinta días cumplidos y los años también completos, de doce meses ".
