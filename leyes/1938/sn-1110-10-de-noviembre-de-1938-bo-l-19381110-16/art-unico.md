@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase a la Prefectura de La Paz, para usar de acuerdo con la Alcaldía Municipal respectiva y con destino a obras públicas en la Villa de Obrajes, de la Provincia Murillo, del Departamento de La Paz, el monto de fondos actualmente depositado en cuenta especial en el Banco Central y proveniente de la cobranza de impuestos establecidos por el Decreto Supremo de 14 de julio de 1936, que dictó disposiciones para realizar la construcción de la Avenida San Jorge a Calacoto.
