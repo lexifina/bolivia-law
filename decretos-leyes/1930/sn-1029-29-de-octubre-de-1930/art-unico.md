@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Destínase la suma de ocho mil bolivianos (Bs. 8.000.-), o sea parte del impuesto que sobre herencias indirectas debe pagar la testamentaría de la que fue Manuela Mérida, fallecida en Tarata, a los trabajos de reparación del puente “Arce”, sobre el Río Grande, en el límite de los Departamentos de Cochabamba y Chuquisaca y arreglo de las vías próximas de acceso al mismo.
