@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al Artículo 59, atribución 5º. de la Constitución Política del Estado, apruébase el Contrato de Préstamo y de Ejecución del Proyecto Sistema de Agua Potable de la ciudad de Potosí, suscrito entre la República de Bolivia y la República de Alemania, el 17 de octubre de 1996, por un monto que asciende a DM. 15.4 millones, destinados al financiamiento de suministros y servicios relacionados con la rehabilitación y ampliación del Proyecto.
