@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al Artículo 59, Atribución 12a de la Constitución Política del Estado, se aprueba y ratifica el Acuerdo sobre Servicios Aéreos Subregionales entre los Gobiernos de la República Argentina, de la República de Bolivia, de la República Federativa del Brasil, de la República de Chile, de la República del Paraguay, y de la República Oriental del Uruguay, suscrito en Fortaleza, Brasil, el 17 de diciembre de 1996.
