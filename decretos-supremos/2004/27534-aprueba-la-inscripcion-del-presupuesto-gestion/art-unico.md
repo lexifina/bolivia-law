@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba la inscripción del Presupuesto - Gestión 2004 del Centro de Promoción Bolivia - CEPROBOL, en el marco del Proyecto de “Sistema de Información y Comercialización para Productores Agrícolas”, con fondos privados del Instituto Internacional de Comunicación y Desarrollo - IICD, por la suma de Bs.680.532,17.- (SEISCIENTOS OCHENTA mil QUINIENTOS TREINTA Y DOS 17/100 BOLIVIANOS), de acuerdo al Anexo adjunto y, en cumplimiento del Artículo 7 de la Ley Nº 2627 y el Articulo 8 del Decreto Supremo Nº 27327.
