@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueban los ajustes y transferencias interinstitucionales efectuadas dentro el presupuesto General de la Nación correspondiente a la gestión de 1989, así como la cuenta general de ingresos y egresos, de acuerdo al detalle consignado en los anexos que forman parte del presente Decreto Supremo, de conformidad con los Arts.105 de la Constitución Política del Estado y 4 de la Ley Nº 1052 de 8 de febrero de 1989.
