@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atribución 5º de la Constitución Política del Estado, apruébase el Convenio de Crédito, suscrito entre el Banco Central de Bolivia en representación de la República de Bolivia y el Instituto de Crédito Oficial del Reino de España (ICO), el día 13 de julio de 1994, por la suma de hasta UN MILLON CUATROCIENTOS VEINTICINCO MIL NOVECIENTOS NOVENTA Y DOS 00/100 DOLARES AMERICANOS ($us. 1.425.992.oo), destinado a financiar equipamiento de los Hospitales Generales y Maternológicos.
