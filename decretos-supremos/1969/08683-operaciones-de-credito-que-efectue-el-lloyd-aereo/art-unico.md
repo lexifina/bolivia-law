@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Las operaciones de crédito que efectúe el Lloyd Aéreo Boliviano S. A., con Bancos e Instituciones financieras del exterior, con destino a la adquisición de aeronaves y nuevo equipo de vuelo, están exentas de pago de impuestos sobre el capital movible y la renta total, disponiéndose, por consiguiente, que los intereses sean cancelados en su totalidad sin reducción alguna.
