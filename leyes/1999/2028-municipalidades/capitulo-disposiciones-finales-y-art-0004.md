@@ -1,0 +1,4 @@
+# Capítulo: Disposiciones finales y transitorias, Artículo 4
+Artículo 4°.- (Ajustes al Límite de Gasto Corriente)
+I. Los Gobiernos Municipales tendrán un período de cuatro (4) años para ajustarse al límite previsto en el Artículo 107°, parágrafo II, de la presente Ley, sujetándose al siguiente cronograma de reducción mínima anual en municipios mayores a vente mil (20.000) habitantes: Año 2000: 40% Año 2001: 33% Año 2002: 26% Año 2003: 20% A partir del año 2003, y en adelante, no excederán del veinte por ciento (20%) de su presupuesto en el gasto corriente.
+II. En los municipios menores a veinte mil (20.000) habitantes, el ajuste presupuestario se sujetará al siguiente cronograma: Año 2000 40% Año 2001 33% Año 2002 30% A partir del año 2002 en adelante, no excederán del treinta por ciento (30%) de su presupuesto en el gasto corriente.

@@ -1,0 +1,2 @@
+# Capítulo: Disposiciones finales y transitorias, Artículo 8
+Artículo 8°.- (Propiedad Pública Municipal) Los terrenos baldíos de la jurisdicción municipal que no se encuentren registrados en Derechos Reales, podrán pasar a formar parte de la propiedad pública municipal, a partir de la promulgación de la presente Ley, previo proceso judicial de acuerdo a Ley. Se exceptúan los bienes inmuebles contemplados en la Ley Nº 1715 de 18 de Octubre de 1996.

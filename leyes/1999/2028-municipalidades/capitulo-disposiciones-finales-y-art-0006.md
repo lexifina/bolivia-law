@@ -1,0 +1,4 @@
+# Capítulo: Disposiciones finales y transitorias, Artículo 6
+Artículo 6°.- (Evaluación y Privatización de Empresas Municipales)
+I. A los ciento ochenta (180) días de promulgada la presente Ley, cada Municipio o mancomunidad de Municipios, según el volumen de su giro económico, contratarán una auditoría externa con el objeto de establecer el valor presente y futuro de las concesiones y explotaciones administradas o bajo la adscripción de las empresas municipales y a éstas últimas.
+II. Cuando el Gobierno Municipal decida iniciar proceso de privatización, las empresas de los Municipios mancomunados podrán fusionarse, o bien dichas empresas podrán ser liquidadas y el Municipio podrá proceder a conceder a privados la obra, el servicio o explotación municipal, mediante procedimiento de licitación sujeto a las Normas Básicas.

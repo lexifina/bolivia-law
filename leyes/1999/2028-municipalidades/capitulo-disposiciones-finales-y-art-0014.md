@@ -1,0 +1,4 @@
+# Capítulo: Disposiciones finales y transitorias, Artículo 14
+Artículo 14°.- (Abrogaciones, Derogaciones y Modificaciones) Se abroga la Ley Nº 696 de 10 de enero de 1985, Ley Orgánica de Municipalidades. Se derogan las siguientes disposiciones legales: Los Artículos 10° y 11° de la Ley Nº 1702 de 17 de julio de 1996, relativos a modificaciones y ampliaciones de la Ley Nº 1551, Ley de Participación Popular. El Artículo 17° de la Ley Nº 1551, Ley de Participación Popular, relativo a los Agentes Municipales y Subalcaldes. Se modifica el Artículo 103°, Numeral 6, de la Ley Nº 1455 de 18 de febrero de 1993, Ley de Organización Judicial, en los siguientes términos:
+“Artículo 103º (Atribuciones de la Sala Plena) Ministrar posesión a quién o quienes fueren designados sus Vocales o Conjueces, así como a los Prefectos de Departamento.”
+Ley Nº 1984

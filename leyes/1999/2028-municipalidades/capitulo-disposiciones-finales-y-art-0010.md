@@ -1,0 +1,2 @@
+# Capítulo: Disposiciones finales y transitorias, Artículo 10
+Artículo 10°.- (Declaración de Necesidad y Utilidad Pública) Los servicios municipales comprendiendo los básicos, agua, electricidad, alcantarillado, micro riego, levantamiento y procesamiento de desperdicios, salud, educación, cementerios, mataderos, mercados, comercio de primera necesidad, transporte, registros y otros al servicio de la comunidad se declaran de necesidad y utilidad pública.

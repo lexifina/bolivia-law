@@ -1,0 +1,2 @@
+# Capítulo: Disposiciones finales y transitorias, Artículo 5
+Artículo 5°.- (Clasificación de Gastos) Para efectos de la verificación de la aplicación de los recursos de Coparticipación Tributaria y Recursos Propios del Municipio, el Ministerio de Hacienda en el plazo de treinta (30) días a partir de la promulgación de la presente Ley, establecerá las salidas de información que permitan identificar el destino de los gastos en los porcentajes establecidos en el ordenamiento legal vigente.

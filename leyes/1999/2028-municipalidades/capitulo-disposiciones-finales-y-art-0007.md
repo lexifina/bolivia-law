@@ -1,0 +1,2 @@
+# Capítulo: Disposiciones finales y transitorias, Artículo 7
+Artículo 7°.- (Fusión de Municipios) Conocidos los resultados oficiales del próximo Censo de Población y Vivienda de la República, el Poder Ejecutivo, previo proceso técnico-administrativo establecido por Ley, elevará a consideración del H. Congreso Nacional propuestas de fusión y nueva delimitación de aquellos Municipios que no estén en condiciones de cumplir los fines establecidos en la presente Ley, respetando los derechos de los pueblos originarios.

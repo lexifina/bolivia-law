@@ -1,0 +1,2 @@
+# Capítulo: Disposiciones finales y transitorias, Artículo 9
+Artículo 9°.- (Inventariación, Clasificación y Registro Técnico) Los Gobiernos Municipales inventariarán, clasificarán y registrarán los bienes de Dominio público y privado Municipal, los bienes de Patrimonio Histórico Cultural y Arquitectónico de la Nación, en un plazo no mayor a dos (2) años, a partir de la promulgación de la presente Ley, debiendo registrar en Derechos Reales, los de que son de propiedad municipal. A éste efecto podrán contratar los servicios profesionales y técnicos que sean necesarios.
