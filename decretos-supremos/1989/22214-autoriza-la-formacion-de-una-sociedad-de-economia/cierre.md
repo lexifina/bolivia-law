@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Planeamiento y Coordinación, Energía e Hidrocarburos, Industria, Comercio y Turismo quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a cinco días del mes de junio de mil novecientos ochenta y nueve años.
+Fdo. VICTOR PAZ ESTENSSORO, Mary Carrasco Monje Min. Relaciones Exteriores a. i., Eduardo Pérez Beltrán, Alfonso Revollo Thenier, Fernando Romero Moreno, Ramiro Cabezas Masses, Enrique Ipiña Melgar, Alfonso Balderrama Maldonado, Luis Palenque Cordero Min. Energía e Hidrocarburos a. i., Luis A. Peña Rueda, Joaquin Arce Lema, Jaime Villalobos Sanjinés José G. Justiniano Sandoval, Roberto Roca Iriarte, Heman Antelo Laughlin, Walter Zuleta Roncal, Jaime Zegada Hurtado.
