@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase al Poder Ejecutivo, gestionar ante organismos internacionales u otras fuentes de financiamiento los recursos necesarios destinados a cubrir los costos que demanda el Proyecto de Electrificación del Norte Paceño, elaborado por ENDE, y que beneficiará a las poblaciones de Caranavi, Guanay, Teoponte, Tipuani, Mapiri, Bella Vista, Sapecho, Palos Blancos, Puerto Linares, San Borja del departamento del Beni, y otras poblaciones aledañas.
