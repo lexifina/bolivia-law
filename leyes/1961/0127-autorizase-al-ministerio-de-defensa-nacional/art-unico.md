@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase al Ministerio de Defensa Nacional, ceder con carácter gratuito a la Federación de Campesinos de Yacuiba, departamento de Tarija, un lote de 2.628 m2. perteneciente al Comando de Ejercito, con destino a su sede social, ubicado en la localidad de Yacuiba, sobre la calle Santa Cruz y entre los inmuebles de los señores Amado Urzagaste y Hugo Colosetti, el mismo que no presta ninguna utilidad pública.
