@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Aprobar el Convenio de Cooperación Financiera que permite la posibilidad de obtener un préstamo de hasta veinte millones de marcos alemanes (20.000.000 DM), suscrito entre la República de Bolivia y la República Federal de Alemania; crédito destinado a la ejecución del Proyecto “Rehabilitación y medidas de protección ambiental para la fundición de Estaño en Vinto”.
