@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al artículo 59, atribución 12ava., de la Constitución Política del Estado, se aprueba el Protocolo Modificatorio del Acuerdo de Integración Subregional Andino (Acuerdo de Cartagena), en el que se crea la comunidad Andina y el Sistema Andino de Integración, suscrito por los Presidentes de Bolivia, Colombia, Ecuador, Perú y Venezuela, en oportunidad del VIII consejo Presidencial Andino, celebrado los días 9 y 10 de marzo de 1996, en la ciudad de Trujillo, Perú.

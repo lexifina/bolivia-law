@@ -1,0 +1,9 @@
+# Cierre
+Pase al Poder Ejecutivo, para fines constitucionales.
+Sala de sesiones del H. Congreso Nacional
+La Paz, 8 de julio de 1996.
+H. JUAN CARLOS DURÁN SAUCEDO, Presidente del H. Senado Nacional.- H. Guillermo Bedregal Gutiérrez, Presidente de la H. Cámara de Diputados.- H. Walter Zuleta Roncal, Senador Secretario.- H.
+Freddy Tejerina Ribera, Senador Secretario.- H. Miguel Antoraz Chalup, Diputado Secretario.- H. Alfredo Romero, Diputado Secretario.
+Por tanto, la promulgo para que se tenga y cumpla como Ley de la República.
+Palacio de Gobierno de la ciudad de La Paz, a los diez días del mes de julio de mil novecientos noventa y seis años.
+GONZALO SANCHEZ DE LOZADA, Presidente Constitucional de la República. - Dr. Antonio Aranibar Quiroga, Ministro de Relaciones Exteriores y Culto.- José Guillermo Justiniano Sandoval, Ministro de la Presidencia de la República.
