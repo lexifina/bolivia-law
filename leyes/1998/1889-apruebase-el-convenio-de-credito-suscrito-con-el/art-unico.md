@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al Artículo 59, atribución 5a. de la Constitución Política del Estado, apruébase el Convenio de Crédito suscrito entre la República de Bolivia y el Fondo OPEP para el Desarrollo internacional (OPEP FUND), el día 16 de febrero de 1998 en la ciudad de Viena, Austria, por un monto de CUATRO MILLONES DE DOLARES AMERICANOS ($us 4.000.000.-) destinados al proyecto de Mejoramiento del tramo carretero San Pablo-Casarabe.
