@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho del Interior, Migración y Justicia, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veinticinco días del mes de junio de mil novecientos noventa y dos años.
+Fdo. JAIME PAZ ZAMORA, Ronald Mac Lean Abaroa, Carlos A. Saavedra Bruno, Gustavo Fernández Saavedra, Alberto Saenz Klinski, Jorge Landívar Roca, Samuel Doria Medina Auza, Marcelo Montero Min. Finanzas a. i. Hedim Céspedes Cossio, Carlos Aponte Pinto, Fernando Campero Prudencio, Jaime Vega Quiroga Min. de Trabajo y Desarrollo Laboral a. i., Guillermo Cuentas Yáñes Min. Previsión Social y Salud Pública a. i., Alvaro Rejas Villarroel, Oswaldo Antezana Vaca Diez, Alfonso Saavedra Min. Energía e Hidrocarburos a. i., Fernando Kieffer Guzmán, Jaime Céspedes Toro.
