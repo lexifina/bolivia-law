@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con la atribución conferida por el artículo 59°, numeral 5), de la Constitución Política del Estado, apruébase el Contrato de Préstamo suscrito entre la República de Bolivia y la Corporación Andina de Fomento, el 3 de octubre de 2001, en la República de Bolivia, por la suma de hasta DIECISEIS MILLONES CUATROCIENTOS MIL DOLARES AMERICANOS ($us. 16.400.000.-), destinados a financiar la conclusión de la carretera Tarija - Bermejo.
