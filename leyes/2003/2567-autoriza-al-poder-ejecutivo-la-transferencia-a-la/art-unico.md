@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a lo establecido por cl Artículo 59°, atribución 7º, de la Constitución Política del Estado, se autoriza al Poder Ejecutivo, la transferencia, a título oneroso, a la Universidad Tomás Frías de Potosí, el inmueble situado en Uyuni, Ex - Clínica Ferroviaria con una superficie de 1.417.27 rn2, de propiedad de ENFE Residual, ubicado en la Avenida Ferroviaria, siendo sus colindantes los predios de ENFE Residual, previo saneamiento de acuerdo a normas vigentes, con la única finalidad de construir una infraestructura educativa,
