@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Modifícase los artículos primero y segundo de la Ley de 23 de noviembre de 1945, en los siguientes términos: "Créanse cinco becas para la prosecución de estudios profesionales, en favor de bachilleres egresados del Colegio "Manuel María Caballero" de la ciudad de Vallegrande. Las indicadas becas serán pagadas por el Ministerio de Educación imputables a su presupuesto a razón de novecientos bolivianos (Bs. 900.-- ) mensuales cada una, durante el tiempo de los estudios".
