@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Declárase a la ciudad de Bermejo “Pionera de la Industria Petrolera Boliviana”, y “Monumento Nacional”, al Pozo Petrolero Bermejo 2, descubridor de petróleo en Bolivia, localizado en la Serranía de “El Candado”, Segunda Sección de la Provincia Arce del Departamento de Tarija, en la Zona de Bermejo, por lo que se dispone su acondicionamiento, conservación y preservación como Patrimonio Histórico Nacional, Departamental y Local, y la creación del Museo Nacional del Petróleo en la ciudad de Bermejo.
