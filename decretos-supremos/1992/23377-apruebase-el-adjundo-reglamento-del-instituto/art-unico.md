@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase el adjunto reglamento del Instituto Boliviano de Seguridad Social, que forma parte del presente decreto, sobre determinación, cuantificación, calificación y distribución de las reservas constituidas entre las instituciones gestoras de los seguros de pensiones y de salud del sistema de seguridad social del país y que el mencionado instituto homologó mediante su resolución administrativa 03-041-92 de 13 de octubre de 1, 992, con el dictamen favorable de su consejo técnico.
