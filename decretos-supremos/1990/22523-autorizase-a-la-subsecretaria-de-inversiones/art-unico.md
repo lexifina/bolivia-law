@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase a la Subsecretaría de Inversiones Públicas y Cooperación Internacional del Ministerio de Planeamiento y Coordinación, organismo ejecutor del Fondo de preinversión de Venezuela para Bolivia, conceder los recursos de éste en la modalidad de préstamos o coperaciones no reembolsables a favor del sector público, según determine su reglamento de operaciones y se estipule en los respectivos contratos de preinversión.
