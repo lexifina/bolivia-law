@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase los Convenios Internacionales celebrados entre los Gobiernos de Bolivia y del Paraguay en fecha 20 de Octubre de 1939 referente a Canje de Publicaciones, Intercambio Intelectual, Cooperación Económica y Facilidades de Tránsito; el protocolo que establece el servicio de aviones entre La Paz y Asunción, y el Convenio firmado en 28 de marzo de 1940, relativo al Servicio radiotelegráfico entre ambas Repúblicas.
