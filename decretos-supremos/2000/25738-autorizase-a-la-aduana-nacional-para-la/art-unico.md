@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase a la Aduana Nacional para que proceda, en representación del Estado Boliviano, a la suscripción de contratos modificatorios del objeto, plazo y condiciones de prestación de servicios de inspección, verificación y certificación de importaciones con las empresas verificadoras del comercio exterior, S. G. S. Société Générale de Surveillance e Inspectorate Griffith.
