@@ -1,0 +1,2 @@
+# Título: Disposiciones transitorias, Artículo 1
+Artículo 1°.- El Ministerio de Gobierno presentará un trabajo de campo al Consejo Nacional de Seguridad Ciudadana que refleje prioridades de acción nacional y por departamento, así mismo las Comisiones de Gobierno de la Cámara de Senadores y Diputados, presentarán la sistematización de los resultados de las audiencias públicas celebradas con motivo de la elaboración de la presente Ley.
