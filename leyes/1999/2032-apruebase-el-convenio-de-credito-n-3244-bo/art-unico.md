@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59° atribución 5º de la Constitución Política del Estado, apruébase el Convenio de Crédito n° 3244/BO, suscrito entre la República de Bolivia y el Banco Mundial, el 25 de junio de 1999, en la ciudad de París, Francia, por la suma de hasta DIECISIETE MILLONES OCHOCIENTOS MIL 00/100 DERECHOS ESPECIALES DE GIRO (DEG's 17.800.000.-), destinados a financiar el Proyecto de Reforma del Sector Salud, a ser ejecutado por el Ministerio de salud y Previsión Social.
