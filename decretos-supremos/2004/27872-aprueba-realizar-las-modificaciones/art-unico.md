@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba realizar las Modificaciones Presupuestarias - Gestión 2004, por un total de Bs.456.386.- (CUATROCIENTOS CINCUENTA Y SEIS mil TRESCIENTOS OCHENTA Y SEIS 00/100 BOLIVIANOS), con recursos provenientes del financiamiento reembolsable de la Corporación Andina de Fomento - CAF, a favor de la Prefectura del Departamento de Tarija, para incrementar la Partida 46200 “Estudios y Proyectos para Inversión para Construcciones de Bienes de Dominio Público”.
