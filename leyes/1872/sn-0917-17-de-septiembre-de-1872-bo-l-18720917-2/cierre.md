@@ -1,0 +1,5 @@
+# Cierre
+Comuníquese al poder Ejecutivo para su ejecucion y cumplimiento.- Sala de sesiones en la muy ilustre y denodada Ciudad de la Paz de Ayacucho, á 13 de septiembre de 1872.
+José Manuel del Carpio.- Nataniel Aguirre, D. SECRETARIO.- José Manuel Guachalla, DIPUTADO SECRETARIO.
+Palacio del Supremo Gobierno.- La Paz, septiembre 17 de 1872.
+Ejecútese.- AGUSTÍN MORALES.- El MINISTRO DE GOBIERNO Y RELACIONES EXTERIORES, Casimiro Corral.
