@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Créase el Cantón Cruz de Huayllamarca, en la Provincia Carangas del Departamento de Oruro, con los siguientes límites: al norte, con los ayllus Tanga y Ayacota de la Capital Corque; al sur, con Collana Belén, Cantón del mismo nombre; al este, con los ayllus Porocollo y Colloguanapa de Andemarca; y, al oeste, con Arparavi de Chipaya, Provincia Atahuallpa y Escara, de la Provincia Sabaya.
