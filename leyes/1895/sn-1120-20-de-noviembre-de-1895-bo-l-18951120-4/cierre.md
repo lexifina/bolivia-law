@@ -1,0 +1,14 @@
+# Cierre
+Comuníquese al poder ejecutivo para los fines constitucionales.
+Sala de sesiones del congreso nacional.-
+Sucre, 20 de noviembre de 1895.
+SEVERO F. ALONSO.
+FEDERICO ZUAZO.
+Gil Antonio Peña - S. Secretario.
+Fanór G. Romero - D. Secretario.
+Adolfo Trigo Achá - D. Secretario.
+Cúmplase con arreglo á la constitución.
+Casa de gobierno en Sucre, á 20 de noviembre de 1895.
+M. BAPTISTA.
+El ministro de hacienda é industria,
+T. Ichaso.
