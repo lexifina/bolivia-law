@@ -1,0 +1,9 @@
+# Encabezado
+CARLOS D. MESA GISBERT
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que la Disposición Transitoria Tercera de la Ley Nº 2492 de 2 de agosto de 2003 - Código Tributario Boliviano, sustituida en su Primer párrafo por el Artículo 7 de la Ley Nº 2626 de 22 de diciembre de 2003, establece un Programa Transitorio, Voluntario y Excepcional para el tratamiento de adeudos tributarios en mora, determinando que en el caso de impuestos cuya recaudación corresponde a la Aduana Nacional, el Programa se sujetará a lo dispuesto en el Parágrafo V de dicha Disposición Transitoria Tercera, el mismo que ha sido reglamentado mediante el Decreto Supremo Nº 27149 de 2 de septiembre de 2003.
+- Que el Articulo 7 del Decreto Supremo Nº 27627 de 13 de julio de 2004, dispone excepcionalmente la nacionalización de los vehículos automotores usados que se encuentren en territorio nacional, incluyendo los que se encuentren decomisados, mediante la presentación de una declaración jurada y del vehículo automotor ante la Administración Aduanera hasta el 22 de julio de 2004, con el pago de los tributos aduaneros, sobre la base imponible prevista en el Artículo 3 del Decreto Supremo Nº 27352 de 4 de febrero de 2004, en el marco del Programa Transitorio, Voluntario y Excepcional establecido por la Disposición Transitorio Tercera de la Ley Nº 2492, sustituida en su Primer párrafo por el Artículo 7 de la Ley Nº 2626.
+- Que con el objeto de asegurar el cierre del Programa Transitorio, Voluntario y Excepcional para los casos de regularización de vehículos indocumentados, según la lista elaborada por la Aduana Nacional, fabricados con el volante originalmente a la derecha, que se encuentran depositados en recintos aduaneros y en zonas francas, es necesario autorizar el reacondicionamiento de los mismos para su entrega a la conclusión del trámite.
+EN CONSEJO DE GABINETE,
+DECRETA:

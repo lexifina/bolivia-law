@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Hacienda queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los nueve días del mes de noviembre del año dos mil cuatro.
+Fdo. CARLOS D. MESA GISBERT, Juan Ignacio Siles del Valle, José Antonio Galindo Neder, Saul Lara Torrico, Justo Antonio Gareca Gallardo Ministro Interino de Defensa, Javier Gonzalo Cuevas Argote, Gustavo Pedraza Mérida, Horst Grebe López, Mauricio Navarro Banzer Ministro Interino de Servicios y Obras Públicas, Guillermo Torres Orías, Maria Soledad Quiroga Trigo, Fernando Antezana Aranibar, Luis Fernández Fagalde, Ernesto Muñoz Pereira Ministro Interino de Asuntos Campesinos y Agropecuarios, Roberto Barbery Anaya, Ricardo Calla Ortega.
