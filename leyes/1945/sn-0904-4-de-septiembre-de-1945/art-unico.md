@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se eleva a rango de Ley el Decreto Supremo de 21 de Mayo del presente año, autorizando a la Alcaldía Municipal de Chuquisaca para ceder a la Universidad Mayor de San Francisco Xavier, un lote de seis mil metros cuadrados, en el terreno contiguo al Manicomio de Varones de la ciudad de Sucre, a condición de que en el mismo se construya el nuevo edificio de la Facultad de Ciencias Médicas.
