@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase al Banco Minero de Bolivia, la enajenación de los terrenos ubicados en las regiones de Achachicala y Chasquipampa de la ciudad de la Paz,, con una superficie de 38.200 metros cuadrados y de los ubicados en la región de “Las Delicias” exfundo “San Antonio” del departamento de Potosí, en la superficie de 33.313 metros cuadrados, en conformidad con la Resolución NO. 32/87 dictado por el Directorio del Banco Minero de Bolivia, en 6 de julio de 1987.
