@@ -1,0 +1,4 @@
+# Cierre
+Los Señores Ministros de Estado en los despachos de la Presidencia y de Hacienda, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz a los treinta días del mes de octubre de mil novecientos noventa y ocho años.
+FDO. HUGO BANZER SUAREZ, Femando Messmer Trigo. MINISTRO INTERINO DE RR EE. Y CULTO. Carlos Iturralde Ballivián. Guido Náyar Parada. Femando Kieffer Guzmán. Ramiro Cavero Uriona, MINISTRO INTERINO DE HACIENDA. Ana María Cortéz de Soriano, Jorge Pacheco Franco, Tito Hoz de Vila Quiroga, Guillermo Cuentas Yañez . Leopoldo López Cossio, Walter Nuñez Rodriguez, MINISTRO INTERINO DE AGRICULTURA, GANADERIA Y DESARROLLO RURAL, Erick Reyes Villa Bacigalupi. Jorge Crespo Velasco, Amparo Ballivián Valdés.
