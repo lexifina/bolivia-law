@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59, Atribución 5ta., de la Constitución Política del Estado, se aprueba el Convenio de Cooperación Financiera, Abastecimiento de Agua Potable y Alcantarillado en la ciudad de Potosí, Biodiversidad y Areas Protegidas. Programa Nacional de Riego (PRONAR), suscrito entre Bolivia u la República Federal de Alemania, en la ciudad de La Paz, el 2 de Abril de 1996.
