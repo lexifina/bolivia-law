@@ -1,0 +1,11 @@
+# Encabezado
+CARLOS D. MESA GISBERT
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que, la empresa SERVICIOS ELECTRICOS DE TARIJA S. A.(SETAR S. A.) se constituyó mediante escritura pública No.5/69, librada en fecha 07-04-69 por ante el Notario de Fe Pública, de Hacienda y Municipal, Dr. Jaime Moreno Pantoja, habiendo luego merecido la R. S. No.152335 del 09-04-70, que el reconoció personería jurídica como tal y la Resolución Administrativa No.489 del 20-06-80 de la Dirección General de Registro de Comercio y Sociedades por Acciones, que aprobó su constitución social y estatutos de adecuación.
+- Que, mediante el Decreto Supremo Nº 24209 se determinó que la Empresa Nacional de Electricidad S. A.(ENDE), aporte al capital de SETAR S. A. los activos que componen su planta de generación eléctrica instaladas en el Departamento de Tarija, con excepción de su participación en el componente hidroeléctrico del Proyecto San Jacinto, para la conformación de una empresa eléctrica integrada de generación, transmisión y distribución en el Departamento de Tarija. Asimismo, el pago de los pasivos tributarios reflejados en el balance auditado al 31-12-95 de SETAR, a ser pagado por el Ex Ministerio sin Cartera Responsable de la Capitalización.
+- Que, mediante Decreto Supremo Nº 25635 del 07-01-00, se dispuso que las acciones del Ex Ministerio sin Cartera Responsable de Capitalización en SETAR, queden transferidas al Ministerio de Comercio Exterior e Inversión, sin costo.
+- Que, mediante Decreto Supremo Nº 26973 del 27-03-2003, se dispuso que los activos y pasivos financieros correspondientes a los Ministerios y entidades públicas eliminadas pasan a disposición del Tesoro General de la Nación.
+- Que, SETAR S. A. mantiene a la fecha su irregular constitución jurídica, pero a la vez precisa contar con un instrumento jurídico que facilite su tránsito hacia su transformación definitiva en Sociedad Anónima, conforme lo exige la Ley de Electricidad, dentro de un proceso transicional que gradualmente el permita alcanzar ese objetivo, a la vez de fortalecerse empresarialmente con los capitales necesarios para su potenciamiento y proyección hacia el futuro.
+EN CONSEJO DE GABINETE,
+DECRETA:
