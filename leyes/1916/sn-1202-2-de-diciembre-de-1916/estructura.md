@@ -1,0 +1,13 @@
+# Estructura
+Capítulo I: De los privilegios industriales  [Artículo 1]
+Capítulo II: De la manera de adquirir los privilegios  [Artículo 4]
+Capítulo III: De las oposiciones  [Artículo 21]
+Capítulo IV: De las patentes de invención y su registro  [Artículo 23]
+Capítulo V: Del efecto de los privilegios  [Artículo 39]
+Capítulo VI: De las patentes industriales  [Artículo 46]
+Capítulo VII: De la explotación y duración de los privilegios  [Artículo 51]
+Capítulo VIII: Expropiación de los privilegios  [Artículo 60]
+Capítulo IX: Da la caducidad y nulidad de los privilegios  [Artículo 63]
+Capítulo X: De las falsificaciones e infracciones  [Artículo 72]
+Capítulo XI: De la Oficina de Propiedad Industrial  [Artículo 81]
+Capítulo XII: Disposiciones generales  [Artículo 87]
