@@ -1,0 +1,2 @@
+# Capítulo: Disposiciones transitorias y derogatorias, Artículo 3
+Artículo 3°.- Se derogan los parágrafos II, III, IV, V, VI, VII y VIII del Artículo 2°, Artículo 5° y Artículos 1° y 2° de las Disposiciones Transitorias de la Ley Nº 2115 y todas las disposiciones contrarias a la presente Ley. El Poder Ejecutivo, ordenará el texto de la Ley Nº 2115, incluidas las modificaciones que dispone la presente Ley.

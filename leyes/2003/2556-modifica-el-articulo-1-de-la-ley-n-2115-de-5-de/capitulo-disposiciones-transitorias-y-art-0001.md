@@ -1,0 +1,2 @@
+# Capítulo: Disposiciones transitorias y derogatorias, Artículo 1
+Artículo 1°.- Para la ejecución de los procesos anteriores, la UPEA Tendrá una administración transitoria a cargo de un Rector y un Vicerrector. Quienes serán designados por el Comité Ejecutivo de la Universidad Boliviana (CEUB), que les dará posesión por un periodo máximo de un año. La designación del Rector y Vicerrector por la CEUB, se realizará en el término máximo de 10 días calendario a partir de la promulgación de la presente Ley.
