@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Elévase a categoría de Ley, el Decreto Supremo Nº 1508 de 4 de febrero del presente año, que destina el cincuenta por ciento (50%) del impuesto sucesorio de la que fué señora Matilde Leopold de Killman, a la construcción de la Escuela Tutelar del Buen Pastor anexa al local del Colegio Inglés Católico; y el cincuenta por ciento (50%) restante a las Misioneras Cruzadas de la Iglesia, para la prosecución de la construcción del local donde se establecerá la Escuela de Asistencia Social de Obreras.
