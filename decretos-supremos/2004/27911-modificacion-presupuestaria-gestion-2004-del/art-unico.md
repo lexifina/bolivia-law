@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba realizar la Modificación Presupuestaria - Gestión 2004, del traspaso intrainstitucional por un total de Bs.292.868.- (DOSCIENTOS NOVENTA Y DOS mil novecientos SESENTA Y OCHO 00/100 BOLIVIANOS), de los recursos provenientes del Banco Interamericano de Desarrollo - BID, a favor de la Prefectura del Departamento de Chuquisaca, para incrementar la partida 25800 “Estudios e Investigaciones para Proyectos de Inversión” del proyecto “Programa Nacional de Atención a Niños y Niñas Menores de Seis Años - PAN”.
