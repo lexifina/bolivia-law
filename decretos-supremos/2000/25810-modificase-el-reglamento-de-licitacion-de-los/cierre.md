@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de Comercio Exterior e Inversión y de Desarrollo Económico quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los ocho días del mes de junio del año dosmil.
+Fdo. HUGO BANZER SUAREZ, Fernando Messmer Trigo, MINISTRO INTERINO DE RR. EE. Y CULTO, Walter Guiteras Denis, Guillermo Fortún Suárez, Oscar Vargas Lorenzetti, Mario Requena Pinto, MINISTRO INTERINO DE HACIENDA, Juan Antonio Chahin Lupo, José Luis Lupo Flores, Tito Hoz de Vila Quiroga, Guillermo Cuentas Yañez, Jaime Alvarez Fortún, MINISTRO INTERINO DE TRABAJO Y MICROEMPRESA, Jaime Cardozo Sáinz, MINISTRO INTERINO DE AGRICULTURA, GANADERIA Y DESARROLLO RURAL, José Luis Carvajal Palma, Carlos Saavedra Bruno, Rubén Poma Rojas, Manfredo Kempff Suárez.
