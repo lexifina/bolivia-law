@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se establecerá dentro del nuevo Escalafón del Magisterio, una asignación de puntos, de uno a cinco (1 a 5), por los trabajos de información folklórica remitidos por los maestros a la Dirección Nacional de Antropología, repartición que estará encargada de hacer la correspondiente calificación, con la intervención de un delegado de la Dirección General de Planificación Educativo.
