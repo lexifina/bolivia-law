@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59°, atribución 5º, de la Constitución Política del Estado, apruébase el Contrato de Préstamo, suscrito entre la República de Bolivia y el Banco Interamericano de Desarrollo el día 4 de abril de 1992, en la ciudad de La Paz por la suma de hasta DOS MILLONES QUINIENTOS MIL 00/100 DOLARES AMERICANOS ($us. 2.500.000.-) destinados a financiar el Proyecto de Consolidación del Sistema Nacional de Inversiones Públicas a ser ejecutado por el Ministerio de Planeamiento y Coordinación.
