@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Elévase a categoría de ley el Decreto Supremo de 15 de febrero de 1940 que reforma algunas disposiciones de la capítulos IX y X de la Ley Electoral vigente, con la siguiente modificación: "La multa a que se refiere el Artículo 3o. del Decreto Supremo de referencia será de QUINIENTOS A UN MIL BOLIVIANOS, impuesta de oficio o a denuncia de cualquier ciudadano, por el Presidente del Cuerpo de Jurados, conforme a la gravedad del caso, además de la pena de prisión de tres meses".
