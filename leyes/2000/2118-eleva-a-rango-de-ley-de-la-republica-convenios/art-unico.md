@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atribución 12 de la Constitución Política del Estado, se aprueba y se eleva a rango de Ley de la República, los Convenios Multilaterales sobre Trabajo (Convenio Núm. 116 en sus 7 artículos y el Instrumento de Enmienda a la Constitución de la Organización Internacional del Trabajo) que fueron aprobados por el Decreto Supremo Nº 6.287 de 30 de noviembre de 1.962.
