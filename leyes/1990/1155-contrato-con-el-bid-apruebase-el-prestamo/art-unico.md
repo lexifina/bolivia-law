@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59 atribución 5ta. de la Constitución Política del Estado, apruébase el Contrato de Préstamo, suscrito entre la República de Bolivia y el Banco Interamericano de Desarrollo (BID) el día 30 de marzo del presente año en la ciudad de Montreal, Canadá por la suma de Diez y Ocho millones de dólares americanos ($us 18.000.000.-) destinados a financiar el Proyecto de Reactivación de la Corporación Minera de Bolivia (COMIBOL).
