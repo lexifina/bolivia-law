@@ -1,0 +1,11 @@
+# Encabezado
+JAIME PAZ ZAMORA
+PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+CONSIDERANDO:
+- Que Bolivia ha sido invitada a la exposición “Flandes y América” a realizarse en el Museo Real de Bellas Artes de Amberes, Bélgica, entre los meses de enero y julio de 1, 992, en atención a su vasta riqueza artística colonial;
+- Que el país no puede excusar su concurrencia a un acontecimiento tan importante, que contribuirá sin duda al mejor conocimiento de sus valores culturales;
+- Que la salida al exterior de las obras coloniales elegidas por los organizadores para la mencionada exposición, dispersas en diferentes repositorios estatales y colecciones particulares del país, objetos patrimonio de la nación por prescripción de los artículos 191 y 137 de la Constitución Política del Estado, precisa autorización concreta según los dispuesto por el artículo 4 del Decreto Supremo Nº 5918 de 6 de noviembre de.1, 961, complementado y ampliado por el Decreto Supremo Nº 21951 de 23 de mayo de 1, 988, bajo las garantías exigidas en estos preceptos legales;
+- Que el embajador de Bélgica en Bolivia expresa al Director del Instituto Boliviano de Cultura, en nota 52 P07.92 de 10 de enero de 1, 992 que esa misión diplomática, “en calidad de representante del Museo Real de Bellas Artes de Amberes (Bélgica), organizador de la exposición Flandes y América, asumirá la responsabilidad por las obras de arte debidamente aseguradas por la compañía Lloyd’s/Bélgica, enviadas para dicho evento”, nota que adjunta fotocopias de los correspondientes certificados de seguro que protegerán a las 53 obras coloniales en su salida del país y correcto retorno; garantía que llena razonablemente la exigencia del artículo 4 del Decreto Supremo Nº 5918, ampliado por el Decreto Supremo Nº 21951;
+- Que las 53 obras coloniales incluyen pinturas, platería, máscaras y otros comprendidos dentro las disposiciones del Arancel de Importación, cuya salida temporal debe liberarse del pago de todo gravamen o tributo aduanero, por no tratarse de una exportación definitiva sino temporal, con fines esencialmente culturales y artísticos, de acuerdo con el espíritu y preceptos del Decreto Supremo Nº 22225 de 13 de junio de 1, 989 y demás disposiciones legales en la materia.
+EN CONSEJO DE MINISTROS,
+DECRETA:
