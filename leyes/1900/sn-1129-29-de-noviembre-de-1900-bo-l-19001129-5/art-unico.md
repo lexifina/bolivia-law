@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Los aguardientes y alcoholes elaborados en el país con materia prima extranjera, pagarán antes de salir del establecimiento donde se benefician, el impuesto de Bs. 8 por cada quintal de diez y diez y siete grados de fuerte y 40 centavos por cada grado que pase de lo diez y siete. Los aguardientes que se vendan de menos de diez y siete grados, serán considerados, para los efectos del impuesto de diez y siete grados.
