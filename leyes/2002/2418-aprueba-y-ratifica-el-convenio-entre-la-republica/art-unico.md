@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con la atribución conferida por elArtículo 59°, numeral 12), de la Constitución Política del Estado, se aprueba y ratifica el Convenio entre la República de Bolivia y la República del Ecuador, para la Protección y Recuperación de Bienes Culturales, Naturales y otros Específicos, Robados, Importados o Exportados Ilícitamente, suscrito en la ciudad de La Paz, de 31 de enero de 2002.
