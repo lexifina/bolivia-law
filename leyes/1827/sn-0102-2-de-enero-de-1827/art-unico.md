@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al poder Ejecutivo, para que invierta en las atenciones ordinarias y extraordinarias de la República, hasta la cantidad de dos millones de pesos anuales, desde principios del año entrante, hasta que reunida la proxima lejislatura apruebe el presupuesto que le presente; devolviéndose el que pasó a este Congreso constituyente, para que con arreglo a él, en lo posible, determine los gastos ordinarios.
