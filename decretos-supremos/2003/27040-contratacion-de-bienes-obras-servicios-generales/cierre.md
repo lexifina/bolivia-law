@@ -1,0 +1,4 @@
+# Cierre
+El Señor Ministro de Estado en el Despacho de Hacienda queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los dieciséis días del mes de mayo del año dos mil tres.
+FDO. GONZALO SANCHEZ DE LOZADA, Carlos Saavedra Bruno, José Guillermo Justiniano Sandoval, Yerko Kukoc del Carpio, Freddy Teodovich Ortiz, Fernando Cossio Muñoz Reyes Ministro Interino de Hacienda, Moira Paz Estenssoro, Maria Isabel Alvarez Plata Ministra Interina de Desarrollo Económico, José Volkmar Barragán Bauer Ministro Interino de Servicios y Obras Públicas, Jorge Berindoague Alcocer, Hugo Carvajal Donoso, Javier Torres Goitia Caballero, Juan Walter Subirana Suárez, Luis Carlos Sánchez Escobar Ministro Interino de Asuntos Campesinos, Indígenas y Agropecuarios.

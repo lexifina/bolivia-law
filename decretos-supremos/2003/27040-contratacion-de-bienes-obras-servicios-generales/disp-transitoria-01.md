@@ -1,0 +1,2 @@
+# Artículo transitorio 1
+Artículo transitorio 1°.- El presente Decreto Supremo, entrará en vigencia plena a partir de la aprobación, mediante Resolución Suprema, del Reglamento y de los Modelos de Pliego de Condiciones que forman parte de las Contrataciones de Bienes, Obra y Servicios del Sector Público. DISPOSICION TRANSITORIA SEGUNDA Los procesos de contratación y recursos administrativos que se encuentren en trámite a la fecha de vigencia del presente Decreto Supremo, se regirán por la norma con la cual hubiesen iniciado el proceso hasta su conclusión.

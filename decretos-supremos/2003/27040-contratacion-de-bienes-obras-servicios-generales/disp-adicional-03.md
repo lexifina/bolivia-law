@@ -1,0 +1,2 @@
+# Artículo adicional 3
+Artículo adicional 3°.- En concordancia con el Artículo 3° de la Ley Nº 1883 de 25 de junio de 1998 - Ley de Seguros, las contrataciones de seguros deben efectuarse con entidades aseguradoras constituidas y autorizadas para operar en el territorio de la República. Para la contratación de seguros se aplicará el modelo de pliego de condiciones elaborado en el marco del presente Decreto Supremo y de la Ley de Seguros.
