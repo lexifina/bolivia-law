@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59°, atribución 5ta de la Constitución Política del Estado, apruébase el Contrato de Préstamo, suscrito entre la República de Bolivia y la Corporación Andina de Fomento, el 28 de septiembre de 1995, por un monto que asciende a VEINTE MILLONES DE DOLARES AMERICANOS, ($us. 20.000.000.-), destinados a financiar el Proyecto Carretero Tarija - Bermejo - Tramo Desemboque - Km. 19
