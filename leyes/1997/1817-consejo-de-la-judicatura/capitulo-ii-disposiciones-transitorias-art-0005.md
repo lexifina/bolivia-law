@@ -1,0 +1,5 @@
+# Capítulo II: Disposiciones transitorias, Artículo 5
+Artículo 5°.- (Personal en funciones) Dentro de los 270 días computables desde el día de la posesión de los Consejeros, los vocales, jueces y otros funcionarios judiciales a tiempo de la vigencia de la presente, deberán someterse a los exámenes de suficiencia, que determine el Consejo de la Judicatura, con el objeto de evaluar su idoneidad en el cumplimiento de sus funciones. El Consejo de la Judicatura en vista de los resultados y en ejercicio de su poder disciplinario y administrativo podrá adoptar las siguientes medidas:
+1. Ratificación de confianza funcionaria.
+2. En caso de insuficiencia, suspensión del cargo sin goce de haberes de hasta 90 días; en ese plazo, el afectado deberá someterse a cursos de capacitación previstos por reglamento.
+3. En los casos de grave deficiencia, suspensión del cargo sin goce de haberes de hasta 365 días. Dentro de este plazo el afectado deberá someterse a nuevo examen con el propósito de reinsertarse a la carrera judicial; la fecha de examen deberá fijarse en el plazo máximo de 1 5 días de formulada la solicitud del afectado.

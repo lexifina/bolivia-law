@@ -1,0 +1,2 @@
+# Capítulo I: Disposiciones especiales, Artículo 1
+Artículo 1°.- (Auditoria y traspaso de patrimonio) La Contraloría General de la República, en el término de noventa días, a partir de la promulgación de la presente Ley, realizará una Auditoría General y pormenorizada, sobre el total del Patrimonio de la Corte Suprema de Justicia, de sus activos y pasivos, levantando inventarios detallados para que, en base a esa Auditoría, dentro de un plazo de otros noventa días, la Corte Suprema de Justicia efectúe el traspaso al Consejo de la Judicatura.
