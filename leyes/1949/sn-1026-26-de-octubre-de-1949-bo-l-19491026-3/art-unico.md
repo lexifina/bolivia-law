@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Los profesionales sean ellos abogados, médicos, ingenieros, dentistas, farmacéuticos, contadores, matronas, enfermeras, visitadoras o asistentes sociales diplomadas, procuradores y profesores o maestros que trabajen en empresas comerciales, industriales e instituciones bancarias a sueldo mensual, aunque no estén sujetos a horario continuo, gozarán de todos los beneficios acordados por las leyes Sociales en favor de los trabajadores.
