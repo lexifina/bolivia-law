@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Libérase al Ministerio de Defensa Nacional del pago del Gravamen Aduanero Consolidado (GAC), Impuesto al Valor Agregado (IVA) é Impuesto a los Consumos Específicos (ICE), si corresponde, para el despacho aduanero del equipo complementario, materiales y accesorios de construcción con destino a los Hospitales Militares de las ciudades de La Paz, Cochabamba, Santa Cruz y Trinidad que se adquiere de la firma española “ICUATRO” conforme a contrato suscrito para el efecto.
