@@ -1,0 +1,10 @@
+# Encabezado
+VICTOR HUGO CARDENAS CONDE PRESIDENTE CONSTITUCIONAL INTERINO DE LA REPUBLICA
+Considerando:
+- Que el artículo tercero de la Ley Nº 1544 de 21 de marzo de 1994 (Ley de Capitalización) establece que el Poder Ejecutivo dispondrá, mediante Decreto Supremo, la capitalización de cada una de las sociedades de economía mixta constituidas según lo prescrito por la Ley de Capitalización, o de aquellas sociedades de economía mixta ya existentes.
+- Que el Lloyd Aéreo Boliviano S.A.M. (LAB) es una sociedad de economía mixta ya existente, sujeta al proceso de capitalización.
+- Que el artículo cuarto de la Ley de Capitalización establece que la capitalización de las sociedades de economía mixta se realizará por el incremento de su capital, mediante nuevos aportes provenientes de inversionistas privados, nacionales y/o extranjeros, quienes serán seleccionados y los montos de sus aportes determinados a través de licitación pública internacional.
+- Que el artículo cuarto de la Ley de Capitalización también establece que los inversionistas y/o los administradores de las empresas capitalizadas suscribirán un contrato de administración con la sociedad de economía mixta respectiva.
+- Que de conformidad con las resoluciones supremas 215485 y 216358, el Ministro sin Cartera Responsable de Capitalización ha presentado el Informe de Recomendación de la Comisión Calificadora para la Capitalización del Lloyd Aéreo Boliviano S.A,M. (LAB), de fecha 19 de octubre de 1995, mediante el cual se recomienda adjudicar en favor del Proponente VIACAO AEREA SAO PAULO S.A. VASP las acciones a ser emitidas para la capitalización del Lloyd Aéreo Boliviano S.A.M. (LAB), al haber cumplido con todos los requisitos previstos en los Términos de Referencia de la Licitación y ofertado la propuesta económica que asciende a la suma de CUARENTA Y SIETE MILLONES CUATROCIENTOS SETENTA Y CINCO MIL 00/100 DOLARES DE LOS ESTADOS UNIDOS DE AMERICA ($us47.475.000.-), dentro de la “Licitación Pública Internacional para la Capitalización del Lloyd Aéreo Boliviano S.A.M. (LAB) REF.: MC-O4/95.”.
+EN CONSEJO DE MINISTROS,
+DECRETA:
