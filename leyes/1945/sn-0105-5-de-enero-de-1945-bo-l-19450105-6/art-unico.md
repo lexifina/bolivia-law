@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Con cargo a la participación establecida por ley de 2 de enero de 1941, correspondiente al departamento de Potosí, y sobre el impuesto establecido por ley de 10 de enero de 1919 se consignará en el Presupuesto Nacional de 1945 la suma de quinientos mil bolivianos (Bs. 500.000.-- ) para la construcción de una Escuela Técnica Profesional en Llallagua, provincia Bustillo del departamento de Potosí.
