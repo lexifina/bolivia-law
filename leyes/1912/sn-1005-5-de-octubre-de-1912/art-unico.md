@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El ejercicio de la procuración es libre en el asiento de todas las Cortes y Juzgados, sin más condición que cumplir los requisitos exigidos por ley y quedar sujetos a sus obligaciones. El examen se rendirá ante las Cortes de Distrito o ante los Jueces del Partido, quienes, además, calificarán las fianzas. Queda derogado el artículo 505 de la Ley de Organización Judicial.
