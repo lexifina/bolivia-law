@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase el Protocolo sobre conservación de hitos fronterizos y el Acta Adicional sobre el mismo, suscritos en la ciudad de La Paz el diez de agosto de mil novecientos cuarenta y dos, por los Gobiernos de Bolivia y Chile, representados por sus Plenipotenciarios Excelentísimos señores: Eduardo Anze Matienzo, Canciller de Bolivia, y Don Benjamín Cohen, Embajador de Chile en Bolivia.
