@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Conforme a la petición de la Junta Municipal de Chulumani, primera sección de Sud Yungas, se la autoriza para hipotecar los siguientes bienes: Casa Grande, antiguo abasto de la calle Municipal, siete tiendas de la plazoleta Martín Villalobos, otra casa situada en la calle Sucre; pudiendo hipotecar todos o alguno de ellos, en garantía de un crédito hasta la suma de treinta mil bolivianos, para invertirlos en el servicio de aguas potables y establecimiento de alumbrado eléctrico de dicha ciudad.
