@@ -1,0 +1,7 @@
+# Encabezado
+ANDRES SANTA-CRUZ,
+JENERAL DE BRIGADA DE LOS EJERCITOS DE COLOMBIA, GRAN MARISCAL DE LOS DEL PERU, CAPITAN GENERAL EN BOLIVIA, GRAN CIUDADANO, RESTAURADOR DE LA PATRIA Y PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA, &c. &c.
+A todos los que la presente vieren, salud.
+Por cuanto entre las Repúblicas de Bolivia y el Perú se concluyó y firmó en esta capital de Chuquisaca, á los 17 días del mes de noviembre del año pasado de 1832, por medio de sus respectivos Plenipotenciarios, y en cumplimiento del artículo 2° de la ley de 3 de noviembre del mismo año, un tratado de comercio, cuyo tenor literal palabra por palabra es el siguiente:
+En el nombre de Dios todo poderoso.
+Conociendo las Repúblicas de Bolivia y el Perú, la necesidad de fijar sobre bases sólidas é inalterables la amistad felizmente establecida entre ellas, y animadas del mas vivo deseo de contribuir á su mútua prosperidad y engrandecimiento, han determinado arreglar sus relaciones comerciales, de un modo que concilie los intereses comunes y produzca recíprocas ventajas á ambas naciones; y hallándose al efecto debidamente autorizados por sus Gobiernos á saber; por parte de Bolivia el Ministro de Estado del despacho de Relaciones exteriores y vocal de la Corte Suprema, ciudadano Casimiro Olañeta, y por parte del Perú su Ministro Plenipotenciario y jefe de las primeras secciones del Ministerio de Hacienda, ciudadano Pedro Antonio de la Torre, han convenido en los artículos siguientes:
