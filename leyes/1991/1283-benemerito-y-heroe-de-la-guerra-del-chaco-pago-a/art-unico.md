@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- A partir de 1992 el Gobierno Central deberá incluir dentro del Presupuesto General de la Nación - Obligaciones del Estado, el monto anual de Bs. 5.317.-, para su pago al señor José Loyola Cordero de la diferencia resultante entre el monto de la jubilación del grado de Mayo y el grado inmediato superior de Teniente Coronel del Ejército, en cumplimiento a la Ley de 2 de septiembre de 1938 y reconocimiento a su condición de Benemérito y Héroe de la Guerra del Chaco.
