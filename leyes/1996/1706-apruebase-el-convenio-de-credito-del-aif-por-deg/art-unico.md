@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59, Atribución 5ta., de la Constitución Política del Estado, apruébase el Convenio de Crédito suscrito entre la República de Bolivia y la Asociación Internacional de Fomento (AIF), el día 28 de Marzo de 1996, en el Distrito de Columbia, Estados Unidos de América, por un monto en varias monedas equivalente a TRECE MILLONES CUATROCIENTOS MIL DERECHOS ESPECIALES DE GIRO (DEG. 13.400.000.-) destinados a financiar el proyecto de Saneamiento Básico y Agua para el Area Rural del país.
