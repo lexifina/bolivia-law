@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se reforma la segunda parte del artículo 13 de la Ley Orgánica de Municipalidades, cuyo texto dirá: Serán elegidos en número de 13 en las capitales de departamento; 11 en las ciudades o poblaciones que cuenten con más de 100.000 habitantes; 7 en las capitales de Provincia y en las ciudades o poblaciones que cuenten con más de 10.000 habitantes; y 5 en las Secciones Municipales. Para la determinación del número de habitantes la Corte Nacional Electoral recurrirá a los datos actualizados del I. N. E.
