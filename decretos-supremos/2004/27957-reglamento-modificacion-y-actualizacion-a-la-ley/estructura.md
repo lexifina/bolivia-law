@@ -1,0 +1,10 @@
+# Estructura
+Capítulo I: Disposiciones generales  [Artículo 1]
+Capítulo II: De los títulos sujetos a inscripción  [Artículo 4]
+Capítulo III: De la forma y efectos de la inscripción  [Artículo 12]
+Capítulo IV: De la anotacion preventiva  [Artículo 55]
+Capítulo V: De la extincion y cancelacion de las inscripciones y de las anotaciones preventivas  [Artículo 62]
+Capítulo VI: De los registros y el modo de llevarlos  [Artículo 71]
+Capítulo VII: De la organizacion del registro, de las oficinas registrales y de la publicidad de los registros  [Artículo 80]
+Capítulo VIII: De los registradores, subregistradores, personal subalterno, fianzas que deben dar y responsabilidades  [Artículo 87]
+Capítulo IX: Disposiciones transitorias y finales  [Artículo 100]
