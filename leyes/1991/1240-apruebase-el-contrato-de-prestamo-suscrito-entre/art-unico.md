@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59°, atribución 5ta., de la Constitución Política del Estado, apruébase el Contrato de Préstamo, suscrito entre la República de Bolivia y la Corporación Andina de Fomento el 13 de junio de 1990, en la ciudad de Caracas - Venezuela, por la suma de hasta CIENTO NOVENTA Y NUEVE MIL QUINIENTES CUARENTA Y SEIS 00/100 DOLARES AMERICANOS ($us. 199.546.-), destinados a financiar el Estudio de Factibilidad técnico-económico para le Proyecto de la Carretera Boyuibe - Hito Villazón.
