@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El artículo único de la ley de cinco de febrero de 1920, queda modificado en esta forma: Desde la promulgación de la presente ley, los cónsules cobrarán por certificación de facturas consulares, el seis por ciento (6%) de su valor, computable en la moneda del país de origen. Comuniqué se al Poder Ejecutivo, para los fines constitucionales. Sala de sesiones del Congreso Nacional.
