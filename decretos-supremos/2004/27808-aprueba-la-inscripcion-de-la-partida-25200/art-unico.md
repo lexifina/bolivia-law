@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba la inscripción de la Partida 25200 “Estudios e Investigaciones” en el Presupuesto de la Delegación Presidencial Anticorrupción, por el monto de Bs.1.165.803.- (UN MILLON CIENTO SESENTA Y CINCO mil novecientos TRES 00/100 BOLIVIANOS), Fuente80 “Donación Externa”, Acuerdo de Contribución, Embajada Real de Dinamarca, para la ejecución del Proyecto “Puente de Apoyo a la Delegación Presidencial Anticorrupción”.
