@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con la atribución conferida por el Artículo 59°, numeral 7° de la Constitución Política del Estado, autorízase al Poder Ejecutivo a transferir, a título gratuito, el fundo rústico “El Rosario”, de propiedad de Y.P.F.B., ubicado en la provincia Andrés Ibáñez del departamento de Santa Cruz, en favor de la Universidad Autónoma “Gabriel René Moreno” de la ciudad de Santa Cruz, para su venta y pago de pasivos adeudados al Seguro Universitario y Administradoras de Fondos de Pensiones.
