@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Derógase el Decreto Supremo Nº 24809 de 4 de agosto de 1,997. Queda en consecuencia sin efecto la aprobación de creación de 200 items para la Dirección Departamental de Salud de Santa Cruz Se deja de igual manera sin efecto la autorización otorgada al Ministerio de Hacienda para la asignación de Bs. 2.407.451,oo como presupuesto adicional para la Secretaría Nacional de Salud y las direcciones departamentales de salud.
