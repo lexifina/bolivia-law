@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba la inscripción de la Partida 252 “Estudios e Investigaciones” en el presupuesto de la Dirección General de Sistemas Administrativos, dependiente del Ministerio de Hacienda, por un monto de Bs.725.800.- (SETECIENTOS VEINTICINCO mil novecientos 00/100 BOLIVIANOS) financiados con Recursos de Crédito Externo provenientes del Convenio de Crédito IDA 3507-BO y TF-028328, para la ejecución de la Segunda Fase del Subprograma Proyecto de Apoyo al Sistema de Contratación y Descentralización.
