@@ -1,0 +1,14 @@
+# Encabezado
+GONZALO SANCHEZ DE LOZADA
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que, el Tratado de Montevideo 1980, suscrito por la República de Bolivia en 12 de agosto de 1980 y ratificado por Decreto Supremo Nº 18508 de 23 de julio de 1981, instituyó la Asociación Latinoamericana de Integración (ALADI), en sustitución de la Asociación Latinoamericana de Libre Comercio (ALALC);
+- Que se requiere especificar el contexto jurídico e institucional de cooperación, integración y complementación económica a establecerse con los países de la Región, contribuyendo al establecimiento de un espacio económico ampliado y a la plena utilización de los factores productivos;
+- Que en el marco de las negociaciones sostenidas por Bolivia con los Estados Partes del MERCOSUR (Argentina, Brasil, Paraguay y Uruguay), mediante el Acuerdo de Complementación Económica No.34 se acordó la multilateralización de las preferencias que se tenía negociadas bilateralmente con cada uno de los Estados Partes del MERCOSUR;
+- Que el señalado Acuerdo de Complementación Económica No.34, fenece en su vigencia el 28 de febrero de 1997;
+- Que el Gobierno de Bolivia y los Gobiernos de los Estados Partes del MERCOSUR, en el marco del Tratado de Montevideo 1980 suscribieron en la ciudad brasileña de Fortaleza, el 17 de diciembre de 1996, el Acuerdo de Complementación Económica No.36, conducente a la conformación de una Zona de Libre Comercio entre Bolivia y el señalado bloque subregional del MERCOSUR.
+- Que mediante el indicado Acuerdo se consolidó el mercado de los países miembros del MERCOSUR y de Bolivia, para su intercambio comercial, estableciendo las normas necesarias para el oportuno desarrollo del comercio y la inversión, conducente a la optimización de las relaciones económicas y comerciales entre ambas partes.
+- Que el Acta de Fortaleza suscrito el 17 de diciembre de 1996, simultáneamente a la suscripción del Acuerdo de Complementación Económica No.36, establece que este Acuerdo está constituido, por los siguientes documentos: a) El texto normativo de Acuerdo originalmente rubricado en la provincia argentina de San Luis, el 25 de junio de 1996, con las modificaciones acordadas; b) Los anexos 1 al 8 en los que se inscriben los listados de productos del Programa de Liberación Comercial, sujetos a desgravaciones arancelarias específicas; c) Anexo No.9 sobre Régimen de Origen; d) Anexo No.10 sobre Aplicación de Medidas de Salvaguardia; e) Anexo No.11 sobre Régimen de Solución de Controversias; f) Notas Complementarias de los artículos 5, 6 y 7 del Acuerdo y g) Protocolo sobre Integración Física.
+- Que es necesario disponer la vigencia administrativa del Acuerdo de Complementación Económica No.36 para el cumplimiento de los compromisos internacionales asumidos por el Gobierno de Bolivia, de conformidad a lo establecido en el inciso d) del artículo 127 del Decreto Supremo Nº 21660 de 10 de julio de 1987.
+EL CONSEJO DE MINISTROS,
+DECRETA:
