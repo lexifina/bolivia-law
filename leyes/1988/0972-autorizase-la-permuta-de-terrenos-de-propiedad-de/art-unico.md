@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase la permuta de terrenos de propiedad de la H. Municipalidad de Santa Cruz con lo de los comerciantes de la Feria de Barrio Lindo, en las extensiones y ubicados determinadas por las resoluciones municipales números 100/87 y 137/87, de fecha 1° de junio de 1987 y 30 de julio de 1987, respectivamente, con destino exclusivo a la construcción de un Centro Comercial a favor de sus afiliados.
