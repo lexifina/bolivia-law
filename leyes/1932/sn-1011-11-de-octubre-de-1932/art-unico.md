@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Los fondos fiscales recaudados el año 1930 en el Departamento de Cochabamba, por concepto del impuesto del medio por mil sobre el valor de propiedad, que alcanza a la suma de Bs. 5,395.04, se destinan a las siguientes obras públicas de la capital: Conclusión de la fechada de la Catedral. .. . Bs. 3,395.45 Instalación de servicios sanitarios y refacción de la cárcel de mujeres. .. " 2, 000.--
