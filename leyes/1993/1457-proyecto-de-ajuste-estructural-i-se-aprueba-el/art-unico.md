@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al artículo 59°, atribución 5º de la Constitución Política del Estado, se aprueba el Contrato de Préstamo suscrito entre la República de Bolivia y el Kreditanstalt Für Weideraufbau de la República Federal de Alemania en fecha 17 de noviembre de 1992, por la suma de DM. 27.000.000.- (VEINTISIETE MILLONES DE MARCOS ALEMANES) destinados a financiar el Proyecto de Ajuste Estructural I.
