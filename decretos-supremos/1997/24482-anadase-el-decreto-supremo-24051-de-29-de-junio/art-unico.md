@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- Añádase el Decreto Supremo Nº 24051 de 29 de junio de 1995. como artículo 50, el siguiente
+“Hasta que concluya el proceso de capitalización de Yacimientos Petrolíferos Fiscales Bolivianos (YPFB) y/o la desregulación del mercado del sector, el impuesto sobre las utilidades de las empresas, que grava las utilidades resultantes de los estados financieros de las mismas al cierre de cada gestión anual, se considerará incluido en el sesenta y cinco por ciento (65%) de las ventas netas diarias de los derivados en el mercado interno que transfiere la mencionada empresa estatal en favor del Tesoro General de la Nación”
