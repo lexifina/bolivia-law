@@ -1,0 +1,10 @@
+# Estructura
+Sección 1: De la mayoridad  [Artículo 1]
+Sección 2: De los bolivianos y de la Ciudadanía  [Artículo 2]
+Sección 3: De los Distritos electorales  [Artículo 8]
+Sección 4: Calidades de los Senadores y Representantes  [Artículo 10]
+Sección 5: De las mesas receptoras  [Artículo 13]
+Sección 6: Calidades de los electores y modo de proceder á la eleccion  [Artículo 21]
+Sección 7: De la eleccion de Senadores y Representantes  [Artículo 25]
+Sección 8: De la eleccion de Presidente de la República  [Artículo 27]
+Sección 9: De la eleccion de los Concejos Municipales  [Artículo 30]
