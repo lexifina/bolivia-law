@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Los remanentes que existen en el Tesoro Nacional de fondos destinados al Departamento de Tarija, así como los remanentes de su propio Tesoro y la suma de Bs. 4.840.177.25 consignada en el Item 86 del Presupuesto de Egresos de dicho departamento se destinan para los trabajos de pavimentación de la ciudad de Tarija y la reconstrucción de las Plazas Luis de Fuentes y Sucre de la indicada capital.
