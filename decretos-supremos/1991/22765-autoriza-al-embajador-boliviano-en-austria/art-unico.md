@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Embajador boliviano en Austria suscribir, en representación del Gobierno de la República de Bolivia, el correspondiente convenio de crédito con la Organización de Países Exportadores de Petróleo, OPEP, por el monto de TRES MILLONES 00/100 DOLARES AMERICANOS (US$.3.000.000.00), con destino a financiar proyectos así como programas de salud y educación.
