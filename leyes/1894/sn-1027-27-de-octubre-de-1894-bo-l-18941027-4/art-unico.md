@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El artículo 3° de la ley de 25 de noviembre de 1887, referente al impuesto sobre el ganado que se extrae del interior de Caupolicán, queda modifiado en los siguientes términos.- La recaudación é inversión del predicho impuesto corresponde á la sociedad de propietarios de la capital Apolo que se halla encargada de recaudar el impuesto adicional de diez centavos en cesto de coca por ley de 7 de noviembre de 1889.
