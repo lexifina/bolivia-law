@@ -1,0 +1,17 @@
+# Decreto Supremo Nº 14093, 8 de noviembre de 1976
+
+Promulgación: 1976-11-08. En vigor (fecha del registro): 1976-11-08 (promulgation).
+
+Apruébase la adjudicación del Comité da Adquisiciones de Min Defensa, favor COASIN BOLIVIA S.R.L. para la provisión de una computadora y accesorios por total $us. 370.213.— equivalente de $b. 7.544.940.94.
+
+Texto tal como fue promulgado, de LexiVox: https://www.lexivox.org/norms/BO-DS-14093.html
+
+Gaceta / origen según LexiVox: http://www.gacetaoficialdebolivia.gob.bo/normas/verGratis/18349
+
+| Archivo | Disposición |
+| --- | --- |
+| [encabezado.md](encabezado.md) | Encabezado |
+| [art-0001.md](art-0001.md) | Artículo 1 |
+| [art-0002.md](art-0002.md) | Artículo 2 |
+| [art-0003.md](art-0003.md) | Artículo 3 |
+| [cierre.md](cierre.md) | Cierre |
