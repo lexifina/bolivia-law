@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a lo establecido por el Artículo 59°, atribución 12°, de la Constitución Política del Estado, se aprueba la ratificación del Acuerdo entre la República de Bolivia y la República del Ecuador sobre Trabajo Remunerado para Familiares Dependientes del Personal Diplomático, Consular, Administrativo y Técnico de las Misiones Diplomáticas y Consulares, firmado en la ciudad de Quito, Ecuador, el 30 de septiembre de 2003.
