@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Transportes y Comunicaciones, Planeamiento y Coordinación, Finanzas, así como Trabajo y Desarrollo Laboral, quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los seis días del mes de noviembre de mil novecientos ochenta y nueve años.
+Fdo. JAIME PAZ ZAMORA, Carlos Iturralde Ballivian, Guillermo Capobianco Ribera, Gustavo Fernandez Saavedra, Hector Ormachea Peñaranda, David Blanco Zabala, Enrique Garcia Rodriguez, Renato Rodriguez Min. Educación y Cultura a. i., Willy Vargas Vacaflor, Guido Céspedes Argandoña, Oscar Zamora Medinacelli, Mario Paz Zamora, Walter Soriano Lea Plaza, Mauro Bertero Gutierrez, Angel Zannier Claros, Elena Velasco Urresti, Manfredo Kempff Suárez, Luis Gonzales Quintanilla, Guillermo Fortún Suárez.
