@@ -1,0 +1,4 @@
+# Cierre
+El Señor Ministro de Estado en el Despacho Responsable de Servicios Financieros queda encargado del cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veinticuatro días del mes de septiembre del año dos mil tres.
+FDO. GONZALO SANCHEZ DE LOZADA, Franklin Anaya Vásquez Ministro Interino de RR.EE. y Culto, Alberto Vargas Covarrubias Ministro Interino de la Presidencia, Yerko Kukoc del Carpio, Carlos Sánchez Berzaín, Rubén Ferrufino Goitia Ministro Interino de Hacienda, Erick Reyes Villa Bacigalupi, Jorge Torres Obleas, Carlos Morales Landivar, Jorge Berindoague Alcocer, Hugo Carvajal Donoso, Javier Tórres Goitia Caballero, Guido Meruvia Gutiérrez Ministro Interino de Trabajo, Guido Añez Moscoso, Dante Pino Archondo, Mirtha Quevedo Acalinovic.
