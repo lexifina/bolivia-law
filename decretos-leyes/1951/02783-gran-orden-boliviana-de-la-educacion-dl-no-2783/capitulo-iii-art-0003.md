@@ -1,0 +1,2 @@
+# Capítulo III, Artículo 3
+Artículo 3°.- El grado de “PRIMER CICLO” será conferido anualmente al mejor alumno da cada sexo, del ciclo primario sin distinción de escuelas urbanas, suburbanas ni rurales. Ningún alumno podrá ser acreedor a este premio por más de dos veces, en caso necesario se tomará en consideración tal beneficio dando lugar a primacía fin la promoción para el ciclo siguiente, siempre que en el obtenga muy buenos resultados. Distintivo: Botón escarapela blanca de dos centímetros de diámetro, con flores de khantuta en bronce al centro.

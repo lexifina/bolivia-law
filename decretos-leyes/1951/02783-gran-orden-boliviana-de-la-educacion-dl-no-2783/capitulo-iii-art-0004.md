@@ -1,0 +1,2 @@
+# Capítulo III, Artículo 4
+Artículo 4°.- El grado de “SEGUNDO CICLO” será conferido al mejor alumno de cada sexo, del ciclo secundario y de institutos artísticos vocacionales y Academias en general. En caso de ser propuesto a una 3a. vez se tomará en cuenta con primacía en la promoción para el grado inmediato, siempre que en el nuevo ciclo obtenga muy buenos resultados. Distintivo: Botón escarapela azul de dos centímetros de diámetro, con flores de khantuta en oro al centro.

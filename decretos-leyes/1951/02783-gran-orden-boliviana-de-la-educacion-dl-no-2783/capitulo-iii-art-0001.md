@@ -1,0 +1,2 @@
+# Capítulo III, Artículo 1
+Artículo 1°.- También se instituye la condecoración de la ORDEN NACIONAL DE LA “FLOR KHANTUTA”, destinada a premiar a los primeros alumnos de cada ciclo y de ambos sexos, en cada Distrito Escolar de la República, con los siguientes grados: “Primer Ciclo”, “Segundo Ciclo” y “Distinción General” siempre que sean abonadas sus condiciones morales intelectuales, contracción al estudio, disciplina, conducta, etc.

@@ -1,0 +1,2 @@
+# Capítulo III, Artículo 6
+Artículo 6°.- El otorgamiento anual de la condecoración de la ORDEN NACIONAL DE LA “FLOR DE KHANTUTA” será propuesto por cada Jefe de Distrito Escolar con la documentación respectiva completa, a la consideración del Director Superior de Enseñanza Nacional y fallo del Ministro de Educación Nacional, quien dictará la resolución respectiva. De acuerdo con el criterio de cada Jefatura de Distrito Escolar, la Dirección de Enseñanza y del Ministerio, podrá o podrán ser declaradas desiertas algunas concesiones.

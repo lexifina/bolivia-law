@@ -1,0 +1,2 @@
+# Capítulo IV, Artículo 4
+Artículo 4°.- Ninguna persona nacional o extranjera, maestro, maestra o alumno de cualquier sexo tendrá derecho a condecoración educacional alguna si hubiera sido o está sujeta a proceso por motivos de orden moral, disciplinario, conducta profesional, etc., que dañe el prestigio y buen nombre del magisterio o del estudiantado nacional, menos aún si tuviera sentencia pronunciada por tribunal competente.
