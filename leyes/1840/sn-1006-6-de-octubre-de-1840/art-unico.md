@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Las Sesiones del presente Congreso Constitucional se prorrogarán por treinta dias, á mas de los sesenta que prescribe la Constitucion, con arreglo al artículo 20 de la misma. Dada en la Sala del Congreso en la ciudad Sucre á 30 de Septiembre de 1840.- Manuel Sanchez de Velazco, Presidente del Senado - Manuel Hermenejildo Guerra, Presidente de la de Representantes, - José Joaquin de Aguirre, Senador Secretario - Pantaleon José Dalence, Representante Secretario.
