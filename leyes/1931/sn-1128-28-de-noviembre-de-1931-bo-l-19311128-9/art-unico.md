@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se modifica el arancel aduanero, en el grupo "E" en la siguiente forma: Párrafo 82 Embutidos, embuchados, jamones y salchichas de todas clases, p. k. c. e., Bs. 1.- Párrafo 86 Manteca de cerdo inclusive sustitutos de la misma, tales como grasa vegetal "crisco" y semejantes, p. b. k-, Bs. 0.50. Párrafo 88 Manteca de leche o mantequilla artificial tal como: oleomargarina semejantes, p. b. k., Bs, 1.60. Párrafo 87 Manteca de leche o mantequilla en cualquier envase, p. b. k. Be. 0.80. Párrafo 7 Ganado porcino, por cabeza, Be. 20.--
