@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En conmemoración del sesquicentenario de la Batalla de Suipacha, se autoriza al Poder Ejecutivo, para que, por intermedio del Ministerio de Defensa Nacional, entregue al Gobierno de la República Argentina, el día 7 de noviembre próximo, los siguientes trofeos de la referida acción de Suipacha. 1 sable de caballeria del año 1538 1 sable de caballeria del año 1774 1 pistola “Loron” E 2-260 1 fusil Jower-Betto Wesfra, y 1 fusil BCA Metto Nº 323-LO
