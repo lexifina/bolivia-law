@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase a la Corporación Minera de Bolivia COMIBOL y al tesoro general de la nación, la transferencia a título gratuito a la Prefectura del Departamento de Potosí, del inmueble denominado Casa Patiño e instalaciones, ubicada en la zona de Miraflores de la ciudad de Uncía capital de la provincia Rafael Bustillo del Departamento de Potosí, con destino al funcionamiento de 8n museo histórico dependiente de la oficina de turismo de la Prefectura del departamento de Potosí.
