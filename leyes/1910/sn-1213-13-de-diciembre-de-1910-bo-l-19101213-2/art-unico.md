@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se divide la provincia Linares en dos secciones; la sección norte comprenderá los cantones de Tacobamba, Siporo, Potobamba, Bartolo, Chaqui, Otuyo, Esquiri, Turuchipa y Pocopoco, teniendo por capital el pueblo de Bartolo, donde se organizará una Junta Municipal con el número de Ley. La sección sud comprenderá los cantones de Caiza, Puna, Vilacaya y Milcupaya, con la villa de Puna por capital.
