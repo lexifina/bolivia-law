@@ -1,0 +1,2 @@
+# Disposiciones transitorias, Artículo 2
+Artículo 2°.- Entretanto se produzca la informatización del Servicio Nacional del Registro Civil, para salvar perjuicios a personas particulares y preparar el material necesario, las Cortes Departamentales Electorales, en su jurisdicción, podrán dictar resoluciones administrativas motivadas para autorizar las correcciones de errores de letras en el registro de nombres y apellidos de los certificados de nacimiento, matrimonio y defunción de acuerdo con los artículos 63, 64, 65 del presente Decreto Supremo Reglamentario.

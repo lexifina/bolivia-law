@@ -1,0 +1,2 @@
+# Disposiciones transitorias, Artículo 1
+Artículo 1°.- La Corte Nacional Electoral autorizará a las Cortes Departamentales Electorales a convalidar registros que se hubieren efectuado con anterioridad al presente Decreto Supremo Reglamentario, en libros o documentos diferentes a los oficiales por carencia de material, previa inventariación de estos registros para su transcripción en libros oficiales a cuyo efecto por tratarse de una situación excepcional la Corte Nacional Electoral dictará la reglamentación que corresponda.
