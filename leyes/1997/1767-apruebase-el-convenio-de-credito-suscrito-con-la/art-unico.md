@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59, Atribución 5º., de la Constitución Política del Estado, apruébase el Convenio de Crédito, suscrito entre la República de Bolivia y la Corporación Andina de Fomento (CAF), el día 20 de febrero de 1997, en la ciudad de La Paz, Bolivia, por un monto de DIECISEIS MILLONES NOVECIENTOS MIL 00/100 DOLARES AMERICANOS ($us. 16.900.000.-) destinados a financiar el Proyecto de Pavimentación de la Carretera Yotaú - San Pablo.
