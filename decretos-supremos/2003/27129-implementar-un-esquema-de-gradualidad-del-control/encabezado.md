@@ -1,0 +1,13 @@
+# Encabezado
+CARLOS D. MESA GISBERT
+PRESIDENTE CONSTITUCIONAL INTERINO DE LA REPUBLICA
+CONSIDERANDO:
+- Que la Ley Nº 1604 del 21 de diciembre de 1994, de Electricidad, en su Artículo 3 establece el principio de calidad y obliga a observar los requisitos técnicos que establezcan los reglamentos.
+- Que mediante Decreto Supremo Nº 26607 de 20 de abril de 2002, se aprobó el Reglamento de Calidad de Distribución, que establece una diferenciación de Calidad para el área urbana y sistemas aislados, sin definir la Calidad para poblaciones menores y el área rural.
+- Que la Ley Nº 2446 de 19 de marzo de 2003, de Organización del Poder Ejecutivo, establece que el Ministerio de Servicios y Obras Públicas tiene las atribuciones de formular, ejecutar y fiscalizar políticas de servicios básicos, comunicaciones, energía, transporte terrestre, fluvial, lacustre y aeronáutica civil.
+- Que mediante Decreto Supremo Nº 26973 de 27 de marzo de 2003, se aprobó el Reglamento a la Ley de Organización del Poder Ejecutivo, el mismo que establece que el Viceministerio de Electricidad y Energías Alternativas del Ministerio de Servicios y Obras Públicas, tiene las funciones de proponer políticas en materia de energía promoviendo el desarrollo integrado del sector, proponer los reglamentos e instructivos técnicos para el desarrollo de las actividades productivas y de servicios en el sector y, proponer reglamentos e instructivos para la provisión y distribución de electricidad.
+- Que es necesario establecer condiciones favorables para que las empresas distribuidoras titulares de una concesión, amplíen sus zonas de concesión con tarifas accesibles a sus consumidores, de manera de ampliar los beneficios alcanzados con la reforma del sector a poblaciones menores y al área rural, con el apoyo del Estado Boliviano y la participación privada.
+- Que el Ministerio de Servicios y Obras Públicas a través del Viceministerio de Electricidad y Energías Alternativas, coherente con la nueva política que se está implementando en el sector eléctrico, está elaborando la normativa para el desarrollo de la electrificación rural con niveles de calidad inferiores al establecido en el actual Reglamento de Calidad de Distribución e incorporando un esquema de gradualidad del control de calidad; por lo tanto, es necesario adecuar la Reglamentación en sistemas aislados pequeños, con el objeto de establecer un tratamiento imparcial a todas las empresas distribuidoras que atienden sistemas rurales.
+- Que el Artículo 67 de la Ley de Electricidad faculta al Poder Ejecutivo su reglamentación.
+EN CONSEJO DE GABINETE,
+DECRETA:
