@@ -1,0 +1,10 @@
+# Estructura
+Título I  [Artículo 1]
+  Capítulo Único: Normas generales  [Artículo 1]
+Título II  [Artículo 4]
+  Capítulo I: Del nivel central  [Artículo 4]
+  Capítulo II: Del nivel departamental  [Artículo 14]
+  Capítulo III: Del nivel distrital  [Artículo 18]
+  Capítulo III: Del nivel subdistrital  [Artículo 22]
+  Capítulo IV: Del nivel de núcleo educativo  [Artículo 28]
+  Capítulo V: El nivel de unidad educativa  [Artículo 32]
