@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El empréstito autorizado al Poder ejecutivo para la construcción del alcantarillado de la ciudad de La paz, será servido, además de los recursos prescrito por la ley de 4 del presente mes, con el producto del recargo del cinco por ciento que se fija sobre el flete correspondiente al transporte de carga, equipajes y encomiendas en las líneas férreas de La Paz - Viacha, Viacha - Oruro, La Paz, Guaqui, sección boliviana del ferrocarril de Arica y ramal Tarejra - Corocoro.
