@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Hacienda y Desarrollo Económico, quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los diecinueve días del mes de noviembre de mil novecientos noventa y nueve años.
+Fdo. HUGO BANZER SUAREZ, Fernando Messmer Trigo MINISTRO INTERINO DE RR. EE. Y CULTO, Franz Ondarza Linares, Walter Guiteras Denis, Jorge Crespo Velasco, Herbert Müller Costas, Juán Antonio Chahín Lupo, José Luis Lupo Flores, Tito Hoz de Vila Quiroga, Guillermo Cuentas Yañez, Luis Vasquez Villamor, Walter Nuñez Rodriguez MINISTRO INTERINO DE AGRICULTURA, GANADERIA Y DESARROLLO RURAL, Erick Reyes Villa Bacigalupi, Carlos Saavedra Bruno, Rubén Poma Rojas, Jorge Landivar Roca.
