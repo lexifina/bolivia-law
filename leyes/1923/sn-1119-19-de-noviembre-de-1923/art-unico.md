@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Independientemente de la participación acordada al Estado en el Monopolio de Tabacos, créase en beneficio fiscal un impuesto progresivo sobre el expendio de cigarros y cigarrillos, de acuerdo con la siguiente escala: El cigarro de valor de 20 a 40 centavos, pagará 5 centavos " " "" " 40 " 1.- boliviano " 10 " " " "" " 1.- boliviano adelante " 5" más, por cada 0.20 de precio. Este impuesto se recaudará mediante timbre adherido a los cigarros y a las cajetillas.
