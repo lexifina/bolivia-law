@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Reconócese como dependiente del Ministerio de Educación y Cultura, la Escuela ‘Félix Paz Viera’ de la localidad de la Esperanza, comprensión de la provincia Warnes, departamento de Santa Cruz, que anteriormente fue sostenida por el Ingenio Azucarero “La Esperanza” S. A. debiendo el Ministerio del ramo, fijar los nueve ítems correspondientes en el Presupuesto Nacional de 1969.
