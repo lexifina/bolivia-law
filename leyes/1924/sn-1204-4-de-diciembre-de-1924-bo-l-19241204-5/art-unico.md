@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se modifican los incisos c) y d) del artículo 3° de la ley de 18 de mayo de 1921, en la siguiente forma. “c)--Cinco centavos por litro de aguardiente de uva, de vino, de residuos de uva, así mismo el obtenido por destilación de frutas que no pase de 65° Gay-Lussac. d)--Diez centavos por litro de aguardientes, según las especificaciones del inciso anterior (c), que pasen de 56° hasta 60° Gay-Lussac.”
