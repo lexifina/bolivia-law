@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Exonérase del pago de impuestos de transferencia y plus valía a las adquisiciones de terrenos que efectúen las organizaciones de ex-Combatientes y sindicales afiliadas, a las confederaciones y federaciones nacionales, Cajas de Seguro Social y Comités. Regionales de vivienda barata, con destino a la construcción de viviendas para sus afiliados que no sean propietarios de inmuebles urbanos.
