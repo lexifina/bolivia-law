@@ -1,0 +1,10 @@
+# Estructura
+Capítulo I: Generalidades  [Artículo 1]
+Capítulo II: Del régimen institucional  [Artículo 11]
+Capítulo III: De las organizaciones artesanales y de la pequeÑa industria  [Artículo 16]
+Capítulo IV: De los organismos de financiamiento y credito  [Artículo 17]
+Capítulo V: De los beneficios y facilidades beneficios  [Artículo 20]
+Capítulo VI: De la asistencia técnica  [Artículo 23]
+Capítulo VII: De las obligaciones, control y sanciones  [Artículo 25]
+Capítulo VIII: Del procedimiento  [Artículo 28]
+Capítulo IX: Disposiciones transitorias  [Artículo 32]
