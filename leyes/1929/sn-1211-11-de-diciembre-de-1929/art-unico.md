@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Para los fines de propaganda de los derechos bolivianos en el exterior, el Supremo Gobierno adquirirá un mil quinientos ejemplares de la obra "Después de la Guerra", del escritor nacional don Luis Espinoza Saravia, debiendo imputarse el egreso que, por concepto de esta compra se haga, a la partida 209 del titulo D., del capítulo IV (Gastos Imprevistos) del Servicio de Relaciones Exteriores del Presupuesto General vigente.
