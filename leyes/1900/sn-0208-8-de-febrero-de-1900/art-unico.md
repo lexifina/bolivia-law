@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Los saldos que quedaren por no haberse devengado el gasto en el presupuesto de egresos del Beni, hasta el fin del año económico, se emplearán así: El 25%, en la reparación de edificios fiscales y de instrucción. El 25%, en la reparación de sus templos. El 25% en la fundación de Hospitales El 25%, en arreglo de vías de comunicación departamental. Estas asignaciones se llevarán a efecto, de acuerdo con el Concejo y Juntas Municipales, los Párrocos y el Prefecto del Departamento.
