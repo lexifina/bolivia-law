@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Eximir a la Empresa Nacional de Televisión Boliviana - Canal 7-, del pago por concepto de comisiones al Banco Central de Bolivia, emergente de la apertura de la Carta de Crédito consistente en $us.5.228.600.- (DOLARES AMERICANOS CINCO MILLONES DOSCIENTOS VEINTIOCHO mil SEISCIENTOS 00/100), que permitan la importación de bienes en equipos televisivos y suministro de servicios españoles, orientados a la ejecución del programa de modernización y desarrollo institucional de la Empresa Nacional de Televisión Boliviana.
