@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se amplía por noventa días, hasta el 30 de noviembre de 2002, el plazo establecido por la disposición transitoria tercera del Decreto Supremo Nº 26257. Pasada esta fecha, los servidores públicos que incumplan esta obligación se harán pasibles a las responsabilidades que establece el artículo 7 del Reglamento de Declaración de Bienes y Rentas aprobado por Decreto Supremo Nº 26257, sin que esto los libere de presentar la declaración jurada.
