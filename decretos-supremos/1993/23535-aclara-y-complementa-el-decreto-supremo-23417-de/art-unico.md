@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aclara y complementa el Decreto Supremo Nº 23417 de 9 de marzo de 1993 en sentido de que los activos que se describen en los anexos adjuntos a las Resoluciones de la Comisión de Evaluación de la Empresa Pública 19/93 de 18 de mayo de 1993 y a la del Consejo Nacional de Economía y Planeamiento 051/93 de 19 de mayo de 1993, forman parte integrante de la Fábrica Nacional de Vidrio Plano (FANVIPLAN) y se transfieren de manera indivisible y en su totalidad a la empresa Doble “N” S.R.L., adjudicataria de FANVIPLAN.
