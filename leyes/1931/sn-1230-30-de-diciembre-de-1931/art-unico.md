@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Hasta tanto se sancione por el H. Congreso la Ley Financial para el ejercicio de 1932, autorízase al Poder Ejecutivo para poner en vigencia, a partir del 1° de enero próximo y durante dicho mes, el proyecto de egresos que ha sido remitido a las Cámaras Legislativas, pudiendo aquel tomar en cuenta las modificaciones proyectadas por la Comisión de Presupuesto de la H. Cámara de Diputados. La percepción de ingresos se sujetará a las partidas consignadas en el Presupuesto Nacional de 1931.
