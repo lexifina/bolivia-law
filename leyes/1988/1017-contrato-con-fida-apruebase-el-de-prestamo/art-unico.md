@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al artículo 59, atribución 5º. de la Constitución Política del Estado, apruébase el contrato de préstamo suscrito por el Gobierno de Bolivia con el Fondo Internacional de Desarrollo Agrícola (FIDA), en la ciudad de Roma, Italia, el 13 de mayo de 1988, por un monto en varias monedas equivalentes a CUATRO MILLONES DOSCIENTOS MIL DERECHOS ESPECIALES DE GIRO (DEG 4.200.000.-), con destino al financiamiento del Proyecto de Desarrollo Rural Chuquisaca Sur.

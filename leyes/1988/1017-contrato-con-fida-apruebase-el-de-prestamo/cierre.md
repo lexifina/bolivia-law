@@ -1,0 +1,8 @@
+# Cierre
+Comuníquese al Poder Ejecutivo, para fines constitucionales.
+Sala de sesiones del H. Congreso Nacional.
+La Paz, 4 de octubre de 1988.
+Fdo. CIRO HUMBOLDT BARRERO, PRESIDENTE DEL H. SENADO NACIONAL.- WÁLTER SORIANO LEA PLAZA, PRESIDENTE DE LA H. CAMARA DE DIPUTADOS.- H. ALFREDO CUÉLLAR VARGAS, Senador Secretario.- H. CARLOS AZAD ARCE, Senador Secretario.- H. NEISA ROCA HURTADO, Diputado Secretario.- H. FERNANDO KIEFFER GUZMAN, Diputado Secretario.
+Por tanto la promulgo para que se tenga y cumpla como ley de la República.
+Palacio de Gobierno de la ciudad de La Paz, a los trece días del mes de octubre de mil novecientos ochenta y ocho años.
+Fdo. VICTOR PAZ ESTENSSORO, PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA.- GUILLERMO BEDREGAL, Ministro de Relaciones Exteriores y Culto.- LIC. RAMIRO CABEZAS MASSES, Ministro de Finanzas.- FERNANDO ROMERO, Ministro de Planeamiento y Coordinación.
