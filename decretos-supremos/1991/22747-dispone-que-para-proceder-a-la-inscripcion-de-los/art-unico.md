@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se dispone que para proceder a la inscripción de los niños recién nacidos en las oficinas del Registro Civil, con carácter obligatorio los padres, padrinos o tutores deberán portar como documento indispensable el carnet de salud infantil, donde constará la administración de las vacunas antipolio y B. C. G., y a partir de los dos meses las que correspondan al esquema del Programa Ampliado de Inmunizaciones, P. A. I.
