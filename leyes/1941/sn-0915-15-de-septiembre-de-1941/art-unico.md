@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase al Poder Ejecutivo a negociar en Estados Unidos de Norte América, con preferencia a cualquier obra, la construcción del Ferrocarril Cochabamba-Santa Cruz, a base del Empréstito que se gestiona ante el Banco de Exportaciones e Importaciones, dentro del plan de Cooperación Económica ofrecido por el Gobierno de ese país, o de acuerdo a la recomendación aprobada en la Conferencia Panamericana de La Habana, con relación al Ferrocarril Transcontinental Santos-Arica.
