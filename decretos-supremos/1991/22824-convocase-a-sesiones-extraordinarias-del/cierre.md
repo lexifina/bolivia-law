@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de la Presidencia, del Interior, Justicia y Defensa Social, de Planeamiento y Coordinación y Sin Cartera, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los treinta y uno días del mes de mayo de mil novecientos noventa y un años.
+Fdo. JAIME PAZ ZAMORA, Marcelo Pérez Mi RR. EE. y Culto a. i., Carlos A. Saavedra Bruno, Héctor Ormachea Peñaranda, Gustavo Fernández Saavedra, Marcelo Zalles Barriga Min. Planeamiento y Coordinación a. i., Guillermo Fortún Suárez, Mariano Baptista Gumucio, Helga Salinas Min. Finanzas a. i., Guido Céspedes Argándoña, Willy Vargas Vacaflor, Mario Paz Zamora, Oscar Zamora Medinacelli, Mauro Bertero Gutiérrez, Wálter Soriano Lea Plaza, Angel Zannier Claros, Elena Velasco de Urresti, Mario Rueda Peña.
