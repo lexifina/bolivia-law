@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Libéranse por una sola vez de derechos aduaneros y de cualquier otro gravámen de carácter nacional, departamental o municipal, la maquinaria y motor que viene consignado al señor Justiniano López, propia de los industriales Carlos Picardo y Luis Peraso, para fabricar carretas para envolver hilo. Asimismo, quedan incluidos en esta liberación mil kilos de materia prima.
