@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El señor doctor don Basilio de Cuéllar merece bien de la patria, por los buenos y prolongados servicios prestados a la nacion, como majistrado de la córte suprema. 2° Se recomienda al ejecutivo el pago de los haberes devengados por el señor Cuéllar, en las gestiones presentes y pasadas, con los ingresos nacionales mas saneados. 3° El poder ejecutivo propondrá al senado los recursos y manera de acordar un premio a los servicios prestados por ese majistrado.
