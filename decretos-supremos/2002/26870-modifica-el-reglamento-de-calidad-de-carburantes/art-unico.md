@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.- Se modifica el Reglamento de Calidad de Carburantes y Lubricantes, aprobado por Decreto Supremo Nº 26276 modificado por los Decretos Supremos Nº 26388, Nº 26517, Nº 26602 y Nº 26784, de la forma que se indica a continuación:
+“1.- Se amplía el plazo máximo de cuatrocientos ochenta (480) días calendario establecido en el Artículo 2 del Decreto Supremo Nº 26784 de 7 de septiembre de 2002, a seiscientos veinte y nueve (629) días calendario, para la adecuación de la especificación del Calor Neto de Combustión de la Gasolina de Aviación Grado 100, correspondiente a la Tabla de Especificaciones Nº 5 del Anexo A del Reglamento de Calidad de Carburantes y Lubricantes, aprobado por Decreto Supremo Nº 26276 de 5 de agosto de 2001.
+2.- El plazo de adecuación se computará a partir del 10 de agosto de 2001.”
