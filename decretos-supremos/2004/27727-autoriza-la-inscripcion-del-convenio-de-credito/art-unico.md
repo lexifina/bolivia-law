@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza la inscripción del Convenio de Crédito FND/273, hasta el monto de Bs.22.512.000.- (VEINTIDOS MILLONES QUINIENTOS doce mil 00/100 BOLIVIANOS) para la gestión 2004, correspondientes a DEG's 2.000.000.- (DOS MILLONES DE DERECHOS ESPECIALES DE GIRO) del Préstamo FND/273, aprobando así mismo, el incremento del porcentaje destinado al pago de consultoría hasta el 100%, sobre el monto total de dicho crédito.
