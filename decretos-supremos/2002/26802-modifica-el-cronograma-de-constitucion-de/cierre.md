@@ -1,0 +1,4 @@
+# Cierre
+El Señor Ministro de Estado en el Despacho Sin Cartera Responsable de Servicios Financieros, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veintisiete días del mes de septiembre del año dos mil dos.
+Fdo. GONZALO SANCHEZ DE LOZADA, Carlos Saavedra Bruno, Carlos Sánchez Berzain, Alberto Gasser Vargas, Freddy Teodovich Ortiz, Gina Luz Méndez Hurtado, Henry Fernando Oporto Castro Ministro Interino de Desarrollo Sostenible y Planificación, Rubén Ferrufino Goitia Ministro Interino de Hacienda, Oscar Farfán Mealla, Arturo Liebers Baldivieso, Luis Fernando Peredo Ministro Interino de Comercio Exterior e Inversión, Carlos Morales Landivar, Isaac Maidana Quisbert, Raul Prada Ferreyra Ministro Interino de Salud y Previsión Social, Jaime Navarro Tardio, Fernando Illanes de la Riva, Hernán Paredes Muñoz, Javier Suárez Ramírez, Silvia Amparo Velarde Olmos.
