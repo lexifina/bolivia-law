@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Con el objeto de materializar la constitución física de la Superintendencia Tributaria y porque debe iniciar su funcionamiento en una fecha próxima, se autoriza excepcionalmente y por única vez a la Superintendencia Tributaria, a adquirir bienes y contratar servicios, para lo cual deberá de cumplir obligatoriamente con los procedimientos determinados en el Artículo 62 del Decreto Supremo Nº 25964 de 21 de octubre de 2000 - Normas Básicas del Sistema de Administración de Bienes y Servicios.
+II. Asimismo, la Superintendencia Tributaria excepcionalmente, para su funcionamiento y mientras dure el proceso de selección de personal en el marco de la Ley Nº 1178 de 20 de julio de 1990, de Administración y Control Gubernamentales y la Ley Nº 2027 de 27 de octubre de 1999, Estatuto del Funcionario Público, podrá contratar personal en forma eventual.
