@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59 atribución 12º de la Constitución Política del Estado, se aprueba y ratifica el Acta Final de la Ronda Uruguay que crea la Organización Mundial de Comercio (OMC) e incorpora los resultados de las Negociaciones Comerciales Multilaterales del Acuerdo General sobre Aranceles Aduaneros y Comercio (GATT), suscrito por Bolivia en ocasión de la Reunión Ministerial celebrada en la ciudad de Marrakech, los días 12 al 15 de abril de 1994.
