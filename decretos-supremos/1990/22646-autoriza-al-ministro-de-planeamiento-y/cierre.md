@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Planeamiento y Coordinación, Finanzas y Asuntos Campesinos y Agropecuarios, quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los ocho días del mes de noviembre de mil novecientos noventa años
+Fdo. JAIME PAZ ZAMORA, Jorge Soruco Villanueva Min. Relaciones Exteriores y Culto a. i., Guillermo Capobianco Ribera, Héctor Ormachea Peñaranda, Mario Catacora Landivar Min. Presidencia de la República a. i., Marcelo Zalles Barriga Min. Planeamiento y Coordinación a. i., Armando Méndez Morales Min. Finanzas a. i., Guillermo Fortún Suárez, Mariano Baptista Gumucio, Willy Vargas Vacaflor, Guido Céspedes Argandoña, Oscar Zamora Medinacelli, Mario Paz Zamora, Wálter Soriano Lea Plaza, Gerardo Aguirre Ulloa Min. AA. CC. y Agropecuarios a. i., Alejandro Nowotny Vera Min. Energía e Hidrocarburos a. i., Elena Velasco de Urresti.
