@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Salud y Deportes a realizar las modificaciones presupuestarias para incrementar la Partida 25200 “Estudios e Investigaciones” por un monto de Bs.173.200.- (CIENTO SETENTA Y TRES mil DOSCIENTOS 00/100 BOLIVIANOS) con Fuentede Financiamiento TGN, dentro del presupuesto aprobado para el Seguro Médico Gratuito de Vejez para la gestión 2004, destinado al pago de salarios del personal.
