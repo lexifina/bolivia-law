@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase la Convención sobre falsas indicaciones de origen, y el Acta adicional complementaria de la anterior Convención, suscrita entre Bolivia y la Gran Bretaña; la primera por el Ministro de Relaciones Exteriores, doctor Carlos Gutiérrez, y S. S. el Encargado de Negocios de la Gran Bretaña señor Godrey Digby Napier Haggard, el 5 de abril de 1920; y la segunda por el Ministro de Relaciones Exteriores, doctor Francisco Iraizós y el Enviado Extraordinario de la Gran Bretaña, señor Willam Edmund O'Reilly, el 14 de marzo último.
