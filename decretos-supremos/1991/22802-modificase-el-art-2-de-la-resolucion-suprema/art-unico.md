@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Modifícase el art.2 de la resolución suprema 150730 de 31 de julio de 1969, en sentido de que “Los institutos, academias y otros centros educativos de carácter particular que extienden certificados de egreso a nivel Técnico Medio, Técnico Superior no universitario y de Mano de Obra Calificada, tienen la obligación de sostener por su cuenta el diez por ciento de alumnos becarios y en las mismas condiciones que atienden los colegios particulares del país”.
