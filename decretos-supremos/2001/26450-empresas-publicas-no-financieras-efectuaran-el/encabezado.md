@@ -1,0 +1,16 @@
+# Encabezado
+JORGE QUIROGA RAMIREZ
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que la Ley Nº 1788 de 16 de septiembre de 1997 de Organización del Poder Ejecutivo - LOPE, estableció las normas básicas de organización y funcionamiento del Poder Ejecutivo, determinando su estructura, el número y las atribuciones de los Ministros de Estado, así como las normas de funcionamiento de las entidades públicas nacionales.
+- Que el Artículo 2 de la citada Ley, establece que la Administración Nacional del Poder Ejecutivo esta conformada por el Presidente de la República, Ministros de Estado, Instituciones Públicas Nacionales, Empresas Públicas y los Sistemas de Regulación y Supervisión; y la Administración Departamental conformada por las Prefecturas de Departamento, sus órganos dependientes y las entidades públicas departamentales, descentralizadas y desconcentradas.
+- Que el Artículo 16 de la LOPE, establece que el Poder Ejecutivo, mediante Decreto Supremo, reordenará la situación de dependencia de las Instituciones y Empresas Públicas y de Economía Mixta, adecuándolas al cumplimiento de esa Ley y conforme a la Constitución Política del Estado.
+- Que el Presupuesto General de la Nación, aprobado por Ley de la República para cada gestión Fiscal, en el detalle de recursos y gastos consignados en los anexos de estas leyes financiales, clasifica a las entidades públicas en los siguientes grupos institucionales: Administración Central, Instituciones Descentralizadas sin Fines Empresariales, Entidades de Seguridad Social, Prefecturas Departamentales, Gobiernos Municipales, Empresas Públicas No Financieras e Instituciones Públicas Financieras Bancarias y no Bancarias.
+- Que el Ministerio de Hacienda como autoridad fiscal y órgano rector de los Sistemas de Administración, tiene la responsabilidad de agregar y consolidar el Presupuesto General de la Nación, en cuyo contexto aprueba mediante Resolución Ministerial expresa, los Clasificadores Presupuestarios y las Directrices de Formulación Presupuestaria para cada período fiscal, que deben utilizarse por cada entidad pública en la elaboración de su proyecto de presupuesto.
+- Que el Artículo 60 del Decreto Supremo Nº 21060 de 29 de agosto de 1985, establece la escala porcentual de aplicación del bono de antigüedad aplicable a todos s sectores laborales.
+- Que el Decreto Supremo Nº 21137 de 30 de noviembre de 1985 determina que el bono de antigüedad a que se refiere el Artículo 60 del Decreto Supremo Nº 21060, se aplicará sobre el salario mínimo nacional.
+- Que el Decreto Supremo Nº 23474 de 20 de abril de 1993, amplia la base de cálculo para el pago del bono de antigüedad a tres salarios para las empresas productivas del sector público y privado.
+- Que el Decreto Supremo Nº 24468 de 14 de enero de 1997, ratifica la base de cálculo para el pago del bono de antigüedad, sobre tres salarios mínimos nacionales para las empresas públicas no financieras.
+- Que para los efectos pertinentes, es necesario especificar diferenciar a las empresas públicas no financieras beneficiarias del resto de entidades públicas, para la utilización de la base de cálculo para el pago del bono de antigüedad.
+EN CONSEJO DE MINISTROS,
+DECRETA:
