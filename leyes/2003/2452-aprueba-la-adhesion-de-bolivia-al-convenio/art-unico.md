@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con la atribución conferida por el 59°, numeral 12), de la Constitución Política del Estado, se aprueba la de Bolivia al Convenio Internacional sobre el Sistema Armonizado de Designación y Codificación de las Mercancías, adoptado el 14 de junio de 1983, y al Protocolo de Enmienda al Convenio Internacional sobre el Sistema Armonizado de Designación y Codificación de las Mercancías, adoptado el 24 de junio de 1983, en Bruselas, Bélgica.
