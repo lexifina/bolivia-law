@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Relaciones Exteriores y Culto, Interior Migración y Justicia, Finanzas, Asuntos Campesinos y Agropecuarios, Previsión Social y Salud Publica e Informaciones, quedan encargados de la ejecución y cumplimiento de este decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veintiún días del mes de noviembre de mil novecientos ochenta y nueve años.
+Fdo. JAIME PAZ ZAMORA, Carlos Iturralde Ballivian, Guillermo Capobianco Ribera, Gustavo Fernández Saavedra, David Blanco Zabala, Enrique García Rodriguez, Mariano Baptista Gumucio, Willy Vargas Vacaflor, Guido Céspedes Argandoña, Oscar Zamora Medinacelli, Guillermo Cuentas Min. Previsión Social y S. P. a. i., Walter Soriano Lea Plaza, Mauro Bertero Gutierrez, Angel Zannier Claros, Elena Velasco de Urresti, Manfredo Kempff Suárez, Luis Gonzales Q., Guillermo Fortún S.
