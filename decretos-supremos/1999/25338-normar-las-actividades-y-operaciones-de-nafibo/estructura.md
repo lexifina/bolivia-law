@@ -1,0 +1,10 @@
+# Estructura
+Capítulo I: Disposiciones generales  [Artículo 1]
+Capítulo II: Administracion de recursos del estado con destino a las microfinanzas  [Artículo 2]
+Capítulo III: Del FONDESIF  [Artículo 5]
+  Sección I: Creacion, objeto y recursos  [Artículo 5]
+  Sección II: Fondo de Microcredito  [Artículo 10]
+  Sección III: Fortalecimiento financiero  [Artículo 16]
+  Sección IV: Seguimiento y control  [Artículo 21]
+  Sección V: Seguimiento de los convenios  [Artículo 22]
+  Sección VI: Organizacion y reglamento  [Artículo 23]
