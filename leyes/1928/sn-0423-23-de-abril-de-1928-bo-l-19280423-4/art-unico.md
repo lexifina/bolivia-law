@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En tanto que el precio del estaño se mantenga a una cotización inferior a £. 280 la tonelada, se reduce en un 50% las partidas siguientes del Arancel de Aduanas. Nº 296, fulminantes o detonadores, mechas o guías que no sean para armas de fuego. Nº 296, pólvora gruesa, dinamita y explosivos en general para usos industriales, agrícolas y mineros. Nº 551, madera ordinaria sin cepillar Nº 131, parafina y otras ceras minerales en pasta, bloques u otras formas crudas y brutas. Nº 129, nafta para tractores, autos y autocamiones.
