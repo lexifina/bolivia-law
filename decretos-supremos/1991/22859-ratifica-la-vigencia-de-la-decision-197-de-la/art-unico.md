@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Hallándose aprobado el Acuerdo de Integración Subregional Andina, firmado por plenipotenciarios de los gobiernos de Bolivia, Colombia, Chile, Ecuador y Perú, en Bogotá, el 26 de mayo de 1969, se ratifica la vigencia de la decisión 197 de la Comisión del Acuerdo de Cartagena, denominada “Norma y programa subregional sobre Tecnología, Higiene e Inspección Sanitaria del Comercio de Ganado bovino para beneficio, mataderos y comercio de carne bovina”, adoptada en Lima, Perú, el 25 de noviembre de 1983.
