@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Complementándose el artículo 6 del Decreto Supremo Nº 23035 de 23 de enero de 1992, exímese al Ministerio de Finanzas del pago del 0.5% sobre el valor CIF para AADAA y el 2% de servicios prestados acumulados, correspondiente a todas las importaciones de pasaportes y máquinas plastificadoras en caliente para la impresión final de pasaportes, internados o por internarse al país, con destino exclusivo al Ministerio de Finanzas, dentro el marco del acuerdo de cooperación boliviano español de 20 de septiembre de 1991.
