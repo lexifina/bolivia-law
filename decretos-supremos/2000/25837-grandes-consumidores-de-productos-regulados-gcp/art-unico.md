@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- (Homologación) Homológase el contrato y todos sus anexos suscrito entre Yacimientos Petrolíferos Fiscales Bolivianos (YPFB), las empresas productoras de petróleo Empresa Petrolera Andina S. A., Empresa Petrolera Chaco S. A., Maxus Bolivia Inc., Tesoro Bolivian Petroleum Company, Perez Companc S. A. Sucursal Bolivia y BHP Boliviana de Petróleo, Inc. y la Empresa Boliviana de Refinación S. A. de fecha 7 de julio de 2000, que forman parte integrante e inseparable del presente Decreto Supremo.
