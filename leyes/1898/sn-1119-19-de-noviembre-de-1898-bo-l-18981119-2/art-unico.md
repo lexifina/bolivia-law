@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El remate del impuesto sobre extracción de coca de los Yungas de Cochabamba, se hará ante las juntas de propietarios de que habla el artículo 2° de la ley de 11 de Septiembre de 1897, asistidas por la Mesa de Almonedas de las respectivas juntas municipales. Siendo de carácter departamental las mencionadas rentas, esta disposición, no importa adjudicarlas de una manera definitiva á las juntas de propietarios ni á las municipales.
