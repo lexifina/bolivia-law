@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Modifícase el artículo 3o. del Decreto Supremo Nº 22866 de 15 de julio de 1991 disponiendo que la Presidencia del Consejo de Administración del Fondo Nacional de Desarrollo Alternativo del Fondo Nacional de Desarrollo Alternativo “FONADAL” será ejercida por el Ministro de Asesores Campesinos y Agropecuarios, en ausencia o por delegación del Presidente de la República.
