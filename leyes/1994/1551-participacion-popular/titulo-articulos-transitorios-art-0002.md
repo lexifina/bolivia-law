@@ -1,0 +1,5 @@
+# Título: Artículos Transitorios, Artículo 2
+Artículo 2°.- (Transferencia de Obras y Proyectos)
+I. Las obras de competencia municipal que se estuviesen realizando por las Corporaciones Regionales de Desarrollo, serán transferidas a los Gobiernos Municipales, junto con el financiamiento internacional y los pasivos de la parte de la obra o el proyecto a ejecutarse si lo hubiere.
+II. Los proyectos y obras de las Corporaciones Regionales de Desarrollo, que por razones técnicas y/o financieras calificadas por el sistema nacional de Inversión Pública, no pudieran ser transferidas a los municipios, se mantendrán bajo la responsabilidad de aquellas, con el fin de evitar desfases en su ejecución.
+III. Los proyectos de las Corporaciones Regionales de Desarrollo, que se encuentran en fase de aprobación por el Fondo Nacional de Desarrollo Regional y sena de competencia municipal, serán objeto de concertación entre los Gobiernos Municipales y las Corporaciones para determinar la modalidad de ejecución y participación técnico-financiera de ambas instituciones. En estos casos, los municipios tendrán la prioridad para definir su participación.

@@ -1,0 +1,13 @@
+# Estructura
+Título I: De la Participación Popular  [Artículo 1]
+  Capítulo I: Del alcance de la Participación Popular  [Artículo 1]
+  Capítulo II: De los sujetos de la Participación Popular  [Artículo 3]
+Título II: De los Gobiernos Municipales  [Artículo 12]
+  Capítulo Único: De los Gobiernos Municipales  [Artículo 12]
+Título III: De los recursos de la Participación Popular  [Artículo 19]
+  Capítulo Único  [Artículo 19]
+Título IV: La administración pública y la Participación Popular  [Artículo 25]
+  Capítulo I: Poder Ejecutivo  [Artículo 25]
+  Capítulo II: Corporaciones Regionales de Desarrollo  [Artículo 28]
+  Capítulo III: Instituciones Ejecutoras  [Artículo 32]
+Título: Artículos Transitorios  [Título: Artículos Transitorios, Artículo 1]
