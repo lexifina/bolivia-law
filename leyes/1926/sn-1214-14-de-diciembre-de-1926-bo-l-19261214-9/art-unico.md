@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Practicada que sea la liquidación del crédito que el Estado tiene con Enrique Schnack por concepto de traslación de cañería Mannesmann a la ciudad de Santa Cruz, se autoriza al Poder Ejecutivo abone el saldo en tierras baldías en la región del oriente boliviano, a razón de veinte centavos por hectárea de acuerdo con todas las condiciones determinadas en la ley de tierras y sus relativas de colonización.
