@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se reconocen á nombre de la Nacion los eminentes servicios prestados por el Ejército Nacional al sosten del órden y al afianzamiento de las instituciones; y en premio de su lealtad y valor se otorga á todos los Señores Jenerales, Jefes y Oficiales, y a cada uno de los individuos de tropa un escudo de honor, cuya forma, leyenda y dimensiones señalará el Poder Ejecutivo.

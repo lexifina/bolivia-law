@@ -1,0 +1,6 @@
+# Encabezado
+MARIANO MELGAREJO
+PRESIDENTE PROVISORIO DE LA REPÚBLICA.
+Se acuerda un escudo de honor al Ejército Nacional.
+LA ASAMBLEA NACIONAL CONSTITUYENTE.
+DECRETA:
