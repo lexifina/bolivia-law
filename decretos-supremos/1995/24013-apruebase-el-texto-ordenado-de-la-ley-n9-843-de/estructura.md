@@ -1,0 +1,11 @@
+# Estructura
+Anexo I: Decreto Supremo Nº 24013  [fin]
+Anexo II: Impuesto a las salidas aereas al exterior  [fin]
+Impuesto a las salidas aereas al exterior  [fin]
+Impuesto municipal a las transferencias de inmuebles y vehículos automotores  [fin]
+Impuesto especial a los hidrocarburos y sus derivados  [fin]
+Objeto  [fin]
+Sujetos pasivos  [fin]
+Nacimiento del hecho imponible  [fin]
+Determinacion del impuesto  [fin]
+Liquidacion y forma de pago  [fin]
