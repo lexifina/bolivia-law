@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El Comité Pro IV Centenario de la Fundación de la ciudad de Potosí y el Estado por intermedio del Ministerio de Economía, adquirirán para la Casa Nacional de la Moneda de dicha ciudad, las colecciones de minerales de Manuel Meneses y Juan P. Raimondeau, contribuyendo con un cincuenta por ciento (50%) cada una de las entidades nombradas, previo justiprecio o avalúo pericial.
