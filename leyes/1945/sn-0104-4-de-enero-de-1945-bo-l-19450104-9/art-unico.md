@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Reconócense como leyes del Estado los decretos números 135 y 246 de 30 de abril de 1943 y 28 de agosto de 1943, relativos a la Junta de Defensa Económica de Bolivia; y los decretos leyes números 41 y 82 de 10 de febrero de 1944 y 31 de marzo de 1944, referentes a la expropiación de las empresas comerciales e industriales pertenecientes a súbditos de las Potencias del Eje.
