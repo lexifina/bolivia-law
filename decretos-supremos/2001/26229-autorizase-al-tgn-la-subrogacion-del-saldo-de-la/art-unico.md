@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase al Tesoro General de la Nación la subrogación del saldo de la deuda existente entre la Corporación Minera de Bolivia y la Universidad Juan Misael Saracho de Tarija, por la transferencia de un Laboratorio de Impregnación de la Madera marca OSMOSE efectuada en fecha 30 de abril de 1993 en virtud del Decreto Supremo Nº 23362 de 16 de diciembre de 1992, dentro el marco del Convenio suscrito el 19 de febrero de 2001, previa conciliación de deudas a través del Servicio Nacional de Patrimonio del Estado (SENAPE).
