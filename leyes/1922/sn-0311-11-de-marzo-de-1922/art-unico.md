@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Vótase un crédito extraordinario de tres mil bolivianos, para los trabajos de defensivos y para atender a los damnificados del pueblo de Arque en el desborde del río del mismo nombre, ocurrido el 12 del mes corriente. Dicha suma se consignará en el Presupuesto Nacional de la presente gestión, relativo al servicio de Fomento. Su revisión se hará por una Junta compuesta del Subprefecto, el Presidente de la Junta Municipal y dos vecinos, bajo la supervigilancia del Prefecto del Departamento.
