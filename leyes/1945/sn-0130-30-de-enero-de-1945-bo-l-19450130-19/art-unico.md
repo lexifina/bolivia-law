@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Con cargo al párrafo de Obligaciones del Estado, y a partir del año 1945, reconócese la pensión de tres mil bolivianos (Bs. 3.000.-- ) mensuales en favor de las menores Sonia Lila y Edda Luz Barriga Larrazábal, ex-combatiente de la guerra del Chaco y meritorio defensor de Boquerón, fallecido a consecuencia de enfermedad adquirida en dicha campaña. Esta pensión tiene fines educativos y se suspenderá cuando las beneficiarias lleguen a la mayoridad.
