@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Finanzas, queda encargado del ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veintiséis días del mes de septiembre de mil novecientos ochenta y nueve años.
+Fdo. JAIME PAZ ZAMORA, Javier Murillo de la Rocha, Min. RR. EE. y Culto a. i., Guillermo Capobianco Rivera, Héctor Ormachea Peñaranda, Mario Catacora Landivar, Min. Ministro de la Presidencia a. i., David Blanco Zabala, Enrique García Rodríguez, Mariano Baptista Gumucio, Willy Vargas Vacaflor, Guido Céspedes Argandoña, Oscar Zamora Medinacelli, Guillermo Cuentas Yañez, Min. Previsión Social y Salud P. a. i., Walter Soriano Lea Plaza, Angel Zannier Claros, Mauro Bertero Gutierréz, Manfredo Kempff Suárez, Enrique Prada Abasto, Luís Gonzáles Quintanilla, Guillermo Fortún Suárez.
