@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Banco del Estado contratar por invitación directa los servicios de cualquiera de las agencias especializadas autorizadas por el Gobierno nacional, para asesorar y procesar la venta y consiguiente privatización de sus hoteles La Paz (ex Sheraton) y Crillon, mediante licitación internacional, de conformidad con la resolución 115-91 de 4 de octubre de 1991 de su directorio.
