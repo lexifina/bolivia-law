@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Ratificar la autorización al Ministerio de Hacienda, contenida en el artículo 1 del Decreto Supremo Nº 24735 de 31 de julio de 1997, aclarando que la numeración 1951 corresponde a la dirección del inmueble consignado en la documentación legal y registros reales, mientras que la numeración 1959 pertenece a la exposición física que presenta el frontis del mismo inmueble.
