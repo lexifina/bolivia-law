@@ -1,0 +1,10 @@
+# Estructura
+  Capítulo I: Disposiciones generales  [Artículo 1]
+  Capítulo II: De la Organizacion del Registro de Identificacion Nacional  [Artículo 6]
+    Sección I: Estructura y organizacion  [Artículo 6]
+    Sección II: Nivel Directivo  [Artículo 7]
+      Subsección UNICA: Del Directorio  [Artículo 7]
+    Sección III: Nivel Ejecutivo  [Artículo 12]
+      Subsección UNICA: De la Direccion Ejecutiva  [Artículo 12]
+  Capítulo IV: Regimen economico financiero  [Artículo 15]
+Parte Final: Disposiciones transitorias  [Artículo final 1]
