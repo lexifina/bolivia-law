@@ -1,0 +1,13 @@
+# Encabezado
+CARLOS D. MESA GISBERT
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que en fecha 9 de diciembre de 2003 se suscribió entre la República de Bolivia y la Corporación Andina de Fomento (CAF), el contrato de préstamo por la suma de hasta CINCUENTA Y CINCO MILLONES 00/100 DOLARES AMERICANOS (US$ 55.000.000,00), destinados a financiar el Programa de Infraestructura Periurbana, Rural, Gas y Protección Social.
+- Que mediante Decreto Supremo Nº 27271 de 5 de diciembre de 2003, el Poder Ejecutivo autorizó al Ministro de Desarrollo Económico a suscribir en representación de la República de Bolivia, el respectivo Contrato de Préstamo.
+- Que por Ley Nº 2598 del 18 de diciembre de 2003, el Honorable Congreso Nacional aprobó el Contrato de Préstamo para el financiamiento del Programa de Infraestructura Periurbana, Rural, Gas y Protección Social. Cumpliendo con lo dispuesto por el inciso 5to. del Artículo 59 de la Constitución Política del Estado, requisito con el cual las obligaciones contraídas bajo dicho Contrato adquieren la vigencia y exigibilidad requerida por el Artículo antes citado y por el inciso (a) de la Cláusula 5ta Condiciones Previas a los Desembolsos del Anexo A del Contrato de Préstamo referido.
+- Que el Decreto Supremo Nº 27230 de 31 de octubre de 2003, en el Capítulo VII, Artículo 14, Parágrafo I, establece que la representación titular de la República ante organismos financieros internacionales, en particular el Banco Mundial, el Banco Interamericano de Desarrollo, la Corporación Andina de Fomento, el Fondo Financiero para la Cuenca del Plata y otros de igual naturaleza será ejercida por el Ministerio de Desarrollo Económico, y la representación alterna será ejercida por el Ministro de Hacienda, salvo los casos en que se determine expresamente.
+- Que el artículo 8 de la Decreto Supremo Nº 27327 de fecha 31 de enero de 2004 determina que independientemente de las fuentes de financiamiento, se establece la reducción de 10% para la partida 25200 “Estudios e Investigaciones”, 25800 “ Estudios e investigaciones para Proyectos de Inversión” y 46200 “Estudios y Proyectos de Inversión para Construcciones de Bienes de Dominio Público” del PGN aprobado para la gestión 2004. Cualquier incremento en estas partidas de gasto, deberá ser aprobado mediante Decreto Supremo.
+- Que para alcanzar las metas nacionales planteadas en la nueva política económica es necesario incrementar la inversión pública.
+- Que para la contratación de servicios de consultarías individuales se debe de tener en cuenta los niveles de remuneración dispuestos por el artículo 3 de la Ley Nº 2627 del Presupuesto General de la Nación Gestión 2004.
+EN CONSEJO DE GABINETE,
+DECRETA:
