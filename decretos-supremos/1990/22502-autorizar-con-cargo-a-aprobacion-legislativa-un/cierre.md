@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de la Presidencia de la República, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los once días del mes de mayo de mil novecientos noventa años.
+Fdo. LUIS OSSIO SANJINES PRESIDENTE CONSTITUCIONAL INTERINO DE LA REPUBLICA, Javier Murillo de la Rocha Min. RR. EE. y Culto a. i., Guillermo Capobianco Ribera, Mario Catacora Landivar Min. de la Presidencia de la República a. i., Héctor Ormachea Peñaranda, David Blanco Zabala, Enrique García Rodríguez, Mariano Baptista Gumucio, Willy Vargas Vacaflor, Guido Céspedes Argandoña, Oscar Zamora Medinacelli, Edgar Pozo Valdivia Min. Previsión Social y Salud Pública a. i., Wálter Soriano Lea Plaza, Mauro Bertero Gutiérrez, Fernando Rodríguez Min. Energía e Hidrocarburos a. i., Elena Velasco de Urresti, Manfredo Kempff Suárez, Luís Gonzáles Quintanilla, Guillermo Fortún Suárez.
