@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Relaciones Exteriores y Culto así como Finanzas, quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los trece días del mes de noviembre de mil novecientos noventa años
+Fdo. LUIS OSSIO SANJINES, Presidente Constitucional Interino de la Republica, Jorge Soruco Villanueva Min. Relaciones Exteriores y Culto a. i., Guillermo Capobianco Ribera, Héctor Ormachea Peñaranda, Gustavo Fernández Saavedra, Marcelo Zalles Barriga Min. Planeamiento y Coordinación a. i., Armando Méndez Morales Min. Finanzas a. i., Guillermo Fortún Suárez, Mariano Baptista Gumucio, Willy Vargas Vacaflor, Guido Céspedes Argandoña, Oscar Zamora Medinacelli, Mario Paz Zamora, Wálter Soriano Lea Plaza, Mauro Bertero Gutiérrez, Alejandro Nowotny Vera Min. Energía e Hidrocarburos a. i., Elena Velasco de Urresti.
