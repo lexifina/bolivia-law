@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Asuntos Urbanos y Sin Cartera así como Planeamiento y Coordinación, quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veinte días del mes de noviembre de mil novecientos noventa y un años.
+Fdo. JAIME PAZ ZAMORA, Carlos Iturralde Ballivián, Carlos A. Saavedra Bruno, Gustavo Fernández Saavedra, Alberto Sainz Klinski, Jorge Landívar Roca, Samuel Doria Medina Auza, David Blanco Zabala, Edim Céspedes Cossio, Willy Vargas Vacaflor, Jorge Paz Navajas Min. Industria, Comercio y Turismo a. i., Oscar Zamora Medinacelli, Edgar Pozo Valdivia Min. Previsión Social y Salud Pública a. i., Gonzalo Valda Cárdenas, Mauro Bertero Gutiérrez, Herbert Muller Costas, Fernando Kieffer Guzmán, Mario Rueda Peña.
