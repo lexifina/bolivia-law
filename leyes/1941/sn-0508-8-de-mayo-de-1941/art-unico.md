@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se modifica los artículos únicos de las leyes de 12 de diciembre de 1914, 5 de diciembre de 1915 y 20 de noviembre de 1917, en los términos que siguen: Distrito Judicial de Santa Cruz, y provincias del Cercado, Warnes, Ñuflo de Chávez, Chiquitos y Velasco. Cuatro Jueces de Partido en la Capital con jurisdicción en la capital del Distrito y provincias nombradas. Asientos judiciales. Cuatro jueces instructores en la Capital, con jurisdicción en élla, Cercado y provincia Warnes.
