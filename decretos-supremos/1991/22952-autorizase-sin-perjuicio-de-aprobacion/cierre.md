@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Finanzas, Educación y Cultura quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los diecisiete días del mes de octubre de mil novecientos noventa y un años.
+FDO. LUIS OSSIO SANJINES PRESIDENTE CONSTITUCIONAL INTERINO DE LA REPÚBLICA, Carlos Iturralde Ballivián, Carlos A. Saavedra Bruno, Gustavo Fernández Saavedra, Alberto Sainz Klinski, Jorge Landívar Roca, Samuel Doria Medina Auza, Helga Salinas Campana Min. Finanzas a.i., Edim Céspedes Cossio, Willy Vargas Vacaflor, Leopoldo López Cossio, Oscar Zamora Medinacelli, Mario Paz Zamora, Gonzalo Valda Cárdenas, Osvaldo Antezana Vaca Diez Min. Asuntos Campesinos y Agropecuarios a.i., Herbert Muller Costas, Fernando Kieffer Guzmán, Mario Rueda Peña.
