@@ -1,0 +1,4 @@
+# Cierre
+Los Señores Ministros de Estado en los despachos de Relaciones Exteriores y Culto, Presidencia, Desarrollo Económico, Hacienda, Desarrollo Sostenible y Planificación, Agricultura Ganadería y Desarrollo Rural quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz a los dos días del mes de junio de mil novecientos noventa y ocho años.
+FDO. HUGO BANZER SUAREZ, Javier Murillo de la Rocha, Carlos Iturralde Ballivián, Guido Náyar Parada, Fernando Kieffer Guzmán, Edgar Millares Ardaya, Ana María Cortéz de Soriano, Ivo Kuljis Futchner. Amalia Anaya Jaldin, MINISTRO INTERINO DE EDUCACION, CULTURA Y DEPORTES, Tonchy Marinkovic Uzqueda , Leopoldo López Cossio, Luis Freddy Conde López, Erick Reyes Villa Bacigalupi, Jorge Crespo Velasco. Javier Escobar Salguero.
