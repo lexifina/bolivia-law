@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De acuerdo con el Artículo 59° inc. 2) de la Constitución Política del Estado, aprobar y ratificar el acuerdo internacional denominado “Acta Constitutiva del Centro de Formación para la Integración Regional” (CEFIR), suscrito por los Ministros de Relaciones Exteriores de los países miembros del Grupo de Río, en la ciudad de Río de Janeiro - Brasil, el 27 de junio de 1999.
