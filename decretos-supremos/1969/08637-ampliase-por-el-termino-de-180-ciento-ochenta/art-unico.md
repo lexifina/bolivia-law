@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Amplíase por el término de 180 (ciento ochenta) días, los beneficios del Decreto Supremo Nº 08357, de 22 de mayo de 1968, para la importación de 15 (quince) unidades jeeps destinados al servicio público, debiendo efectuarse el pago de gravámenes aduaneros bajo el sistema de pago diferido, y las mismas condiciones y términos contenidos en el Decreto Supremo ya citado.
