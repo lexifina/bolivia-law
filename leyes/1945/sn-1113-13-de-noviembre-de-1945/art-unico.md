@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.- Con objeto de incrementar los fondos del Tesoro Universitario de Oruro, se crean los siguientes gravámenes:
+a) Un boliviano y cincuenta centavos de recargo en los pasajes de primera y segunda clase, respectivamente, que se expendan en las Estaciones de Ferrocarril que quedan dentro del Departamento de Oruro. Las Empresas de Ferrocarril quedan encargadas del cobro de este recargo para entregarlo mensualmente al Tesoro Universitario.
+b) El tres por ciento sobre el monto bruto de todos los sueldos que se pagan en el Departamento de Oruro en moneda extranjera, calculado sobre el equivalente en moneda nacional y al cambio oficial, tomando como base las declaraciones de la renta personal. Las Empresas y Patronos serán los agentes de retención encargados de remitir mensualmente lo recaudado para el Tesoro Universitario.
