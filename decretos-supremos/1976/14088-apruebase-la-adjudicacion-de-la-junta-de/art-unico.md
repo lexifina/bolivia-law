@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase la adjudicación efectuada por la Junta de Almonedas del Consejo Nacional de Vivienda en fecha 2 de agosto de 1976 para la adquisición del inmueble situado en la ciudad de Trinidad del Departamento del Beni de propiedad de Ruber Velasco Parada con una superficie de 1.033.44 m2. por el valor de novecientos mil Pesos Bolivianos ($b.700.000.-) y se autoriza la suscripción del contrato con intervención de la Contraloría Departamental el Fiscal del Distrito, el personero legal de CONAVI y el vendedor del inmueble.
