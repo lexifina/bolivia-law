@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Los fondos creados por ley de 11 de enero de 1927, para atender el servicio de intereses y amortización del empréstito de un millón quinientos mil bolivianos (Bs. 1.500.000.-- ), destinado a la construcción del camino de automóviles de la ciudad de Sorata, capital de la provincia Larecaja, al cantón Mapirí, se depositarán en cuenta especial, en el Banco de la Nación Boliviana a la orden de la Dirección General de Obras Públicas.
