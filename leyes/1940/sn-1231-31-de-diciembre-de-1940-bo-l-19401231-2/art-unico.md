@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se modifica el caso e), del artículo 7° de la ley de 29 de septiembre de 1932, en los siguientes términos: “e).- Para nombrar a los Vocales de las Cortes de Distrito, previa terna del Senado Nacional; a los Jueces de Partido e Instructores, a propuesta en terna de la Corte de Distrito, así como a los Registradores de Derechos Reales y Notarios de Fé Pública. Las Cortes de Distrito, nombrarán a los Jueces Parroquiales, mediante terna de los Jueces Instructores.”
