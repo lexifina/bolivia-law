@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Con cargo al Servicio de Obligaciones del Estado del Presupuesto Nacional, se fija la pensión mensual de Bs. 6.000.-- (seis mil bolivianos) para la viuda e hijos del que fué Mayor de Carabineros José Dominguez Medina; igualmente se fija la pensión mensual de Bs. 6.000.-- (seis mil bolivianos) para la esposa e hijos del que fué Teniente de Carabineros Javier Zeballos Paredes, ambos muertos en defensa de la Constitución y de la Democracia.
