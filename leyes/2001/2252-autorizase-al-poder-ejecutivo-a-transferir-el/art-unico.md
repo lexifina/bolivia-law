@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con la atribución conferida por el Artículo 59°, numeral 7° de la Constitución Política del Estado, autorízase al Poder Ejecutivo, a transferir, a título gratuito, el fundo rústico “EL CUPESI”, de propiedad de Y.P.F.B., ubicado en la Provincia Andrés Ibáñez del Departamento de Santa Cruz, a favor de la Universidad Autónoma “Gabriel René Moreno” de la ciudad de Santa Cruz de la Sierra, para su venta y el pago de pasivos adeudados al Seguro Universitario y Administradoras de Fondos de Pensiones.
