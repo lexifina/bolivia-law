@@ -1,0 +1,14 @@
+# Encabezado
+JAIME PAZ ZAMORA
+PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+CONSIDERANDO:
+- La Ley de 11 de abril de 1900 que en su Artículo Primero dispone el levantamiento del Plano Catastral Minero de la República;
+- Que, la Ley de 5 de diciembre de 1917 y los Artículos 18, 19 y 20 del Código de Minería, elevado a rango de Ley de la República mediante Ley Nº 1243 de 11 de abril de 1991, facultan al Poder Ejecutivo a la declaratoria de reserva fiscal de determinadas zonas del territorio nacional para la ejecución de catastros mineros;
+- Que, el Artículo 378 del Código de Minería vigente crea el Servicio Nacional de Catastro Minero como institución descentralizada del Ministerio de Minería y Metalurgia, con personalidad jurídica propia y autonomía de gestión; con el objetivo de levantar el catastro minero a nivel nacional y el de establecer los límites de las concesiones mineras; disponiendo además que el Poder Ejecutivo reglamente sus funciones, atribuciones y actividades;
+- Que, en cumplimiento de los Artículos 367 y 368 del Código de Minería, que disponen que las funciones de orden técnico de apoyo a la judicatura minera corresponden al Ministerio de Minería y Metalurgia; el Artículo Tercero de la Ley Nº 1243 que dispone su reglamentación; y la Ley Nº 1129 de 19 de enero de 1990 que aprueba el Plan Maestro de Reestructuración y Fortalecimiento de la Organización Administrativa del Sector de Servicios de la Minería Estatal; ha sido necesario incorporar en la estructura técnico-administrativa del Servicio Nacional de Catastro Minero a los servicios técnicos de apoyo a la judicatura minera dispuestos por los Artículos 367 y siguientes del Código de Minería;
+- Que, el Decreto Supremo Nº 22877 de 19 de julio de 1991 dispone en su Artículo 27 que el Servicio Nacional de Catastro Minero, tiene como base de su régimen económico-financiero, los aportes del Tesoro General de la Nación; los recursos propios de prestación de servicios y la captación de ayuda técnica-económica de organismos internacionales y gobiernos extranjeros, previo el cumplimiento de los requisitos legales pertinentes;
+- Que, la Ley Nº 1178 de 20 de julio de 1990, conocida como “Ley SAFCO”, es la que regula los sistemas de administración y control de los recursos del Servicio Nacional de Catastro Minero;
+- Que, la Ley de Organización Judicial, puesta en vigencia mediante Ley Nº 1455 de 18 de febrero de 1993, ha incorporado al Poder Judicial, a la Corte Nacional de Minería y las Superintendencias de Minas;
+- Que, con el presente Decreto Supremo Reglamentario, el Gobierno Nacional, implementa y pone en ejecución las leyes mineras aprobadas por el H. Congreso Nacional, y adecúa al régimen jurídico del Código de Minería vigente, la Ley de 16 de noviembre de 1911 y su Decreto Supremo Reglamentario de 2 de mayo de 1912, creando así las condiciones necesarias para el desenvolvimiento y reactivación de la minería en general.
+EN CONSEJO DE MINISTROS,
+DECRETA:

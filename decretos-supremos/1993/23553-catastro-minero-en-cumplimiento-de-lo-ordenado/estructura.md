@@ -1,0 +1,10 @@
+# Estructura
+Título I  [Artículo 1]
+  Capítulo I: Disposiciones generales  [Artículo 1]
+  Capítulo II: De la creacion, regimen juridico y domicilio  [Artículo 5]
+  Capítulo III: Funciones y atribuciones  [Artículo 8]
+  Capítulo IV: De la organizacion  [Artículo 9]
+Título II  [Artículo 13]
+  Capítulo i: De las operaciones catastrales  [Artículo 13]
+  Capítulo II: Del plano catastral del distrito minero y su aprobacion  [Artículo 24]
+  Capítulo III: Disposiciones especiales  [Artículo 28]
