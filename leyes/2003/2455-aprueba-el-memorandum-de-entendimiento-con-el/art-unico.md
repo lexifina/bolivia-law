@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con la atribución conferida por el Artículo 59°, numeral 12), de la Constitución Política del Estado, se aprueba el “Memorándum de Entendimiento entre el Gobierno de la República de Bolivia y el Gobierno de la República del Paraguay, sobre Intercambio de Informaciones Relativas al Lavado de Activos”, suscrito el 12 de marzo de 2002, en Asunción Paraguay.
