@@ -1,0 +1,10 @@
+# Estructura
+Capítulo I: Disposlciones generales  [Artículo 1]
+Capítulo II: Requisitos para el ejercicio profesional del Ingeniero Agronomo  [Artículo 7]
+Capítulo III: De los deberes y derechos del ingeniero agronomo  [Artículo 12]
+Capítulo IV: De la prestación de servicios profesionales  [Artículo 16]
+Capítulo V: De las funciones especificas del profesional Ingeniero Agronomo  [Artículo 32]
+Capítulo VI: Del Colegio de Ingenieros Agronomos de Bolivia  [Artículo 33]
+Capítulo VII: De los Colegios Departamentales de Ingenieros Agronomos de Bolivia  [Artículo 40]
+Capítulo VIII: De la etica profesional  [Artículo 42]
+Capítulo IX: Disposiciones complementarias y transitorias  [Artículo 43]
