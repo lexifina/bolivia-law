@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Destínase en su totalidad el impuesto de la sucesión indirecta del que fué Presbítero Salvador Cueto a las siguientes obras: el 50% par la construcción de piletas en Betanzos, capital de la provincia Cornelio Saavedra del Departamento de Potosí, igual porcentaje para la instalación de luz eléctrica en la Villa de Puna, capital de la provincia Linares del mismo departamento.
