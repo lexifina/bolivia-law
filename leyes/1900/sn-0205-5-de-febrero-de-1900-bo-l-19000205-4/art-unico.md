@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se mantiene con carácter provisional el Reglamento de Elecciones dictado por la Suprema Junta de Gobierno el 8 de mayo de 1899, así como las disposiciones que le son conexas, autorizándose al Poder Ejecutivo para su complementación conforme al Reglamento de 20 de Diciembre de 1800, en cuanto se refiere a la elección del Presidente, Vice-presidentes, Senadores y Diputados.
