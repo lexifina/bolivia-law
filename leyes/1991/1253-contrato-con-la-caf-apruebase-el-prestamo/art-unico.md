@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al artículo 59°, atribución 5º de la Constitución Política del Estado, apruébase el Contrato de Préstamo, suscrito entre la República de Bolivia y la Corporación Andina de Fomento (CAF), el día 27 de marzo de 1991, en la ciudad de La Paz, Bolivia, por la suma de hasta CINCUENTA MILLONES QUINIENTOS SESENTA MIL DOLARES AMERICANOS ($us. 50.560.000.-), destinados a financiar el Programa de Generación, Transmisión y distribución de Energía eléctrica a ser ejecutado por ENDE.
