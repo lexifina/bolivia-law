@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Ratifícase la CONVENCION SOBRE DEFENSA DEL PATRIMONIO ARQUEOLOGICO, HISTORICO Y ARTISTICO DE LAS NACIONES AMERICANAS O CONVENCION DE SAN SALVADOR, aprobada el 16 de junio de 1976 en el Sexto Período Ordinario de Sesiones de la Asamblea General de la O.E.A., realizada en Santiago de Chile, y suscrito por la delegación boliviana en Washington el 18 de junio de 1980.
