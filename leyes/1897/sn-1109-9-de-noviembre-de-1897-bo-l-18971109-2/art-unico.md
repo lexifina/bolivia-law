@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Adjudícase á la Institución Salesiana, encargada de la dirección de los Colegios de Artes y Oficios de la República, los terrenos y edificios que ocupa en esta Capital y en la ciudad de La Paz, no pudiendo hipotecarlos, transferirlos ni darles otra aplicación el Estado ni la Institución á otras personas, corporaciones ú objeto ajeno á la educación del pueblo. En caso que la Institución dejase el país, los edificios que el Estado los adjudica, volverán á su dominio.
