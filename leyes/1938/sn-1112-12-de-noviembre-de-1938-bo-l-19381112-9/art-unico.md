@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se consolida en favor del Tesoro Municipal de La Paz, la suma de Bs. 56,192.77, procedente del recargo de gravamen a las propiedades urbanas conforme a la ley de 27 de abril de 1928, destinados a la facción de nuevos padrones catastrales y que no fueron efectuados por la Comisión Fiscal Permanente, cuya labor de catastración fue realizada por la Municipalidad de La Paz.
