@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Las partidas que por la suma de nueve mil bolivianos se hallan consignadas bajo los items 1o., 3o., 4o., 5o. y 8o., del párrafo 1o., capítulo 3°, servicio del Culto, del Presupuesto departamental del Beni, de la presente gestión, se invertirán por esta vez en los gastos de movilización de padres franciscanos destinados a las parroquias de la Vicaría Apostólica de dicho departamento.
