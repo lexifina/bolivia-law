@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- La construcción de la línea telegráfica San Ignacio de Velasco-San Miguel-San Rafael- Turuguapaz, que se votó conforme al artículo 1º de la ley de 29 de abril de 1941, se sustituye con la instalación de dos estaciones radiotelegráficas y radiotelefónicas, una en la capital de dicha provincia y otra en el Barrazón de Piso Firme (Río Paraguá). En el Presupuesto Nacional de 1944 se consignará el personal y la dotación correspondientes.
