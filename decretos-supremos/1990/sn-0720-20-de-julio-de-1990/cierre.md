@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en sus respectivos despachos quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veinte días del mes de septiembre de mil novecientos noventa años.
+Fdo. JAIME PAZ ZAMORA, Javier Murillo de la Rocha Min. RR. EE. y Culto a. i., Guillermo Capobianco Ribera, Héctor Ormachea Peñaranda, Mario Catacora Landívar Min. Presidencia República a. i., Enrique García Rodríguez, Helga Salinas C. Min. Finanzas a. i., Guillermo Fortún Suárez, Mariano Baptista Gumucio, Willy Vargas Vacaflor, Oscar Daza Márquez Min. Industria, Comercio y Turismo a. i., Oscar Zamora Medinacelli, Mario Paz Zamora, Wálter Soriano Lea Plaza, Mauro Bertero Gutiérrez, Angel Zannier Claros, Elena Velasco de Urresti.
