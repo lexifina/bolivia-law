@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se interpreta el artículo 1° de la ley de empleados de comercio y otras industrias, de 21 de noviembre del año de 1924, en el sentido de que la denominación "y otras industrias" comprenderá a los empleados de minas y a los de oficina sujetos a sueldo mensual en las empresas ferroviarias dependientes del Estado y a los que trabajan en empresas ferroviarias particulares.
