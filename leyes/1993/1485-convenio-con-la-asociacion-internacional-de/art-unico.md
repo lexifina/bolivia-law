@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59°, atribución 5º de la Constitución Política del Estado, apruébase el Convenio de Crédito (Enmienda Nº 1), suscrito entre la República de Bolivia y la Asociación Internacional de Fomento (AIF), el día 16 de abril de 1992, en el Distrito de Columbia, Estados Unidos de América, por la suma de hasta SIETE MILLONES NOVECIENTOS MIL DERECHOS ESPECIALES DE Giro (DEG. 7.900.000) destinados a continuar financiando el Programa de Ajuste Estructural.
