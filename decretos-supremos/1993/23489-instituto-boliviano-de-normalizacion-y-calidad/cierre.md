@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el despacho de Exportaciones y Competitividad Económica queda encargado de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veinte y nueve días del mes de abril de mil novecientos noventa y tres años.
+Fdo. JAIME PAZ ZAMORA, Roberto Pacheco Hertzog Min. RR. EE. y Culto a. i., Carlos Saavedra Bruno., Lauro Ocampo Carrasco Min. Presidencia de la República a. i., Alberto Saenz Klinsky, Roberto Peña Rodriguez, Samuel Doria Medina Auza, Pablo Zegarra Arana, Emma Navajas de Alandia, Carlos Aponte Pinto, Luís F. Campero Prudencio, Eusebio Gironda Cabrera, Guillermo Cuentas Yáñez Min. Prev. Social y Salud Pública a. i., Alvaro Rejas Villarroel, Francisco Zannier Valenzuela Min. AA. CC. y Agropecuarios a. i., Herbert Muller Costas, Germán Velasco Cortéz, José Luis Lupo Flores.
