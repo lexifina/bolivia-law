@@ -1,0 +1,12 @@
+# Estructura
+Título I: Disposiciones generales  [Artículo 1]
+  Capítulo I: Objeto  [Artículo 1]
+Título II: Tuiciones  [Artículo 2]
+  Capítulo I: Museo Nacional de Arte  [Artículo 2]
+  Capítulo II: Museo Nacional de Historia Natural  [Artículo 3]
+Título III: Transferencias  [Artículo 4]
+  Capítulo I: Transferencia de un Inmueble a la Confederacion Sindical de Colonizadores de Bolivia - CSCB  [Artículo 4]
+  Capítulo II: Transferencia de inmuebles a la Central Obrera Boliviana (COB)  [Artículo 7]
+Título IV: Disposiciones finales  [Artículo 10]
+  Capítulo I: Regularizacion del mecanismo de transferencia  [Artículo 10]
+  Capítulo II: Abrogaciones y derogaciones  [Artículo 11]
