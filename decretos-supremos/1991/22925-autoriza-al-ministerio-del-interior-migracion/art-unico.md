@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio del Interior, Migración, Justicia y Defensa Social, por intermedio del Comando General de la Policia Nacional, a suscribir los contratos que fuesen necesarios, haciendo constar las modalidades del servicio a prestarse, con las entidades integrantes de la red bancaria del país, para la recaudación de fondos de la Policia Nacional, provenientes de multas, compra de formularios - valorados y/o cualquier otro concepto.
