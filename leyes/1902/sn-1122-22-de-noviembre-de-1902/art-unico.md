@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al H. Concejo Municipal de Cochabamba, para que obtenga un empréstito hasta la suma de quince mil bolivianos de fondos de instrucción para el servicio de los Hospitales de aquella ciudad; debiendo reembolsarse esta suma á dicho tesoro de Instrucción, tan luego como sean pagadas las subvenciones que el Presupuesto Nacional de 1901 y de la presente gestión reconocen á favor del Hospital Viedma.
