@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba la inscripción, en el presupuesto del Ministerio de Desarrollo Económico, para la Unidad de Productividad y Competitividad, el monto de Bs.447.664,00 (CUATROCIENTOS CUARENTA Y siete mil SEISCIENTOS SESENTA Y CUATRO 00/100 BOLIVIANOS), con recursos del Tesoro General de la Nación, de acuerdo al anexo “A” adjunto y en cumplimiento del Artículo 7 de la Ley Nº 2627.
