@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De acuerdo al inciso 15), del artículo 58 de la Constitución Política del Estado, apruébase las compras efectuadas por el Poder Ejecutivo de los fundos "La Chimba", "Cotapachi" y "Saipina" por el precio global de diez y seis millones de bolivianos (Bs. 16.000.000.-- ) y de "Chipilusani" por diez millones de bolivianos (Bs. 10.000.000.-- ), destinados a fines militares.
