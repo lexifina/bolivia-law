@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase al Banco Central de Bolivia la contratación de los servicios de una agencia de compras del Estado para que efectúe y supervise la orden de compra directa de la firma Francois Charles Oberthur de Francia, por UN MILLON (1.000.000) de piezas de billetes bolivianos del corte de Bs200.-, con características de impresión, calidad y seguridad idénticas a las de los billetes de la serie “A”, impresos el año 1987.
