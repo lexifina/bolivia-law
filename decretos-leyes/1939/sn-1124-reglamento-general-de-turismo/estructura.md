@@ -1,0 +1,12 @@
+# Estructura
+Capítulo I: De las atribuciones  [Artículo 1]
+Capítulo II: De los turistas  [Artículo 2]
+Capítulo III: De las visaciones  [Artículo 6]
+Capítulo IV: Del ingreso al país  [Artículo 10]
+Capítulo V: De la permanencia  [Artículo 19]
+Capítulo VI: Del reingreso  [Artículo 30]
+Capítulo VII: De los actos prohibidos para el turista  [Artículo 31]
+Capítulo VIII: Del fomento al turismo en el interior de la Republica.  [Artículo 35]
+Capítulo IX: Del régimen económico  [Artículo 41]
+Capítulo X: De la inversión de los fondos  [Artículo 45]
+Capítulo XI: De la cooperación al turismo  [Artículo 46]
