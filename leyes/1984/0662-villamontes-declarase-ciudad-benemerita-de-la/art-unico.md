@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Declárase Ciudad Benemérita de la República, a la ciudad de Villamontes, capital de la tercera sección de la provincia Gran Chaco del departamento de Tarija, por haberse constituido durante la campaña bélica del Chaco en baluarte de la defensa nacional y concentrado en su seno, el esfuerzo y heroísmo del aguerrido ejército boliviano para defender la heredad nacional.
