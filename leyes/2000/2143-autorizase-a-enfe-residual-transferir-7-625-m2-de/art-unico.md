@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase a la Empresa de Ferrocarriles, (ENFE), residual, transferir, a título gratuito, 7.625 m2 de terrenos, más construcciones a favor del Gobierno Municipal de “El Carmen Rivero Tórrez”, Capital de la Tercera Sección de la Provincia Germán Bush del Departamento de Santa Cruz, con destino a su habilitación como MICRO - HOSPITAL, para atender las necesidades de salud de la citada población y sus alrededores.
