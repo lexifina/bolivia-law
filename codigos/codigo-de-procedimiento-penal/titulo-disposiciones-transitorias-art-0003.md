@@ -1,0 +1,2 @@
+# Título: Disposiciones transitorias, Artículo 3
+Artículo 3°.- (Duración del proceso) Las causas que deben tramitarse conforme al régimen procesal anterior, deberán ser concluidas en el plazo máximo de cinco años, computables a partir de la publicación de este Código. Los jueces constatarán, de oficio o a pedido de parte, el transcurso de este plazo y cuando corresponda declararán extinguida la acción penal y archivarán la causa.
