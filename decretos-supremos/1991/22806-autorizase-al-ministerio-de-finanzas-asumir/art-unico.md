@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase al Ministerio de Finanzas asumir, mediante el Tesoro General de la Nación, la responsabilidad del pago de amortizaciones de capital así como de intereses del crédito de Bs7.000.000.00 concedido por el Banco Central de Bolivia en favor del Ministerio de Defensa Nacional, según el Decreto Supremo Nº 22519 de 1 de junio de 1990, debiendo reprogramarse la deuda con un plazo de cinco años.
