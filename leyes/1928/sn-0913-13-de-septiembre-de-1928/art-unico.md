@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Libérase de derechos aduaneros y de estadística, así como de todo impuesto nacional, departamental y municipal, el hierro y demás materiales de construcción, destinados al Mausoleo de la Sociedad Unión Obrera de Tarija, y un órgano musical para la iglesia catedral de la misma ciudad, así como cincuenta catres para el hospital, sesenta sofás para la plaza "Luis de Fuentes", una cocina económica y un instrumental de cirugía, para el merituado hospital.
