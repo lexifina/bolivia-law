@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se amplía el término de vigencia establecido en la Ley Nº 956 de 29 de octubre de 1987, para el canje de la moneda antigua de Pesos Bolivianos y Cheques de Gerencia, por la nueva moneda denominada Boliviano, a cargo del Banco Central de Bolivia, hasta el 31 de diciembre de 1989. El Peso Boliviano y los Cheques de Gerencia dejarán de tener curso legal y forzoso a partir del 1° de enero de 1990, quedando sin poder liberatorio y sin valor alguno.
