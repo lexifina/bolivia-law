@@ -1,0 +1,7 @@
+# Cierre
+Remítase al Poder Ejecutivo para fines constituciones.
+Es dada en la Sala de Sesiones del Honorable Congreso Nacional, el primer día del mes de febrero de dos mil un años.
+Fdo. Leopoldo Fernández Ferreira, Jaalil R. Melgar Mustafá, Carlos García Suárez, J. Roberto Caballero Oropeza, Jorge Sensano Zárate, Franz Rivero Valda.
+Por Tanto, la promulgo para que se tenga y cumpla como Ley de la República.
+Palacio de Gobierno de la ciudad de La Paz, a los siete días del mes de febrero de dos mil un años.
+Fdo. HUGO BANZER SUAREZ, Marcel Pérez Monasterios, José Luis Lupo Flores, Carlos Saavedra Bruno, Tito Hoz de Vila Quiroga
