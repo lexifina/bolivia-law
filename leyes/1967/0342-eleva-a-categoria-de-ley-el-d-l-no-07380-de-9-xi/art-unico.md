@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Elévase a categoría de Ley el Decreto Ley Nº 07380 de 9 de noviembre de 1965, por el que se declara héroes nacionales al personal de combate en vuelo de la Fuerza Aérea de Bolivia, que participó en la campaña del Chaco, a los 730 voluntarios de Alihuatá que participaron en la memorable batalla de 10 de noviembre de 1932 en Kilómetos 7 de Saavedra, como reconocimento y homenaje de la Nación por las accines de armas en que intervinieron.
