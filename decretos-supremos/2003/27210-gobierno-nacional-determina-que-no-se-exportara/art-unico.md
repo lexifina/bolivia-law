@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El Gobierno Nacional determina que no se exportará gas natural a nuevos mercados, mientras no se realicen consultas y debates sobre este recurso, debiendo implementarse para el efecto de forma inmediata un proceso de diálogo entre los bolivianos y con las organizaciones de la sociedad civil, consultas y debates que deberán concluir hasta el 31 de diciembre de 2003.
