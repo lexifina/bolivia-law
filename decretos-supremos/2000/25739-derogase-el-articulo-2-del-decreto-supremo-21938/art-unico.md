@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Derógase el artículo 2 del Decreto Supremo Nº 21938 de 13 de mayo de 1988 y autorízase al Presidente Ejecutivo de YPFB suprimir de su organigrama las Vicepresidencias de Operaciones y de Administración y Finanzas e implementar y adecuar la nueva estructura organizacional de la empresa, bajo criterios de orden técnico, a las disposiciones de la Ley de Hidrocarburos 1689 de 30 de abril de 1996.
