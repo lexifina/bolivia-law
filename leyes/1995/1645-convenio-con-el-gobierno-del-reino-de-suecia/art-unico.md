@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59, atribución 12º y 96, atribución 2º de la Constitución Política del Estado, se aprueba y ratifica el Convenio entre el Gobierno de Bolivia y el Gobierno del Reino de Suecia para evitar la Doble Imposición y la Prevención de la Evasión Fiscal con relación a los Impuestos sobre la Renta, suscrito en Estocolmo, Sueca, el 14 de enero de 1994.
