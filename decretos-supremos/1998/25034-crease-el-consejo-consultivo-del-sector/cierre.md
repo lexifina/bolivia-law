@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de la Presidencia, queda encargado de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los cuatro días del mes de mayo de mil novecientos noventa y ocho años.
+Fdo. HUGO BANZER SUAREZ, Javier Murillo de la Rocha, Carlos Iturralde Ballivián, Guido Náyar Parada, Fernando Kieffer Guzmán, Edgar Millares Ardaya, Ana María Cortéz de Soriano, Ivo Kuljis Futchner, Tito Hoz de Vila Quiroga, Tonchy Marinkovic Uzqueda, Leopoldo López Cossio, Luis Freddy Conde López, Erick Reyes Villa Bacigalupi, Jorge Crespo Velasco, Javier Escóbar Salguero.
