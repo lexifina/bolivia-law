@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al artículo 59°, atribución 5º de la Constitución Política del Estado, apruébase el Convenio de Préstamo, suscrito entre la República de Bolivia y el Fondo OPEP para el Desarrollo Internacional, en fecha 1° de diciembre de 1993, por la suma de CINCO MILLONES DE DOLARES AMERICANOS ($us. 5.000.000.00), destinados a financiar el Segundo Proyecto de Expansión y Rehabilitación en Educación y Salud.
