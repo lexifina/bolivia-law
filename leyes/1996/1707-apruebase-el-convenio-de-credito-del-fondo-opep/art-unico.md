@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59, Atribución 5ta., de la Constitución Política del Estado, apruébase el Convenio de Crédito suscrito entre la República de Bolivia y el Fondo de la Organización de Países Exportadores de Petróleo (FONDO OPEP), el día 15 de marzo de 1996, en Viena - Austria por un monto de CINCO MILLONES 00/100 DE DOLARES AMERICANOS ($us. 5.000.000.-), destinados a cofinanciar el Proyecto de Saneamiento Básico y Agua para el Area Rural del País.
