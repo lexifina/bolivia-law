@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a los artículos 59°, Atribución Quinta de la Constitución Política del Estado, apruébase el Convenio Multilateral sobre Cooperación y Asistencia Mutua entre las Direcciones Nacionales de Aduanas; suscrito en la ciudad de México el 11 de septiembre de 1981, dirigido a disminuir los delitos aduaneros en el intercambio de mercaderías y a su vez facilitar el tránsito de las personas.
