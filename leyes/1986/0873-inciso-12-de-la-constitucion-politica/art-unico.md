@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, inciso 12 de la Constitución Política del Estado, elévase a rango de ley el Decreto Supremo Nº 15498, de 26 de mayo de 1978, por el que se ratifica el convenio para el establecimiento de una zona franca para la República de Bolivia en el Puerto de Rosario, suscrito con la República Argentina, el 4 de junio de 1969, así como su Protocolo Modificatorio de 16 de marzo de 1976.
