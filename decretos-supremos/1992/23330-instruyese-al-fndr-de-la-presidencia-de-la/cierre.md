@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de Planeamiento y Coordinación, Finanzas y Asuntos Urbanos, y los Directores Ejecutivos del Fondo de Inversión Social y del Fondo Nacional de Desarrollo Regional quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en Palacio de Gobierno de la ciudad de La Paz, a los dieciocho días del mes de noviembre de mil novecientos noventa y dos años.
+Fdo. JAIME PAZ ZAMORA, Ronald MacLean Abaroa, Carlos A. Saavedra Bruno, Lauro Ocampo Carrasco Min. Presidencia de la República a. i., Alberto Saenz Klinsky, Roberto Peña Rodríguez, Samuel Doria Medina Auza, Pablo Zegarra Arana, Olga S. de Querejazu, Carlos Aponte Pinto, Fernando Campero Prudencio, Eusebio Gironda Cabrera, Carlos Dabdoub Arrien, Alvaro Rejas Villarroel, Oswaldo Antezana Vaca Diez, Herbert Muller Costas, Fernando Kieffer Guzmán, José L. Lupo Flores.
