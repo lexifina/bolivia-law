@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase al Banco Central de Bolivia para prestar garantía a la Corporación Boliviana de Fomento, hasta la suma de dos millones de dólares $US. 2.000.000.-- ), que se destinará, en la cuantía necesaria, a la conclusión de la carretera Cochabamba-Santa Cruz, en caso de que los diez millones de dólares ($US. 10.000.000.-- ) asignados en crédito para dicha obra, por el Banco de Exportaciones e Importaciones de Washington (EE. UU. de A. ), no fueran suficientes y se agotaran antes de la terminación de la citada carretera.
