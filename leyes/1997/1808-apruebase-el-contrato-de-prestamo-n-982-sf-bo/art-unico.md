@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59, atribución 5a., de la Constitución Política del Estado apruébase el Contrato de Préstamo N 982/SF-BO, suscrito entre la República de Bolivia y el Banco Interamericano de Desarrollo (BID), el 16 de marzo de 1997, en la ciudad de Barcelona, España, por la suma de hasta TRES MILLONES 00/100 DOLARES AMERICANOS ($US.3.000.000.00), destinados a financiar el PROGRAMA DE APOYO A LA GESTIÓN SOCIAL a ser ejecutado por el Ministerio de, Desarrollo Sostenible y Planificación.
