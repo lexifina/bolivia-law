@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En el Presupuesto Nacional de los años 1928, 1929, 1930, 1931, 1932 y 1933 se fijará la partida de veinte mil bolivianos (Bs. 200.00.- ) para crear laboratorios y para fomento de la Facultad de Medicina de Sucre, debiendo mantenerse la partida fijada por el tiempo indicado y pudiéndose señalar para el efecto otros recursos provenientes de partidas suprimidas en el Presupuesto Nacional, sino pudiera contarse con las primero indicadas.
