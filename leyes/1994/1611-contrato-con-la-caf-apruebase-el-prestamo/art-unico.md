@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atribución 5º de la Constitución Política del Estado, apruébase el Contrato de Préstamo, suscrito entre la República de Bolivia y la Corporación Andina de Fomento (CAF) en fecha 12 de julio de 1994, por la suma de DOS MILLONES OCHOCIENTOS MIL 00/100 DOLARES AMERICANOS ($us. 2.800.000.oo), destinados a cofinanciar el Proyecto de Desarrollo de Criadores de Camélidos en el Altiplano Boliviano.
