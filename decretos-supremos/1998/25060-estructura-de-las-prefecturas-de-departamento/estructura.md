@@ -1,0 +1,11 @@
+# Estructura
+Título I: Estructura de las prefecturas de departamento  [Artículo 1]
+  Capítulo I: Estructura general  [Artículo 1]
+  Capítulo II: Nivel superior  [Artículo 4]
+  Capítulo III: Nivel de coordinacion  [Artículo 6]
+  Capítulo IV: Nivel de control  [Artículo 7]
+  Capítulo V: Nivel de asesoramiento  [Artículo 8]
+  Capítulo VI: Nivel de apoyo  [Artículo 10]
+  Capítulo VII: Nivel ejecutivo y operativo  [Artículo 14]
+    Sección A: Direcciones departamentales  [Artículo 15]
+    Sección B: Servicios departamentales  [fin]
