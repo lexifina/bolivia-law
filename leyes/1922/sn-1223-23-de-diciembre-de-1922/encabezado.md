@@ -1,0 +1,3 @@
+# Encabezado
+EL CONGRESO NACIONAL
+DECRETA:
