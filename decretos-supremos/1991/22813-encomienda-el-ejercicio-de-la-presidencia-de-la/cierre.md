@@ -1,0 +1,3 @@
+# Cierre
+Es dado en Palacio de Gobierno de la ciudad de La Paz, el día dieciséis de mayo de mil novecientos noventa y un años.
+Fdo. JAIME PAZ ZAMORA, Carlos Iturralde Ballivián, Carlos A. Saavedra Bruno, Héctor Ormachea Peñaranda, Gustavo Fernández Saavedra, Enrique García Rodríguez, David Blanco Zabala, Guillermo Fortún Suárez, Mariano Baptista Gumucio, Willy Vargas Vacaflor, Guido Céspedes Argandoña, Oscar Zamora Medinacelli, Guillermo Cuentas Yáñez Min. Previsión Social y Salud Pública a. i., Wálter Soriano Lea Plaza, Mauro Bertero Gutiérrez, Angel Zannier Claros, Elena Velasco de Urresti, Mario Rueda Peña.
