@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se exonera definitivamente de la presentación anual de expedientes al Tribunal Supremo de Justicia Militar, a partir de la fecha, a todos los mutilados, inválidos y ex enfermeras de la Guerra del Chaco, exigida por los decretos supremos Nº 307 de 17 de abril de 1,945 y Nº 2339 de 11 de enero de 1,951, así como las demás obligaciones inherentes, por haber sobrepasado la edad de 70 años.
