@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Los abogados asesores jurídicos de la Sección Bienestar y Ayuda Social del Estado Mayor General, así como los de las Subsecciones Regionales, quedan facultados para patrocinar las causas judiciales, administrativas, militares y sociales en general de los Jefes y Oficiales del Ejército que por razones de servicio, enfermedad, cambió de destino u otros motivos no pudieran hacerlo personalmente.
