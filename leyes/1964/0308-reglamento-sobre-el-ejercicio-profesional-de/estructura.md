@@ -1,0 +1,10 @@
+# Estructura
+Capítulo I: Del ejercicio profesional de ingeniero  [Artículo 1]
+Capítulo II: De los profesionales  [Artículo 3]
+Capítulo III: Del Consejo Nacional de Ingeniería  [Artículo 6]
+Capítulo IV: Del uso del título  [Artículo 14]
+Capítulo V: De las contrucciones, instalaciones y trabajo del ramo  [Artículo 16]
+Capítulo VI: Del ejercicio profesional  [Artículo 20]
+Capítulo VII: De la propiedad intelectual  [Artículo 27]
+Capítulo VIII: De los técnicos de grado medio  [Artículo 29]
+Capítulo IX  [Artículo 30]
