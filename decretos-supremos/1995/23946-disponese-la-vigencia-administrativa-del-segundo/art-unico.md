@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Dispónese la vigencia administrativa del Segundo Protocolo Adicional al Acuerdo de Complementación Económica N° 19 suscrito en la ciudad de Montevideo el 15 de noviembre de 1994 el cual prorroga la vigencia de las preferencias pactadas entre Bolivia y Argentina en dicho Acuerdo hasta el 30 de junio de 1995. El Segundo Protocolo en Anexo I forma parte del presente decreto supremo.
