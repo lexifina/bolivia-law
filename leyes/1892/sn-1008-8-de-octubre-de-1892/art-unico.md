@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase la convención comercial ajustada entre Bolivia y la Francia, en la ciudad de Oruro el dia 15 de septiembre del presente año por S. E. el señor doctor don Severo Fernández Alonso, primer vicepresidente de la república de Bolivia, ministro de la guerra, encargado ad in-terin de las carteras de relaciones exteriores y culto, y S. S. don Carlos Wiener, caballero de la lejión de honor, encargado de negocios y cónsul jeneral de Francia en Bolivia.
