@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- No podrán ser denunciables á los fondos de Beneficencia pública los bienes raices, derechos, rentas y acciones de capellanias fundadas ó que estén por fundarse; las cofradías, hermandades, memorias, fundaciones ó cualesquier otros establecimientos piadosos, que por decreto de 11 de Diciembre de 1825, fueron aplicados á dichos establecimientos; siempre que los propietarios hubiesen estado en quieta y pacífica posesion de ellos, hasta la publicacion de esta ley.
