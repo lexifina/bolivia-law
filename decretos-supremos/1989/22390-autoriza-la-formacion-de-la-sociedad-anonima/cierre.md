@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado de los despachos de Planeamiento y Coordinación e Industria, Comercio y Turismo quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los catorce días del mes de diciembre de mil novecientos ochenta y nueve años.
+Fdo. JAIME PAZ ZAMORA, Carlos Iturralde Ballivian, Guillermo Capobianco Ribera, Gustavo Fernández Saavedra, Hector Ormachea Peñaranda, David Blanco Zabala, Enrique García Rodriguez, Mariano Baptista Gumucio, Willy Vargas Vacaflor, Guido Céspedes Argandoña, Oscar Zamora Medinacelli, Mario Paz Zamora, Wálter Soriano Lea Plaza, Mauro Bertero Gutierrez, Angel Zannier Claros, Elena Velasco de Urresti, Manfredo Kempff Suárez, Luis Gonzáles Quintanilla, Guillermo Fortún Suárez.
