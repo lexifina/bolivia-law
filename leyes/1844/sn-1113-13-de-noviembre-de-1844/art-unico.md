@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza ampliamente al Ejecutivo, para proteger la colonizacion en el territorio de la República, así como la navegacion interior y la comunicación con el Atlántico por el Amazonas y el Plata, pudiendo conceder al efecto todas las franquicias, privilegios, exenciones y premios, que estime convenientes, con cargo de dar cuenta al Poder Legislativo para su aprobacion.
