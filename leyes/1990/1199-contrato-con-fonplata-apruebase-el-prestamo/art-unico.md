@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59, atribución 5º de la Constitución Política del Estado, apruébase el Contrato de Préstamo, suscrito entre la República de Bolivia y el Fondo Financiero para el Desarrollo de la Cuenca del Plata (FONPLATA), en la ciudad de La Paz, en fecha 25 de agosto de 1990, por la suma de hasta CUATRO MILLONES QUINIENTOS MIL 00/100 DOLARES AMERICANOS ($us. 4.500.000.-), destinados a financiar El Proyecto de Ampliación y Mejoramiento del Aeropuerto Capitán Nicolás Rojas de la ciudad de Potosí.
