@@ -1,0 +1,4 @@
+# Cierre
+Los Señores Ministros de Estado en los Despachos de la Presidencia, Hacienda, Desarrollo Sostenible, Desarrollo Económico y, Servicios y Obras Públicas, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los dieciséis días del mes de mayo del año dos mil tres.
+Fdo. GONZALO SANCHEZ DE LOZADA, Carlos Saavedra Bruno, José Guillermo Justiniano Sandoval, Yerko Kukoc del Carpio, Freddy Teodovich Ortiz, Fernando Cossio Muñoz Reyes Ministro Interino de Hacienda, Moira Paz Estenssoro, Maria Isabel Alvarez Plata Ministra Interina de Desarrollo Económico, José Barragán Bauer Ministro de Servicios y Obras Publicas, Jorge Berindoague Alcocer, Hugo Carvajal Donoso, Javier Torres Goitia Caballero, Juan Walter Subirana Suárez, Arturo Liebers Baldivieso.
