@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Modifícase el inciso d) del artículo 1° de la ley de 7 de Diciembre de 1923 que crea algunos impuestos para la construcción de un nuevo Hospital en Cochabamba, en los siguientes términos: Cinco centavos sobre durmiente y caballete y carga de leña partida exceptuando las cinco primeras de combustible que se expendan en las calles y mercados públicos, que quedan liberadas de este gravamen; debiendo abonarlo los vendedores.
