@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Elévase a rango de ley el Decreto Supremo expedido por el Poder Ejecutivo, con cargo de aprobación legislativa, en fecha 4 de junio del pasado año de 1940, por el cual se autoriza al Ministerio de Higiene y Salubridad para proceder a la venta en pública subasta, con las formalidades de ley, del local del Manicomio Nacional de Varones instalado en la Capital de la República, destinando su producto a la compra de un lote de terreno para la construcción del nuevo edificio.
