@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza la dotación de un lote de terreno de propiedad de la H. Alcaldía Municipal de La Paz, con una extensión superficial de 400 Mts2 descrito en la Resolución Municipal No. 50/87 de fecha 15 de diciembre de 1987, a favor de la División de Infraestructura, dependiente del Ministerio de educación, con destino a la construcción de un establecimiento educativo para el funcionamiento de los ciclos pre-básicos denominados “Corina Gallardo” y “Villa Victoria”.
