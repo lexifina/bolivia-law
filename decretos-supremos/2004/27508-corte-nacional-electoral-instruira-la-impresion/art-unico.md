@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- La Corte Nacional Electoral instruirá la impresión de las boletas con las preguntas del Referéndum Vinculante sobre la política energética del país en idioma Castellano; pero, con la finalidad de realizar una amplia campaña de difusión e información para todo el segmento de la ciudadanía del país habilitada para participar, deberá llevar adelante la respectiva campaña en los idiomas Castellano, Aymará, Quechua y Guaraní.
