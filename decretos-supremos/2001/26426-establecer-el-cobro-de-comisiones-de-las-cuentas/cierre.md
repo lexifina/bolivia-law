@@ -1,0 +1,4 @@
+# Cierre
+El Señor Ministro de Estado en la Cartera de Hacienda, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, al primer día del mes de diciembre del año dos mil uno.
+Fdo. JORGE QUIROGA RAMIREZ, Gustavo Fernández Saavedra, José Luís Lupo Flores, Leopoldo Fernández Ferreira, Oscar Guilarte Lujan, Jacques Trigo Loubiere, Carlos Alberto Goitia Caballero MINISTRO INTERINO DE JUSTICIA Y DERECHOS HUMANOS, José Abel Martínez Mrden MINISTRO INTERINO DE DESARROLLO ECONOMICO, Amalia Anaya Jaldín, Enrique Paz Argandoña, Jorge Pacheco Franco, Walter Núñez Rodríguez, Ramiro Cavero Uriona, Claudio Mansilla Peña, Jorge Urquidi Barrau MINISTRO INTERINO DE VIVIENDA Y SERVICIOS BASICOS, Mauro Bertero Gutiérrez, Wigberto Rivero Pinto.
