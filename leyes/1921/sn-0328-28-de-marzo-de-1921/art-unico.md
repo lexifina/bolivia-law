@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se deroga las leyes de 16 de octubre y 23 de diciembre de 1919, que destinan el producto de la prestación vial de las provincias Arce, Avilés y Méndez a la pavimentación de las calles de Padcaya, Concepción y San Lorenzo; debiendo en lo sucesivo sujetarse en el cobro y aplicación de la prestación vial de estas tres provincias, a la ley de 9 de diciembre de 1905 y decretos supremos vigentes.
