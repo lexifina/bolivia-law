@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El Poder Ejecutivo reglamentaria los funerales del Supremo Jefe de la República, del Presidente del Supremo Jefe de la República, del Presidente del Supremo Tribunal de Justicia, de los Senadores y Representantes cuando fallezcan en el ejercicio de sus funciones, de los Ministros de Estado y de los de la Corte Suprema, de los Consejeros de Estado, de los Reverendos Arzobispos y Obispos, y de los Ajentes diplomáticos y Consulares extrangeros y racionales. Reglamentará también los funerales de los funcionarios públicos locales.
