@@ -1,0 +1,14 @@
+# Encabezado
+CARLOS D. MESA GISBERT
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que los archivos constituyen la evidencia de actividades, transacciones de los individuos y de los actos administrativos, constituyendo la memoria institucional de la sociedad, base de los derechos de los individuos y del Estado, siendo por tanto fundamentales a la democracia y al buen gobierno.
+- Que el Parágrafo II del Artículo 191 de la Constitución Política del Estado, establece la necesidad de organizar un registro de la riqueza histórica y documental de la Republica, debiendo proceder a su registro, sistematización, conservación y difusión.
+- Que la documentación histórica de las ex - empresas mineras de Simón I. Patiño, Mauricio Hochshild y Carlos V. Aramayo; así como, de la Corporación Minera de Bolivia - COMIBOL, constituyen patrimonio documental de la Nación, protegida por la Constitución Política del Estado, estando prohibida su destrucción, incineración, enajenación o venta, bajo sanción penal, prescrita por los Artículos 215,223,326,332 y 358 del Código Penal.
+- Que la Nacionalización de las Minas, incorporo la documentación de las ex - empresas mineras, al patrimonio de la COMIBOL, así como, las documentaciones de otras empresas mineras como Guggenheim Brothers, Huanchaca de Bolivia, Luis Soux y Hnos., y otras que son parte componente de la historia del país.
+- Que el archivo de la COMIBOL, es considerado como el más importante que posee el país en este rubro. Su valor, como patrimonio documental, inclusive puede ser considerado como el mas extenso en su genero existente en América Latina y algunos expertos han afirmado que es el único en el mundo por las dimensiones que posee, con una gama variadísima de series documentales, como ser planos geológicos, fotografías, documentación financiera, administrativa, manuales industriales y administración de personal, codificación contable, servicios médicos, educación, etc.
+- Que los Decretos Supremos Nº 22144, Nº 22145 y Nº 22146 de 2 de marzo de 1989, definen la necesidad y utilidad nacional de las documentaciones públicas y establecen medidas para su protección y conservación, estableciendo la obligación de las empresas e instituciones propietarias; generar la infraestructura y dotar los recursos humanos y técnicos necesarios para la administración de estas documentaciones.
+- Que el archivo de la Corporación Minera de Bolivia ha funcionado como Archivo Central de la Entidad, sin embargo, gran parte de la documentación de la empresa tiene carácter de documentación de valor permanente.
+- Que las documentaciones de los centros mineros de Quechisla, Pulacayo, Colquechaca, Catavi y las ciudades de La Paz, Oruro y Potosí, deben ser almacenados en los inmuebles de propiedad de la Corporación Minera de Bolivia.
+EN CONSEJO DE GABINETE,
+DECRETA:
