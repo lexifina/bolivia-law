@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atribución 5º, de la Constitución Política del Estado, apruébase el Contrato de Préstamo, suscrito entre la República de Bolivia y la Corporación Andina de Fomento (CAF) en fecha 15 de marzo de 1994, por la suma de $us. 60.000.000.- (SETENTA MILLONES 00/100 DOLARES AMERICANOS) destinados a financiar un Programa de Crédito Multisectorial a ser ejecutado por el Banco Central de Bolivia.
