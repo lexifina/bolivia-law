@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59°, atribución 5º, de la Constitución Política del Estado, apruébase el Convenio de Crédito, suscrito entre la República de Bolivia y la Asociación Internacional de Fomento (AIF) el día 21 de diciembre de 1992, en el Distrito de Columbia, Estados Unidos de América, por la suma de hasta TRES MILLONES TRESCIENTOS MIL DERECHOS ESPECIALES DE GIRO (DEG. 3.300.000.-), destinados a financiar el Proyecto de Asistencia Técnica para el Medio ambiente a ser ejecutado por el Fondo Nacional del Medio Ambiente (FONAMA)
