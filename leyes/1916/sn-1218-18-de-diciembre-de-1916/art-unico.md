@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Las economías producidas por concepto del ítem 14, párrafo 2.o, Capítulo 4.o, ítems 1, 2, 3, 4 y 5, párrafo 4.o, Capítulo 4°, ítems 1, 2, 3, 4 y 5, párrafo 4°, Capítulo 7°, parte 2.a del Presupuesto Departamental de Potosí, de la presente gestión económica, se invertirán por cantidades iguales, en la reconstrucción de la casa de Justicia y Cárcel de la ciudad de Colquechaca, en la adquisición de mobiliario para la Subprefectura, Policía de Seguridad y Oficinas Judiciales de la misma ciudad.
