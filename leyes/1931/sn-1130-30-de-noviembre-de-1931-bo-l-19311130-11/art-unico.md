@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En uso de la facultad que otorga el artículo 52 atribución primera de la Constitución Política, se declara: el 5° de la Ley de 9 de diciembre de 1905, referente a prestación vial, no se halla derogado ni modificado por la ley de 25 de octubre de 1927. En consecuencia todos los brazos de la prestación vial de la segunda sección de la provincia de Ayopaya gozarán del beneficio que acuerda el artículo 59 de la Ley de 9 de diciembre de 1905.
