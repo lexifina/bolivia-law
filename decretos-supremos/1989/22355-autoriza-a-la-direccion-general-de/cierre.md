@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Transportes y Comunicaciones y de Finanzas quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los nueve días del mes de noviembre de mil novecientos ochenta y nueve años.
+Fdo. JAIME PAZ ZAMORA, Carlos Iturralde Ballivian, Raúl Loayza Montoya Min. Interior, Migración y Justicia a. i., Gustavo Fernandez Saavedra, Héctor Ormachea Peñaranda, Edgar Schwarz de Achá Min. Finanzas a. i., Enrique García Rodriguez, Renato Rodríguez Min. Educación y Cultura a. i., José Vasquez Blacud Min. Transportes y Comunicaciones a. i., Guido Céspedes Argandoña, Oscar Zamora Medinacelli, Mario Paz Zamora, Walter Soriano Lea Plaza, David Montecinos H. Min. AA. CC a. i, Angel Zannier Claros, Elena Velasco de Urresti, Manfredo Kempff Suárez, Luis Gonzáles Quintanilla, Guillermo Fortún Suárez.
