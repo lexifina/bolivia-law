@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59°, atribución 5º, de la Constitución Política del Estado, apruébase el Convenio de Crédito, suscrito entre la República de Bolivia y la Asociación Internacional de Fomento, el día 8 de diciembre de 1993, en Washington D.C. Estados Unidos de Norteamérica, por la suma de VEINTIOCHO MILLONES TRESCIENTOS MIL DERECHOS ESPECIALES DE GIRO (DEG. 28.300.000.00), destinado a financiar el Segundo Proyecto del Fondo de Inversión Social.
