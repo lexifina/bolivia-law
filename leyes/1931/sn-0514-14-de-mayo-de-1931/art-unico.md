@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Las sumas que la Tesorería Nacional adeuda al Tesoro Departamental de Tarija, por concepto de leyes de 5 de diciembre de 1912 y 7 de febrero de 1920, se pagarán en Bonos del Estado de 1930, con destino a la terminación de la casa de gobierno de la ciudad de Tarija y compra de mobiliario, previo reembolso a la cuenta "Aguas Potables y Alcantarillado", de los préstamos transitorios que tomó la Prefectura para la construcción de dicha casa de Gobierno.
