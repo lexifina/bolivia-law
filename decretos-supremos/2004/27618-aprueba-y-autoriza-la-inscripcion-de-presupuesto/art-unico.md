@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se aprueba y autoriza la inscripción de Presupuesto Adicional Gestión 2004 en la partida 25200 “Estudios e Investigaciones” por Bs.1.966.994.- (UN MILLON novecientos SESENTA Y SEIS mil novecientos NOVENTA Y CUATRO 00/100 BOLIVIANOS), a favor del “Programa de Fortalecimiento de la Gestión del Viceministerio de Coordinación Gubernamental” del Ministerio de la Presidencia.
+II. Se autoriza al Ministerio de Hacienda traspasar a la Unidad Ejecutora del “Programa de Fortalecimiento de la Gestión del Viceministerio de Coordinación Gubernamental” del Ministerio de la Presidencia”, un monto de Bs.264.114.- (DOSCIENTOS SESENTA Y CUATRO mil CIENTO CATORCE 00/100 BOLIVIANOS), para el apoyo y fortalecimiento de la parte administrativa de la Unidad Ejecutora del mencionado Programa.
