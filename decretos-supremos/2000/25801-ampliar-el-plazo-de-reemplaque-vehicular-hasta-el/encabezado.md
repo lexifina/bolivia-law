@@ -1,0 +1,11 @@
+# Encabezado
+HUGO BANZER SUAREZ
+PRESIDENTE DE LA REPUBLICA
+CONSIDERANDO:
+- Que el Decreto Supremo Nº 24064 determina que todo vehículo automotor, sea importado en forma definitiva, fabricado o ensamblado y vendido en el país que circule en el territorio nacional, debe llevar una placa de identificación en el que se anote su número de PTA bajo la forma y condiciones definidas en la Resolución Ministerial 916/98.
+- Que mediante Decreto Supremo Nº 25575 de 5 de noviembre de 1999, se estableció el “Programa de Regularización” para los propietarios de vehículos automotores, ingresados al país con anterioridad al 28 de julio de 1999 que no cuentan con documentación o que tienen documentación insuficiente u observada mediante Comunicación al Poseedor (COPO) no habilitada para el proceso de reemplaque y asimismo, se establece que a partir del 1 de junio del año 2000, no podrán circular en el territorio nacional los vehículos automotores que no cuenten con placas nuevas de circulación.
+- Que el incremento del Impuesto al Consumo Específico aplicable a los vehículos automotores autorizado mediante Ley Nº 2047 de 28 de enero de 2000, dificultó a algunos propietarios de vehículos automotores que se acogieron al Programa de Regularización concluir sus trámites de nacionalización.
+- Que en la Décima Reunión Extraordinaria del Registro Único Automotor (RUA) entidad ejecuctora del proceso de reemplaque, conjuntamente con los Gobiernos Municipales se analizó la información estadística del avance de trámite de reemplaque, determinandose un porcentaje considerable de propietarios de vehículos que no cumplieron con su obligación de realizar el cambio de placas dentro del plazo establecido, fundamentalmente por el excesivo retraso por parte de la Aduana Nacional en la emisión de resultados de solicitudes de empadronamiento de Pólizas Titularizadas del Automotor (PTAs) y la excesiva demora en el envió de información al RUA de nuevas importaciones.
+- Que los Gobiernos Municipales que conforman el Registro Único Automotor solicitaron se fije como último plazo para la circulación de vehículos automotores que porten las placas de codificación antigua el día 31 de agosto de 2000.
+EN CONSEJO DE MINISTROS,
+DECRETA:
