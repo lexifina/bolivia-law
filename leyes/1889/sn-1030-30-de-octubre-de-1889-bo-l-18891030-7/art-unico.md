@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Atendiendo a la importancia nacional que contiene la obra escrita por los señores Nicolás Acosta y Julio C. Valdez, sobre la historia de la literatura boliviana, y a fin de facilitar su publicacion, el estado se suscribirá a cincuenta ejemplares que serán distribuidos en todas las bibliotecas de la república, y cuyo importe se fijará en el presupuesto departamental de La Paz.
