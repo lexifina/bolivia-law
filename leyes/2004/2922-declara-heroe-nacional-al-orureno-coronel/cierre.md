@@ -1,0 +1,8 @@
+# Cierre
+Remítase al Poder Ejecutivo, para fines constitucionales.
+Es dada en la Sala de Sesiones del Honorable Congreso Nacional, a los cuatro días del mes de noviembre de dos mil cuatro años.
+Dr. Mario Diego Justiniano Aponte Dr. Mario Cossío Cortez
+PRESIDENTE EN EJERCICIO PRESIDENTE
+HONORABLE SENADO NACIONAL HONORABLE CAMARA DE DIPUTADOS
+Por tanto, la promulgo para que se tenga y cumpla como ley de la República.
+Palacio de Gobierno de la ciudad de La Paz, a los quince días del mes de diciembre de dos mil cuatro años
