@@ -1,0 +1,4 @@
+# Cierre
+Los Señores Ministros de Estado en los despachos de Planeamiento y Coordinación, Finanzas y de Asuntos Campesinos y Agropecuarios, quedan encargados de la ejecución del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veintidós días del mes de junio de mil novecientos noventa años.
+Fdo. JAIME PAZ ZAMORA, Carlos Iturralde Ballivián, Guillermo Capobianco Ribera, Gustavo Fernández Saavedra, Héctor Ormachea Peñaranda, Carmen Zuleta Min. Finanzas a. i., Enrique García Rodríguez, Willy Vargas Vacaflor, Mariano Baptista Gumucio, Eusebio Gironda Min. Trabajo a. i., Guido Céspedes Argandoña, Wálter Soriano Lea Plaza, Mario Paz Zamora, Mauro Bertero Gutiérrez, Angel Zannier Claros, Elena Velasco de Urresti, Manfredo Kempff Suárez, Luís Gonzáles Quintanilla, Guillermo Fortún Suárez.
