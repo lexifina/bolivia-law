@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Todo contrato de compra venta de gas natural a ser suscrito entre usuarios industriales y proveedores de gas natural, que no sea entre usuarios industriales y concesionarios de redes de distribución de gas natural, deberá ser aprobado por la Superintendencia de Hidrocarburos, tomando en cuenta los siguientes parámetros: - La disponibilidad de fuentes de abastecimiento - El efecto en los actuales sistemas de distribución de gas natural por redes.
