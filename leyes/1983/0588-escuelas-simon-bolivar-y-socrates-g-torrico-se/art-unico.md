@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Declárase de urgente necesidad la construcción de dos edificios completos con destino a las escuelas Simón Bolívar de Punata y Sócrates G. Torrico, Provincia Arani, del Departamento de Cochabamba, con cargo al presupuesto del Consejo Nacional de Edificaciones Escolares (CONES), para 1984. La amplitud de los edificios escolares debe adecuarse a la población estudiantil que asiste a dichos planteles de enseñanza.
