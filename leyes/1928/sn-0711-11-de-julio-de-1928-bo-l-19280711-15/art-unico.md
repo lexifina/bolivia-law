@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al H. Concejo Municipal de Tarija para que, por intermedio del Poder Ejecutivo y con sujeción a los términos y condiciones de la ley de empréstitos departamentales y municipales de 27 de junio de 1928, otorgue en garantía parcial del empréstito departamental de Tarija a que se refiere el artículo 3°, párrafo 11 de la cita ley, los recursos municipales mencionados en el artículo 8° párrafo 11 inciso 4° de la misma.
