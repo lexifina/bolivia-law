@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Los Bs. 200.000.-- destinados por Ley de 4 de diciembre de 1947 a la conclusión de los edificios escolares de Warnes, Provincia del mismo nombre, Departamento de Santa Cruz, se aplicarán a reforzar los recursos para la terminación del servicio de aguas potables en Warnes, capital de la provincia del mismo nombre, a cuyo efecto se autoriza al Poder Ejecutivo a ampliar el empréstito ya colocado en el Banco Central de Bolivia, hasta completar la suma de Bs. 1.500.000.-- a que se refiere el artículo de la citada ley.
