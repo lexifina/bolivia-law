@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de Industria, Comercio y Turismo así como Finanzas, quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los once días del mes de abril de mil novecientos ochenta y nueve años.
+Fdo. VICTOR PAZ ESTENSSORO, Jorge Gumucio Granier Min Relaciones Exteriores y Culto a. i., Eduardo Pérez Beltran, Alfonso Revollo Thenier, Fernando Romero Moreno, Ramiro Cabezas Masses, Enrique Ipíña Melgar, Alfonso Balderrama maldonado, Luis F. Palenque Cordero, Luis Alfonso Peña Rueda, Joaquin Arce Lema, Jaime Villalobos Sanjinés, José Guillermo Justiniano Sandoval, Fernando Illanes de la Riva, Roberto Roca Iriarte, Walter Humberto Zuleta Roncal, Herman Antelo Laughlin, Jaime Zegada Hurtado.
