@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- (Homologacion) Homológase la Resolución Ministerial Nº 205/00 de 23 de junio de 2000, emitida por el Ministerio de Educación, Cultura y Deportes, mediante la cual se dispone el cierre del Banco del Libro y la transferencia del material bibliográfico y activos del mismo a los Gobiernos Municipales de la respectiva jurisdicción territorial, para su uso en las bibliotecas municipales.
