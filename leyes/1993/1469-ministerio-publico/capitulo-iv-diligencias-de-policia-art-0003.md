@@ -1,0 +1,2 @@
+# Capítulo IV: Diligencias de Policía Judicial, Artículo 3
+Artículo 3°.- (Nulidad de diligencias) Serán nulas las diligencias de Policía Judicial que no fueren, elaboradas bajo la dirección del Ministerio Público. En provincias y en caso de impedimento legal del Fiscal. la dirección y práctica de las Diligencias de Policía Judicial estarán a cargo de la autoridad policial y serán remitidas con todos los antecedentes ante el Fiscal más próximo, en el término de 24 horas.

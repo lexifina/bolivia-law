@@ -1,0 +1,2 @@
+# Capítulo III: De los Fiscales de Sala Suprema, Artículo 5
+Artículo 5°.- (Destitucion) Serán destituidos por delitos cometidos en el ejercicio de sus funciones, previa sentencia condenatoria ejecutoriada, pronunciada de acuerdo con el procedimiento establecido para juzgar a los Vocales de las Cortes Superiores de Distrito. También podrán ser destituidos por faltas muy graves cometidas en el ejercicio de sus funciones, previo proceso disciplinario.

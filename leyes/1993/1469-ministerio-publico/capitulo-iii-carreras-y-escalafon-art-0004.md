@@ -1,0 +1,2 @@
+# Capítulo III: Carreras y Escalafón, Artículo 4
+Artículo 4°.- (Nombramientos) Cuando se produzcan vacancias, por creación o cesación de funciones de fiscales, se llenarán las mismas en base a listas de postulantes que deberán ser seleccionados por la oficina del Escalafón, sobre cuya base los fiscales llamados por ley elaborarán las ternas correspondientes. Para los nombramientos y ascensos se tomarán en cuenta los méritos y exámenes de competencia.

@@ -1,0 +1,2 @@
+# Capítulo III: Carreras y Escalafón, Artículo 3
+Artículo 3°.- (Ingreso) El abogado que desee ingresar a la carrera fiscal, debe inscribirse en el registro que se instituye en el Escalafón Fiscal, presentando la información documentada en la calificación profesional para el ejercicio fiscal, y aprobar el examen respectivo, que será recibido por un tribunal especial, cuya designación y procedimiento se sujetarán a reglamento.

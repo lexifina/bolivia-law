@@ -1,0 +1,2 @@
+# Título I: Disposiciones generales, Artículo 7
+Artículo 7°.- (Incompatibilidades) Las funciones en el Ministerio Público son incompatibles con todo otro cargo público, excepto la docencia universitaria y las comisiones codificadoras. Son también incompatibles con el ejercicio de la abogacía, salvo el caso de tratarse de los derechos propios del funcionario o de sus familiares hasta el cuarto grado de consanguinidad y segundo de afinidad.

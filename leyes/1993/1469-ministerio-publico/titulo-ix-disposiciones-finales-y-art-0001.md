@@ -1,0 +1,2 @@
+# Título IX: Disposiciones Finales y Transitorias, Artículo 1
+Artículo 1°.- (Plazos para disposiciones reglamentarias) El Decreto Reglamentario al que hace referencia la presente ley, será dictado por el Poder Ejecutivo en el término de 90 días de la promulgación de la presente ley. Los Reglamentos Internos serán redactados y aprobados por la Fiscalía General de la República en el término de 90 días, a partir de la promulgación del decreto referido.

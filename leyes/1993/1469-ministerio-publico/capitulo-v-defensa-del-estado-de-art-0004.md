@@ -1,0 +1,2 @@
+# Capítulo V: Defensa del Estado de Derecho y la Sociedad, Artículo 4
+Artículo 4°.- (Defensa de los derechos del menor e incapacitados) El Ministerio Público promoverá e interpondrá acciones y recursos para proteger los intereses de los menores e incapacitados, en instancias judiciales o administrativas. En los casos señalados por ley, la no intervención del Ministerio Público en los procedimientos judiciales y trámites administrativos, será causal de nulidad.

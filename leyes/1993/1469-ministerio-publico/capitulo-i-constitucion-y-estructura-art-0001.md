@@ -1,0 +1,2 @@
+# Capítulo I: Constitución y estructura, Artículo 1
+Artículo 1°.- (Constitucion) El Ministerio Público se constituye de acuerdo a la estructura y atribuciones señaladas en la Constitución Política del Estado y la presente ley. Ejerce sus funciones en toda la República, en el ámbito territorial y en las materias señaladas para los tribunales y juzgados por la Ley de Organización Judicial y otras leyes.

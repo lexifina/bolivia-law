@@ -1,0 +1,2 @@
+# Capítulo XI: De los Fiscales de Materia de Familia y Menores, Artículo 1
+Artículo 1°.- (Funciones) Los Fiscales de Materia de Familia y Menores ejercerán sus funciones en la jurisdicción y competencia señalados en la Ley de Organización Judicial para los juzgados de Partido e Instrucción de Familia y en los Tribunales Tutelares del Menor e instituciones en las que los menores sean demandantes o demandados, o en los que se traten asuntos referidos a ellos.

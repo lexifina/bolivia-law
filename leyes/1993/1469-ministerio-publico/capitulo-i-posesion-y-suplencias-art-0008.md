@@ -1,0 +1,2 @@
+# Capítulo I: Posesión y suplencias, Artículo 8
+Artículo 8°.- (Queja) Las partes podrán formular queja ante el Fiscal jerárquico, si el Fiscal que se encuentra en las causales de excusa no se apartare del conocimiento de la causa. El Fiscal jerárquico, previo informe escrito del Fiscal observado, podrá separarlo del conocimiento de la causa mediante resolución motivada y definitiva que será pronunciada en un plazo no mayor de 48 horas de expuesta la queja.

@@ -1,0 +1,2 @@
+# Capítulo I: Constitución y estructura, Artículo 3
+Artículo 3°.- (Fiscales militares) Los Fiscales Militares, forman parte de la estructura del Ministerio Público. Los requisitos para su designación, término de funciones y atribuciones se rigen por la Ley de Organización Judicial Militar; sin embargo están sujetos a la facultad fiscalizadora del Poder Legislativo y a la autoridad del Fiscal General de la República.

@@ -1,0 +1,2 @@
+# Capítulo I: Responsabilidad Penal y Civil, Artículo 5
+Artículo 5°.- (Suspension temporal de funciones) El Fiscal General de la República suspenderá temporalmente de sus funciones a los Fiscales de Sala Suprema, Fiscales de Distrito, Fiscales de Sala Superior, Fiscales de Materia o Agentes Fiscales, contra quienes se hubiera dictado auto de procesamiento o de admisión. por delitos cometidos en el ejercicio de sus funciones o por delitos comunes.

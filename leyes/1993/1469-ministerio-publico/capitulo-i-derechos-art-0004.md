@@ -1,0 +1,2 @@
+# Capítulo I: Derechos, Artículo 4
+Artículo 4°.- (Capacitacion) Los Fiscales tienen derecho a recibir cursos de capacitación, de actualización, becas de estudio; previa suscripción del contrato de prestación de servicios en el Ministerio Público. Para el efecto se crea el Instituto de Capacitación de la Judicatura y del Ministerio Público (ICAJMP) de acuerdo con lo establecido por la ley de Organización Judicial.

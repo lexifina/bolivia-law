@@ -1,0 +1,2 @@
+# Capítulo I: Posesión y suplencias, Artículo 3
+Artículo 3°.- (Suplencias) En caso de destitución, renuncia, excusa, ausencia o impedimento del Fiscal General de la República, lo suplirán temporalmente los Fiscales de Sala Suprema, según su orden de prelación. los Fiscales de Sala Suprema. se suplirán entre sí y a falta de estos, por el Fiscal de Distrito más próximo. Al Fiscal de Distrito lo suplirán los Fiscales de Sala Superior según su orden de prelación. Los Fiscales de Materia y los Agentes Fiscales se suplirán entre sí dentro de la misma jerarquía.

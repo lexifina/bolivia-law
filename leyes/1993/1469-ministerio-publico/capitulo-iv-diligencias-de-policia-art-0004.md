@@ -1,0 +1,2 @@
+# Capítulo IV: Diligencias de Policía Judicial, Artículo 4
+Artículo 4°.- (Investigación por impedimento de autoridades policiales) En las localidades donde no existe o esté impedida legalmente la autoridad policial, las diligencias estarán a cargo del Subprefecto, Corregidor o Agente Cantonal, en ese orden y remitirá informe con todos los antecedentes al Fiscal más próximo, en el término de 24 horas.
