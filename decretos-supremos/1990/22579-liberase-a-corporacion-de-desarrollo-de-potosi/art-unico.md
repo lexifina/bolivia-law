@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Libérase a Corporación de Desarrollo de Potosí, CORDEPO del pago del gravamen aduanero consolidado, para la importación de equipos, maquinaria, vehículos, materiales de construcción é insumos, que serán adquiridos con cargo al préstamo otorgado por el Fondo Internacional de Desarrollo Agrícola, para el Proyecto Agropecuario Cotagaita San Juan del Oro, de conformidad a los artículos 35, 37 y 38 del Decreto Supremo Nº 22225 de 13 de junio de 1989.
