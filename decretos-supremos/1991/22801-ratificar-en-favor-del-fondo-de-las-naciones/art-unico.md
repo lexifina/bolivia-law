@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Ratificar a favor del FONDO DE LAS NACIONES UNIDAS PARA LA INFANCIA “UNICEF”, la liberación del pago de Gravámen Aduanero Consolidado, Impuesto al Valor Agregado, Impuesto al Consumo Específico, Impuesto a las Transacciones, (0, 5% por servicio tributable para AADAA), Tasa Acumulativa por Servicios Prestados, Recargos por Rezago y otros gravámenes creados o por crearse.
