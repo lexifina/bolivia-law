@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En cumplimiento al artículo 59°, atribución 7º de la Constitución Política del Estado, se autoriza a la Prefectura del Departamento de Cochabamba, a transferir a título gratuito el lote de terreno de 9.921.01 m2. de superficie de su propiedad ubicado en la localidad de Mosoj Rancho, ex - fundo Ledezma de la provincia Germán Jordán, Distrito Municipal de Cliza, a favor de la H. Alcaldía de Cliza, con destino a la construcción de la Unidad Educativa Mosoj Rancho.
