@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase, sin perjuicio en de la correspondiente aprobación legislativa, el siguiente presupuesto adicional a favor del MINISTERIO DE RELACIONES EXTERIORES Y CULTO, por la suma de CINCUENTA mil 00/100 BOLIVIANOS (Bs50.000.-), provenientes de la aplicación de la resolución suprema 203807 y que no estaba prevista en la Ley Nº 1231 de 7 de febrero de 1991, y sea de acuerdo al siguiente detalle:

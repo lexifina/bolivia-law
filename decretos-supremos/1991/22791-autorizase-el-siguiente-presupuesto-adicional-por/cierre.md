@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Relaciones Exteriores y Culto asi como Finanzas quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los ocho días del mes de mayo de mil novecientos noventa y un años.
+Fdo. JAIME PAZ ZAMORA, Carlos Iturralde Ballivián, Carlos A. Saavedra Bruno, Gustavo Fernández Saavedra, Héctor Ormachea Peñaranda, Guillermo Fortún Suárez, Enrique García Rodríguez, David Blanco Zabala, Mariano Baptista Gumucio, Willy Vargas Vacaflor, Guido Céspedes Argandoña, Oscar Zamora Medinacelli, Guillermo Cuentas Yañez Min. Previsión Social y Salud. Pub. a. i., Wálter Soriano Lea Plaza, Mauro Bertero Gutiérrez, Angel Zannier Claros, Elena Velasco de Urresti, Mario Rueda Peña.
