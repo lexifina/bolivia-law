@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba y autoriza el incremento del presupuesto Gestión 2004 en la partida 25200 “Estudios e Investigaciones”, por un monto total de Bs.29.160.- (VEINTINUEVE mil CIENTO SESENTA 00/100 BOLIVIANOS) a favor del Ministerio de Servicios y Obras Públicas - Viceministerio de Servicios Básicos, financiados con recursos provenientes de la Agencia Canadiense para el Desarrollo Internacional, de acuerdo al Anexo adjunto y, de conformidad a lo establecido por el Artículo 7 de la Ley Nº 2627 y el Artículo 8 del Decreto Supremos Nº Nº 27327.
