@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al poder Ejecutivo, para que con los frutos de las posesiones vinculadas ó libres que existan en la República, pertenecientes a personas residentes en la Península, pueda acudir provisionalmente, y bajo de fianza suficiente, á todos los bolivianos que posean fundos en la Península, libres ó vinculados, hasta que de convenio de ambos gobiernos se tomen medidas de reciprocas indemnización
