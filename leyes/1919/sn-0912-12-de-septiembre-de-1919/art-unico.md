@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se mantienen vigentes y con destino al camino carretero de la capital de la República a las provincias de Tomina y el Azero, los siguientes impuestos consignados en el presupuesto departamental de Chuquisaca: Sobre extracción de ganado vacuno de las provincias del departamento, a dos bolivianos por cabeza; Sobre extracción de cerdos de las provincias del departamento, a un boliviano por cabeza.
