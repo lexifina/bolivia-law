@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Liberase del pago de derechos e impuestos aduaneros en general, con excepción de los de estadística, universitarios y los servicios de almacenaje y movilización señalados en el Arancel vigente, toda importación de maquinarias, herramientas, repuestos, enseres y materias primas que no se producen de momento en el país, con destino al establecimiento de la Fabrica de Pinturas y esmaltes de la firma Espintbol Limitada de la ciudad de La Paz por el término de cinco años.
