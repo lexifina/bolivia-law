@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al Artículo 59, Atribución 5º de la Constitución Política del Estado, se aprueba la suscripción del Contrato de Préstamo entre la República de Bolivia y la Corporación Andina de Fomento, por un monto de CINCO MILLONES QUINIENTOS TREINTA Y SIETE MIL DOLARES DE ESTADOS UNIDOS 00/100 ($US. 5.537.000.-), destinado al Proyecto “Ampliación, Mejoramiento y Pavimentación del Tramo Campanario - La Mamora de la Carretera Tarija - Bermejo”.
