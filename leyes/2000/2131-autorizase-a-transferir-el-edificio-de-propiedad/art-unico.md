@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, inciso 7, de la Constitución Política del Estado, autorízase a Y.P.F.B. transferir a título gratuito el edificio de propiedad de Y.P.F.B. área comercial de la ciudad de Santa Cruz de la Sierra, ubicado en la calle Chuquisaca y Saavedra a favor de la Universidad Boliviana Gabriel René Moreno de Santa Cruz, para cubrir el déficit de aulas de la facultad de Ciencias Económicas y Financieras.
