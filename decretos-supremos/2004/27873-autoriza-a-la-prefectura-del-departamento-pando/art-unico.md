@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Prefectura del Departamento Pando, la modificación presupuestaria intrainstitucional intraproyecto, destinada al incremento de la Partida 25800 “Estudios e Investigaciones para Proyectos de Inversión” en el Programa de Apoyo a la Niñez (Programa Nacional de Atención a Niños y Niñas Menores de 6 años - Oficina Departamental de Pando), por un monto de Bs.404.902.-(CUATROCIENTOS CUATRO mil novecientos DOS 00/100 BOLIVIANOS).
