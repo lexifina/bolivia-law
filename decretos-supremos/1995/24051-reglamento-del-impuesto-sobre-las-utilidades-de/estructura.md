@@ -1,0 +1,11 @@
+# Estructura
+SUJETOS, HECHO GENERADOR, FUENTE Y EXENCIONES  [Artículo 2]
+Sujetos  [Artículo 2]
+DETERMINACION DE LA UTILIDAD NETA IMPONIBLE  [Artículo 6]
+Utilidad Neta Imponible  [Artículo 6]
+Gastos Corrientes  [Artículo 8]
+LIQUIDACIÓN DEL IMPUESTO  [Artículo 33]
+DECLARACION Y PAGO DEL IMPUESTO  [Artículo 39]
+ACTIVIDADES PARCIALMENTE REALIZADAS EN EL PAIS  [Artículo 42]
+Anexo: Anexo del artículo 22º  [fin]
+Depreciaciones del Activo Fijo  [fin]
