@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59, atribución 12º. De la Constitución Política del Estado, se aprueba y ratifica la adhesión a la Enmienda del protocolo de Montreal Relativo a las sustancias que Agotan la Capa de Ozono de 1987 (Enmienda de Montreal), adoptada en la Novena Reunión de las Partes, celebrada en la ciudad de Montreal, Canadá del 15 al 17 de septiembre de 1997.
