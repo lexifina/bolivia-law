@@ -1,0 +1,10 @@
+# Estructura
+Capítulo PRIMERO: Organización de la Contraloría  [Artículo 1]
+Capítulo SEGUNDO: Atribuciones y deberes de la Contraloría  [Artículo 11]
+Capítulo TERCERO: Funcionarios de recaudación e inversión de fondos  [Artículo 12]
+Capítulo CUARTO: Recaudación de fondos  [Artículo 15]
+Capítulo QUINTO: Inversión de fondos  [Artículo 16]
+Capítulo SEXTO: Restricción referente a contratos y otras obligaciones  [Artículo 22]
+Capítulo OCTAVO: Sanciones  [Artículo 32]
+Capítulo NOVENO: Informes mensuales y anuales  [Artículo 39]
+Capítulo DECIMO: Estipulaciones generales  [Artículo 41]
