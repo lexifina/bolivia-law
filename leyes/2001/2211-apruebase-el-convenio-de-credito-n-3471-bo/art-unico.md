@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59°, atribución 5º de la Constitución Política del Estado, apruébase el Convenio de Crédito Nº 3471/BO, suscrito entre la República de Colivia y la Asociación Internacional de Fomento (AIF), el 15 de marzo de 2001, en la ciudad de La Paz, por la suma de hasta CUATRO MILLONES 00/100 DERECHOS ESPECIALES DE GIRO (DEG's 4.000.000.oo), destinados a financiar el Proyecto de Desarrollo de los Pueblos Indígenas, a ser ejecutado por el Ministerio de Asuntos Campesinos, Pueblos Indígenas y Originarios (MACPIO).
