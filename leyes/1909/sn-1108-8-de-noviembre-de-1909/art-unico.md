@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Sobre fondos generales de la gestión de 1909, se abre un crédito suplementario de cuatrocientos treinta y cinco vil bolivianos, destinados: cuatrocientos veinte mil bolivianos á cubrir los servicios urgentes, cuyas partidas presupuestas se hallen agotadas, y quince mil bolivianos para la adquisición de una biblioteca destinada á la Cámara de Diputados, créditos y gastos extraordinarios de las Cámaras Legislativas.
