@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado, en los Despachos de la Presidencia, Hacienda, Desarrollo Sostenible y Planificación y de Defensa Nacional, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los diecisiete días del mes de marzo del año dos mil tres.
+Fdo. GONZALO SANCHEZ DE LOZADA, Carlos Saavedra Bruno, José Guillermo Justiniano Sandoval Ministro de la Presidencia e Interino de Justicia y Derechos Humanos, Yerko Kukoc del Carpio, Freddy Teodovich Ortiz, Javier Comboni Salinas, Jorge Torres Obleas Ministro de Desarrollo Económico e Interino de Comercio Exterior e Inversión, Hugo Carvajal Donoso, Javier Tórres Goitia Caballero, Juan Walter Subirana Suárez, Ronald Nieme Méndez Ministro Interino de Agricultura, Ganadería y Desarrollo Rural, Moira Paz Estenssoro, Carlos Morales Landivar, Fernando Illanes de la Riva
