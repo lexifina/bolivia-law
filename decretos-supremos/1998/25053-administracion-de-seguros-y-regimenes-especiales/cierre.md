@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el despacho de Hacienda, queda encargado de la ejecución y cumplimiento del presente decreto supremo, así como el Ministro de Comercio Exterior.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz a los veintitrés días del mes de mayo de mil novecientos noventa y ocho años.
+FDO. HUGO BANZER SUAREZ, Javier Murillo de la Rocha. Carlos Iturralde Ballivián, Guido Nayar Parada Fernando Kieffer Guzmán. Edgar Millares Ardaya, Ana María Cortéz de Soriano, lvo Kuljis Futchner, Tito Hoz de Vila Quiroga, Tonchy Marinkovic Uzqueda, Leopoldo López Cossio, Oswaldo Antezana Vaca Diez, MINISTRO INTERINO DE AGRICULTURA. GANADERIA Y DESARROLLO) RURAL, Erick Reyes Villa Bacigalupi. Adhemar Guzmán Ballivián. MINISTRO INTERINO DE COMERCIO EXTERIOR E INVERSION, Javier Escóbar Salguero
