@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.- Se modifican los incisos 2° y 3° del artículo 124 de la Ley Electoral en los términos siguientes:
+I. Si fuesen dos o más los que deban ser elegidos por un mismo distrito y al mismo tiempo, la elección se hará por el sistema de la lista incompleta, en esta forma: cuando se deba elegir dos diputados se votará únicamente por uno; cuando se deba elegir cuatro o tres diputados, se votará únicamente por dos, debiendo ser proclamados propietarios todos los que hubiesen obtenido la mayoría de votos. Esta mayoría, respecto a la representación de las minorías debe alcanzar por lo menos a la cuarta parte de la más alta cifra obtenida en la elección.
+II. La elección de diputados suplentes, si no los hubiese, por no haber alcanzado los demás candidatos la cuarta parte de votos del propietario de primera categoría menos favorecido, en los distritos en que se elija dos o más diputados se realizará por igual procedimiento de lista incompleta.
