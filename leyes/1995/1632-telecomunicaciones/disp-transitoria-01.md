@@ -1,0 +1,2 @@
+# Artículo transitorio 1
+Artículo transitorio 1°.- (Reordenamiento de frecuencias) El Poder Ejecutivo procederá al reordenamiento del espectro electromagnético en cuanto a distribución y asignación de frecuencias, tomando en cuenta las recomendaciones del Sector de Radio Comunicaciones de la Unión Internacional de Telecomunicaciones (U.I.T.), (antes Comité Consultivo Internacional de Radio “C.C.I.R.”) prohibiendo la asignación de canales adyacentes en las bandas VHF y UHF de los Servicios de Radiodifusión.
