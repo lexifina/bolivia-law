@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Declárase de prioridad nacional, la industrialización de la madera, en el Departamento de Pando. El Poder Ejecutivo, a través del Ministerio de Desarrollo Sostenible y la Prefectura del Departamento de Pando, deberán desarrollar un reglamento para que las empresas explotados de madera en el Departamento de Pando destinen una parte para el consumo departamental y nacional.
