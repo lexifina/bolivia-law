@@ -1,0 +1,3 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Relaciones Exteriores y Culto, queda encargado de la ejecución y cumplimiento del presente Decreto. Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los seis días del mes de noviembre de mil novecientos sesenta y nueve años.
+FDO. GRAL. ALFREDO OVANDO CANDIA, César Ruíz Velarde, Juan Ayoroa Ayoroa, David La Fuente Soto, Antonio Sánchez de Lozada, Mariano Baptista G., Jaime Paz Soldán Pol, Alberto Bailey Gutiérrez, Marcelo Quiroga Santa Cruz, Edmundo Valencia I., José Luis Roca G., Mario Rolón Anaya, Wálter Arzabe F., Carlos Hurtado, José Ortíz M., Oscar Bonifaz G.
