@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- A partir de la fecha, el Ministro de Economía Nacional transferirá al Ministerio de Obras Públicas, Comunicaciones y Transportes la supervigilancia y control sobre las firmas consultoras y empresas Constructoras, en lo que se refiere a proyectos y ejecución de la construcción de los caminos 1 y 4, Cochabamba-Santa Cruz, Alto de La Paz-Oruro, proyecto 3 y puente sobre el río Yapacaní.
