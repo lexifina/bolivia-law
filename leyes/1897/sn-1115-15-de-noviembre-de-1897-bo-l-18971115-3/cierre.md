@@ -1,0 +1,12 @@
+# Cierre
+Comuníquese al Poder Ejecutivo para los fines constitucionales.
+Sala de sesiones del Con g reso Nacional.
+Sucre, noviembre 12 de 1897.
+RAFAEL PEÑA.
+JOSE M. LINARES Nemesio Mercado. S. S.
+Crisólogo Gallardo. D. S.
+Trifon Melean. D. S.
+Por tanto, la promulgo para que se tenga y cumpla como ley de la República.
+Casa de Gobierno, en Sucre, á quince de noviembre de mil ochocientos noventa y siete años.
+SEVERO F. ALONSO.
+Macario Pinilla.
