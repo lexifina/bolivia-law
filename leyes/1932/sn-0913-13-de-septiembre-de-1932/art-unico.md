@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Suprímese el impuesto anual de un día de salario, con que todos los empleados y obreros de la Provincia Bustillo, están obligados a contribuir para el sostenimiento de una Escuela de Artes y Oficios de Uncía, a que se refiere la primera parte del artículo 2° de la ley de 12 de noviembre de 1925, quedando subsistentes los otros impuestos creados por esa ley y la de 23 de noviembre de 1923.
