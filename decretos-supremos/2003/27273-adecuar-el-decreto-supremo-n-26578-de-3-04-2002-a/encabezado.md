@@ -1,0 +1,13 @@
+# Encabezado
+CARLOS D. MESA GISBERT
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que en noviembre de 2001, la Empresa Aguas del Tunari S. A. presentó ante el Centro Internacional de Arreglo de Diferencias Relativas a Inversiones - CIADI, una solicitud de arbitraje en contra de la República de Bolivia, reclamando una compensación por la supuesta expropiación de la concesión de agua potable y alcantarillado sanitario en la ciudad de Cochabamba.
+- Que la admisión de la solicitud de la Empresa Aguas del Tunari S. A., señaló el inicio de un proceso de arbitraje administrativo de conformidad con las reglas del CIADI, en el cual la República de Bolivia debe ejercer su derecho de defensa.
+- Que con la finalidad de adoptar medidas en resguardo de los intereses de la República de Bolivia con relación al proceso de arbitraje, el Poder Ejecutivo aprobó el Decreto Supremo Nº 26578 de 3 de abril de 2002, por el cual designa un representante, apoderado legal y portavoz oficial ante el CIADI y, se dispone la provisión de recursos para la atención de gastos y costas necesarios para la defensa.
+- Que el citado Decreto Supremo creó un Consejo Interministerial destinado a supervisar y concretar los temas legales y acciones que correspondan al proceso de arbitraje, el cual fue conformado por los entonces Ministerios de Vivienda y Servicios Básicos; de Justicia y Derechos Humanos; de Relaciones Exteriores y Culto y; de Comercio Exterior e Inversión.
+- Que para atender la defensa de la República de Bolivia, el entonces Ministerio de Comercio Exterior e Inversión contrato los servicios de la firma de abogados Crowell & Moring, L. L. P., con sede en la ciudad de Washington, D. C. de Estados Unidos de Norteamérica.
+- Que la Ley Nº 2446 de 19 de marzo de 2003, de Organización del Poder Ejecutivo y, el Decreto Supremo Nº 26973 de 27 de marzo de 2003, confieren a los Ministerios de Relaciones Exteriores y Culto; de la Presidencia y; de Servicios y Obras Públicas las atribuciones de representar a los bolivianos y al Estado en el ámbito internacional, coordinar las acciones de la Presidencia de la República con los Ministros de Estado y, formular, ejecutar, fiscalizar y evaluar políticas de servicios básicos, respectivamente.
+- Que en el marco de la nueva estructura del Poder Ejecutivo, es necesario modificar el Decreto Supremo Nº 26578, con el propósito de adoptar las medidas necesarias en resguardo de los derechos e intereses de la República de Bolivia, en el proceso de arbitraje ante el CIADI solicitada por la Empresa Aguas del Tunari S. A.
+EN CONSEJO DE GABINETE,
+DECRETA:
