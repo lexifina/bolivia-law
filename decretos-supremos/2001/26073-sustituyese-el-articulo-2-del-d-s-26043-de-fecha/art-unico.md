@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- Sustitúyese el Artículo 2 del Decreto Supremo Nº 26043 de fecha 5 de enero de 2001 por el siguiente:
+“Para cumplir con el requerimiento señalado en el Artículo anterior, el VMEH deberá solicitar toda la información técnica necesaria, tanto documentada como in - situ si fuera necesario, a Gas Transboliviano S. A.(GTB), en su calidad de empresa propietaria y/o Petrobras Gasoducto Bolivia - Brasil S. A.(Petrogasbol) como, constructora del Gasoducto, quienes deberán proporcionarle toda la colaboración necesaria. El VMEH deberá cumplir esta norma legal hasta que el Gasoducto alcance la capacidad de transporte de treinta (30) millones de metros cúbicos de gas natural por día.”
