@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a lo dispuesto por la atribución 7º del artículo 59 de la Constitución Política del Estado, se aprueba la transferencia de un lote de terreno, a título gratuito otorgado por la Alcaldía Municipal de Quillacollo, de 17.647.11 m2, ubicado en la zona de Iquircollo, provincia Quillacollo del departamento de Cochabamba, a favor de la Misión Sueca Libre de Bolivia.
