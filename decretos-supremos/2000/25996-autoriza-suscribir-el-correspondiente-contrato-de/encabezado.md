@@ -1,0 +1,12 @@
+# Encabezado
+HUGO BANZER SUAREZ
+PRESIDENTE DE LA REPUBLICA
+CONSIDERANDO:
+- Que mediante Ley de Reactivación Económica, Nº 2064 de 3 de abril de 2000, artículo 43 y siguientes, se dispuso que el Gobierno Central apoye programas y proyectos de las municipalidades enmarcadas en la constitución de municipios competitivos capaces de promover el desarrollo humano en sus jurisdicciones que posibiliten un mejor desempeño de sus agentes económicos.
+- Que el artículo 46 de la citada Ley, encomendó al Poder Ejecutivo la implementación de un programa de saneamiento fiscal destinado a los Municipios del país con recursos captados de organismos internacionales, para la recuperación de su capacidad de endeudamiento, generación de condiciones para el incremento de sus ingresos fiscales y mejoramiento de sus programas de inversión, sobre la base de convenios de saneamiento fiscal suscritos con el Ministerio de Hacienda.
+- Que el Poder Ejecutivo mediante Decreto Supremo Nº 25737 de 14 de abril de 2000, aprobó el Plan de Readecuación Financiera para las entidades del sector público, a ser financiado con los recursos generados por el ahorro de cada entidad pública sujeta al Plan; recursos de la cooperación financiera internacional canalizados por el Ministerio de Hacienda y recursos del Tesoro General de la Nación otorgados con carácter transitorio y excepcional según sus disponibilidades.
+- Que la Ley Nº 1788 de 16 de septiembre de 1997, de Organización del Poder Ejecutivo y Decretos Supremos Reglamentarios Nº 24855 de 23 de septiembre de 1997 y Nº 25055 de 23 de mayo de 1998, establecen como atribución del Ministerio de Hacienda, la de suscribir convenios de financiamiento externo y cooperación económica y financiera internacional, así como, de formular y ejecutar la política de financiamiento externo.
+- Que el artículo 17 inciso g) de las Normas Básicas del Sistema Nacional de Inversión Pública aprobadas por Resolución Suprema Nº 216768 de 18 de julio de 1996, señala como función del Ministerio de Hacienda, como órgano rector, la de negociar el financiamiento externo y la cooperación técnica sea o no reembolsable.
+- Que es necesario autorizar al Ministro de Hacienda suscriba a nombre del Gobierno de Bolivia un contrato de préstamo con la Corporación Andina de Fomento, a objeto de contar con los recursos necesarios que serán destinados al Plan de Readecuación Financiera y saneamiento fiscal de los Municipios.
+EN CONSEJO DE MINISTROS,
+DECRETA:
