@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Las sumas de tres mil bolivianos del ítem 1, capítulo 2.o, párrafo 1.o; mil quinientos del capítulo 4°, párrafo 2°, ítem 1; quinientos del servicio de sanidad de Yamparáez; mil del mismo servicio de sanidad de Camataquí y mil del mismo servicio de Tomina, del presupuesto departamental de Chuquisaca, que no han sido erogadas, se destinan para la conclusión del puente sobre el río Chico de Camargo y del camino carretero de Sucre a Tarabuco.
