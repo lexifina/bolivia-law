@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Modifícase el artículo 1° de la ley de 23 de enero de 1900, en los siguientes términos: Los impuestos departamentales de La Paz, sobre la coca que se extrae de las provincias de Yungas é Inquisivi, se recaudarán por administración ó licitación, bajo la vigilancia é intervención del Superintendente de Hacienda, quien convocará á propuesta en pliego cerrado para la adjudicación de la cobranza de aquellos impuestos.
