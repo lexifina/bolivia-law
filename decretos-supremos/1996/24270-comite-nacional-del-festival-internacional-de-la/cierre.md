@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el despacho de Desarrollo Humano queda encargado de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los dieciocho días del mes de abril de mil novecientos noventa y seis.
+Fdo. GONZALO SANCHEZ DE LOZADA, Antonio Aranibar Quiroga, Carlos Sánchez Berzaín, Jorge Otasevic Toledo, José Guillermo Justiniano Sandoval, MINISTRO DE LA PRESIDENCIA E INTERINO DE COMUNICACIÓN SOCIAL, René Oswaldo Blattmann Bauer, Fernando Candia Castillo, Freddy Teodovich Ortíz, Moisés Jarmúsz Levy, Reynaldo Peters Arzabe, Alfonso Revollo Thenier, Jaime Villalobos Sanjinés.
