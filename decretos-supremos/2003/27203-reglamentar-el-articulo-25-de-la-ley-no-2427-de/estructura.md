@@ -1,0 +1,13 @@
+# Estructura
+Capítulo I: Disposiciones generales  [Artículo 1]
+Capítulo II: Funciones y atribuciones  [Artículo 4]
+Capítulo III: Independencia de gestion  [Artículo 5]
+Capítulo IV: Organizacion  [Artículo 6]
+  Sección I: Estructura organizativa  [Artículo 6]
+  Sección II: Superintendente de empresas  [Artículo 8]
+  Sección III: Intendencias funcionales y regionales  [Artículo 10]
+  Sección IV: Niveles de operacion y de apoyo  [Artículo 13]
+  Sección V: Reserva y confidencialidad  [Artículo 14]
+Capítulo V: Regimen funcional  [Artículo 15]
+Capítulo VI: Regimen economico financiero  [Artículo 18]
+Capítulo VII: Disposiciones transitorias  [Artículo único]
