@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.- Modificase el artículo 56 del Reglamento de Concesiones, Licencias y Licencias Provisionales, aprobado mediante Decreto Supremo Nº 24043 de 28 de junio de 1995, en la siguiente forma:
+“ARTÍCULO 56.- (APERTURA DEL PROCEDIMIENTO DE CADUCIDAD O REVOCATORIA). Cuando el titular de una concesión o licencia incurra en una de las causales señaladas en el artículo 33 de la Ley de Electricidad, el Superintendente dispondrá de oficio o a petición de parte, la apertura del procedimiento para la declaratoria de caducidad o revocatoria, en un plazo no mayor a 30 días.
+La solicitud de declaratoria de caducidad o revocatoria a petición de parte, deberá estar acompañada de prueba documental La solicitud que no cumpla con este requisito, será rechazada por improcedente y se dispondrá el archivo de obrados sin ulterior recurso.”
