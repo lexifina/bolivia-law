@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Hacienda transferir al Presupuesto del Ministerio de Defensa Nacional, la suma de Bs.46.300.000.- (CUARENTA Y SEIS MILLONES TRESCIENTOS mil 00/100 BOLIVIANOS), destinados a reponer parcialmente el incremento en costos de bienes y servicios. Este ajuste debe estar destinado a reponer el gasto correspondiente a la alimentación fresca, socorro, vestuario, combustibles y servicios básicos en todas las unidades a nivel nacional, con prioridad en áreas fronterizas del país.
