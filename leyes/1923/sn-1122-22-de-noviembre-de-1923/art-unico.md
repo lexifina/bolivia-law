@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se complementa el artículo 3° de la ley de 12 de diciembre de 1914, en lo relativo a la organización judicial del Distrito de La Paz, con los siguientes incisos: Partido judicial de Loaiza.- Un Juez de partido en Luribay, con jurisdicción en la provincia de Loaiza. En el Presupuesto Nacional se consignarán las respectivas partidas para la dotación de los haberes de dicho funcionario y el personal subalterno.
