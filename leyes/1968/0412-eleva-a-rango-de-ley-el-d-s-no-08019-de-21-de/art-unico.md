@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se eleva a rango de Ley el Decreto Supremo Nº 08019 de 21 de junio de 1967 por por el que se creó la Administración de Aeropuerto y Servicios Auxiliares a la Navegación Aérea (AASANA) que tien por objeto la planificación, dirección y administración de aeropuertos abiretos y al servicio públicos en el territorio nacional y la organización del espacio aéreo y el control de su tránsito de acuerdo al anexo 2. del Convenio de Aviación Civil Internacional, suscrito en Chicago en 7 de Diciembre de 1944.
