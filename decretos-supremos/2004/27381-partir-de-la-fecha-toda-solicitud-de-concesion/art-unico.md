@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- A partir de la fecha, toda solicitud de concesión minera caducada por incumplimiento del Artículo 65, concordante con el Artículo 155, de la Ley Nº 1777 de 17 de marzo de 1997 - Código de Minería, se admitirá únicamente después de haber transcurrido 30 días calendario de la publicación de la Gaceta Nacional Minera, que contiene la lista de todas las concesiones mineras revertidas a dominio del Estado.
