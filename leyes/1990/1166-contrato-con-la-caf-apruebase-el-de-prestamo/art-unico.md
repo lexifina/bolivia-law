@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59 atribución 5º. de la Constitución Política del Estado, apruébase el Contrato de Préstamo, suscrito entre la República de Bolivia y la Corporación Andina de Fomento el día 29 de marzo de 1990, en la ciudad de Caracas, Venezuela, por la suma de hasta SIETE MILLONES QUINIENTOS MIL 00/100 DOLARES AMERICANOS, destinados a cofinanciar el Programa de Desarrollo de los campos petrolíferos “Víbora y Sirari” y “Apoyo Institucional”.
