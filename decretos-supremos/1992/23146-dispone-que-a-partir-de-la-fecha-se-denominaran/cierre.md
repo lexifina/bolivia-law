@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el despacho de Finanzas queda encargado de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los once días del mes de mayo de mil novecientos noventa y dos años.
+Fdo. LUIS OSSIO SANJINES PRESIDENTE CONSTITUCIONAL INTERINO DE LA REPUBLICA, Manfredo Kempff Suárez Min. RR. EE. y Culto a. i., Carlos A. Saavedra Bruno, Mario Catacora Landivar Min. Presidencia de la República a. i., Jorge Landivar Roca, Samuel Doria Medina Auza, Jorge Quiroga Ramírez, Hedim Céspedes Cossio, Carlos Aponte Pinto, Roberto Camacho Sevillano Min. Industria Comercio y Turismo a. i., Oscar Zamora Medinacelli, Carlos Dabdoub Arrien, Alvaro Rejas Villarroel, José Salinas Castro Min. Asuntos Campesinos y Agropecuarios a. i., Hugo Peredo Román Min. Energia e Hidrocarburos a. i., Fernando Kieffer Guzmán, Jaime Céspedes Toro.
