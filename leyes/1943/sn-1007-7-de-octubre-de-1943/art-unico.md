@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se modifica el art. 7º de la Ley de 17 de septiembre de 1941, en los siguientes términos: Se autoriza al Comité Pro-Estadio de Cochabamba a gestionar y obtener del Banco Central un préstamo hasta la suma de doce millones de bolivianos (Bs. 12.000.000) en partidas sucesivas de acuerdo a las necesidades, para la prosecución de los trabajos de su Estadio Departamental, con la garantía de los recursos especiales creados al efecto, y el interés y amortización fijados por ley para estas operaciones.
