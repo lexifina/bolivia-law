@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Finanzas, Informaciones e Interior, Migración y Justicia, quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los catorce días del mes de abril de mil novecientos ochenta y nueve años.
+Fdo. VICTOR PAZ ESTENSSORO, Jorge Gumucio Granier Min. Relaciones Exteriores a. i., Eduardo Pérez Beltran, Fernando Romero Moreno, Alfonso Revollo Thenier, Enrique Ipiña Melgar, Ramiro Cabezas Masses, Luis F. Palenque Cordero, Luis A. Peña Rueda, Alberto Suárez Calvimontes Min Previsión Social y S P a.í., José G. Justiniano Sandoval, Fernando Illanes de la Riva, Teddy Cuentas Bascopé Min. Minería y Metalurgia a. i., Roberto Roca Iriarte, Wálter H. Zuleta Roncal, Herman Antelo Laughlin, Jaime Zegada Hurtado.
