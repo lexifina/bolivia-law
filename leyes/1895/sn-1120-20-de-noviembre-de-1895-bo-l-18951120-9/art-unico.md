@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se modifican la atribución 11.a del artículo 8° y el artículo 24 de la ley reglamentaria de la policía de seguridad, en los siguientes términos: Decidir las diferencias que se suscitaren entre patrones y sirvientes, en lo concerniente á sus servicios y salarios, cualquiera que sea su importancia; é intervenir y decidir con igual competencia en los demás contratos sobre alquiler de servicios de mozos y peones y compromisos de artesanos.
