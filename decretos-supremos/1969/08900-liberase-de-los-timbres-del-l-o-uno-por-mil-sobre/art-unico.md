@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Libérase de los timbres del l%o (uno por mil) sobre actos notariales y del 4%o (cuatro por mil) sobre contratos, a los convenios suscritos en 1º de abril y 15 de agosto de 1969, por Yacimientos Petrolíferos Fiscales Bolivianos, con la firma Rhodes Technology Corporation y su subsidiaria Pritchard - Rhodes Limited para el proyecto de ingeniería, provisión de equipos y materiales para la separación y procesamiento de gas natural de los campos de Naranjillo y Monteagudo.
