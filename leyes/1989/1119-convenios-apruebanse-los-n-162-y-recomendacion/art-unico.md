@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Aprobar los siguientes Convenios suscritos por el Poder Ejecutivo: Convenio 162 y recomendación 172, sobre la reglamentación y normas de seguridad aplicables a todas las actividades en las que los trabajadores estén expuestos al Asbesto. Convenio 160 sobre la recopilación, compilación y publicación de estadísticas básicas del Trabajo. Convenio 105, relativo a la abolición del trabajo forzoso y obligatorio.
