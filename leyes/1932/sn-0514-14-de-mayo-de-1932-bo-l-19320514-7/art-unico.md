@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Poder Ejecutivo para liberar por esta vez de todos los impuestos de importación hasta el monto de doscientos bolivianos, las herramientas de agrónomos alemanes Teo Krebber y Leo Escher que ingresan a la República por Villazón; así como un estandarte para las "Hijas del Corazón de María" de Tarija, que se hallan en la oficina de correos de aquella ciudad.
