@@ -1,0 +1,4 @@
+# Cierre
+Los Señores Ministros de Estado en los Despachos de Gobierno y de Hacienda, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los diecisiete días del mes de octubre del año dos mil tres.
+Fdo. GONZALO SANCHEZ DE LOZADA, Carlos Saavedra Bruno, José Guillermo Justiniano Sandoval, Yerko Kukoc del Carpio, Carlos Sánchez Berzaín, Javier Comboni Salinas, Henry Oporto Castro Ministro Interino de Desarrollo Sostenible, Luis Fernando Peredo Rojas Ministro Interino de Desarrollo Económico, Carlos Morales Landivar, Jorge Berindoague Alcocer, Hugo Carvajal Donoso, Javier Tórres Goitia Caballero, Guido Meruvia Gutiérrez Ministro Interino de Trabajo, Guido Añez Moscoso, René Sergio Pereira Sánchez Bustamante Ministro Interino Resp. de Servicios Financieros, Mirtha Quevedo Acalinovic
