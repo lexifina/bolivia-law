@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Transfiérese al Ministerio de Salud Pública el inmueble que actualmente ocupa el Centro de Salud y el Servicio de Erradicación de la Malaria en la localidad de Riberalta del Departamento del Beni, con destino a estructurar estos servicios de salud, debiendo suscribirse la Minuta y Escritura respectivas por el Ministerio de Salud Pública, Hacienda, Contralor General de la República y Fiscal de Gobierno.
