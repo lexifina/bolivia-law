@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se amplía la vigencia del certificado de reintegro arancelario, CRA, preceptuada en el artículo 3° del Decreto Supremo Nº 22585 de 20 de agosto de 1.990, por un período adicional hasta sesenta (60) días, a partir de la fecha de publicación del presente decreto, manteniéndose inalterables las demás condiciones del CRA establecidas en el citado decreto, entretanto se concluya los estudios para instituir un mecanismo alternativo de reintegro de impuestos al sector exportador.
