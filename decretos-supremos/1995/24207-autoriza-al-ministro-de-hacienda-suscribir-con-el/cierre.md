@@ -1,0 +1,4 @@
+# Cierre
+Los Señores Ministros de Estado en los despachos de Hacienda, Desarrollo Sostenible y Medio Ambiente y sin Cartera Responsable de Desarrollo Económico, quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz a los veintinueve días del mes de diciembre de mil novecientos noventa y cinco años.
+FDO. GONZALO SANCHEZ DE LOZADA, Antonio Aranibar Quiroga, Carlos Sanchez Berzain. Jorge Otasevic Toledo. José G. Justiniano Sandoval MINISTRO DE LA PRESIDENCIA Y MINISTRO SUPLENTE DE JUSTICIA, Gonzalo Afcha de la Parra MINISTRO SUPLENTE DE HACIENDA. Freddy Teodovich Ortiz, Moisés Jarmúsz Levy. Jorge España Smith. MINISTRO SUPLENTE DE TRABAJO, Irving Alcaraz del Castillo. Jaime Villalobos Sanjines MIN. SIN CARTERA RESPONSABLE DE DES. ECONOMICO Y SUPLENTE DE CAPITALIZACIÓN.
