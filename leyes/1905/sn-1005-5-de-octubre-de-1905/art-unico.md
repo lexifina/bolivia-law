@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Vótase un crédito suplementario de setenta mil bolivianos destinados á cubrir la deficiencia que resulta en el presupuesto vigente, para atender la dieta de los HH. Senadores y Diputados, gastos de sus respectivas Secretarías y egresos extraordinarios para los meses de octubre y noviembre del presente año. Este fondo será tomado de los ahorros hechos en otros capítulos y párrafos del presupuesto vigente.
