@@ -1,0 +1,16 @@
+# Decreto Supremo Nº 24246, 27 de febrero de 1996
+
+Promulgación: 1996-02-27. En vigor (fecha del registro): 1996-02-27 (promulgation).
+
+Se reconoce la personalidad jurídica de Nacional Financiera Boliviana Sociedad Anónima Mixta, NAFIBO S.A.M.
+
+Texto tal como fue promulgado, de LexiVox: https://www.lexivox.org/norms/BO-DS-24246.html
+
+Gaceta / origen según LexiVox: http://www.lexivox.org/norms/BO-DS-24246.html
+
+| Archivo | Disposición |
+| --- | --- |
+| [encabezado.md](encabezado.md) | Encabezado |
+| [art-0001.md](art-0001.md) | Artículo 1 |
+| [art-0002.md](art-0002.md) | Artículo 2 |
+| [cierre.md](cierre.md) | Cierre |
