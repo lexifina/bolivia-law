@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se dispone la adhesión de Bolivia al Convenio sobre Arreglo de Diferencias relativas a inversiones entre los Estados y nacionales de otros Estados acordado por los Estados miembros del Banco Internacional de Reconstrucción y Fomento el 18 de marzo de 1965, debiendo depositarse el correspondiente instrumento de adhesión en la Secretaría General del Banco Internacional de Reconstrucción y Fomento.
