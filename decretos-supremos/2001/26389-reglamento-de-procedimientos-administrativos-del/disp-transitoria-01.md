@@ -1,0 +1,2 @@
+# Artículo transitorio único
+Artículo transitorio Único.- (Procesos administrativos en tramite) Los recursos administrativos de revocatoria y jerárquicos que se encuentren en trámite en las Superintendencias Sectoriales y en la Superintendencia General del SIRENARE, proseguirán y concluirán de acuerdo a las normas y procedimientos vigentes con anterioridad a las disposiciones del presente Decreto Supremo.
