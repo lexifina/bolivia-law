@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Junta Municipal de Chulumani, para vender en pública subasta los terrenos que posee al final de la calle "Alianza", al comienzo de la Avenida "Crispín Andrade y Portugal" y en la Avenida "Eloy Salmón", previa declaratoria de necesidades y utilidad, destinando el producto de dicha venta a la amortización de los créditos reconocidos por ese municipio, por concepto de obras públicas.
