@@ -1,0 +1,2 @@
+# Artículo transitorio único
+Artículo transitorio Único.- (Concesiones de uso y aprovechamiento de recursos hídricos) Las Concesiones y autorizaciones para el uso y aprovechamiento de Recurso Hídrico, así como la revocatoria de las mismas, serán otorgadas por la Superintendencia competente, dependiente del Sistema de Regulación de Recursos Naturales Renovables (SIRENARE). En tanto ésta sea creada, a través de la Ley de Recurso Agua, la Superintendencia de Saneamiento Básico cumplirá dichas funciones.

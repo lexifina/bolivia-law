@@ -1,0 +1,6 @@
+# Encabezado
+LEY DE SERVICIOS DE AGUA POTABLE Y ALCANTARILLADO SANITARIO
+DEL 29 DE OCTUBRE DE 1999
+Por cuanto, el Honorable Congreso Nacional, ha sancionado la siguiente Ley:
+El HONORABLE CONGRESO NACIONAL,
+DECRETA:
