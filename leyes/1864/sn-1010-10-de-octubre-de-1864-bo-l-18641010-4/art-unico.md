@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se declara al ciudadano Julian María Lopez con derecho al goce de la jubilacion de tercera clase que le fué acordada por el Supremo decreto de 3 de julio de 1851, como á Vocal de la Corte de este Discrito, en conformidad con el artículo 5° de la ley de 4 de noviembre de 1840, y á las distinciones honoríficas de Vocal de Corte que la Asamblea Nacional le concede en consideracion á sus largos é importantes servicios.
