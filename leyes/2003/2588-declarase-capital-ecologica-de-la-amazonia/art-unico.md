@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Declárese Capital Ecológica de la Amazonía Boliviana a la Población de Puerto Rico, ubicada en la provincia Manuripi corazón del Departamento de Pando. El Poder Ejecutivo a través del Ministerio de Desarrollo Sostenible, la Prefectura de Pando y el Municipio de Puerto Rico, deberán elaborar y ejecutar políticas de preservación de los recursos naturales, así como la explotación turística de esa población.
