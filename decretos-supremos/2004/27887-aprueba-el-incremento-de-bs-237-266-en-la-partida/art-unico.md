@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba el incremento de Bs.237.266.- (DOSCIENTOS TREINTA Y siete mil DOSCIENTOS SESENTA Y SEIS 00/100 BOLIVIANOS) en la Partida 46200 “Estudios y Proyectos para Inversión para Construcciones de Bienes de Dominio Público”, dentro del presupuesto de la Corporación Minera de Bolivia - COMIBOL, de conformidad a lo establecido en el Artículo 8 del Decreto Supremo Nº 27327.
