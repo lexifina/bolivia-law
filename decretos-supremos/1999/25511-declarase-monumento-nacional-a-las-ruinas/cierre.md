@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Educación Cultura y Deportes, queda encargado de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los diecisiete días del mes de septiembre de mil novecientos noventa y nueve años.
+Fdo. HUGO BANZER SUAREZ, Jorge Soruco Villanueva, Ministro Interino de RR. EE. y Culto, Franz Ondarza Linares, Walter Guiteras Denis, Jorge Crespo Velasco, Herbert Müller Costas, Juan Antonio Chaín Lupo, José Luis Lupo Flores, Tito Hoz de Vila Quiroga, Guillermo Cuentas Yañez, Luis Vasquez Villamor, Oswaldo Antezana Vaca Diez, José Antonio Barriga Arroyo Ministro Interino De Desarrollo Sostenible Y Planificación, Adhemar Guzmán Ballivian Ministro Interino De Comercio Exterior E Inversion, Rubén Poma Rojas, Jorge Landivar Roca.
