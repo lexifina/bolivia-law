@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Las asignaciones no devengadas de la cuenta de "Acreedores" del Tesoro Departamental de Potosí por los años de 1004 á 1910, que importan la suma de Bs. 10,509.13, quedan destinadas á cubrir el déficit del Presupuesto de 1911, debiendo distribuirse para la capital y las provincias con preferencia en beneficencia y obras urgentes, como son: el Hospicio de pobres, la limpia de lagunas, Hospitales de provincias, edificios escolares para las capitales de los Lípez y aguas potables de Uyuni.
