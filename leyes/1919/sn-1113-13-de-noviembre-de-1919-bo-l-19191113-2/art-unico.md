@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Sobre rentas generales del Presupuesto Nacional de la gestión en curso, se vota un crédito suplementario de cuatro mil bolivianos, destinados a celebrar la inauguración del ferrocarril Potosí - Betanzos; tres mil bolivianos a cargo de la Prefectura y del comité de fiestas patrias de la ciudad de Potosí; y un mil bolivianos a cargo de la Municipalidad y del comité patriótico de Betanzos.
