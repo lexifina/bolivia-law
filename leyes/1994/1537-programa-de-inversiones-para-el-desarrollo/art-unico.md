@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a los Artículos 59, inciso 5° de la Constitución Política del Estado, apruébase el Contrato de Préstamo, firmado entre la República de Bolivia y el Banco Interamericano de Desarrollo, el día 30 de septiembre de 1993, en la ciudad de Washington, por la suma de hasta DOCE MILLONES QUINIENTOS MIL 00/100 DOLARES AMERICANOS ($us. 12.500.000.-), destinados a financiar el “PROGRAMA DE INVERSIONES PARA EL DESARROLLO CAMPESINO”, a ser ejecutado por el Fondo de Desarrollo Campesino (FDC).
