@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Toda multa por infracción de la ley de 28 de febrero de 1923 y de su reglamento, relativamente a la prohibición de bebidas alcohólicas, y que según dicha ley corresponde a los tesoros municipales, se impondrá y recaudará por los concejos o por las juntas, respectivamente sin la intervención de las policías de seguridad, prescrita por la enunciada ley, que así queda modificada.
