@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Para interponer recurso de nulidad, en los juicios mineros administrativos, alegando falta de jurisdicción en el Poder Ejecutivo, por infracción del artículo 23 de la Constitución Política, es indispensable acompañar un certificado de depósito de cincuenta bolivianos. Este depósito se consolidará en el Tesoro Nacional, toda vez que el recurso se declare infundado o improcedente.
