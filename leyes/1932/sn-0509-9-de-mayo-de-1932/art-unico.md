@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se modifica la ley de 30 de abril del presente año relativa a los fondos de la cuenta del puente sobre el río Mataca en sentido de que la Prefectura de Potosí podrá hacer uso de ellos no sólo para el sostenimiento del Hospital de "San Juan de Dios", sino también para la necesidad del Hospicio "San Vicente de Paul", Hospicios "10 de Noviembre" y de Ancianos, así como para la continuación de las obras públicas del aludido departamento.
