@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- El artículo 48 del Decreto Supremo Nº 21660 de 10 de julio de 1987 queda modificado en la siguiente forma:
+“Con las características establecidas en los artículos precedentes, el Banco Central de Bolivia emitirá bonos con destino al pago de la deuda externa de la banca privada boliviana y extranjera, legalmente establecida en el país, correspondiente a los créditos desdolarizados con cargo a la entrega de divisas por el Banco Central de Bolivia, por efecto de los decretos supremos Nº 19249 de 3 de noviembre de 1982, Nº 20028 de 10 de febrero de 1984 y Nº 20173 de 14 de abril de 1984 y sus respectivas disposiciones reglamentarias.”
