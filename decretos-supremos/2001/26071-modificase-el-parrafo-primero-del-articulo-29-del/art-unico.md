@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- (Modificacion) Modifícase el párrafo primero del artículo 29 del Reglamento de Operación del Mercado Eléctrico Mayorista aprobado mediante Decreto Supremo Nº 24043 de fecha 28 de junio de 1995, en la forma que se indica a continuación:
+“Los Agentes del mercado entregarán al Comité la información sobre sus previsiones y datos para los siguientes 48 meses a partir del inicio del siguiente periodo estacional. Para la programación de mediano plazo que comienza en mayo, la información será entregada hasta el 15 de marzo para el año 2001 y hasta el 15 de febrero de cada año para los años siguientes, y para la programación de mediano plazo que comienza en noviembre, esta información será entregada antes del 15 de agosto de cada año.”
