@@ -1,0 +1,11 @@
+# Encabezado
+JORGE QUIROGA RAMIREZ
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que el Artículo 23 de la Ley Nº 2140 de 25 de octubre de 2000, de Reducción de Riesgos y Atención de Desastres y/o Emergencias, determina que el Presidente de la República declarará mediante Decreto Supremo, previa recomendación del CONARADE, la situación de Desastres y/o Emergencia, debiendo la misma norma clasificar el hecho según su magnitud y efectos.
+- Que de acuerdo a Informes del Servicio Nacional de Meteorología e Hidrología - SENAMHI, elaborados sobre la base de informes de la National Oceanic and Athmosferic Administration - NOAA, por intermedio de la Organización Meteorológica Mundial y del monitoreo de la Red Nacional, se tiene pronosticado el fenómeno climatológico “El Niño 2001 - 2002” y se determina que se ha detectado un aumento en las temperaturas en la región del altiplano y valles, y según experiencias anteriores en nuestro territorio, se manifestó este fenómeno intensificando las lluvias en zonas que responden a un régimen pluviométrico por encima de los 1.000 mm. al año, y un marcado déficit en zonas donde las lluvias no alcanzan los 500 mm. al año.
+- Que de acuerdo a Acta de Reunión de CONARADE de fecha 13 de noviembre de 2001, se recomienda al Presidente Constitucional de la República la declaratoria de Emergencia Nacional frente al pronosticado fenómeno “El Niño 2001 - 2002”, en todo el territorio nacional, a objeto de que se tomen las medidas necesarias para hacer frente a este fenómeno, y otros posibles desastres naturales, asimismo se gestionen los recursos financieros requeridos ante la comunidad internacional.
+- Que el Decreto Supremo Nº 26054 de fecha 26 de enero de 2001, autoriza al Ministerio de Hacienda a gestionar y tramitar ante el Banco Central de Bolivia la concesión de un crédito de hasta Bs.70.000.000 (SETENTA MILLONES DE BOLIVIANOS) para la atención inmediata de las necesidades impostergables derivadas de los fenómenos naturales en las zonas de desastre nacional declaradas mediante Ley de la República.
+- Que es necesario establecer los lineamientos que permitan el uso eficiente de los recursos remanentes del crédito de Bs 70.000.000, para que puedan ser ejecutados para la atención del fenómeno climatológico “El Niño 2001 - 2002”.
+EN CONSEJO DE MINISTROS,
+DECRETA:
