@@ -1,0 +1,5 @@
+# Encabezado
+JOSE MANUEL PANDO,
+PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+El Congreso Nacional,
+Decreta:
