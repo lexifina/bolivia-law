@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba la inscripción del Presupuesto - Gestión 2004 de la Unidad Ejecutora del Proyecto de Asistencia Técnica para la Reforma Regulatoria y la Privatización - UEP, Convenio de Crédito 3108 - BO, en el presupuesto del Tesoro General de la Nación en la suma de Bs.48.240.000.- (CUARENTA Y OCHO MILLONES DOSCIENTOS CUARENTA mil 00/100 BOLIVIANOS), de acuerdo al Anexo “A” adjunto y, en cumplimiento del Artículo 7 de la Ley Nº 2627 y el Artículo 8 del Decreto Supremo Nº 27327.
