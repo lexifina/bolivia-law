@@ -1,0 +1,14 @@
+# Encabezado
+HUGO BANZER SUAREZ
+PRESIDENTE DE LA REPÚBLICA
+CONSIDERANDO:
+- Que la Ley de Electricidad Nº 1604 de 21 de diciembre de 1994 norma las actividades de la Industria Eléctrica y establece los principios para la fijación de precios y tarifas de electricidad en todo el territorio nacional.
+- Que de conformidad con el principio de eficiencia establecido en la Ley de Electricidad los precios calculados deben reflejar los costos del suministro y proporcionar una señal económica para las decisiones de consumo de los consumidores. El Reglamento de Precios y Tarifas, dispone cargos de la tarifa base de distribución diferenciados por niveles de tensión y por periodos de demanda, lo que determina que los precios máximos de distribución de electricidad se formen en base a una asignación de costos eficiente y cubran los costos de suministros en función a las características técnicas del suministro y el consumo de electricidad.
+- Que el artículo 55 de la Ley de Electricidad establece que la Superintendencia de Electricidad aprobará, para cada empresa de distribución, estructuras tarifarias definidas en función de las características técnicas del suministro y del consumo de electricidad.
+- Que las principales empresas de distribución han presentado a la Superintendencia de Electricidad sus estudios tarifarios incluyendo estructuras tarifarias definidas en función de las características técnicas del suministro y del consumo de electricidad, que presentan diferencias sustanciales con las actualmente vigentes.
+- Que la actual estructura tarifaria esta conformada por precios que incorporan subsidios entre las distintas categorías de consumidores y siendo la política del Gobierno crear condiciones competitivas para las actividades productivas, al efecto es necesario establecer un proceso de transición tarifaria con una duración definida para pasar gradualmente de las estructuras tarifarias actuales a las estructuras tarifarias de régimen, preservando los fundamentos de la Ley de Electricidad.
+- Que el Viceministro de Energía e Hidrocarburos ha conformado un grupo de trabajo con las empresas distribuidoras que operan en el sector y la Superintendencia de Electricidad, para elaborar un proyecto de Norma que modifica el Reglamento de Calidad de Distribución.
+- Que el proyecto de norma citado en el párrafo precedente considera diferentes niveles de calidad, para el área urbana y rural, y por tanto las empresas distribuidoras deberán realizar adecuaciones en sus bases de datos entre otros. Para tal efecto se hace imprescindible ampliar la etapa de transición por doce (12) meses calendario, de manera que se viabilice la adecuada implementación de los diferentes niveles de calidad
+- Que el artículo 67 de la Ley de Electricidad faculta al Poder Ejecutivo reglamentar dicha Ley.
+EN CONSEJO DE MINISTROS,
+DECRETA:
