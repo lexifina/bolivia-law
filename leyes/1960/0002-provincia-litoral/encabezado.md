@@ -1,0 +1,6 @@
+# Encabezado
+VICTOR PAZ ESTENSORO
+PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+POR TANTO: El Honorable Congreso Nacional ha sancionado la siguiente Ley:
+EL CONGRESO NACIONAL
+DECRETA:
