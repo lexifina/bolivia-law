@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Planeamiento y de la Presidencia de la República quedarán encargados de el ejecución del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los ocho días del mes de marzo de mil novecientos noventa años.
+Fdo. JAIME PAZ ZAMORA, Carlos Iturralde Ballivián, Guillermo Capobianco Ribera, Gustavo Fernandez Saavedra, Héctor Ormachea Peñaranda, Luis Fernando Terrazas Salas Min. Finanzas a. i., Jorge Urquidi Min. Planeamiento y Coordinación, Mariano Baptista Gumucio, Willy Vargas Vacaflor, Guido Céspedes Argandoña, Oscar Zamora Medinacelli, Guillermo Cuentas Yañez Min. Previsión Social y S. P., Wá'lter Soriano Lea Plaza, Mauro Bertero Gutiérrez, Angel Zannier Claros, Elena Velasco de Urresti, Manfredo Kempff Suárez, Luís Gonzáles Quintanilla, Guillermo Fortún Suárez.
