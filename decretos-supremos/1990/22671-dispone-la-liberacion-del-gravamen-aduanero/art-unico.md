@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se dispone la liberación del gravamen aduanero consolidado, GAC, impuesto a los consumos específicos ICE e impuesto al valor agregado IVA a toda importación y exportación de bienes que se efectúe para el cumplimiento específico del Convenio de cooperación técnica Suecia Bolivia suscrito por el Ministerio de Minería y Metalurgia con el Gobierno sueco el 15 de diciembre de 1989, en ratificación y ejecución de su cláusula 4.05.
