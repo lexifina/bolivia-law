@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59, atribución 12º de la Constitución Política del Estado, se aprueba y ratifica el Tratado de la Organización del Convenio “Andrés Bello” de Integración Educativa, Científica y Cultural, suscrito entre los gobiernos de Bolivia, Colombia, Chile, Ecuador, España, Panamá, Perú y Venezuela, en la ciudad de Madrid, España, el 27 de noviembre de 1990.
