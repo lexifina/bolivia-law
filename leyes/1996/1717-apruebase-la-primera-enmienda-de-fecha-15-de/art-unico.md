@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59, Atribución 5º., de la Constitución Política del Estado, apruébase la Primera Enmienda de fecha 15 de abril de 1996 al Convenio de Crédito suscrito entre la República de Bolivia y la Asociación Internacional de Fomento (AIF) el día 7 de julio de 1995 en el Distrito de Columbia, Estados Unidos de América, por un monto en varias monedas, equivalentes a CINCO MILLONES TRESCIERNTOS MIL 00/100 DERECHOS ESPECIALES DE GIRO (DEG. 5.300.000.-), destinados a continuar financiando el Programa de Capitalización.
