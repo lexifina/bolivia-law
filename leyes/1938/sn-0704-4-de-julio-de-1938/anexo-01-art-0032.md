@@ -1,0 +1,2 @@
+# Anexo 1, Artículo 32
+Artículo 32°.- El recurso de apelación contra las resoluciones de primera instancia, referentes a la aplicación del impuesto a la renta, sólo será procedente previo depósito, a orden del Tesoro Nacional, del 20% del monto-adeudo fijado en la respectiva nota de cargo o liquidación. Tratándose de cantidades mayores de Bs. 20,000.- dicho requisito podrá ser cumplido mediante inscripción hipotecaria u otra garantía real.

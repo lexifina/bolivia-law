@@ -1,0 +1,2 @@
+# Anexo 1, Artículo 35
+Artículo 35°.- Las modificaciones introducidas por la presente ley, en el tipo de gravamen sobre la renta proveniente de servicios personales, surtirán efecto a partir del mes de junio en curso. Cualquier pago en exceso que resultare de la liquidación y cobro conforme a las tasas anteriores, podrá ser descontado de futuros pagos. La nueva escala de aplicación del impuesto global complementaria regirá a partir del segundo semestre del corriente año.
