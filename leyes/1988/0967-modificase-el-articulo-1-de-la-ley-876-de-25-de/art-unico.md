@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Modifícase el artículo 1° de la Ley Nº 876, de 25 de abril de 1986, estableciéndose que la localización industrial que implica una inversión mayor a cien mil dólares americanos ($US. 100.000.-), gozará de los beneficios de la merituada Ley. La modificación establecida por la presente Ley, también será aplicable a la Ley Nº 877 de 2 de mayo de 1986, en beneficio del departamento de Potosí.
