@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase el Protocolo, que con fecha 18 de mayo del corriente año, se celebró en Buenos Aires, entre el Enviado Extraordinario y Ministro Plenipotenciario de Bolivia, doctor don Heliodoro Villazón, y el Ministro de Relaciones Exteriores de la República Argentina, doctor don Estanislao S. Zeballos, en el que se estipulan las condiciones para la construcción del ferrocarril Central Norte Argentino hasta Tupiza.
