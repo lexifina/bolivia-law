@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se adjudican los activos del Taller de Cerámica Artesanal ubicado en el departamento de Chuquisaca, en favor de la señora Roxana T. Rodríguez Suárez, por la suma total de $us.6.100.00 (SEIS mil CIEN DOLARES DE ESTADOS UNIDOS DE AMERICA), pagaderos de acuerdo a las condiciones de la oferta preadjudicada, debiendo las autoridades designadas en el artículo 7o. del Decreto Supremo Nº 23170 suscribir el contrato de venta.
