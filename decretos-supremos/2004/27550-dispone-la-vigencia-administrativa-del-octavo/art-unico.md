@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se dispone la vigencia administrativa del Octavo Protocolo Adicional del Acuerdo de Complementación Económica Nº 36, suscrito en fecha 27 de abril de 2000, entre el Gobierno de Bolivia y los Gobiernos de los Estados Partes del MERCOSUR (Argentina, Brasil, Paraguay y Uruguay), mediante el cual se prorroga la vigencia del Anexo 11 "Régimen de Solución de Controversias" del citado Acuerdo de Complementación Económica, desde el 29 de febrero de 2000 hasta la entrada en vigor del nuevo Régimen de Solución de Controversias.
