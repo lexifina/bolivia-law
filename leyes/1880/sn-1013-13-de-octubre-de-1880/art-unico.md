@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Que han merecido bien de la patria, los jefes, oficiales y funcionarios públicos que, en servicio del órden constitucional, protestaron contra la rebelion del 4 de mayo de 1876; así como los ciudadanos particulares que se hubiesen armado para resistir aquel movimiento. En su mérito, son acreedores a un diploma de honor, que el ejecutivo les mandará estender con trascripcion de esta lei.
