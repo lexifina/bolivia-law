@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se dispone, en vía de complementación del artículo 1 del Decreto Supremo Nº 21904 de 17 de marzo de 1988, eximir al Consorcio Federici-Impresit-ICE también del pago del 0.5% del valor CIF frontera, establecido en favor de AADAA, correspondiente a todas las importaciones definitivas de bienes, esquipos, materiales y maquinarias que fueron o serán internados al país, con destino exclusivo a la construcción del nuevo aeropuerto de la ciudad de Cochabamba.
