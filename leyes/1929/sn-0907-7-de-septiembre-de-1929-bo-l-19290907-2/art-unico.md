@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se crea, con carácter de renta departamental, el impuesto adicional de veinte centavos (Bs. 0,20) sobre quintal métrico de minerales de estaño, plata y bismuto exportados del departamento de Cochabamba, por cualquiera de las aduanas de la República, las que deben remesarlo directamente al Tesoro Departamental, para la construcción del hospital moderno y el que será invertido conforme a las leyes de 7 de diciembre de 1923, que rigen la obra.
