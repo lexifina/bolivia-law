@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59, Atribución 5º de la Constitución Política del Estado, se aprueba y ratifica el convenio de Financiación entre la Comunidad Europea y los Países Miembros del Acuerdo de Cartagena (Bolivia, Colombia, Ecuador, Perú Venezuela), Programa de Cooperación y Asistencia Técnica UE - Grupo Andino en Materia de Drogas, suscrito el 12 de febrero de 1998.
