@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al Artículo 59, atribución 5º. de la Constitución Política del Estado, apruébase el Convenio de Crédito Suscrito entre la República de Bolivia y el Fondo Nórdico para el Desarrollo (NDF), el día 12 de junio de 1996 en la ciudad de La Paz - Bolivia, por un monto de varias monedas equivalentes a CINCO MILLONES 00/100 DERECHOS ESPECIALES DE GIRO (DEG. 5.000.000.-), destinados al Proyecto Nacional de Administración de Tierras.
