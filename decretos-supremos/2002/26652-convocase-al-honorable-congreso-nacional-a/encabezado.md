@@ -1,0 +1,9 @@
+# Encabezado
+JORGE QUIROGA RAMIREZ
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que de acuerdo a lo determinado en el Artículo 47º de la Constitución Política del Estado, el Honorable Congreso Nacional puede reunirse extraordinariamente por convocatoria del Poder Ejecutivo, para tratar los asuntos consignados en la convocatoria.
+- Que, de conformidad al Artículo 96º inciso 5 de la Constitución Política del Estado, es atribución del Presidente de la República convocar al Honorable Congreso Nacional a sesiones extraordinarias.
+- Que debiendo tratarse asuntos urgentes que se encuentran pendientes de consideración y tratamiento legislativo.
+EN CONSEJO DE MINISTROS,
+DECRETA:
