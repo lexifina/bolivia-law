@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Finanzas y Presidencia de la República quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los nueve días del mes de noviembre de mil novecientos ochenta y nueve
+Fdo. JAIME PAZ ZAMORA, Carlos Iturralde Ballivian, Guillermo Capobianco Ribera, Gustavo Fernandez Saavedra, Héctor Ormachea Peñaranda, David Blanco Zabala, Enrique García Rodriguez, Renato Rodriguez Min. Educación y Cultura a. i., Willy Vargas Vacaflor, Guido Céspedes Argandoña, Oscar Zamora Medinacelli, Mario Paz Zamora, Walter Soriano Lea Plaza, Mauro Bertero Gutiérrez, Angel Zannier Claros, Elena Velasco de Urresti, Manfredo Kempff Suárez, Luis Gonzáles Quintanilla, Guillermo Fortún Suárez.
