@@ -1,0 +1,13 @@
+# Estructura
+Capítulo I: Disposiciones generales  [Artículo 1]
+Capítulo II: Definiciones  [Artículo 4]
+Capítulo III: De las donaciones  [Artículo 5]
+Capítulo IV: De los centros de ablacion y trasplante de organos, celulas y tejidos  [Artículo 13]
+Capítulo V: De los profesionales que realizan trasplante de organos, celulas y tejidos  [Artículo 18]
+Capítulo VI: De la muerte cerebral  [Artículo 20]
+Capítulo VII: De la supervision y convenios  [Artículo 21]
+Capítulo VIII: De los costos y aranceles  [Artículo 24]
+Capítulo IX: Disposiciones finales  [Artículo 26]
+Anexo A: Infraestructura fisica minima requerida para los centros hospitalarios autorizados para realizar ablacion, conservacion y trasplante de organos, celulas y tejidos  [fin]
+LOS BANCOS DE ORGANOS, CELULAS Y TEJIDOS DEBERAN DISPONER DE:  [fin]
+Anexo B: Criterios de diagnostico para muerte cerebral  [fin]
