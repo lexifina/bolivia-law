@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aclara el inciso 3° del artículo 20 de la Ley General de Ferrocarriles, en los términos siguientes: La liberación de impuestos fiscales y municipales, para la importación de carbón u otros combustibles destinados exclusivamente al servicio, y de los materiales y útiles de estudio, construcción y conservación del ferrocarril y sus dependencias, por el tiempo que se estipule en los respectivos contratos.
