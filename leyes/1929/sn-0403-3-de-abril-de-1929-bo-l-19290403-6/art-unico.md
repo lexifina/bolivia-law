@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En sustitución del recurso creado por el artículo 2° de la ley sancionada en 8 de marzo último, para el servicio de intereses y amortización del empréstito de ocho millones de bolivianos, a fin de proseguir hasta su conclusión las obras del Ferrocarril Potosí - Sucre, se destina los siguientes arbitrios: El 15% del producto del impuesto a la renta por servicio personales; el rendimiento por la sobre-tasa en la renta por inversiones de capital y el rendimiento por igual sobre-tasa en el impuesto complementario.
