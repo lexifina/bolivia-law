@@ -1,0 +1,2 @@
+# Encabezado
+CONSTITUCIÓN POLÍTICA DEL ESTADO
