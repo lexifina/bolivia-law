@@ -1,0 +1,2 @@
+# Artículo transitorio 1
+Artículo transitorio 1°.- Las empresas gráficas que no hayan remitido a la Caja los descuentos efectuados a los empleados y obreros, con más la contribución que le corresponde, sin perjuicio de las multas que establece el artículo 40 del Decreto Reglamentario de 12 de Julio de 1939, cancelarán las sumas que adeudan a la fecha con el recargo del interés penal del seis por ciento que señalan nuestras leyes. Igualmente, las sumas devengadas por concepto del cinco por ciento a que se refiere el inciso b) del Artículo 1º.
