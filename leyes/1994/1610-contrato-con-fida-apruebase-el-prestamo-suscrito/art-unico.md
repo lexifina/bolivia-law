@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atribución 5º de la Constitución Política del Estado, apruébase el Contrato de Préstamo, suscrito entre la República de Bolivia y el Fondo Internacional de Desarrollo Agrícola (FIDA) en fecha 15 de junio de 1994, por la suma de CINCO MILLONES CUATROCIENTOS CINCUENTA MIL 00/100 DERECHOS ESPECIALES DE GIRO (DEG. 5.450.000.00), destinados a financiar el Proyecto de Desarrollo de Productores de Camélidos en el Altiplano Boliviano.
