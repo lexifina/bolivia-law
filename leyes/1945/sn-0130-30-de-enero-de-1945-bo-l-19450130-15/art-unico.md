@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Concédese pensión educativa de cinco mil bolivianos (Bs. 5.000.-- ) anuales, hasta su mayoridad, en favor de cada uno de los menores: Yolanda, Ligia y Rolando Canedo López, hijos del que fué abnegado y eminente educacionista, muerto en servicio del país, señor Manuel Canedo Arauco. La partida correspondiente será imputada al Item de "Obligaciones del Estado", del Presupuesto General de la Nación, a partir de 1945.
