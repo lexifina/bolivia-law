@@ -1,0 +1,5 @@
+# Cierre
+Comuníquese al poder Ejecutivo para su publicación y cumplimiento. Dada en la sala de sesiones en Chuquisaca á 7 de diciembre de 1826.-
+José María Pérez de Urdininea, presidente.- Miguel María de Aguirre, diputado secretario.- José María Salinas, secretario.-
+Palacio de gobierno en Chuquisaca, á 9 de diciembre de 1826.- Ejecútese.-
+ANTONIO JOSÉ DE SUCRE.- EL MINISTRO DEL INTERIOR, Facundo Infante.
