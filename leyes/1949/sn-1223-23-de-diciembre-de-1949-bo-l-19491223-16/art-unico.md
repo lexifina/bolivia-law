@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se amplía el artículo 3º de la Ley de 12 de diciembre de 1914, en los siguientes términos: Distrito Judicial de Chuquisaca Partidos Judiciales. Partido Judicial de la Capital y Provincia Oropeza. Cuatro Jueces de Partido en la Capital y Provincia Oropeza. Asientos Judiciales Asientos Judiciales de la Capital. Cuatro Jueces Instructores en la Capital y un Juez Instructor en la Villa de Yotala.
