@@ -1,0 +1,14 @@
+# Encabezado
+CARLOS D. MESA GISBERT
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que el Impuesto a los Consumos Específicos - ICE es un tributo disuasivo, que por razones de distinta índole, intenta direccionar el consumo de la población hacia productos que no estén gravados por el mismo, ya sea por tratarse de productos que no son aconsejables para la salud de la población o por tratarse de productos suntuarios, y, en algunos casos, por ambas razones, buscando de esta manera el consumo de productos con mayor sentido social o de mayor provecho para la población.
+- Que entre los productos gravados por el ICE, según la Ley Nº 843 de 20 de mayo de 1986, (Texto Ordenado vigente), se encuentran los vehículos automóviles que comprenden las motocicletas de todo tipo, entre las cuales se hallan las motocicletas con cilindrada superior a 50 cm3 pero inferior o igual a 250 cm3, que son utilizadas en varias regiones del país, especialmente en el Oriente y en el Norte, como vehículos de transporte público de pasajeros (moto - taxis), imprescindibles para la movilización de los usuarios en general.
+- Que por otra parte, la Ley Nº 843 (Texto Ordenado vigente), en su Artículo 79 establece que los vehículos automóviles para el transporte con más de 18 pasajeros y que constituyen bienes de capital no estarán afectados por el ICE.
+- Que el “principio de igualdad”, en materia tributaria, consagrado en el Artículo 27 de la Constitución Política del Estado, establece que los impuestos y demás cargas públicas obligan igualmente a todos; el que sumado al principio de igualdad de las personas ante la ley, muestra que, así como un tipo de vehículos para el transporte de pasajeros no está gravado con el ICE, de la misma manera corresponde que no estén gravadas las motocicletas de baja cilindrada, ya que estas también son utilizadas para el transporte público de pasajeros.
+- Que en este sentido, el Decreto Supremo Nº 24053 de 29 de junio de 1995, aplicó correctamente los principios jurídicos anteriormente señalados, al no incluir dentro de los productos gravados con el ICE, a las motocicletas de baja cilindrada.
+- Que sin embargo, el Decreto Supremo Nº 27190 de 30 de septiembre de 2003, al modificar el Artículo 1 del Decreto Supremo Nº 24053, no establece expresamente qué tipo de motocicletas están fuera del objeto del ICE.
+- Que recuperando la finalidad del Decreto Supremo Nº 24053, en el sentido señalado, corresponde reponer el tratamiento impositivo de las motocicletas de cilindrada superior a 50 cm3 pero inferior o igual a 250 cm3, como no alcanzadas por el ICE.
+- Que tomando en cuenta lo anteriormente citado, es necesario dictar la presente norma, la misma que, en el marco del Capítulo IX del Decreto Supremo Nº 27230 de 31 de octubre de 2003, fue aprobada por el Consejo Nacional de Política Económica - CONAPE en fecha 3 de marzo de 2005.
+EN CONSEJO DE GABINETE,
+DECRETA:
