@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59°, atribución 5º, de la Constitución Política del Estado, apruébese el Contrato de Préstamo Nº 1956/SF-BO, suscrito entre la República de Bolivia y el Banco Interamericano de Desarrollo (BID), el 23 de Mayo de 2000, en la ciudad de Washington, por la suma de hasta CINCO MILLONES 00/100 DOLARES AMERICANOS ($US. 5.000.000.-), destinados a financiar el proyecto de Reforma y Modernización de la Aduana Nacional de Bolivia, a ser ejecutado por la Aduana Nacional.
