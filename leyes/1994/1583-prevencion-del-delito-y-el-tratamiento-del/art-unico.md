@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a los artículos 59°, Atribución Quinta de la Constitución Política del Estado, se aprueba y ratifica el Acuerdo de Cooperación entre el Gobierno de la República de Bolivia y el Instituto Latinoamericano de las Naciones Unidas para la Prevención del Delito y el Tratamiento del Delincuente (ILANUD), suscrito en la ciudad de La Paz, el 4 de abril de 1990.
