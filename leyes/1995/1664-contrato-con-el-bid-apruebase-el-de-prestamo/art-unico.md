@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad co el artículo 59, atribución 5º, de la Constitución Política del Estado, apruébase el contrato de Préstamo suscrito entre la República de Bolivia y el Banco Interamericano de Desarrollo (BID), el día 28 de agosto de 1995, en la ciudad de La Paz, Bolivia, por la suma de hasta SESENTA MILLONES 00 / 100 DOLARES AMERICANOS ($US. 60.000.000.oo), destinado a financiar el programa del Fondo de Inversión Social.
