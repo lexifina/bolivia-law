@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se libera a la importación de medicinas, alimentos, vituallas y otros provenientes de donaciones del exterior en favor de instituciones de beneficencia, con descarga en depósitos particulares en la correspondiente administración distrital de la Aduana, del pago del 0.5 para A. A. D. A. A., tasas de almacenaje acumulado y/o levantamiento de abandono y demás recargo, por no existir prestación efectiva de servicios.
