@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se homologa los siguientes contratos suscritos, el 16 de agosto de 1996, entre Petróleo Brasileiro S.A.(PETROBRAS) y Yacimientos Petrolíferos Fiscales Bolivianos (Y. P. F. B.): a) Contrato de pago anticipado de compra de capacidad de transporte en sus 23 cláusulas y dos anexos, b) el Acuerdo de ingeniería, adquisición y construcción, llave en mano, gasoducto Bolivia-Brasil, sección Boliviana en sus 18 cláusulas y un anexo, y c) el Contrato definitivo para el suministro de gas natural en sus 25 cláusulas y dos anexos.
