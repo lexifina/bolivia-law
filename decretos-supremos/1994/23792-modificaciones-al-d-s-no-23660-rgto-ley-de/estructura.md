@@ -1,0 +1,11 @@
+# Estructura
+Capítulo I: Del Ministerio de Hacienda y Desarrollo Económico  [Artículo 1]
+Capítulo II: Del Ministerio de Desarrollo Humano  [Artículo 2]
+A. DE LA SECRETARIA NACIONAL DE SALUD Y ASISTENCIA SOCIAL  [Artículo 3]
+B. DE LA SECRETARIA NACIONAL DE POLITICA E INVERSION SOCIAL  [Artículo 5]
+Capítulo III: Del Ministerio de Desarrollo Sostenible y Medio Ambiente  [Artículo 11]
+A. DE LA SECRETARIA NACIONAL DE PLANIFICACION  [Artículo 13]
+B. DE LA SECRETARIA NACIONAL DE RECURSOS NATURALES Y MEDIO AMBIENTE  [Artículo 13]
+C. DE LA SECRETARIA NACIONAL DE PARTICIPACION POPULAR  [Artículo 14]
+Capítulo IV: De la tuicion de entidades, instituciones y proyectos  [Artículo 17]
+Capítulo V: Disposiciones varias  [Artículo 20]
