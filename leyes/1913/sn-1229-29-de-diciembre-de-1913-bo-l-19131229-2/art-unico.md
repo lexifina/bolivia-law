@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase al Poder Ejecutivo para tomar un préstamo de diez mil bolivianos (Bs. 10, 000), para socorrer a los damnificados de la inundación acaecida en Concepción, capital de la provincia Avilés, y para la reconstrucción de los defensivos de dicho pueblo. En el Presupuesto Nacional de 1914, se consignará la respectiva partida para la cancelación de dicho préstamo.
