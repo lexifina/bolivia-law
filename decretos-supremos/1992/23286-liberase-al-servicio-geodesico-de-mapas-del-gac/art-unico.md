@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Libérase al Servicio Geodésico de Mapas del pago del gravamen aduanero consolidado, GAC, por la importación de equipos e instrumentos que reciba en virtud del contrato de préstamo y aporte financiero suscrito entre la República de Bolivia y el KFW, en el marco del convenio de cooperación financiera firmado por los gobiernos de Bolivia y la República Federal de Alemania, el 2 de abril de 1991, debiendo tramitarse la resolución pertinente para cada importación ante el Ministerio de Finanzas.

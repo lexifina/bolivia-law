@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el despacho de Finanzas queda encargado de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los dos días del mes de octubre de mil novecientos noventa y dos años.
+Fdo. JAIME PAZ ZAMORA, Manfredo Kempff Suárez Min. RR. EE. y Culto a. i., Carlos A. Saavedra Bruno, Gustavo Fernández Saavedra, Alberto Saenz Klinski, Jorge Landívar Roca, Samuel Doria Medina Auza, Jorge Quiroga Ramírez, Hedim Céspedes Cossio, Carlos Aponte Pinto, Fernando Campero Prudencio, Eusebio Gironda Cabrera Min. Trabajo y Desarrollo Laboral a. i., Carlos Dabdoub Arrien, Augusto Pereira Martinez Min. Minería y Metalurgia a. i., Oswaldo. Antezana Vaca Diez, Herbert Muller Costas, Fernando Kieffer Guzmán, Jaime Céspedes Toro.
