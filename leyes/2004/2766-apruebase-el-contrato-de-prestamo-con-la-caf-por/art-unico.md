@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59°, atribución 5a, de la Constitución Política del Estado, apruébase el Contrato de Préstamo, suscrito entre la República de Bolivia y la Corporación Andina de Fomento, el 22 de mayo de 2004, por la suma de hasta SETENTA MILLONES DE DOLARES AMERICANOS ($US. 70.000.000.-), destinados a financiar el Programa de Carreteras de Integración del Sur.
