@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase a las empresas periodísticas de toda la República, para que eleven el 100% del precio de los periódicos un día de cada año, en homenaje a la celebración del “Día del Gráfico”, debiendo depositarse dicho recargo en la Cuenta “Aguinaldo-Hijos Trabajadores Gráficos”, que se abrirá en el Banco Central de Bolivia, cuyos recursos serán distribuídos por el Ministerio de Trabajo y Seguridad Social en proporción al número de afiliados de cada organización sindical de trabajadores gráficos.
