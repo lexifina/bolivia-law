@@ -1,0 +1,4 @@
+# Cierre
+Los Señores Ministros de Estado en los Despachos de la Presidencia, de Hacienda, de Desarrollo Económico de Agricultura, Ganadería y Desarrollo Rural; Desarrollo Sostenible y Planificación; Asuntos Campesinos; Educación, Culturay Deportes; Salud Pública y Previsión Social; Vivienda y Servicios Básicos, y Trabajo y Microempresa, quedan encargados de la ejecución y cumplimiento del present: Decreto Supremo.
+Es dado en el Palacio de Gobiemo, de la ciudad de La Paz, a los dieciséis días del mes de noviembre del año dos mil.
+FDO. HUGO BANZER SUAREZ, Femando Messmer Trigo, MINISTRO INTERINO DE RR. EE. Y CULTO, Wálter Guiteras Denis, Guillemao Fonún Suárez, Oscar Vargas Lorenzetti, José Luis Lupo Flores, Luis Vásquez Villamor, Carlos Saavedra Bruno, Tito Hoz de Vila Quiroga, Guillemio Cuentas Yañez, Jorge Pacheco Franco, Hugo Carvajal Donoso, Ronald MacLean Abaroa, Claudio Mancilla Peña, Rubén Poma Rojas, Manfredo Kempff Suárez, Wigberto Rivero Pinto.
