@@ -1,0 +1,16 @@
+# Encabezado
+HUGO BANZER SUAREZ
+PRESIDENTE DE LA REPÚBLICA
+CONSIDERANDO:
+- Que se ha creado el Programa Nacional de Subsidio de Vivienda (PNSV), mediante Decreto Supremo Nº 24935 de 30 de diciembre de 1997, como instrumento de la nueva política nacional de vivienda y servicios básicos, liquidando de esta manera el Fondo Nacional de Vivienda Social (FONVIS);
+- Que el artículo 8 del Decreto Supremo Nº 24935 autoriza a los ministerios de Vivienda y Servicios Básicos y de Comercio Exterior e Inversión para que seleccionen y adjudiquen previa licitación pública a la entidad o entidades que se encargarán de recaudar los aportes destinados al régimen de vivienda social;
+- Que el artículo 67. A.1.5 de la Ley Nº 1864 de Propiedad y Crédito Popular concede a las administradoras de fondos de pensiones, facultades para recaudar y administrar cualquier aporte laboral, patronal y voluntario, de acuerdo a reglamento específico emitido por el Poder Ejecutivo;
+- Que el artículo 2 del Decreto Supremo Nº 25139 de 31 de agosto de 1998, adjudica el servicio de recaudación y administración de los aportes destinados al régimen de la vivienda social, al consorcio Previsión - Futuro constituido por las empresas Previsión de BBV, Administradora de Fondos de Pensiones S. A. y Futuro de Bolivia S. A., Administradora de Fondos de Pensiones;
+- Que el artículo 37 de la citada Ley Nº 1864 otorga a la Superintendencia de Pensiones Valores y Seguros jurisdicción nacional y competencia privativa e indelegable para supervisar las entidades que realizan actividades de pensiones, valores, seguros y del mercado de valores;
+- Que el artículo 3 del Decreto Supremo Nº 24935 establece que el 1% del aporte laboral, calculado sobre el monto total del salario, será destinado a una cuenta individual de ahorro a nombre de cada trabajador, la que percibirá un rendimiento de acuerdo a las inversiones realizadas en instrumentos bursátiles, respaldados por cartera hipotecaria;
+- Que el capítulo III del mencionado Decreto Supremo Nº 24935 regula la recaudación y administración de los aportes destinados al régimen de vivienda social;
+- Que el artículo 8 del Reglamento de Administración de Aportes Laborales y Patronales para la Vivienda e Inversiones de Aportes Laborales para la Vivienda, aprobado por resolución suprema 218308 de 19 de marzo de 1998, establece que todos los aspectos sobre administración de aportes, no contemplados en el mencionado reglamento, se regirán en lo conducente, por el reglamento de la Ley de Pensiones, aprobado mediante Decreto Supremo Nº 24469 de 17 de enero de 1997;
+- Que el artículo 10 del reglamento aprobado por la resolución suprema 218308 dispone que más del 30% de los aportes acumulados en cuentas individuales de ahorro podrá ser invertido en títulos valores no hipotecarios elegibles, mientras no existan suficientes títulos valores hipotecarios elegibles;
+- Que el artículo 11 del reglamento aprobado por la resolución suprema 218308 autoriza a la superintendencia del sector, establecer normas adicionales sobre aspectos no reglamentados en la mencionada disposición, incluyendo los relacionados con límites en el período de transición.
+EN CONSEJO DE MINISTROS,
+DECRETA:
