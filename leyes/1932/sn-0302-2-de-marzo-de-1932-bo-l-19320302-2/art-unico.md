@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Los fondos aun no invertidos de los Bs. 250,000.-- consignados en el Presupuesto de 1931 con destino al camino Pampagrande-Santa Cruz, estimados aproximadamente en Bs. 42,000.-- , se invertirán, por el Gobierno, en su totalidad, en la forma siguiente: Estacado del camino Cuevas-Tarumá; Prosecución del sector Santa Cruz-Tarumá, y reparaciones del camino y arreglo de puentes y alcantarillas en la sección Pulquina-Cuevas.
