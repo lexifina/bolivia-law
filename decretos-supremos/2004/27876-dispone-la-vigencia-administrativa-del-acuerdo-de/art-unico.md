@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se dispone la vigencia administrativa del Acuerdo de Alcance Parcial para la Promoción Económica, Comercial y de Inversiones, suscrito el 21 de abril de 2004, entre el Gobierno de la República de Bolivia y el Gobierno de la República Argentina, con la finalidad de impulsar la inversión, la complementación económica y el comercio, particularmente a favor de Bolivia.
