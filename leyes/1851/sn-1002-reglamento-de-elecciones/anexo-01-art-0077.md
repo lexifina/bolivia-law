@@ -1,0 +1,2 @@
+# Anexo 1, Artículo 77
+Artículo 77°.- Cotejado el número de votos que aparezcan en las actas respectivas, con las listas incluidas en ellas, se examinará si están conformes: cualquiera duda que se sucite, se resolverá por la Junta á pluralidad absoluta de votos, procediendo en todo breve, sumaria y verbalmente, y sin ulterior recurso. La falta de dos ó tres actas no impedirá que se haga el escrutinio. Son bastantes dos tercios de los individuos que deben concurrir al escrutinio para que se instale la Junta.

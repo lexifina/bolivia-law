@@ -1,0 +1,2 @@
+# Anexo 1, Artículo 11
+Artículo 11°.- El ejercicio de ciudadanía se suspende: 1° Por demencia. 2° Por tacha de deudor fraudulento, declarado legalmente tal. 3° Por hallarse proceso criminalmente, en virtud de delito que merezca pena corporal ó imfamante. 4° Por ser notoriamente ebrio, jugador ó mendigo. 5° Por ser deudor de plazo cumplido á los fondos públicos, no pagando á los treinta dias despues del requerimiento legal.

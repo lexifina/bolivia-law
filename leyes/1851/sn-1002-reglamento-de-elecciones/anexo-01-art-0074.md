@@ -1,0 +1,2 @@
+# Anexo 1, Artículo 74
+Artículo 74°.- Luego que el Presidente de la junta Receptora correspondiente á la principal parroquia, reciba cerradas las actas de las otras parroquias y cantones, las hará depositar en una caja que tendrá tres cerraduras, cuyas llaves estarán á cargo de dicho Presidente, de uno de los Vocales y el Secretario: dicha caja se remitirá con la seguridad correspondiente á la capital de departamento, á cargo del Presidente, Vocales y Secretarios espresados de la principal parroquia.

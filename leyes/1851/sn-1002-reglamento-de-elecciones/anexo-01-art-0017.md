@@ -1,0 +1,2 @@
+# Anexo 1, Artículo 17
+Artículo 17°.- El primer Domingo de Abril, en cada bienio, publicarán un bando los Prefectos y los Gobernadores, preveniendo que el segundo Domingo del propio mes, se instalarán las Juntas Calificadoras de los bolivianos, que puedan tener derecho de sufrajio en las elecciones. Este bando se fijará en todas las Parroquias, Vice-parroquias y lugares públicos de concurrencia, en todo el territorio del departamento.

@@ -1,0 +1,2 @@
+# Anexo 1, Artículo 36
+Artículo 36°.- El segundo Domingo de Mayo terminarán sus funciones las Juntas revisoras, firmando los individuos que las componen á continuacion de los Registros en que hayan hecho adiciones ó supresiones. En seguida, se sacará una copia de ellas y la pasarán al Prefecto, Gobernador ó Corregidor, para que se fije en los lugares públicos de costumbre. Los registros originales quedarán en el archivo de la Prefectura.

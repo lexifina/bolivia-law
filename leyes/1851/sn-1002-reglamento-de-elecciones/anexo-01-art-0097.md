@@ -1,0 +1,2 @@
+# Anexo 1, Artículo 97
+Artículo 97°.- Todo individuo que se acerque armado á las Juntas Calificadoras, Receptoras, Revisoras ó Escrutadoras; que forme ó tome parte en tumultos en los lugares de su reunion; que acometa, hiera, insulte ó amenaze á alguno de los concurrentes, ó que de cualquier modo impida obrar libremente á la Junta, será mandado arrestar por el Presidente y sometido á su Juez para que lo juzgue con arreglo á las leyes.

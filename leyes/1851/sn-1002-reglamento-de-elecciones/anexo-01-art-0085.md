@@ -1,0 +1,2 @@
+# Anexo 1, Artículo 85
+Artículo 85°.- Los Secretarios de la Junta estenderán un acta del resultado del escrutinio, conforme al modelo N. 5 que firmada por todos los individuos de la Junta, se archivará en la Prefectura, sin perjuicio de que á esta se remita una copia autorizada por el Presidente y Secretarios, para que la eleve al Supremo Gobierno: igual copia se pasará á los Senadores y Representantes, lo mismo que á sus respectivos Suplentes, para que les sirva de credencial.

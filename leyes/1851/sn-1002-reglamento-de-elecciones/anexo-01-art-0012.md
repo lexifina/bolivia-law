@@ -1,0 +1,2 @@
+# Anexo 1, Artículo 12
+Artículo 12°.- El Derecho de ciudadanía se pierde.- 1° Por adquirir naturaleza en pais extranjero. 2° Por traicion á la causa pública. 3° Por haber sufrido pena corporal é infamante en virtud de condenacion judicial. 4° Por admitir empleos, títulos o emolumentos de otrogobierno, sin espreso consentimiento del Senado. 5° Por comprar ó vender sufrajios en las elecciones populares.

@@ -1,0 +1,2 @@
+# Anexo 1, Artículo 28
+Artículo 28°.- Los Prefectos en las capitales y los Gobernadores en las provincias, pedirán á los respectivo jueces de letras, una razon de todos los que se hallen procesados criminalmente y que merezcan pena corporal ó infamante, y otro de los hayan sido condenados á sufrir dichas penas. Pedirán tambien de las tesorerías la lista de los individuos del respectivo territorio, que se hallen debiendo á los fondos públicos, con plazo cumplido y treinta dias mas. Todas estas razones se remitirán á las respectivas juntas.

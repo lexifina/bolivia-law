@@ -1,0 +1,2 @@
+# Anexo 1, Artículo 34
+Artículo 34°.- El primer Domingo de Mayo se instalarán en toda la República las Juntas revisoras, compuestas en las capitales de Departamento y de provincia, del Juez de Letras y de los ciudadanos adjuntos, nombrados con la anterioridad designada en el artículo 18 de esta Lei: en los cantones donde permita el vecindario, se compondrá dicha Junta de un Juez de paz y de los adjuntos expresados.

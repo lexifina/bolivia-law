@@ -1,0 +1,2 @@
+# Anexo 1, Artículo 33
+Artículo 33°.- Los Prefectos, Gobernadores y Corregidores, harán fijar cuatro dias despues de todas las parroquias, las listas de los calificados de ellas, haciendo saber, que todo el que juzgare haber sido incluidas en las listas, personas no calificables, ó se creyere indebidamente omitido, ocurra con los justificativos necesarios á hacer presente ante la respectiva Junta revisora, la inscripcion ú omision indebida.

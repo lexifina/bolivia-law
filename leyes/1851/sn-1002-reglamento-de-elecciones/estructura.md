@@ -1,0 +1,13 @@
+# Estructura
+Sección PRIMERA.: Del territorio de la República y de sus habitantes  [Artículo 1]
+Sección SEGUNDA: De los Ciudadanos  [Anexo 1, Artículo 6]
+Sección TERCERA: Del Rejistro Nacional  [Anexo 1, Artículo 14]
+Sección CUARTA: Del Rejistro Cívico  [Anexo 1, Artículo 15]
+Sección QUINTA: De los boletos de calificacion  [Anexo 1, Artículo 37]
+Sección SEXTA: De las Elecciones  [Anexo 1, Artículo 42]
+Sección SETIMA: De la eleccion de Representantes y Senadores  [Anexo 1, Artículo 43]
+Sección OCTAVA: De las capitales del distrito Electoral  [Anexo 1, Artículo 63]
+Sección NOVENA: Del Escrutinio  [Anexo 1, Artículo 75]
+Sección DÉCIMA: De la eleccion de Presidente de la República  [Anexo 1, Artículo 88]
+Sección ONCE: Disposiciones Generales  [Anexo 1, Artículo 96]
+Sección DOCE: Modelos  [fin]

@@ -1,0 +1,2 @@
+# Anexo 1, Artículo 75
+Artículo 75°.- El cuarto Domingo de Junio de 1853 y sucesivamente cada dos años en el mismo dia, se reunirán en sesion pública en la Capital del Departamento, los Presidentes y Secretarios de las Juntas Receptoras de la principal parroquia de los distritos electorales de todo el Departamento, presididos por el Prefecto, mientras se nombren de entre aquellos un Presidente, dos Escrutadores y dos Secretarios: terminado este acto se retirará el Prefecto.
