@@ -1,0 +1,2 @@
+# Artículo transitorio 2
+Artículo transitorio 2°.- (Actualización y adecuación del registro partidario) Los partidos políticos con personalidad jurídica y registro, vigentes a la fecha de publicación de la presente ley, deberán reinscribir a sus militantes en sus registros, así como adecuar sus documentos constitutivos de conformidad con los artículos 8°, 14°, 15°, 16°, 17° y 18° de la presente Ley, hasta el 3l de diciembre del año 2001.
