@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El Poder Ejecutivo se hará cargo de garantizar por parte del Estado las servidumbres y derechos de vía de los oleoductos, gasoductos y poliductos construidos que figuran como transferidos o por transferirse, en virtud de las leyes 1330 y 1544, conforme la Constitución Política del Estado y la Ley de Hidorcarburos establecen, proveyendo todos los medios que se determine necesarios.
