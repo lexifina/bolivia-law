@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase las modificaciones introducidas por el Senado de los Estados Unidos de Norte América en el Tratado de extradición, celebrado entre aquella República y la de Bolivia en 21 de abril de 1900, por medio de los señores Eliodoro Villazón, Ministro de Relaciones Exteriores de la República y George H. Bridgman, Enviado Extraordinario y Ministro Plenipotenciario de los Estados Unidos de Norte América.
