@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59°, atribución 5º, de la Constitución Política del Estado, apruébase el Contrato de Préstamo, suscrito entre la República de Bolivia y el Banco Interamericano de desarrollo (BID) el día 26 de octubre de 1992, en la ciudad de Washington - Estados Unidos de Norteamérica, por la suma de hasta SEIS MILLONES CUATROCIENTOS MIL 00/100 DOLARES AMERICANOS ($us. 6.400.000.-), destinados a financiar estudios generales y específicos de preinversión, orientados hacia proyectos calificados como prioritarios para el país.
