@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.- De acuerdo con el artículo 59, atribución 12, de la Constitución Política del Estado, se aprueba y se eleva a rango de Ley de la República, los siguientes Convenios Internacionales:
+1. Pacto Internacional de Derechos Económicos, Sociales y Culturales en sus 31 artículos. Y cúmplase lo determinado por el Artículo 26, 3 del Convenio Internacional, del depósito de la aprobación y ratificación de Ley en poder del Secretario General de las Naciones Unidas.
+2. Pacto Internacional de Derechos Civiles y Políticos, en sus 53 artículos. Y cúmplase lo determinado por el Artículo 48, 2 del Convenio Internacional, del depósito de la aprobación y ratificación de Ley en Poder del Secretario General de las Naciones Unidas.
+3. Protocolo Facultativo del Pacto Internacional de Derechos Civiles y Políticos, en sus 14 artículos. Y cúmplase lo determinado por el artículo 8, 2 del Convenio Internacional, del depósito de la aprobación y ratificación de Ley en poder del Secretario General de las Naciones Unidas.
