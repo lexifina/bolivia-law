@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se cede y transfiere a título gratuito, en favor del Jardín de Niños “Manuel Ascencio Villarroel” de la ciudad de Cochabamba, la parte que actualmente ocupa ese establecimiento en el edificio comprado por el Ministerio de Educación, mediante escritura pública de fecha 6 de julio del presente año, para el Colegio “Mejillones” y la Escuela “Litoral” de la Asociación de Esclavas del Sagrado Corazón de Jesús.
