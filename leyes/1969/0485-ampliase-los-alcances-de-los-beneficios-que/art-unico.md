@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Amplíase los alcances de los beenficios que contempla el artículo 1° de la ley de 19 de diciembre de 1967, en favor de todos los jubilados y rentistas, beneméritos de la Patria que figuraron en los listados faccionados por los Ministros de Hacienda y Trabajo, durante la gestión económica de 1967 y por haber adquirido derechos económicos sociales en su calidad de beneméritos del Chaco.
