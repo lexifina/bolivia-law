@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase a la Alcaldía Municipal de Irupana, transferir, a título gratuito y perpetuo, dos inmuebles de su propiedad a favor del Centro de Acción “Agustín Aspiazu”, ubicado en la esquina formada por la plaza Victorio Lanza y calle Sucre a favor del Club Atlético Irupana, el situado en la esquina formada por la Plaza Victorio Lanza y la calle ángel Prado, con destino a la instalación de sedes sociales de las indicadas instituciones.
