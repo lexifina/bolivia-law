@@ -1,0 +1,11 @@
+# Encabezado
+CARLOS D. MESA GISBERT
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que con Ley Nº 2375 de 22 de mayo de 2002, se aprueba el Contrato de Préstamo Nº 1099/SF-BO, negociado entre la República de Bolivia y el Banco Interamericano de Desarrollo - BID el 2 de marzo de 2002 por la suma de $us.21.000.000.- (VEINTIUN MILLONES 00/100 DE DOLARES AMERICANOS) destinados a financiar el Proyecto de Protección Ambiental y Social en el Corredor Santa Cruz - Puerto Suárez, a ser ejecutado por el Ministerio de Desarrollo Sostenible y Planificación, a través de la Unidad Ejecutora.
+- Que con Ley Nº 2436 de 21 de diciembre de 2002, se aprobó el Contrato de Crédito NDF-367, suscrito entre la República de Bolivia y el Fondo Nórdico para el Desarrollo el 21 de junio de 2002, por la suma de Euros 3.500.000.- (TRES MILLONES QUINIENTOS mil 00/100 EUROS) destinados a financiar el proyecto de Protección Medioambiental y Social de la Carretera Santa Cruz - Puerto Suárez, a ser ejecutado por el Ministerio de Desarrollo Sostenible y Planificación.
+- Que la Ley Nº 1654 de 28 de julio de 1995 - Ley de Descentralización Administrativa, en su Artículo 1 determina que en el marco de la Constitución Política del Estado, dicha Disposición legal regula el Régimen de Descentralización Administrativa del Poder Ejecutivo a nivel Departamental, que conforme al sistema unitario de la República, consiste en la transferencia y delegación de atribuciones de carácter técnico administrativas no privativas del Poder Ejecutivo a nivel Nacional.
+- Que en concordancia con la política del actual Gobierno Nacional, en sentido de dar mayor apoyo a los procesos de descentralización administrativa, se ha determinado la transferencia de la totalidad del “Proyecto de Protección Ambiental y Social en el Corredor Santa Cruz - Puerto Suárez” - Contrato de Préstamo Nº 1099/SF-BO y del “Proyecto de Protección Medioambiental y Social para la Carretera Santa Cruz - Puerto Suárez” - Contrato NDF-367 a la Prefectura del Departamento de Santa Cruz.
+- Que para cumplir con este objetivo, es necesario autorizar al Ministerio de Hacienda para que realice las gestiones necesarias destinadas a lograr la transferencia e implementación de ambos Proyectos en la Prefectura del Departamento de Santa Cruz.
+EN CONSEJO DE GABINETE,
+DECRETA:
