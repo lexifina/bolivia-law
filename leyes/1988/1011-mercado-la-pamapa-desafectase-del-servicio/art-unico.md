@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Desaféctase del servicio público el bien municipal ubicado en el Mercado “La Pampa” de la ciudad de Cochabamba, en la superficie requerida para la compensación de los terrenos expropiados en relación al ensanche y regularización de la Avenida San Martín, entre la Avenida Pulacayo y Mercado de ferias, como se establece en la ordenanza municipal Nº 25/86del Gobierno municipal de la referida ciudad.
