@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En el presupuesto de la gestión de 1920, se consignará una partida de seis mil bolivianos, con destino al estudio de los trabajos de defensa de las campiñas de Calacata y Queru - queru de la ciudad de Cochabamba contra las inundaciones de sus ríos y torrenteras y al levantamiento de un plano para su urbanización, sobre el eje de la extensión de las avenidas del Prado y la que conduce de Queru - queru a Calacala.
