@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59°, atribución 5º, de la Constitución Política del Estado, apruébase el Contrato de Préstamo, suscrito entre la República de Bolivia y Kreditanstalt für Wiederaufbau en fecha 23 de marzo de 1993, por la suma de SETENTA MILLONES DE MARCOS ALEMANES (DM. 70.000.000.-), destinados a financiar el Proyecto “Carreteras Cotapata - Desaguadero” a ser ejecutado por el Servicio Nacional de Caminos (SENAC).
