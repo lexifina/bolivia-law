@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se amnistía a los ciudadanos José La Faye, Casto Barra, Luis Valenzuela, Zenón Aranda, Virgilio Sempertegui, Carlos Barrero, Oscar Silva Correa, Samuel Sempértegui, Blas Uriarte, Juan Aguad, Marcos Brermúdez, Daniel Salinas, Escolástico Durandal, Silvestre Franco y los demás que fueron considerados como autores, auxiliares o cómplices del delito de sedición perpetrado en la ciudad de Challapata el 27 de junio último.
