@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase el Protocolo sobre indemnización de daños y perjuicios ocasionados a ciudadanos bolivianos durante la última guerra civil de Chile, celebrado en Santiago en 31 de mayo del año en curso, entre el enviado Extraordinario y Ministro Plenipotenciario de Bolivia doctor Claudio Pinilla y el Ministro de Relaciones Exteriores de Chile don Rafael Errázuris Urmeneta.
