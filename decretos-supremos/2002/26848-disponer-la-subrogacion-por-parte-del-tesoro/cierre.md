@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de Hacienda y Desarrollo Económico, quedan encargados de la ejecución cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veinte días del mes de noviembre del año dos mil dos.
+Fdo. CARLOS D. MESA GISBERT, PRESIDENTE INTERINO DE LA REPUBLICA, Victor Rico Frontaura Ministro Interino de RR. EE. y Culto, Carlos Sánchez Berzain, Ministro de la Presidencia e Interino de Defensa Nacional, Alberto Gasser Vargas, Gina Luz Méndez Hurtado, José G. Justiniano Sandoval, Javier Comboni Salinas, Oscar Farfán Mealla, Arturo Liebers Baldivieso, Juan Carlos Virreira Méndez, Carlos Morales Landivar, Isaac Maidana Quisbert, Javier Torres Goitia Caballero, Jaime Navarro Tardio, Johnny Nogales Viruez Ministro Interino Sin Cartera Responsable de Hidrocarburos y Energía, Hernán Paredes Muñoz, Javier Suárez Ramírez, Silvia Amparo Velarde Olmos.
