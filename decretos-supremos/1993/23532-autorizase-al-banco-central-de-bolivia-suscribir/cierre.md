@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Planeamiento y Coordinación, Finanzas, Energía e Hidrocarburos asi como Relaciones Exteriores y Culto quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los diecisiete días del mes de junio de mil novecientos noventa y tres años.
+Fdo. JAIME PAZ ZAMORA, Ronald MacLean Abaroa, Carlos Saavedra Bruno., Gustavo Fernández Saavedra, Alberto Saenz Klinsky, Roberto Peña Rodriguez, Samuel Doria Medina Auza, Pablo Zegarra Arana, Emma Navajas de Alandia, Carlos Aponte Pinto, Fernando Campero Prudencio, Jaime Vega Quiroga, Min. Trabajo y Desarrollo Laboral a. i., Guillermo Cuentas Yañez, Min. Previsión Social y Salud Pública a. i., Alvaro Rejas Villarroel, Oswaldo Antezana Vaca Diez, Herbert Muller Costas, Germán Velasco Cortéz, José Luis Lupo Flores.
