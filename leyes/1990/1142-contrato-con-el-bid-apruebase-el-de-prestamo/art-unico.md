@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atricución 5º, de la Constitución Política del Estado, apruébase el Contrato de Préstamo, suscrito entre la República de Bolivia y el Banco Interamericano de Desarrollo (BID) el día 12 de diciembre de 1989, en la ciudad de Washington D. C., por la suma de TREINTA Y CUATRO MILLONES SEISCIENTOS OCHENTA MIL DOLARES AMERICANOS ($us 34.680.000, 00) destinados a fortalecer los programas del Fondo Social de Emergencia.
