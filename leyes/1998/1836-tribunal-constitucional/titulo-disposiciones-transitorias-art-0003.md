@@ -1,0 +1,2 @@
+# Título: Disposiciones transitorias, Artículo 3
+Artículo 3°.- (Vigencia de la Jurisdiccion Ordinaria y demandas nuevas) Todos los procesos y recursos de competencia del Tribunal Constitucional que estuvieren en curso ante la jurisdicción ordinaria, concluirán su trámite ante esa jurisdicción. Hasta la plena vigencia de la Ley del Tribunal Constitucional, las demandas y recursos nuevos, serán planteadas y tramitadas hasta su conclusión en la jurisdicción ordinaria.
