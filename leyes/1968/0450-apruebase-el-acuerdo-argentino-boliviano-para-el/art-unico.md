@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase el “Acuerdo Argentino-Boliviano para el establecimiento de una Misión Naval Argentina en la República de Bolivia” en sus cuatro capítulos y 26 artículos suscrito por el Ministro de Relaciones Exteriores de la República Argentina, señor Miguel Angel Zavala Ortíz y el Embajador Extraordinario y Plenipotenciario de Bolivia, señor Gustavo Medeiros Querejazu, en fecha 1° de diciembre de 1965.
