@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59°, atribución 5º, de la Constitución Política del Estado, apruébase el Convenio de Préstamo suscrito entre la República de Bolivia y el Fondo Financiero para el Desarrollo de la Cuenca del Plata (FONPLATA), el día 13 de diciembre de 1993, por la suma de DIEZ MILLONES 00/100 DOLARES AMERICANOS ($us. 10.000.000.00), destinado a financiar las obras de mejoramiento y pavimentación del Tramo Vial entre Santa Cruz de la Sierra y Abapó.
