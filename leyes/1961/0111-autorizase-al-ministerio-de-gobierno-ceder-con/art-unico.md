@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En uso de la atribución 14º del artículo 58 de la Constitución Política del Estado, se autoriza al Ministerio de Gobierno ceder con carácter definitivo y gratuito a la Federación Provincial de Beneméritos de la Patria del Gran Chaco, en el Departamento de Tarija, seiscientos treinta y siete metros cuadrados cincuenta centímetros (637.50 m2) de la superficie sobrante de las construcciones de la Casa de Gobierno y Policía Fronteriza de la ciudad de Yacuiba, con destino a la construcción de sede social y albergue para dicha Federación.
