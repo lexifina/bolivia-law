@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El servicio de la prestación vial del radio urbano de las capitales de provincia en el departamento de Cochabamba, correspondiente a los años 1918 y 1919, será cobrado por las autoridades políticas conforme a ley y destinando al arreglo de las calles de las respectivas poblaciones, debiendo entenderse en esas obras las Juntas Municipales, con intervención de los Sub-prefectos y con cargo de cuenta ante la Junta General de Caminos.
