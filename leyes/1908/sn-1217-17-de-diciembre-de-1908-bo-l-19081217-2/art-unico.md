@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase al colegio de Artes y Oficios "Don Bosco" de La Paz, para que pueda contraer un nuevo préstamo hipotecario sobre el local y edificios de ese colegio, hasta la cantidad de treinta mil bolivianos. En el Presupuesto Nacional se consignara anualmente la partida de tres mil bolivianos, para el servicio del préstamo hipotecario, que se destinar á nuevas construcciones. La inversión de este préstamo se hará con la intervención del Poder Ejecutivo.
