@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Educación queda encargado de la ejecución y cumplimiento del presente Decreto.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los treinta y uno días del mes de Julio de mil novecientos sesenta y nueve años.
+FDO. DR. LUIS ADOLFO SILES SALINAS, Dr. Gustavo Medeiros, Cnl. Eufronio Padilla, Gral. Enrique Gallardo, Sr. Luis D’Avis S., Dr. Víctor Quinteros R., Ing. Gustavo Méndez T., Dr. Walter Montenegro, Dr. Ernesto David Pereira, Lic. René Candia, Dr. Mario Quintela V., Dra. Alcira Espinoza, Dr. Jorge Rojas Tardío, Sr. Félix Gómez, Lic. Lucio Paz R., Dr. Hugo Sandoval S., Sr. Rodolfo Luzio Lazarte.
