@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se dispone que las empresas y concesionarios privados, resultantes de los procesos de capitalización, privatización y otorgamiento de concesiones, efectúen negociaciones relacionadas con los temas tratados en convenios previamente existentes entre entidades y empresas públicas, a efecto de convenir nuevas condiciones en términos comerciales, de conformidad a disposiciones legales vigentes.
