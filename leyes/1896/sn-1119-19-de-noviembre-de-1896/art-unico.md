@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- No habiendo en el tribunal nacional de cuentas un solo majistrado ú oficial contador de primera clase, hábil por estar impedidos, excusados ó recusados para intervenir en alguna causa de su competencia; uno de los conjueces numerarios del tribunal, por órden riguroso del rol de nombramientos, comenzando por el primero, queda facultado para organizarlo, tanto para el conocimiento y decisión de la causa principal, como el de las excusas ó recusaciones.
