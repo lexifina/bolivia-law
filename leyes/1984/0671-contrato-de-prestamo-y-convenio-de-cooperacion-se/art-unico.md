@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueban el contrato de préstamo BID-733-SF/80 y el Convenio de Cooperación Técnica ATN/SF-2349-80, por $us. 11.300.000.- y $us. 1.000.000.-, respectivamente, suscritos en Punta del Este, República Oriental del Uruguay el 27 de marzo de 1984, entre el Banco Interamericano de Desarrollo y el Gobierno de Bolivia para la ejecución de la Segunda Etapa del Programa Global de Preinversión a cargo del Instituto Nacional de Preinversión.
