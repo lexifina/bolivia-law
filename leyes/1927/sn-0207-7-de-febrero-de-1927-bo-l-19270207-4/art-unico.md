@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se consignará anualmente en el presupuesto Departamental de La Paz, la suma de quince mil bolivianos, como subvención al Colegio Don Bosco de esta ciudad, para que la enseñanza de artes y oficios se haga extensiva a los alumnos externos de dicho establecimiento. Comuniqué se al Poder Ejecutivo, para los fines constitucionales. Sala de sesiones del Congreso Nacional.
