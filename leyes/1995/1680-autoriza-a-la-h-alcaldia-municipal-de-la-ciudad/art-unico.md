@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la H. Alcaldía Municipal de la ciudad de Tarija, la venta del inmueble ubicado en la calle Méndez, entre las calles “15 de Abril” y la “La Madrid” (mercado “René Barrientos Ortuño”), con una superficie de 2.039.03 metros cuadrados, por el precio base y las condiciones establecida por la Resolución Concejal Nº 047/ 94 de 16 de agosto de 1994, sujeto a un Convenio entre la H. Alcaldía Municipal de Tarija y la Caja Nacional de Salud.
