@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En tanto la Excelentísima Corte Suprema de Justicia de la Nación elabore el Reglamento previsto en el artículo 5° de las disposiciones transitorias de la Ley de Organización Judicial, se amplía el término previsto, por seis meses computables a partir del 24 de septiembre de 1993. Entretanto la Corte Nacional del Trabajo y Seguridad Social, Corte Nacional de Minería y Tribunal Fiscal de la Nación continuarán en sus labores de acuerdo con las normas que regulan su actual funcionamiento.
