@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se amplia la vigencia del Decreto Supremo Nº 24011 de 19 de mayo de 1995, por el término de noventa (90) días a partir del mes de agosto de 1995, para viabilizar los respectivos descuentos por planillas a los maestros y administrativos que sean deudores por pulpería, préstamos de su Fondo Complementario, policlínicos del Magisterio Nacional, Prodeudos, Provejez y cuotas mortuorias.
