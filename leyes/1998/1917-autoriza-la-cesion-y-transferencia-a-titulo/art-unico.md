@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En cumplimiento al artículo 59 numeral 7 de la Constitución Política del Estado, se autoriza la cesión y transferencia a título gratuito del lote de terreno de 4.299 metros cuadrados de superficie de la Prefectura del departamento de La Paz, al Gobierno Municipal de La Paz, situado en Villa Copacabana, distrito 14 de la ciudad de La Paz, registrado en Derechos Reales bajo la Partida No. 01174137, con destino exclusivo e inmodificable a la construcción de la Unidad Educativa Virgen de Copacabana.
