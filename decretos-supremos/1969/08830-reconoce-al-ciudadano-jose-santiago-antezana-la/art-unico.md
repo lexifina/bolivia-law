@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se reconoce al ciudadano José Santiago Antezana, la suma de 24.000.- (VEINTICUATRO mil PESOS BOLIVIANOS) en concepto de indemnización por los daños inferidos con el ilegal apresamiento consumado en la Cárcel Pública por espacio de más de un año. Queda encargado de la ejecución del presente Decreto los señores Ministros de Hacienda y Gobierno, Justicia e Inmigración.
