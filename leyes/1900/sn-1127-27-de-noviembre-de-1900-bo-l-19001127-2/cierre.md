@@ -1,0 +1,12 @@
+# Cierre
+Comuníquese al Poder Ejecutivo.
+Sala de sesiones del Congreso Nacional.- La Paz, 26 de Noviembre de 1900.
+ANIBAL CAPRILES.
+JUAN MANUEL BALCAZAR.
+GABRIEL VALVERDE C., S. S.
+ANGEL DIEZ DE MEDINA, D. S.
+MANUEL MARIA SAAVEDRA, D. S.
+Por tanto, la promulgo para que se tenga y cumpla como ley de la República.
+Palacio del Supremo Gobierno en La Paz, á 27 Noviembre de 1900 años.
+JOSE MANUEL PANDO.
+DEMETRIO CALBIMONTE.
