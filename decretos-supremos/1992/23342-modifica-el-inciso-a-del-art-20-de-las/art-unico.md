@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.- Se modifica el inciso A del Artículo 20 de las Disposiciones Generales del Régimen Arancelario de Importaciones aprobado mediante Decreto Supremo Nº 22775, con el siguiente texto:
+“A.- Solamente los materiales inflamables o explosivos, productos de fácil descomposición, animales vivos, sueros, vacunas, otros elementos médicos, sustancias radiactivas, podrán acogerse al “Despacho de Emergencia” mediante agencia despachante de aduana, dando cumplimiento a los requisitos establecidos por Ley.
+1) Las importaciones realizadas por el Honorable Cuerpo Diplomático y Consular acreditado en el país, Organismos Internacionales y las realizadas al amparo de Contratos y Convenios suscritos por el Gobierno, podrán acogerse al “Despacho de Emergencia” realizando el trámite respectivo ante las Administraciones de Aduanas por cuenta propia o mediante intervención de despachante de aduanas en forma optativa.”
