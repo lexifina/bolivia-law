@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- La prestación vial de los cantones Tiraque, Rodeo, Palca y Pojo de la provincia Carrasco, correspondiente al año 1929, se destina expresamente al ensanche del camino de automóviles de Totora a Tiraque y a la prosecución de trabajos del camino, que parte de este último lugar a Pojo, por Laimetoro, Kumu-Kehuiña, el Abra y Palca; encomendándose la ejecución de dichas obras a la Junta de Propietarios de Yungas de Totora.
