@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Consígnase en el presupuesto de la gestión de 1913, la suma de cinco mil bolivianos, para los siguientes servicios que deben llenarse en la provincia Méndez: 1.000 bolivianos para defensivos del pueblo de San Lorenzo, contra las corrientes del río de este nombre; 600 bolivianos para la conclusión del puente sobre este río, que une el pueblo; 1, 900 para contratar un ingeniero mecánico, compostura de la máquina perforadora y para proveer a funcionamiento; 1, 500 para adquisición de un sitio o local para las oficinas judiciales.
