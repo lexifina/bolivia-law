@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase el contrato de préstamo BOL-10-89 suscrito el 31 de enero de 1989, entre el Gobierno Nacional y el Fondo Financiero para el Desarrollo de la Cuenca del Plata FONPLATA, mediante el que se acuerda otorgar a nuestro país un préstamo de $us 13.877.500.-, destinados a la ejecución del proyecto de pavimentación de la carretera que una Palmar Grande - Yacuiba, ubicada en la provincia Gran Chaco del departamento de Tarija, con una longitud de 59, 6 Kms.
