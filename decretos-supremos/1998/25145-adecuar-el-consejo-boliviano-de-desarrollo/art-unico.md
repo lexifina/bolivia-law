@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Para cumplir con el objetivo de una estructuración orgánica del Consejo Nacional de Desarrollo Sostenible. se ratifica como miembros del Comité Ejecutivo del Consejo Nacional, a los representantes de la sociedad civil elegidos como miembros del Comité Ejecutivo del Consejo Boliviano de Desarrollo Sostenible, mediante resolución ministerial 192797 del 4 de agosto de 1997. Esta función tendrá la duración únicamente prevista, es decir, hasta el 3 de agosto de 1999.
