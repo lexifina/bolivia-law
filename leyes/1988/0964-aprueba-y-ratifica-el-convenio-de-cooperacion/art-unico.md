@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba y ratifica el convenio de cooperación financiera entre la República de Bolivia y la República Federal de Alemania, suscrito en la ciudad de La Paz el 14 de mayo de 1987. En base a este convenio el Gobierno Alemán ha otorgado un préstamo al país por un monto de hasta (15.000.000.- QUINCE MILLONES DE MARCOS), destinado al proyecto Turbina de gas Santa Cruz. Dicho préstamo está sujeto a los términos estipulados en el convenio de cooperación financiera entre la República de Bolivia y la República Federal de Alemania.
