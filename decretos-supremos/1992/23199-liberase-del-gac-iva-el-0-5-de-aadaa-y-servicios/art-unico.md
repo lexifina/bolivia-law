@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Libérase del gravamen consolidado (GAC), impuesto al valor agregado (IVA), el 0.5% de AADAA y servicios prestados por almacenaje y otros recargos, sobre el despacho de repuestos para vehículos militares, contenido en 33 bultos, con un peso bruto de 11.635.67 kgs. y un valor FOB de trescientos noventa y cuatro mil quinientos noventa y dos 96/100 dólares americanos ($us.394.592.96), donación del Gobierno de los Estados Unidos de América, según el convenio bilateral detallado en el anexo III.
