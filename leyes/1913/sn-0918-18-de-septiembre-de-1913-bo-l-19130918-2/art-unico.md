@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase al Poder Ejecutivo para disponer del préstamo de 50,000 Bs. a que se refiere el ítem 22, párrafo 5.o, capítulo único, Servicio de Fomento del Presupuesto Nacional de la presente gestión, en las siguientes obras públicas de la ciudad de Tarija: Para la apertura de la Avenida "General Campero" y calles adyacente. .. .. .. .. .. . Bs. 35,000 Para el Teatro "General Trigo". .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. .. " 15,000 Bs. 50,000 ===========
