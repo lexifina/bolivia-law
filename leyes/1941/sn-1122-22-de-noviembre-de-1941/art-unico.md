@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Habiéndose llenado los requisitos prescrito por la Constitución Política del Estado se designa Ministros de la Excelentísima Corte Suprema de Justicia a los ciudadanos Simón Barrera G., Antonio Landívar Rivera, Temistocles Wayer, Francisco Fajardo, Arturo Aramayo del Río, José Barrero, Mario C. Aráoz, Néstor Guillen, Gregorio Moreno, y Rene Paz. Su posesión solemne será ministrada por el Cabildo Eclesiástico de la Capital de la República, el día 1o. de diciembre próximo a horas 15.
