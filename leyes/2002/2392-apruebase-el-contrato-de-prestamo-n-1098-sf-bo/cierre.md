@@ -1,0 +1,5 @@
+# Cierre
+Remítase al Poder Ejecutivo, para fines constitucionales.
+Es dada en la Sala de Sesiones del Honorable Congreso Nacional, a los catorce días del mes de mayo de dos mil dos años.
+H. Enrique Toro Tejada H. Luis Angel Vásquez Villamor
+Por tanto, la promulgo para que se tenga y cumpla como Ley de la República
