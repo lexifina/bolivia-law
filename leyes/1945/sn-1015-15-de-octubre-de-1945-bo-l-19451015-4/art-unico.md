@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorizar a la Alcaldía Municipal de Magdalena a contratar un empréstito de cien mil bolivianos (Bs. 100.000.-- ) con la Corporación Boliviana de Fomento, respaldando sus obligaciones con los ingresos señalados en el Item No. 100 de la Ordenanza Municipal vigente. El tipo de interés será del seis por ciento anual quedando libres las partes para fijar el plazo y las seguridades recíprocas.
