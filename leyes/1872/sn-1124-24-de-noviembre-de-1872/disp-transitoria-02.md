@@ -1,0 +1,2 @@
+# Artículo transitorio 2
+Artículo transitorio 2°.- Desde la fecha en que empieze á rejir la ley sobre la libre esportacion de pastas, la Casa de moneda, acuñará moneda sencilla hasta la cantidad de un millon en la proporcion siguiente:- doscientos mil en piezas de á 50 centavos (Medios Bolivianos) - doscientos mil en monedas de 20 centavos (Pesetas) - trescientos mil en piezas de 10 centavos (Reales) - y trescientos mil en moneda de 5 centavos (Medios reales).
