@@ -1,0 +1,4 @@
+# Cierre
+Los Señores Ministros de Estado en los Despachos de Hacienda y Responsable de Hidrocarburos y Energía, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los catorce días del mes de enero del año dos mil tres.
+Fdo. CARLOS D. MESA GISBERT PRESIDENTE INTERINO DE LA REPUBLICA, Victor Rico Frontaura Ministro Interino de RR. EE. y Culto, Carlos Sánchez Berzain, Alberto Gasser Vargas, Freddy Teodovich Ortíz, Gina Luz Méndez Hurtado, José G. Justiniano Sandoval, Javier Comboni Salinas, Oscar Farfán Mealla, Arturo Liebers Baldivieso, Juan Carlos Virreira Méndez, Carlos Morales Landivar, Isaac Maidana Quisbert, Javier Torres Goitia Caballero, Jaime Navarro Tardio, Fernando Illanes de la Riva, Hernán Paredes Muñoz, Javier Suárez Ramírez, Silvia Amparo Velarde Olmos.
