@@ -1,0 +1,15 @@
+# Encabezado
+GONZALO SANCHEZ DE LOZADA
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que el Decreto Supremo Nº 24935 de 30 de diciembre de 1997, crea el Programa Nacional de Subsidio a la Vivienda - PNSV, como instrumento de la Política Nacional de Vivienda, para dar soluciones habitacionales requeridas por los sectores de la población de menores ingresos.
+- Que la Resolución Suprema Nº 218346 de 27 de abril de 1998, aprueba el Reglamento Operativo del PNSV, determinando que el Comité de Subprogramas analizará y declarará elegibles los subprogramas específicos.
+- Que mediante Resolución Bi - Ministerial Nº 016/99 de 5 de julio de 1999 de los Ministerios de la Presidencia y, Vivienda y Servicios Básicos, se aprueba el Reglamento Operativo del Subprograma de Subsidio Directo de Vivienda.
+- Que el 30 de enero de 2002, el Viceministro de Vivienda y Asentamientos Humanos suscribió un Convenio con la Federación de Cooperativas Mineras - FENCOMIN para el financiamiento de $us.380.000.- (TRESCIENTOS OCHENTA mil 00/100 DOLARES AMERICANOS) con recursos PNSV para la construcción de 395 soluciones habitacionales en la ciudad de Oruro.
+- Que el 6 de febrero de 2003, el Ministerio de Vivienda y Servicios Básicos suscribe con FENCOMIN un Acta de Entendimiento, en el que se resuelve que el Ente Ejecutor de las 395 viviendas será FENCOMIN.
+- Que la construcción de viviendas se sujetará al Proyecto presentado por FENCOMIN, que define unidades habitacionales de 40.95 mts2 construidos, en lotes de terreno de 300 mts2 dotados de servicios básicos cuyo costo total asciende a $us.5.450.- (CINCO mil CUATROCIENTOS CINCUENTA 00/100 DOLARES AMERICANOS), de los cuales $us.2.500.- (DOS mil QUINIENTOS 00/100 DOLARES AMERICANOS), corresponden al subsidio directo a la vivienda, y $us.2.950.- (DOS mil novecientos CINCUENTA 00/100 DOLARES AMERICANOS) al aporte propio de los beneficiarios; del costo total, $us.20.- (VEINTE DOLARES 00/100 DOLARES AMERICANOS), están destinados a la cancelación del avaluador por parte del beneficiario y $us.30.- (TREINTA 00/100 DOLARES AMERICANOS), destinados a la cancelación de la entidad financiera autorizada - EFA; la lista de beneficiarios presentada por FENCOMIN y las características del Proyecto para la construcción de las unidades habitacionales forma parte del presente Decreto Supremo.
+- Que el Comité de Subprogramas, en reunión de 1 de septiembre de 2003, aprobó el beneficio de subsidio de compra de vivienda por $us.2.500.- (DOS mil QUINIENTOS 00/100 DOLARES AMERICANOS) por unidad habitacional para 395 afiliados a FENCOMIN en la ciudad de Oruro de conformidad a Acta Nº 48.
+- Que mediante contrato suscrito con el Ministerio de Desarrollo Económico, el Fondo Financiero Privado PRODEM S. A. se constituye en la Entidad Financiera Autorizada - EFA para la intermediación financiera del subsidio.
+- Que la dotación de viviendas de interés social al sector cooperativista minero, se ha constituido en una prioridad de urgencia y necesidad del Supremo Gobierno.
+EL CONSEJO DE GABINETE,
+DECRETA:

@@ -1,0 +1,4 @@
+# Cierre
+Los Señores Ministros en los Despachos de Presidencia, Gobierno, Hacienda, Desarrollo Económico y, Responsable de Participación Popular, quedan encargados de ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los treinta días del mes de septiembre del año dos mil tres.
+Fdo. GONZALO SANCHEZ DE LOZADA, Isaac Maidana Quisbert Ministro Interino de RR. EE. y Culto, José Guillermo Justiniano Sandoval, Yerko Kukoc del Carpio, Carlos Sánchez Berzaín, Javier Comboni Salinas, Erick Reyes Villa Bacigalupi, Jorge Torres Obleas, Carlos Morales Landivar, Jorge Berindoague Alcocer, Hugo Carvajal Donoso, Javier Tórres Goitia Caballero, Adalberto Kuajara Arandia, Guido Añez Moscoso, Vincent Gomez García Palao Ministro Interino Sin Cartera Responsable de Servicios Financieros, Mirtha Quevedo Acalinovic.
