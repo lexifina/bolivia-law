@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el despacho de Finanzas, coadyuvado por la Secretaría General del Deporte y la Juventud de la Presidencia de la República, queda encargado de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los diecinueve días del mes de septiembre de mil novecientos ochenta y nueve años.
+Fdo. JAIME PAZ ZAMORA, Carlos Iturralde Ballivían, Guillermo Capobianco Rivera, Gustavo Fernández Saavedra, Héctor Ormachea Peñaranda, Blanco, David Blanco Zabala, Enrique García Rodrígez, Mariano Baptista Gumucio, Willy Vargas Vacaflor, Guido Céspedes Argandoña, Oscar Zamora Medinacelli, Mario Paz Zamora, Walter Soriano Lea Plaza, Mauro Bertero Gutierrez, Angel Zannier Claros, Enrique Prada Abasto, Manfredo Kempff Suárez, Luís Gonzáles Quintanilla, Guillermo Fortún Suárez.
