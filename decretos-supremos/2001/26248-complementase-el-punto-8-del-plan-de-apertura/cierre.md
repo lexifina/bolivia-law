@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Desarrollo Económico, queda encargado del cumplimiento y ejecución del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los doce días del mes de julio del año dos mil uno.
+Fdo. JORGE QUIROGA RAMIREZ, PRESIDENTE INTERINO DE LA REPUBLICA, Fernando Messmer Trigo, MINISTRO INTERINO DE RR. EE. Y CULTO, Marcelo Pérez Monasterios, Guillermo Fortún Suárez, Oscar Vargas Lorenzetti, José Luis Lupo Flores, Luis Vásquez Villamor, Carlos Saavedra Bruno, Amalia Anaya Jaldín MINISTRA INTERINA DE EDUCACION, CULTURA Y DEPORTES, Guillermo Cuentas Yañez, Jorge Pacheco Franco, Hugo Carvajal Donoso, Mary del Carmen Arias Paz MINISTRA INTERINA DE DESARROLLO SOSTENIBLE Y PLANIFICACION, Claudio Mansilla Peña, Rubén Poma Rojas, Manfredo Kempff Suárez, Wigberto Rivero Pinto
