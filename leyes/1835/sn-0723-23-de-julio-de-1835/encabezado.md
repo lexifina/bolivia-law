@@ -1,0 +1,6 @@
+# Encabezado
+ANDRES DE SANTA CRUZ
+PRESIDENTE DE LA REPUBLICA
+El Señor General Andres Santa-Cruz nombrado Presidente de la República y el Señor Mariano Enrique Calvo, Vice - Presidente.
+EL CONSEJO ENCARGADO POR LA CONSTITUCIÓN DE VERIFICAR LA ELECCIÓN DE PRESIDENTE Y VICE - PRESIDENTE DE LA REPUBLICA.
+DECLARA.
