@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Transporte y Comunicaciones y de Finanzas quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los trece días del mes de junio de mil novecientos ochenta y nueve años.
+Fdo. VICTOR PAZ ESTENSSORO, Jorge Gumucio Granier Min. Relaciones Exteriores a. i., Eduardo Pérez Beltrán, Alfonso Revolllo Thenier, Fernando Candia, Min. Planeamiento y Coordinación a. i., Ramiro Cabezas Masses, Enrique Ipiña Melgar, Alfonso Balderrama Maldonado, Luis F. palenque Cordero, Luis A. Peña Rueda, Joaquin Arce Lema, Jaime Villalobos Sanjinés, José G. Justiniano Sandoval, Fernando Illanes de la Riva, Roberto Roca Iriarte, Wálter H. Zuleta Roncal, Herman Antelo Laughlin, Jaime Zegada Hurtado.
