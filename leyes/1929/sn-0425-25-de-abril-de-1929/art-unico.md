@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- A fin de facilitar el cobro de la renta rezagada, acuérdade un plazo a los deudores del impuesto predial rústico en toda la República hasta el 31 de diciembre de 1929 para que satisfagan sus deudas a los tesoros departamentales, libres de recargos e intereses. Vencido el plazo señalado por este artículo único, sin que los deudores hayan satisfecho el catastro, quedará sin efecto la liberación del recargo e intereses.
