@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba y autoriza la inscripción de Presupuesto Adicional en la Gestión 2004, por un monto Total de Bs.7.822.737.73.- (SIETE MILLONES novecientos veintidós mil novecientos TREINTA Y siete 73/100 BOLIVIANOS), de los fondos provenientes del Crédito Externo del Banco Interamericano de Desarrollo - BID, Contrato de Préstamo 1057/SFBO, en favor del Servicio Nacional de Sanidad Agropecuaria e Inociudad Alimentaria - SENASAG, de acuerdo al Anexo adjunto.
