@@ -1,0 +1,9 @@
+# Cierre
+Comuníquese al Poder Ejecutivo, para los fines Constitucionales.
+Sala de sesiones del H. Congreso Nacional.
+La Paz, 27 de septiembre de 1926.
+ROMÁN PAZ.- Héctor Suárez R.
+Damián Z. Rejas, S. S.- R. Suárez Trigo, D. S.- R. Téllez Cronenbold, D. S.
+Por tanto: la promulgo para que se tenga y cumpla como ley de la República.
+Palacio de Gobierno en la ciudad de La Paz, a los nueve días del mes de octubre de mil novecientos veintiseis años.
+H. SILES.- Zacarías Benavides.
