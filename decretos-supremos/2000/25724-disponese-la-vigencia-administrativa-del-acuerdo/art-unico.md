@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Dispónese la vigencia administrativa del Acuerdo de Alcance Parcial sobre Integración Energética, suscrito por el Gobierno de la República de Bolivia y el Gobierno de la República Argentina, el 16 de febrero de 1998, Protocolizado en la Secretaría General de la Asociación Latinoamericana de Integración (ALADI), como Acuerdo de Alcance Parcial de Promoción del Comercio Nº 10 sobre Integración Energética (AAP. PC Nº 10) y que forma parte del presente Decreto Supremo.
