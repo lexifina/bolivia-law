@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- La suma de Bs. 258.549.79 (doscientos cincuenta y ocho mil quinientos cuarenta y nueve con setenta y nueve centavos) destinada en el Presupuesto Departamental de Oruro, para la construcción del Teatro de la Provincia Dalence - Huanuni-- del Departamento de Oruro, y que se encuentra en "Fondos en Custodia", se aplicará de inmediato a la construcción de defensivos de la población de Huanuni, antes que nuevas inundaciones arrasen con dicha importante población.
