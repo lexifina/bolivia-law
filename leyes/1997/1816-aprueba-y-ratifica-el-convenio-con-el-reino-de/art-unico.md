@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al artículo 59, atribución 12a. de la Constitución Política del Estado, se aprueba y ratifica el Convenio entre la República de Bolivia y el Reino de España para Evitar la Doble Imposición y Prevenir la Evasión Fiscal en Materia de Impuestos sobre la Renta y sobre el Patrimonio suscrito en la ciudad de La Paz, a los 30 días del mes de junio de 1997.
