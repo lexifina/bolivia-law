@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con la atribución conferida en el Artículo 59°, numeral 5), de la Constitución Política del Estado, apruébase el Convenio de Préstamo suscrito entre la República de Bolivia y el Fondo Internacional de Desarrollo Agrícola (FIDA), el 5 de octubre de 2001, en Roma - Italia, por la suma de hasta NUEVE MILLONES DOSCIENTOS CINCUENTA MIL DERECHOS ESPECIALES DE GIRO (DEG 9.250.000.-), destinados a financiar el Proyecto de Manejo de Recursos Naturales en el Chaco y Valles Altos.
