@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba la inscripción del Presupuesto - Gestión 2004 del Centro de Promoción Bolivia -CEPROBOL, en el marco del Proyecto BOL/61/80, Proyecto de Integración Técnica para el Desarrollo y la Promoción de Exportaciones, contribuyendo a la reducción de la pobreza, con fondos del Gobierno Suizo - SECO, por un monto de Bs.159.450.- (CIENTO CINCUENTA Y NUEVE mil CUATROCIENTOS CINCUENTA 00/100 BOLIVIANOS), de acuerdo al Anexo “A” adjunto y, en cumplimiento del Artículo 7 de la Ley Nº 2627 y el Artículo 8 del Decreto Supremo Nº 27327.
