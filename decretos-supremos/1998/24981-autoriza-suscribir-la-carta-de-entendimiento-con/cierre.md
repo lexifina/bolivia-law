@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Relaciones Exteriores y Culto y de Hacienda quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los doce días del mes de marzo de mil novecientos noventa y ocho años.
+Fdo. HUGO BANZER SUAREZ, Javier Murillo de la Rocha, Carlos Iturralde Ballivián, Guido Nayar Parada, Fernando Kieffer Guzmán, Marcelo Montero Nuñez del Prado, MINISTRO INTERINO DE HACIENDA, Ana María Cortéz de Soriano, Ivo Kuljis Futchner, Amalia Anaya Jaldín, MINISTRO INTERINO DE EDUCACION, CULTURA Y DEPORTES, Tonchy Marinkovic Uzqueda, Leopoldo López Cossio, Luis Freddy Conde López, Carolina Toledo Canedo MINISTRO INTERINO DE DESARROLLO SOSTENIBLE Y PLANIFICACION, Amparo Ballivián de Zalles, MINISTRO INTERINO DE COMERCIO EXTERIOR E INVERSION, Javier Escóbar Salguero.
