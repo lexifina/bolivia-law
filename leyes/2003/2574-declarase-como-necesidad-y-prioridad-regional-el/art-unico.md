@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Declárase como necesidad y prioridad regional, el mejoramiento del Tramo Vial Transversal, con la construcción de Puentes, que conecten el desarrollo económico - social, de las poblaciones de Cineguillos, Llucho, Colquechaca, Colcapampa, Tutujaya, Kharastia, Chiro-Kasa, Acasio y Cliza, comprendidas entre los Departamentos de Potosí y Cochabamba y encárguese que este proyecto en su viabilización, gestión y financiamiento interno y externo se coordine y comparta con las Prefecturas.
