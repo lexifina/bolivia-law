@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al Artículo 59, Atribución 12º de la Constitución Política del Estado, se aprueba y se eleva a rango de Ley, la aprobación y ratificación por Decreto Supremo Nº 9345 de 13 de agosto de 1970, la Convención Internacional sobre la Eliminación de todas las Formas de Discriminación Racial, en sus 25 Artículos. Y cúmplase lo determinado por el Artículo 19.1 del Convenio Internacional, del depósito de la aprobación y ratificación como Ley de la República, en poder del Secretario General de las Naciones Unidas.
