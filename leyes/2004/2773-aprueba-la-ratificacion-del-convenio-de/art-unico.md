@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a lo establecido por el Artículo 59° atribución 12°, de la Constitución Política del Estado, se aprueba la ratificación del Convenio de Cooperación Científico Técnico en Salud y Producción Animal entre el Gobierno de la República de Bolivia y el Gobierno de la República del Paraguay Firmado en la ciudad de Santa Cruz de la Sierra, Bolivia el 24 de septiembre de 1993.
