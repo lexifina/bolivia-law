@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al artículo 59, atribución 12º de la Constitución Política del Estado, se aprueba y ratifica el Acuerdo sobre Inmunidades, Exenciones y privilegios del Fondo Financiero para el Desarrollo de la Cuenca del Plata en el Territorio de los Países Miembros, adoptados por los Países Miembros de la Novena Reunión de Cancilleres de los Países de la Cuenca del Plata, celebrada en Asunción - Paraguay, del 6 al 8 de diciembre de 1977.
