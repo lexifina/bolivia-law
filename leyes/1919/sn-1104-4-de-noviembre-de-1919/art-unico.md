@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Las asignaciones con carácter permanente que reconoce el Presupuesto departamental de La Paz, a favor del Concejo Municipal, la Junta Municipal de Viacha y la Junta Impulsora de la obra de la Catedral, serán pagadas por medio de letras mensuales descontables en alguno de los Bancos. El licitador de los impuestos sobre la coca, entregará esas letras, al comienzo de cada año, al Administrador del Tesoro de La Paz, quien las pondrá a disposición de los tesoros de las tres corporaciones arriba mencionadas, para que verifiquen su cobro mensual.
