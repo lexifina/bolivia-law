@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Apruébase el protocolo de 2 de junio del corriente año, suscrito por el Ministro de Relaciones Exteriores señor Plácido Sánchez y el Enviado Extraordinario y Ministro Plenipotenciario del Perú, Excelentísimo señor Felipe de Osma, extendiendo el tráfico de importación y exportación de Santiago de Huata, el régimen establecido por la Convención de 21 de enero de este mismo año.
