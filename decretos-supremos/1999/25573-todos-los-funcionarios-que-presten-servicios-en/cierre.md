@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado quedan encargados en sus respectivos despachos de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los cinco días del mes de noviembre de mil novecientos noventa y nueve años.
+Fdo. HUGO BANZER SUAREZ, Javier Murillo de la Rocha, Franz Ondarza Linares, José Orias Arredondo MINISTRO INTERINO DE GOBIERNO, Jorge Crespo Velasco, Herbert Müller Costas, Juán Antonio Chahín Lupo, José Luis Lupo Flores, Tito Hoz de Vila Quiroga, Guillermo Cuentas Yañez, Luis Vasquez Villamor, Oswaldo Antezana Vaca Diez, José Antonio Barriga Arroyo MINISTRO INTERINO DE DESARROLLO SOSTENIBLE Y PLANIFICACION, Adhemar Guzmán Ballivián MINISTRO INTERINO DE COMERCIO EXTERIOR E INVERSION, Rubén Poma Rojas, Jorge Landivar Roca
