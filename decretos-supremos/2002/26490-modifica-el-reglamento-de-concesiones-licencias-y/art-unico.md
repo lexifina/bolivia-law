@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.- (Modificacion) Se modifica el Reglamento de Concesiones, Licencias y Licencias Provisionales aprobado mediante Decreto Supremo Nº 24043 de fecha 28 de junio de 1995, en la forma que se indica a continuación: Se incorpora al final del numeral 10 del artículo 7 el siguiente texto:
+“Para las licencias de exportación, esta garantía no podrá ser ejecutada en caso que el solicitante de la licencia de exportación no logre obtener la autorización respectiva de las autoridades de los países extranjeros hacia los que se pretenda exportar electricidad.”
+“Para el caso de licencias de exportación, la boleta de garantía bancaria de cumplimiento de la inversión corresponderá al uno por ciento (1%) de la inversión establecida en el cronograma de ejecución de obra, en los mismos términos mencionados en el párrafo precedente.”
