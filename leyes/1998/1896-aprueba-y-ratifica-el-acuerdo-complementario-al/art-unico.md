@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al Artículo 59, Atribución 5º de la Constitución Política del Estado, se aprueba y ratifica el Acuerdo Complementario al Acuerdo para el aprovechamiento Múltiple de los Recursos de alta Cuenca del Río Bermejo y del Río Grande de Tarija; Creación de la Comisión Binacional entre la República Argentina y la República de Bolivia para la creación de una Contribución Aplicable a la Generación de Energía, suscrito en la ciudad de Buenos Aires el 24 de abril de 1998.
