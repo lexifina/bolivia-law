@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Asígnase a la viuda e hijos de René Clavijo, Suboficial mecánico de las Fuerzas Aéreas del Ejército, muerto en servicio de la Patria, la suma equivalente al haber que percibía a tiempo de su fallecimiento, hasta la mayoridad del último de sus hijos, debiendo cargarse dicha suma al capítulo "Obligaciones del Estado" del presente año, y al Presupuesto de Defensa Nacional en los años venideros.
