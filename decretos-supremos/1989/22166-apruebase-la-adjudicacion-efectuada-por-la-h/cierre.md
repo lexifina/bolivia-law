@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de Transportes y Comunicaciones, de Finanzas, de Planeamiento y Coordinación quedan encargados de la ejecución y Cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los cinco días del mes de abril de mil novecientos ochenta y nueve años.
+Fdo. VICTOR PAZ ESTENSSORO, Jorge Gumucio Granier Min. Relaciones Exteriores y Culto a. i., Eduardo Pérez Beltrán, Alfonso Revollo Thenier, Fernando Romero Moreno, Ramiro Cabezas Masses, Enrique Ipiña Melgar, Alfonso Balderrama Maldonado, Luís Palenque Cordero, Luis Peña Rueda, Alberto Suárez Calvimontes Min. Previsión Social y Salud Pública a. i., Teddy Cuentas Bascopé Min. Minería y Metalurgia a. i., Alfonso Kreidler Guillaux Min. Asuntos Campesinos y Agropecuarios a. i., Fernando Illanes de la Riva, Roberto Roca Iriarte, Wálter Zuleta Roncal, Herman Antelo Laughlin, Jaime Zegada Hurtado.
