@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Consígnese en el Presupuesto Nacional de 1909, la cantidad de ocho mil bolivianos, aplicables por mitad, para los trabajos de oficinas judiciales y administrativas en Apolo y Pelechuco, capitales de la 1ª y 2ª Sección, respectivamente de la Provincia de Caupolican; debiendo encargarse su inversión á una Junta compuesta del Subprefecto, del Presidente de la Junta Municipal y tres vecinos de cada una de dichas capitales.
