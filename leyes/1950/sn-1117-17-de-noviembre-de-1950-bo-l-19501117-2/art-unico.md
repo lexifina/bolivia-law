@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Libérase de impuestos municipal, departamental y nacional a los materiales de construcción que importe el Club de La Paz, para la conclusión de dicha casa social, debiendo el Ministerio de Hacienda conceder las divisas indispensables para tal objeto. La liberación se refiere a los materiales necesarios para la construcción de un solario y las importaciones liberadas no podrán exceder de la suma de un millón quinientos mil bolivianos.
