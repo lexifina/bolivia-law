@@ -1,0 +1,3 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Trabajo y Microempresa y el Superintendente de la Superintendencia del Servicio Civil, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo. Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los quince días del mes de septiembre del año dos mil uno.
+FDO. JORGE QUIROGA RAMIREZ, Gustavo Fernández Saavedra, José Luís Lupo Flores, Leopoldo Fernández Ferreira, Oscar Guilarte Lujan, Jacques Trigo Loubiere, Mario Serrate Ruíz, Carlos Kempff Bruno, Amalia Anaya Jaldín, Enrique Paz Argandoña, Jorge Pacheco Franco, Walter Núñez Rodríguez, Ramiro Cavero Uriona, Claudio Mancilla Peña, Xavier Nogales Iturri, Mauro Bertero Gutiérrez, Wigberto Rivero Pinto.
