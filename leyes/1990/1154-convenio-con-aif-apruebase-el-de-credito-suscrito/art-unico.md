@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59 atribución 5ta. de la Constitución Política del Estado, apruébase el Contrato de Crédito, suscrito entre la República de Bolivia y la Asociación Internacional de Fomento el día 22 de febrero de 1990, en la ciudad de Washington, por la suma de QUINCE MILLONES SETECIENTOS MIL DERECHOS ESPECIALES DE GIRO (DEG. 15.700.000.-), destinados a financiar el Proyecto Integrado de Servicios de Salud.
