@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los despachos de Relaciones Exteriores y Culto, Interior Migración Justicia y Defensa Social, así como Finanzas, quedan encargados de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veintitrés días del mes de agosto de mil novecientos noventa y dos años.
+Fdo. LUIS OSSIO SANJINES, Ronald MacLean Abaroa, Carlos A. Saavedra Bruno, Alberto Saenz Klinsky, Mario Catacora Landívar, Min. Presidencia de la República a. i. Jorge Landívar Roca, Samuel Doria Medina Auza, Jorge Quiroga Ramirez, Hedim Céspedes Cossio, Edgar Prudencio V., Min. Transportes Comunicaciones y Aeronáutica Civil a. i., Fernando Campero Prudencio, Oscar Zamora Medinacelli, Carlos Dabdoub Arrien, Alvaro Rejas Villarroel, Oswaldo Antezana Vaca Diez, Herbert Muller Costas, Fernando Kieffer Guzmán, Jaime Céspedes Toro.
