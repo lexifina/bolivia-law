@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se adjudican á la Junta Municipal de la Provincia Eduardo Abaroa, los lotes de terreno fiscal ubicados en la Plaza Independencia y en el radio urbano de la nueva ciudad de Challapata, reservándose dos lotes de terreno para las oficinas públicas que necesite el Estado, en la manzana donde existe la oficina del telégrafo, de extensión de 20x10 metros el uno y de 30x45 metros el otro, cuya ubicación será determinada por la Junta Municipal de Challapata.
