@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministro de Desarrollo Económico, a suscribir con el Banco Interamericano de Desarrollo - BID, en nombre del Gobierno de la República de Bolivia, el correspondiente Contrato de Préstamo, por un monto de hasta $us.22.000.000.- (VEINTIDOS MILLONES 00/100 DE DOLARES AMERICANOS), destinados a financiar el Programa de Saneamiento de Tierras y Catastro Legal.
