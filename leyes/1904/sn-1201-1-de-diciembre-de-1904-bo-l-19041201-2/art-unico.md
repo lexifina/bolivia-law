@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se modifica el artículo 1° de la ley de 18 de noviembre de 1897, en los siguientes términos: La dieta de los H. H. Senadores y Diputados, en el ejercicio de sus funciones, será de quinientos bolivianos mensuales, toda vez que asisten al lugar de la reunión de las Cámaras y durante su concurrencia á ellas. El pago de viáticos se hará á razón de tres bolivianos por legua.
