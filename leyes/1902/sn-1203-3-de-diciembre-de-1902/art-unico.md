@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- La actual Legislatura pasará á sesiones extraordinarias, por seis días, inmediatamente después de terminadas las ordinarias, para ocuparse de los siguientes asuntos: 1° Sanción de los Presupuestos Nacional y Departamentales en las secciones que se hallasen pendientes y de las leyes conexas. 2° Al término de las sesiones extraordinarias tendrá lugar la solemne clausura del Congreso en que el Presidente darácuenta de los trabajos de la Legislatura actual.
