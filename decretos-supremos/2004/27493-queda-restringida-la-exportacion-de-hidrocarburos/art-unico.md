@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En base al principio de soberanía del Estado Boliviano sobre el uso de los hidrocarburos, dado el carácter estratégico de los mismos y, en cumplimiento a los objetivos estratégicos del Gobierno Nacional en política externa, queda restringida la exportación de hidrocarburos líquidos. En cada caso, se requerirá una autorización expresa de parte del Ministro de Minería e Hidrocarburos.
