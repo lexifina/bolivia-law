@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59°, atribución 5º de la Constitución Política del Estado, apruébase el Contrato de Préstamo, suscrito entre la República de Bolivia y la Asociación Internacional de Fomento (AIF), en fecha 20 de septiembre de 1991, por un monto de OCHO MILLONES QUINIENTOS MIL DE DERECHOS ESPECIALES DE GIRO (DEG 8.500.000.-), con destino a financiar el Proyecto de Administración y Control Gubernamental II.
