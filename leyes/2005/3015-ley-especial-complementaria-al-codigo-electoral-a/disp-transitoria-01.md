@@ -1,0 +1,2 @@
+# Artículo transitorio 1
+Artículo transitorio 1°.- Para la realización de la elección para la selección de Prefectos(as), se asigna un presupuesto de cuarenta y tres millones de Bolivianos (Bs. 43.000.000.-), que deberá ser desembolsado oportunamente en su totalidad por el Ministerio de Hacienda, para ser administrado por la Corte Nacional Electoral. Segunda. En la elección para la selección de Prefectos no se asignará ninguna subvención económica estatal a los Partidos Políticos, Agrupaciones Ciudadanas, Pueblos Indígenas o alianzas.
