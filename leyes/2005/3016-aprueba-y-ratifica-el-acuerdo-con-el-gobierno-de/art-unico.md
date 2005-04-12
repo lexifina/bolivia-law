@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59º, atribución 12º de ka Constitución Política del Estado, se aprueba y ratifica el “Acuerdo entre el Gobierno de la República de Bolivia y el Gobierno de la República Federativia del Brasil para el Permiso de Residencia, Estudio y Trabajo de Nacionales Fronterizos Brasileños y Bolivianos”, suscrito en la ciudad de Santa Cruz de la Sierra, el 8 de julio de 2004.
