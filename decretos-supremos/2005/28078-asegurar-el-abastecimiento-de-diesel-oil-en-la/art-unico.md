@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. El presente Decreto Supremo tiene por objeto ampliar el alcance del Decreto Supremo Nº 26917 de 14 de enero de 2003 y del Decreto Supremo Nº 26972 de 25 de marzo de 2003 y sus posteriores modificaciones, para asegurar el abastecimiento de diesel oil en la ciudad de Cobija que es una Zona Franca.
+II. La compensación (subvención) al diesel oil definida en los Decretos Supremos Nº 26917 y Nº 26972 y sus posteriores modificaciones, comprenden a todas las empresas importadoras de Diesel Oil, incluido Yacimientos Petrolíferos Fiscales Bolivianos - YPFB, que podrán importar diesel oil a todo el territorio nacional, incluida la ciudad de Cobija como Zona Franca, debiéndose aplicar para la compensación al diesel oil importado, la metodología establecida en dichos Decretos Supremos.
