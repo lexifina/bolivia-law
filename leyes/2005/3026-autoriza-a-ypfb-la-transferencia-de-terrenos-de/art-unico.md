@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a Yacimientos Petroliferos Fiscales Bolivianos la transferencia, a titulo oneroso, de acuerdo a normas administrativas vigentes, terrenos de su propiedad, ubicados en las Unidades Vecinales 138 y 139 de la ciudad de Santa Cruz de la Sierra, con un total de 9 hectareas y 7.338 m2, en favor de los ex trabajadores de YPFB y los ex trabajadores del ex YABOG, para sus viviendas en dichos predios.
