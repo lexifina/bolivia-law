@@ -1,0 +1,14 @@
+# Encabezado
+CARLOS D. MESA GISBERT
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que el Artículo 133 de la Constitución Política del Estado, determina que el régimen económico propenderá al fortalecimiento de la independencia nacional y al desarrollo del país, mediante la defensa y el aprovechamiento de los recursos naturales y humanos en resguardo de la seguridad del Estado y en procura del bienestar del pueblo boliviano.
+- Que el Estado Boliviano reconoce la importancia de las relaciones económicas internacionales, de los acuerdos y tratados comerciales y del fortalecimiento de los vínculos de integración regional, para garantizar la prosperidad y el beneficio futuro de la nación.
+- Que la Ley Nº 2446 de 19 de marzo de 2003 - Ley de Organización de Poder Ejecutivo, instituye al Ministro de Relaciones Exteriores y Culto dentro de la estructura del Poder Ejecutivo, señalando que esta Cartera de Estado tendrá entre sus atribuciones especificas, las de coordinar y ejecutar la política exterior del Estado, administrar las relaciones exteriores con los sujetos de Derecho Internacional Público, promover la negociación y suscripción de tratados y convenios internacionales en materia económica, comercial, cultural, turística y otros.
+- Que asimismo, la Ley Nº 2446 - Ley de Organización de Poder Ejecutivo, instituye al Ministro de Desarrollo Económico dentro de la estructura del Poder Ejecutivo, determinando que esta Cartera de Estado tendrá entre sus atribuciones especificas, las de formular y ejecutar políticas de desarrollo económico, promoviendo programas de productividad y competitividad en los sectores de industria, comercio, turismo y microempresa, formular y ejecutar políticas de promoción de las exportaciones y apertura de mercados en el marco de los convenios y tratados suscritos por el Ministerio de Relaciones y Culto, cuando sea pertinente.
+- Que Bolivia participa actualmente como país observador en las negociaciones del Tratado de Libre Comercio que pretende suscribir Estados Unidos de América con Colombia, Perú y Ecuador como países Andinos beneficiarios del Andean Trade Preferences and Drug Enforcement Act - ATPDEA, del cual Bolivia es también parte.
+- Que el Gobierno Nacional ha decidido integrarse al proceso de negociación del Tratado de Libre Comercio, en calidad de negociador pleno en el momento que de común acuerdo, entre todas las partes, así se establezca.
+- Que la Resolución Suprema Nº 222650 de 22 de octubre de 2004, designa al Coordinador y al Coordinador Alterno para las negociaciones del Tratado de Libre Comercio con los Estados Unidos de América.
+- Que en este sentido, a propuesta del Ministro de Desarrollo Económico, corresponde emitir la presente norma por la vía rápida, en el marco del Capítulo IX del Decreto Supremo Nº 27230 de 31 de octubre de 2003.
+EN CONSEJO DE GABINETE,
+DECRETA:
