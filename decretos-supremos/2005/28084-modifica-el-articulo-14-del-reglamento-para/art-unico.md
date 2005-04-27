@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- Se modifica el Artículo 14 del Reglamento para Construcción y Operación de Terminales de Almacenaje de Combustibles Líquidos, aprobado por el Decreto Supremo Nº 25048 de 22 de mayo de 1998 y, modificado por el Decreto Supremo Nº 27597 de 25 de junio de 2004, sólo respecto del segundo párrafo, de la siguiente manera:
+“Se amplía el plazo por ciento veinte (120) días, para la obtención y presentación de la Certificación de Verificación Metrológica emitida por la entidad competente, por parte de las cisternas de transporte de hidrocarburos, plazo en el cual debe concluirse y presentarse el Reglamento de Certificación de Cisternas de Combustibles Líquidos, al Consejo Nacional de Política Económica - CONAPE.”
