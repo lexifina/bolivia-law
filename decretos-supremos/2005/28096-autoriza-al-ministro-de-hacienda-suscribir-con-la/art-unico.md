@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministro de Hacienda suscribir con la Corporación Andina de Fomento - CAF, el Contrato de Préstamo destinado al Segundo Programa de Apoyo al Sector Transporte - PAST II, por un monto de $us.25.000.000.- (VEINTICINCO MILLONES 00/100 DE DOLARES AMERICANOS).
+II. Se autoriza al Ministro de Hacienda la suscripción de los Convenios Subsidiarios de transferencia de recursos por $us.19.956.900.- (DIECINUEVE MILLONES novecientos CINCUENTA Y SEIS mil novecientos 00/100 DOLARES AMERICANOS) con el Servicio Nacional de Caminos, por $us.3.184.271.59.- (TRES MILLONES CIENTO OCHENTA Y CUATRO mil DOSCIENTOS SETENTA Y UN 59/100 DOLARES AMERICANOS) con la Prefectura del Departamento de Potosí y, por $us.1.858.828,41.- (UN MILLON novecientos CINCUENTA Y OCHO mil novecientos VEINTIOCHO 41/100 DOLARES AMERICANOS) con la Prefectura del Departamento de Oruro.
