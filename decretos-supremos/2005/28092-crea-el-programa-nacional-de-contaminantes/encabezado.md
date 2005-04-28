@@ -1,0 +1,17 @@
+# Encabezado
+CARLOS D. MESA GISBERT
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que se ha demostrado, en base a pruebas científicas, la existencia de Contaminantes Orgánicos Persistentes - COPs, debido a actividades antropogénicas intencionales y no intencionales.
+- Que Bolivia es signataria del Convenio de Estocolmo, sobre Contaminantes Orgánicos Persistentes - COPs, por la que reconoce y se obliga a desarrollar acciones destinadas a reducir o eliminar los mismos.
+- Que mediante Ley Nº 2417 de 25 de octubre de 2002, Bolivia ratificó el Convenio de Estocolmo, asumiéndose así las disposiciones, compromisos, derechos y obligaciones establecidos en éste.
+- Que el Articulo 7 del Convenio de Estocolmo referente a los planes de aplicación, menciona que cada parte elaborará un Plan para el cumplimiento de sus obligaciones emanadas del dicho Convenio y se esforzara en aplicarlo con la finalidad de garantizar que las existencias de COPs se eliminen de un modo racionalmente ambiental, a través de estrategias gestionadas por un Programa.
+- Que el inciso c) del Artículo 10 del Convenio de Estocolmo referente a la información, sensibilización y formación del público, menciona que las partes deben elaborar y aplicar programas de formación y de sensibilización del público, especialmente para las mujeres, niños y las personas menos instruidas sobre los COPs, así como, sus efectos para la salud y el medio ambiente.
+- Que asimismo, con referencia a los mecanismos y recursos financieros, el parágrafo 6) del Artículo 13 del Convenio de Estocolmo, así como, los precedentes y subsecuentes parágrafos e incisos del mencionado Artículo, definen un mecanismo para el suministro de recursos financieros y suficientes, sostenibles a las partes que son países en desarrollo y a las partes con economías en transición, sobre la base de donaciones o condiciones de favor para ayudar en la aplicación del Convenio.
+- Que el Proyecto GEF/BOL/02/012 sobre COPs, dependiente de la Dirección General de Medio Ambiente del Viceministerio de Recursos Naturales y Medio Ambiente, inicia oficialmente sus actividades, a partir de agosto de 2002, con la finalidad de dar cumplimiento al Convenio de Estocolmo.
+- Que la ejecución del Plan Nacional de Implementación, constituye un mecanismo mediante el cual, el país como parte de la Convención, compromete adoptar las medidas de reducción, sustitución y eliminación de COPs, reconocidas en el Convenio de Estocolmo.
+- Que por las sinergias con los Convenios de Basilea y Rótterdam, bajo el marco general del Foro Intergubernamental sobre Seguridad Química y los acuerdos regionales y subregionales aprobados de acuerdo a lo dispuesto en el Artículo 11 del Convenio de Estocolmo, de gestión y manejo de COPs descritos ampliamente en el Plan Nacional de Implementación.
+- Que el Gobierno Nacional a través del Ministerio de Desarrollo Sostenible, requiere de una instancia Técnica - Operativa competente en el tema de COPs, que lleve a cabo el cumplimiento de los objetivos de proteger la salud humana y el medio ambiente, mediante la ejecución de los proyectos y compromisos asumidos como signatario del Convenio de Estocolmo.
+- Que tomando en cuenta lo anteriormente citado, es necesario dictar la presente norma, la misma que en el marco del Capítulo IX del Decreto Supremo Nº 27230 de 31 de octubre de 2003, fue aprobada por el Consejo Nacional de Política Económica - CONAPE en fecha 19 de abril de 2005.
+EN CONSEJO DE GABINETE,
+DECRETA:
