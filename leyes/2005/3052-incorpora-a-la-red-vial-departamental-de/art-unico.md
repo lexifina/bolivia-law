@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se incorpora a la Red Vial Departamental de Carreteras, a los tramos camineros que cumplen con los requisitos exigidos según el Sistema Nacional de Carreteras que unen los Departamentos de Tarija y Chuquisaca, los mismos que se detallan a continuación: - Narváez - San Josecito - Cañón Verde - El Palmar - Valle del Medio - Chiquiaca - Pampa Redonda - Caraparí - San Simón - Timboy - Huacareta - Monteagudo.
