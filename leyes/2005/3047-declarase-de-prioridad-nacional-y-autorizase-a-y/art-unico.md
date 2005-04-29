@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Declárase de prioridad nacional y autorízase a Yacimientos Petrolíferos Fiscales Bolivianos, la conexión de la tubería de la red primaria de gas natural e instalación de puestos de medición y regulación que sean necesarios en los siguientes tramos, correspondientes a municipios del Departamento de Tarija: - Pajonal - Entre Ríos - San Alberto - Loma Alta - Molino Viejo - Caraparí - La Pintada - El Valle de Concepción - Padcaya - San Lorenzo - Lajas - Canasmoro - Bermejo - Colonia Linares
