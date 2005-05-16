@@ -1,0 +1,11 @@
+# Encabezado
+CARLOS D. MESA GISBERT
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que el Decreto Supremo Nº 27959 de 30 de diciembre de 2004, modificó el Artículo 10 del Reglamento sobre el Régimen de los Precios de los Productos del Petróleo, aprobado por el Decreto Supremo Nº 24804 de 4 de agosto de 1997, y ratificado posteriormente mediante Decreto Supremo Nº 24914 de 5 de diciembre de 1997.
+- Que la referida modificación establece que los márgenes de refinería serán fijados provisionalmente por la Superintendencia de Hidrocarburos, aplicando el modelo de optimización económica de refinerías, en base al Precio de Referencia para los productos regulados, como el valor resultante de la aplicación del Decreto Supremo Nº 27691 de 19 de agosto de 2004, con excepción del Gas Licuado de Petróleo - GLP al que se aplicará el Precio de Referencia de 16,91 $us/Barril (DIECISEIS 91/100 DOLARES AMERICANOS POR BARRIL); asimismo, dicho Decreto Supremo establece las nuevas alícuotas del Impuesto Especial a los Hidrocarburos y sus Derivados - IEHD.
+- Que la Superintendencia de Hidrocarburos en cumplimiento de lo dispuesto por el Decreto Supremo Nº 27959, ha fijado el nuevo Margen de Refinería en 3,80 $us./Bbl (TRES 80/100 DOLARES AMERICANOS POR BARRIL) para todos los productos regulados con excepción del GLP.
+- Que al amparo del Decreto Supremo Nº 27959, la Empresa Boliviana de Refinación S. A., Refinería Oro Negro S. A., y Refinería Santa Cruz S. R. L. han solicitado a la Superintendencia de Hidrocarburos y al Poder Ejecutivo la revisión del Margen de Refinería en sus conceptos de Impuesto a las Transacciones, Impuesto a las Transacciones Financieras, Tasa de Regulación, Capital de Trabajo, Costo Promedio Ponderado del Capital y otros ajustes por limitación a la exportación de GLP, subsidio al Gas Oil, ajustes en el uso del Gas Natural, revisión del Margen de Transporte por Poliducto, revisión del Margen de Transportes Diferentes, el Impuesto a las Transacciones correspondientes a estos márgenes y ajuste por tipo de cambio.
+- Que tomando en cuenta lo anteriormente citado, es necesario dictar la presente norma, la misma que en el marco del Capítulo IX del Decreto Supremo Nº 27230 de 31 de octubre de 2003, fue aprobada por el Consejo Nacional de Política Económica - CONAPE en fecha 4 de mayo de 2005.
+EN CONSEJO DE GABINETE,
+DECRETA:
