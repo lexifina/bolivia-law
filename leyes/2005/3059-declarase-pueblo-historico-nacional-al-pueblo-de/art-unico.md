@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Declárese Pueblo Histórico Nacional al peublo de San Lorenzo, Capital de la Primera Sección de la Provincia Méndez del Departamento de Tarija, por albergar al barrio de Tarija Cancha Sur, lugar donde fue fundada incialmente la ciudad de Tarija en el año 1574, escenario de luchas heroicas en la época de la Independencia Altoperuana y cuna de héroes de transcendencia histórica en las guerras del Pacífico y del Chaco, y de portaliras y escritores de jerarquía nacional e internacional.
