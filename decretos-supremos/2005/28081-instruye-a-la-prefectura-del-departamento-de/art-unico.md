@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. Se instruye a la Prefectura del Departamento de Tarija licitar el Contrato para la construcción del Programa Regional de Agua Potable, Riego y Alcantarillado para el Valle Central de Tarija - PRAPRAT, con financiamiento del proveedor, el mismo que estará sujeto al financiamiento integral del costo total del programa, menos la contraparte local cuyos montos y modalidades de pago serán definidos en el Pliego de Condiciones. Para tal efecto, la Prefectura del Departamento de Tarija elaborara y aprobara un Pliego de Condiciones que por la característica del Programa, se acomode al tipo de Contratación necesaria y, que establezca los criterios de evaluación y adjudicación de las propuestas.
+II. La Prefectura del Departamento de Tarija aportará los recursos de contraparte local, como así también, asumirá el servicio de la deuda contraída, con el fin de no afectar los recursos del Tesoro General de la Nación.
+III. La fiscalización del Programa mencionado en el presente Decreto Supremo queda a cargo del Viceministerio de Servicios Básicos.
