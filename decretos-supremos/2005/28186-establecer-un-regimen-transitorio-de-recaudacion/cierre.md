@@ -1,0 +1,4 @@
+# Cierre
+Los Señores Ministros de Estado en los Despachos de Hacienda e Hidrocarburos, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veinticinco días del mes de mayo del año dos mil cinco.
+Fdo. CARLOS D. MESA GISBERT, Juan Ignacio Siles del Valle, José Antonio Galindo Neder, Saúl Lara Torrico, Gonzalo Arredondo Millán, Luis Carlos Jemio Mollinedo, Carlos Roca Avila Ministro Interino de Desarrollo Sostenible, Wálter Kreidler Guillaux, René Gómez García Palao, Guillermo Torres Orias, María Soledad Quiroga Trigo, Lourdes Ortiz Daza Ministra Interina de Salud y Deportes, Audalia Zurita Zelada, Víctor Gabriel Barrios Arancibia, Waldo Medrano Vallejo Ministro Interino de Minería y Metalurgia, Gloria Ardaya Salinas, Pedro Ticona Cruz.
