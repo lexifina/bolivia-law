@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59º, atribución 12º de la Constitución Política del Estado, se aprueba la Ratificación de la “Convención para la Prevención ySanción del Delito de Genocidio”, adoptada en la Asamblea General de la Naciones Unidas el 9 de diciembre de 1948 y suscrita por Bolivia el 11 de diciembre de 1948. Conforme a lo estipulado en los Artículos 11º y 13º de la Convención, entrará en vigor a partir del nonagésimo día después de la fecha en que se haga el depósito del instrumento de ratificación o adhesión.
