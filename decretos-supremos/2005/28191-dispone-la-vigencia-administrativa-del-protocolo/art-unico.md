@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se dispone la vigencia administrativa del Protocolo Adicional al Acuerdo de Alcance Parcial sobre Integración Energética entre Argentina y Bolivia para el suministro de Gas Natural de la República de Bolivia al Gasoducto del Noreste Argentino, suscrito entre el Gobierno de la República de Bolivia y el Gobierno de la República Argentina el 14 de octubre de 2004, en la ciudad de Sucre - Bolivia.
