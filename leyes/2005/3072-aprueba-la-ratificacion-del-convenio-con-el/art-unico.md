@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad conel Artículo 59º, atribución 12º de la Constitución Política del Estado, se aprueba la ratificación del “Convenio entre el Gobierno de la República de Bolivia y el Gobierno de la República del Perú, que autoriza el libre ejercicio de actividades remuneradas a familiares dependientes de los miembros de Misiones Diplomáticas y Consulares destinados en función oficial en el territorio de la otra”, suscrito en la ciudad de La Paz, el 30 de julio de 2004.
