@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba la inscripción parcial de los recursos otorgados por la Corporación Andina de Fomento, en virtud al Contrato de Préstamo CFA - 2845, por un monto de Bs.1.340.766.- (UN MILLON TRESCIENTOS CUARENTA mil novecientos SESENTA Y SEIS 00/100 BOLIVIANOS), en el Presupuesto - Gestión 2005 del Ministerio de Desarrollo Económico - Programa Infraestructura Periurbana, Gas y Protección Social, dentro de la Partida Presupuestaria 25200 “Estudios e Investigaciones”.
