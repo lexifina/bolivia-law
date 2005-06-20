@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59, atribución 5º, de la Constitución Política del Estado, apruébase el Contrato de Préstamo suscrito entre la República de Bolivia y la Corporación Andina de Fomento, por la suma de hasta TREINTA Y DOS MILLONES DOSCIENTOS MIL 00/100 DOLARES AMERICANOS ($us. 32.200.000.-), destinado a financiar el Proyecto de Línea de Transmisión Eléctrica Caranavi - Trinidad.
