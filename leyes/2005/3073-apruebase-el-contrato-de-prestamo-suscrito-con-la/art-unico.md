@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59, atribución 5º, de la Constitución Política del Estado, apruébase el Contrato de Préstamo suscrito entre la República de Bolivia y la Corporación Andina de Fomento, por la suma de hasta CUARENTA Y TRES MILLONES 00/100 DÓLARES AMERICANOS ($us. 43.000.000.-), destinados a financiar el Programa de Agua y Saneamiento Básico y Apoyo a la Inversión Social.
