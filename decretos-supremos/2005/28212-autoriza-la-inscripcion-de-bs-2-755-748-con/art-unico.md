@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza la inscripción de Bs.2.755.748.- (DOS MILLONES novecientos CINCUENTA Y CINCO mil novecientos CUARENTA Y OCHO 00/100 BOLIVIANOS) con recursos de crédito externo del BID, en la Partida 25200 “Estudios e Investigaciones” del Presupuesto del Ministerio de Desarrollo Sostenible, para el financiamiento de consultorías correspondientes al proceso de cierre y evaluación final del PAN.
+II. Se autoriza a las Prefecturas Departamentales asignar recursos en la Partida 25800 “Estudios e Investigaciones para Proyectos de Inversión”, exclusivamente para la ejecución de programas no recurrentes contemplados en el PAN, a cuyo efecto se deberá cumplir con lo establecido en el Decreto Supremo Nº 26091 de 2 de marzo de 2001.
+III. Para los fines señalados en el anterior parágrafo, las Prefecturas Departamentales deberán enmarcarse en las modalidades y niveles de remuneración establecidos en la Ley del Presupuesto General de la Nación de la Gestión 2005 y otras normas presupuestarias vigentes, previo informe del Viceministerio de Inversión Pública y Financiamiento Externo del Ministerio de Hacienda.
