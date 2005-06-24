@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba y autoriza a la Prefectura del Departamento de Cochabamba, el incremento de Bs.6.868.153.- en las Partidas 25200,25800 y 46200 del presupuesto de la gestión 2005, financiado mediante el traspaso presupuestario intrainstitucional de la partida 75200 “Transferencia de Capital a Instituciones Privadas sin Fines de Lucro”, de acuerdo al anexo presupuestario adjunto.
