@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba la inscripción de la Partida 25200 "Estudios e Investigaciones” en el presupuesto del Programa 00: Presidencia Ejecutiva-Vicepresidencia de Negociaciones Internacionales y Contratos, dependiente de Yacimientos Petrolíferos Fiscales Bolivianos - YPFB, por un monto de Bs. Ley Nº 705.650.- (UN MILLON novecientos CINCO mil SEISCIENTOS CINCUENTA 00/100 BOLIVIANOS), mediante el traspaso presupuestario instrainstitucional de la Partida 26990 “Otros Servicios No Personales.”
