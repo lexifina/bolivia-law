@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba el incremento de Bs.1.239.767.- (UN MILLON DOSCIENTOS TREINTA Y NUEVE mil novecientos SESENTA Y siete 00/100 BOLIVIANOS) en la partida 25200 “Estudios e Investigaciones”, en el presupuesto del “Proyecto Fortalecimiento de Capacidad de Gestión Socio Ambiental en el Sector Hidrocarburos - Crédito 3378-BO” del Ministerio de Hidrocarburos, de conformidad a lo establecido en el Artículo 8 del Decreto Supremo Nº 27327.
