@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- (Elección de Prefectos por voto) Se interpreta el Artículo 109, de la Constitución Política del Estado, estableciéndose que la designación presidencial de los Prefectos de Departamento se realizará precedida de un proceso de elección por voto universal y directo por simple mayoría. En este caso, los Prefectos cumplirán períodos de gestión de cinco años coincidentes con las elecciones municipales.
