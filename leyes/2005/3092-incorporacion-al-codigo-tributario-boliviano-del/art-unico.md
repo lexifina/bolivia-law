@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En tanto se designe a los Tribunales de Sentencia en Materia Tributaria como a los Jueces de Instrucción en Materia Penal Tributaria conforme a lo dispuesto en el Artículo 184 de la presente Ley en el marco de sus competencias, los actuales Tribunales de Sentencia y los Jueces de Instrucción con asiento judicial en las capitales de Departamento, tendrán competencia departamental para conocer los procesos penales que se instauren o sustancien por la comisión de delitos tributarios.

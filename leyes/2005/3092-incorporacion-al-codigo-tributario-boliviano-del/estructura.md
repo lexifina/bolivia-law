@@ -1,0 +1,12 @@
+# Estructura
+Capítulo I: Disposiciones generales  [Artículo 193]
+  Sección I: Competencia territorial  [Artículo 193]
+Capítulo II: De los procedimientos aplicables ante la Superintendencia Tributaria  [Artículo 195]
+  Sección I: Recursos administrativos  [Artículo 195]
+  Sección II: Normas generales de los recursos administrativos y régimen probatorio  [Artículo 200]
+    Subsección I: Normas generales  [Artículo 200]
+    Subsección II: Prueba  [Artículo 215]
+  Sección III: Procedimientos  [Artículo 218]
+Capítulo IV: Medidas precautorias  [Artículo 220]
+Capítulo: Disposición transitoria  [Artículo único]
+Capítulo: Disposiciones finales  [Capítulo: Disposiciones finales, Artículo 1]

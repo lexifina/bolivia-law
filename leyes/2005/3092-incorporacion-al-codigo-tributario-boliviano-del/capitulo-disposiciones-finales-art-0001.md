@@ -1,0 +1,2 @@
+# Capítulo: Disposiciones finales, Artículo 1
+Artículo 1°.- Conforme al Parágrafo I del Artículo 106 de la Ley Nº 2492, para el decomiso preventivo de mercancías, bienes y medios de transporte en materia aduanera, la Superintendencia Tributaria podrá mediante Resolución Administrativa de carácter general, autorizar a la Aduana Nacional de Bolivia la adopción de estas medidas precautorias, sin perjuicio de las facultades de acción preventiva prevista en el Artículo 186 de la Ley Nº 2492.
