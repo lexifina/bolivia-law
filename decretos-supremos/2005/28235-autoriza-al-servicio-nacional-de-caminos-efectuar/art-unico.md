@@ -1,0 +1,6 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Servicio Nacional de Caminos - SNC efectuar la ampliación de carácter excepcional al contrato de Servicios de Supervisión Técnica, suscrito entre el SNC y la Empresa PCA. INGENIEROS CONSULTORES S. A para que además de los Servicios de Supervisión efectué la revisión y optimización de los estudios a Diseño final del tramo Zudañez - Padilla - Monteagudo - Muyupampa - Ipatí.
+II. El objeto, monto y plazo de esta modificación contractual deberá ser negociado con base en los Términos de Referencia y alcances definidos por el SNC y en la propuesta económica general ofertada y aceptada en el Concurso de Propuestas Nº CUCE 04-0191-00-13450 (Segunda Convocatoria). De no llegarse a un término satisfactorio para el Estado, se autoriza al SNC proceder con la licitación de la revisión y optimización de los estudios a Diseño final del tramo.
+III. Los Ministros de Hacienda y, de Servicios y Obras Públicas deberán coordinar la asignación de los recursos necesarios para el financiamiento del Estudio. La Prefectura del Departamento de Chuquisaca, en el marco de lo establecido en los Decretos Supremos Nº 25134 y Nº 26336, será responsable de asignar y garantizar el aporte local del proyecto.
+IV. Se abroga el Decreto Supremo Nº 28194 de 27 de mayo de 2005.
