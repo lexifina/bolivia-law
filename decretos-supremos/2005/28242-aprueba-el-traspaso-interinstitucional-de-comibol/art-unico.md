@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba el traspaso interinstitucional de COMIBOL al Ministerio de Minería y Metalurgia y, el incremento de su presupuesto en la Partida 25200 por el monto de Bs.79.964,69.- (SETENTA Y NUEVE mil novecientos SESENTA Y CUATRO 69/100 BOLIVIANOS), destinados al pago de honorarios profesionales a la firma SMART FINANCIAL SERVICES S. R. L. por la “Cuantificación de Aportes Retenidos Provenientes del Porcentaje del 3x1000 sobre la Liquidación Bruta de Minerales a Cooperativas, Locatarios, Veneros y Lameros para el Régimen de Vivienda Social”.
