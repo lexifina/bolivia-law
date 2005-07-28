@@ -1,0 +1,5 @@
+# Cierre
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veintiocho días del mes de julio del año dos mil cinco.
+FDO. EDUARDO RODRIGUEZ VELTZE, Armando Loayza Mariaca, Iván Avilés Mantilla, Gustavo Avila Bustamante, Gonzalo Méndez Gutiérrez, Waldo Gutiérrez Iriarte Ministro Interino de Hacienda, Martha Bozo Espinoza, Carlos Melchor Díaz Villavicencio, Mario Moreno Viruéz, Jaime Eduardo Dunn Castellanos, Maria Cristina Mejia Barragán, Alvaro Muñoz Reyes Navarro, Carlos Antonio Laguna Navarro, Ernesto Muñoz Pereyra Ministro Interino de Asuntos Campesinos y Agropecuarios, Dionisio Garzón Martínez, Naya Ponce Fortún, Pedro Ticona Cruz.
+Texto ordenado del Decreto Supremo Nº 27328 de 31 de enero de 2004 con las modificaciones incorporadas por el Decreto Supremo Nº 27540 de 27 de mayo de 2004, Decreto Supremo Nº 27877 de 26 de noviembre de 2004, Decreto Supremo Nº 28136 de 17 de mayo de 2005 y Decreto Supremo Nº 28271 de 28 de julio de 2005, elaborado de acuerdo con lo dispuesto en el Artículo 20° del Decreto Supremo Nº 28271 de 28 de julio de 2005.
+Ver documento
