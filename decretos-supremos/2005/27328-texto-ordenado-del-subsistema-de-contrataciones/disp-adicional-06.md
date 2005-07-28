@@ -1,0 +1,2 @@
+# Artículo adicional 6
+Artículo adicional 6°.- El Sistema Integrado de Gestión y Modernización Administrativa (SIGMA), adecuará los modelos conceptúales, el diseño informático y los instrumentos de aplicación a la normativa, principios y procesos establecido en el presente Decreto Supremo y lo correspondiente a los subsistemas de Manejo y Disposición de Bienes aprobados por el Decreto Supremo Nº 25964, para su implementación en las entidades públicas.

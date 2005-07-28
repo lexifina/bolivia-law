@@ -1,0 +1,2 @@
+# Artículo adicional 3
+Artículo adicional 3°.- Se aprueban “Los Imperativos para la Conducta Etica del Servidor Público Responsable de la Contratación de Bienes y Servicios del Estado”, que constituyen un Código de Etica de carácter transversal en los procesos de contratación para su aplicación en todas las entidades públicas, según el texto que se incluye como Anexo al presente Decreto Supremo. El Ministerio de Hacienda difundirá y promoverá el alcance y contenido a través de sus instancias operativas.
