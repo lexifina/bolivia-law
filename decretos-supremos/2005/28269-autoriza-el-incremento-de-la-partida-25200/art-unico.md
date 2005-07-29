@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza el incremento de la Partida 25200 "Estudios e Investigaciones" en el presupuesto de la Gestión 2005 del Instituto Boliviano de la Ceguera - IBC, por el monto de Bs.20.000.- (VEINTE mil 00/100 BOLIVIANOS), financiado mediante el traspaso presupuestario Intrainstitucional de la Partida 24110 "Mantenimiento y Reparación de Edificios", de conformidad al anexo adjunto al presente Decreto Supremo.
