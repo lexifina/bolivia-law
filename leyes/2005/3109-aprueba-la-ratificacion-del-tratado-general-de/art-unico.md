@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al Artículo 59°, atribucion 12a de la Constitución Política del Estado, se aprueba la ratificacion del Tratado General de Integracion y Cooperacion Económica y Social para la conformacion de un Mercado Comun entre la República de Bolivia y la República del Peru, suscrito en la ciudad de Ilo, Peru el 3 de agosto de 2004. Conforme a lo estipulado en el Arituclo 92° del Tratado, entrara en vigencia en la fecha del intercambio de los correspondientes intrumentos de ratificacion.
