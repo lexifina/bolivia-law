@@ -1,0 +1,10 @@
+# Estructura
+Capítulo I: Objeto y ámbito de aplicación  [Artículo 1]
+Capítulo II: Principios y definiciones  [Artículo 3]
+Capítulo III: Organizaciones médicas  [Artículo 5]
+Capítulo IV: Del ejercicio médico y las funciones  [Artículo 7]
+Capítulo V: Derechos y deberes del médico  [Artículo 11]
+Capítulo VI: Derechos y deberes del paciente  [Artículo 13]
+Capítulo VII: Auditoria medica  [Artículo 15]
+Capítulo VIII: Conciliacion y arbitraje médico  [Artículo 18]
+Disposiciones finales  [Artículo único]
