@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba la inscripción de un presupuesto adicional con recursos de contravalor provenientes del Japón para el Proyecto “Restauración, Revalorización y Modernización del Patrimonio Histórico del Palacio de Gobierno”, por un monto de Bs.7.900.- (SIETE mil novecientos 00/100 BOLIVIANOS) en la Partida 252 “Estudios e Investigaciones” del Ministerio de la Presidencia.
