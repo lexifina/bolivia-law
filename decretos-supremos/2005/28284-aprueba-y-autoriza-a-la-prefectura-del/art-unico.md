@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba y autoriza a la Prefectura del Departamento de Cochabamba, el incremento de Bs.4.943.082.- en las Partidas 25800 “Estudios e Investigaciones para Proyectos de Inversión” y 46200 “Estudios y Proyectos para Inversión para Construcción de Bienes de Dominio Público” del presupuesto de la Gestión 2005, financiado mediante el traspaso presupuestario intrainstitucional de la Partida 75200 “Transferencia de Capital a instituciones Privadas sin Fines de Lucro”, de acuerdo al Anexo presupuestario adjunto al presente Decreto Supremo.
