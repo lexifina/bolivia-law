@@ -1,0 +1,6 @@
+# Artículo único
+Artículo Único.-
+I. Los servicios de custodia y protección física que presta la Unidad de Seguridad Presidencial, serán para: El Presidente de la República. El Vicepresidente de la República. Los ex - Presidentes y ex - Vicepresidentes de la República. Los dignatarios extranjeros que visitan oficialmente el país.
+II. Los ex - Presidentes y ex - Vicepresidentes de la República que residan en el país, podrán requerir a la Unidad de Seguridad Presidencial, el servicio de custodia personal de un oficial de la policía, la asignación de un vehículo y la seguridad física para su residencia, según corresponda, por un período de 5 años después de la conclusión de su mandato, plazo que a solicitud justificada podrá ser ampliado. El Ministro de Gobierno, con conocimiento del Presidente de la República autorizará en cada caso, los requerimientos con sujeción a la normativa legal aplicable.
+III. El Ministerio de Gobierno tomará las previsiones de orden presupuestario para cubrir anualmente estos requerimientos, ajustando los instrumentos y manuales reglamentarios y regularizando la distribución de recursos dispuestos para tal efecto.
+IV. Se abrogan y derogan todas las disposiciones contrarias al presente Decreto Supremo.
