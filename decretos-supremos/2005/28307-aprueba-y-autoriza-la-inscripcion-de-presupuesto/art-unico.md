@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba y autoriza la inscripción de Presupuesto a favor del Instituto Nacional de Reforma Agraria - INRA, para el proyecto “Apoyo a la Estrategia de Desarrollo Alternativo en el Chapare”, por un monto total de Bs.17.688.- (DIEZ Y siete mil SEISCIENTOS OCHENTA Y OCHO 00/100 BOLIVIANOS), para la Partida 46200 “Estudios y Proyectos para Inversión para Construcciones de Dominio Público”, con cargo a financiamiento de Transferencias TGN - Recursos de Contravalor, de acuerdo al Anexo adjunto al presente Decreto Supremo.
