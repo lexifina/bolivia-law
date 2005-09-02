@@ -1,0 +1,19 @@
+# Encabezado
+EDUARDO RODRIGUEZ VELTZE
+PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+CONSIDERANDO:
+- Que el derecho a la Seguridad Social está expresamente consagrado por el inciso k) del Artículo 7 de la Constitución Política del Estado, el cual dispone, que toda persona tiene derecho a la Seguridad Social en la forma determinada por la Constitución y las Leyes.
+- Que el Artículo 158 de la Constitución Política del Estado determina que el Estado tiene la obligación de defender el capital humano, protegiendo la salud de la población, asegurando la continuidad de sus medios de subsistencia y rehabilitando a las personas inutilizadas; los regímenes de Seguridad Social se inspirarán en los principios de universalidad, solidaridad, unidad de gestión, economía y eficacia.
+- Que el Artículo 5 de la Ley Nº 1732 de 29 de noviembre de 1996 - Ley de Pensiones, define al Sistema de Reparto como el conjunto de los seguros de invalidez, vejez y muerte y otros seguros, prestaciones y beneficios administrados por entidades de la seguridad social de largo plazo, ya existentes al momento de su promulgación, sometidas a las normas del Código de Seguridad Social o a otras normas específicas para actividades o personas de cualquier naturaleza.
+- Que el Artículo 5 de la Ley de Pensiones, define que las Rentas en Curso de Adquisición son los beneficios previstos en el Sistema de Reparto pendientes de calificación, que corresponden a las personas que a la Fecha de Inicio, cumplen con los requisitos previstos en las normas legales del Sistema de Reparto para acceder a los mismos.
+- Que el Artículo 5 de la Ley de Pensiones, define que las Rentas en Curso de Pago son los beneficios previstos en el Sistema de Reparto, que hasta la fecha de su promulgación han sido calificados por los entes gestores del Sistema de Reparto.
+- Que el Artículo 57 de la Ley de Pensiones, establece que a partir de su promulgación, la calificación de las Rentas en Curso de Adquisición se efectuará de conformidad a las normas legales del Sistema de Reparto y a un reglamento.
+- Que de acuerdo a la Ley Nº 2197 de 9 de mayo de 2001, las rentas en Curso de Pago y Curso de Adquisición correspondientes a vejez, invalidez o muerte, causadas por riesgo común del Sistema de Reparto, serán pagadas con recursos del Tesoro General de la Nación en bolivianos.
+- Que el Artículo 57 de la Ley de Pensiones determina que las Rentas en Curso de Adquisición, una vez calificadas, serán pagadas por el Tesoro General de la Nación, en bolivianos, con mantenimiento de valor con respecto al dólar estadounidense.
+- Que el Artículo 68 de la Ley de Pensiones, establece que la misma será reglamentada por Decreto Supremo.
+- Que el Artículo 69 de la Ley de Pensiones, declara derogadas todas las disposiciones legales del Sistema de Reparto y las disposiciones contrarias a dicha Ley.
+- Que es necesario determinar el marco en el cual el Tesoro General de la Nación debe cumplir con las obligaciones establecidas en el Artículo 57 de la Ley de Pensiones, a efectos de concretar los principios de la seguridad social que establece la Constitución Política del Estado.
+- Que la Sentencia Constitucional Nº 0051/05 de 18 de Agosto de 2005, en su parte considerativa señala que: “... al establecer un tope máximo para las rentas en Curso de Pago y rentas en Curso de Adquisición, del Sistema de Seguro Social Obligatorio de largo plazo en la modalidad de reparto, no desconoce ni altera la configuración del Estado Social y Democrático de Derecho, ya que no priva a los titulares de las rentas en curso de pago o en curso de adquisición de las condiciones básicas para su existencia digna de seres humanos ni genera desigualdades sociales de ellos...”.
+- Que es necesario adoptar medidas que garanticen la sostenibilidad de los pago de rentas del Sistema de Reparto de largo plazo, en estricta sujeción.
+EN CONSEJO DE GABINETE,
+DECRETA:
