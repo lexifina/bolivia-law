@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se declara Día Nacional de Areas Protegidas de Bolivia el 4 de septiembre de cada año, en conmemoración a la consolidación del Sistema Nacional de Areas Protegidas, sin suspensión de actividades; disponiéndose la realización de actos conmemorativos alusivos a esta fecha, a cargo del Ministerio de Desarrollo Sostenible a través del Servicio Nacional de Areas Protegidas.
