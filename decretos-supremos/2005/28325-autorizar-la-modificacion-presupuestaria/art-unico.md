@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. El presente Decreto Supremo tiene por objeto autorizar la modificación presupuestaria intrainstitucional que permita continuar las actividades de la Unidad de Pequeños Agricultores y Productores Campesinos - UPAPC, dependiente del Viceministerio de Asuntos Campesinos y Desarrollo Rural del Ministerio de Asuntos Campesinos y Agropecuarios, hasta el 31 de diciembre de 2005.
+II. Se autoriza realizar un traspaso presupuestario intrainstitucional de las partidas de Gastos, 21100, 22100, 22200, 22300, 24120, 25600, 26200, 32100, 34110, 39500, 39800 de Bs.178.250.- (CIENTO SETENTA Y OCHO mil DOSCIENTOS CINCUENTA 00/100 BOLIVIANOS), a la partida 25200 “Estudios e Investigaciones”, de acuerdo al Anexo adjunto al presente Decreto Supremo y de conformidad al Artículo 8 del Decreto Supremo Nº 27327.
