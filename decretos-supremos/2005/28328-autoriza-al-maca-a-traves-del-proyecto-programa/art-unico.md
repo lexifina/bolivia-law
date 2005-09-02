@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza excepcionalmente al Ministerio de Asuntos Campesinos y Agropecuarios - MACA, a través del Proyecto “Programa de Asistencia Técnica y Capacitación en el Manejo de los Recursos Naturales Suelo, Agua y Fertilidad AT&C - Fertilidad”, la compra de (4) cuatro vehículos para el desarrollo de sus actividades en campo, de acuerdo al financiamiento aprobado por los donantes e inscrito para su ejecución en el Viceministerio de Inversión Pública y Financiamiento Externo - VIPFE del Ministerio de Hacienda.
