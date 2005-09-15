@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza el incremento de la partida 25200 “Estudios e Investigaciones” en el presupuesto 2005 de la Agencia para el Desarrollo de la Sociedad de la Información en Bolivia - ADSIB, por el monto de Bs.121.650.- (CIENTO veintiún mil SEISCIENTOS CINCUENTA 00/100 BOLIVIANOS), financiado mediante el traspaso presupuestario intrainstitucional, de acuerdo al anexo presupuestario adjunto al presente Decreto Supremo.
