@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se aprueba el proceso especial para llevar adelante la licitación internacional del Proyecto de explotación e industrialización de los minerales de los yacimientos del Mutún, conforme a los términos del Pliego de Condiciones elaborado por el Ministerio de Desarrollo Económico.
+II. Se aprueba el Pliego de Condiciones elaborado por el Ministerio de Desarrollo Económico para llevar adelante el proceso especial de licitación internacional del Proyecto de explotación e industrialización de los minerales de los yacimientos del Mutún, el mismo que consta de Diez Capítulos, Ocho Formularios de la Serie A, Cuatro Formularios de la Serie B, el Contrato de Riesgo Compartido, la Guía de Usuarios y las Pertenencias Mineras, que como Anexo forman parte del presente Decreto Supremo.
