@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba y autoriza la inscripción de la Partida 25200 "Estudios e Investigaciones" por Bs.- 38.050.-(TREINTA Y OCHO mil CINCUENTA 00/100 BOLIVIANOS), al presupuesto del Ministerio de Trabajo, para la realización de la Auditoria Externa Especial en el marco del Convenio Interinstitucional de Financiamiento CIF DGFE/JAP-2KR/002/2003, Reparación y Reconstrucción del Ministerio de Trabajo, a través del traspaso presupuestario interinstitucional del Tesoro General de la Nación, de acuerdo al Anexo adjunto al presente Decreto Supremo .
