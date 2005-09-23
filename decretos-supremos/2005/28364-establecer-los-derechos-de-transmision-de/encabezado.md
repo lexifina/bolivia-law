@@ -1,0 +1,13 @@
+# Encabezado
+EDUARDO RODRIGUEZ VELTZE
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que la Ley Nº 1632 de 5 de julio de 1995 - Ley de Telecomunicaciones, establece que la Superintendencia de Telecomunicaciones es el órgano encargado de regular los servicios públicos de telecomunicaciones.
+- Que el Artículo 43 de la Ley Nº 1632 - Ley de Telecomunicaciones, eleva a Rango de Ley los Artículos 60 al 70,73,75 y 78, del Decreto Supremo Nº 09740 de 2 de junio de 1971, incluyendo de forma expresa en el ámbito de su aplicación, la regulación sobre los servicios de radiodifusión y distribución de señales.
+- Que los Artículos 456,466,467 y 468 del Decreto Supremo Nº 24132 de 27 de septiembre de 1995, modificado por el Decreto Supremo Nº 25950 de 20 de octubre de 2000, establecen que los proveedores de los Servicios de Radiodifusión deberán ser legítimos titulares de los derechos de emisión, transmisión, retransmisión, difusión y/o promoción de programas, cualquiera sea su naturaleza; asimismo, los proveedores de los Servicios de Distribución de Señales deberán contar con la autorización expresa de los legítimos titulares y/o distribuidores de los derechos de emisión de las señales de canales, tanto nacionales como extranjeros, así como, los derechos de retransmisión y/o promoción de programas o eventos especiales en el territorio boliviano.
+- Que con respecto a la oponibilidad de derechos, el Artículo 63 de la Ley Nº 1322 de 13 de abril de 1992 - Ley de Derechos de Autor, establece la creación del Registro Nacional de Derecho de Autor a cuyo cargo se encomienda la tramitación de las solicitudes de inscripción de los actos y contratos que se refieren a los derechos de autor.
+- Que el Artículo 24 del Decreto Supremo Nº 25950, establece que constituyen infracciones contra la moral pública y derechos de autor, entre otras, la emisión, producción, distribución, transmisión, retransmisión, difusión y/o promoción de programas por parte de Proveedores de Servicios de Radiodifusión o de operadores de Servicios de Distribución de Señales sin la autorización expresa del propietario o del distribuidor.
+- Que para el cumplimiento de las citadas normas, es necesario establecer previsiones que permitan la fiscalización y control por parte de la Superintendencia de Telecomunicaciones.
+- Que tomando en cuenta lo anteriormente citado, es necesario dictar la presente norma, la misma que en el marco del Capítulo IX del Decreto Supremo Nº 27230 de 31 de octubre de 2003, fue aprobada por el Consejo Nacional de Política Económica - CONAPE en fecha 20 de septiembre de 2005.
+EN CONSEJO DE GABINETE,
+DECRETA:
