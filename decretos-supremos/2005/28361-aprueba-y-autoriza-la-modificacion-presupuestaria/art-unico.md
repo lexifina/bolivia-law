@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba y autoriza la Modificación Presupuestaria Intrainstitucional con destino a la Partida 46200 “Estudios y Proyectos para Inversión para Construcciones de Bienes de Dominio Público”, por un monto de Bs.438.439.13.- (CUATROCIENTOS TREINTA Y OCHO mil CUATROCIENTOS TREINTA Y NUEVE 13/100 BOLIVIANOS), proveniente del Programa de Apoyo Productivo Rural, a favor del presupuesto del Servicio Nacional de Sanidad Agropecuaria e Inociudad Alimentaria - SENASAG, de acuerdo al Anexo adjunto al presente Decreto Supremo.
