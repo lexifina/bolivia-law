@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza el incremento de la partida 25200 “Estudios e Investigaciones” en el presupuesto 2005 del Ministerio de Desarrollo Económico, “Programa de Apoyo Institucional para el Fortalecimiento del Comercio Exterior”, por el monto de Bs.524.370.- (QUINIENTOS vienticuatro mil TRESCIENTOS SETENTA 00/100 BOLIVIANOS), financiado mediante el traspaso presupuestario Intrainstitucional, afectando la Partida 26900 “Otros Servicios no Personales”, de acuerdo al anexo presupuestario adjunto al presente Decreto Supremo.
