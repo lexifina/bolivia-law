@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza el incremento de la Partida 25200 “Estudios e Investigaciones” en el presupuesto 2005 del Ministerio de Relaciones Exteriores y Culto, “Proyecto de Apoyo Institucional para el Fortalecimiento del Comercio Exterior”, por el monto de Bs.565.957.- (QUINIENTOS SESENTA Y CINCO mil novecientos CINCUENTA Y siete 00/100 BOLIVIANOS), financiado mediante el traspaso presupuestario intrainstitucional afectando la Partida 26990 “Otros”, de Acuerdo a anexo presupuestario adjunto al presente Decreto Supremo.
