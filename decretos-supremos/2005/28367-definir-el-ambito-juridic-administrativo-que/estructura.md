@@ -1,0 +1,10 @@
+# Estructura
+Título I: Directorio Mixto del Parque Industrial Santivañez  [Artículo 1]
+  Capítulo I: De los aspectos generales  [Artículo 1]
+  Capítulo II: Elaboracion de reglamentos y procedimientos  [Artículo 3]
+Título II: Transferencia de lotes  [Artículo 5]
+  Capítulo I: Transferencias de lotes a micros y pequeñas empresas, asociaciones de productores y sociedades cooperativas  [Artículo 5]
+  Capítulo II: Transferencia a medianas y grandes empresas  [Artículo 10]
+  Capítulo III: De las inversiones y la produccion  [Artículo 15]
+  Capítulo IV: De la reversion de lotes  [Artículo 18]
+  Capítulo V: De las prohibiciones  [Artículo 23]
