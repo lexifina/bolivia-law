@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Poder Ejecutivo la transferencia, a título gratuito, en favor de la FUNDACIÓN INFOCAL SANTA CRUZ (INFOCAL SCZ), con Personería Jurídica Nº 138/96, de los terrenos ubicados en la U.V.E.T. 6, Manzana L de la ciudad de Santa Cruz de la Sierra, así como la infraestructura con que éste fue cedido en el año 1996, los mismos que deberán continuar siendo utilizados para el cumplimiento exclusivo de los fines de dicha Fundación.
