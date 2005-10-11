@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza excepcionalmente al Ministerio Sin Cartera Responsable de Asuntos Indígenas y Pueblos Originarios - MAIPO, a través del Proyecto de Apoyo al Desarrollo de los Pueblos Indígenas, la compra de (2) dos vehículos para el desarrollo de sus actividades en campo, de acuerdo al financiamiento aprobado por el Reino de Dinamarca e inscrito para su ejecución en el Presupuesto General de la Nación - Gestión 2005.
