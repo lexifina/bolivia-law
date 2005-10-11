@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se modifica la composición del Directorio de la Administración Autónoma Para Obras Sanitarias Potosí - AAPOS, de la siguiente forma: - Honorable Alcalde Municipal como Presidente. - Un representante de la Prefectura del Departamento de Potosí. - Un representante del Comité de Vigilancia. - Un representante de la Universidad Autónoma Tomás Frías. - Un representante de la Iglesia Católica - Un representante de la Federación Departamental de Trabajadores de la Prensa de Potosí. - Un representante del Comité Cívico de Potosí - COMCIPO - Un representante de la Sociedad de Ingenieros de Bolivia - El Gerente General de la AAPOS, cono Secretario del Directorio, con derecho a voz pero sin voto.
+II. Se abrogan y derogan todas las disposiciones contrarias al presente Decreto Supremo.
