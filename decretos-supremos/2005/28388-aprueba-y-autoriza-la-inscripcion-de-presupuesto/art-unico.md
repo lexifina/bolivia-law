@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba y autoriza la inscripción de Presupuesto a favor del Ministerio de Desarrollo Sostenible, para el proyecto “Refacción, Restauración y Ampliación del Edificio del Ministerio de Desarrollo Sostenible”, por un monto total de Bs.167.200.- (CIENTO SESENTA Y siete mil DOSCIENTOS 00/100 BOLIVIANOS), para la Partida 25200 “Estudios e Investigaciones”, financiado con cargo a Recursos de Contravalor del Tesoro General de la Nación, de acuerdo al Anexo de modificación presupuestaria adjunto al presente Decreto Supremo.
