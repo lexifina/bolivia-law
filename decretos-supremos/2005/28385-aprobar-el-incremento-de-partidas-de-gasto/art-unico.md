@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. El presente Decreto tiene por objeto aprobar el incremento de partidas de gasto destinadas al pago de consultorías en los proyectos de Desarrollo de Comunidades Rurales PDCR II, Asfaltado Mataral - Vallegrande, Construcción Puente sobre el Río Grande Tramo Mataral - Ipitá RF22 y Construcción Puente sobre el Río Masicurí Tramo Mataral - Ipitá RF 22 del Presupuesto de la Prefectura del Departamento de Santa Cruz, por un monto de Bs.541.001.- (QUINIENTOS CUARENTA Y UN mil UN 00/100 BOLIVIANOS), de acuerdo al detalle establecido en el Anexo que forma parte del presente Decreto Supremo.
+II. El Ministerio de Hacienda establecerá los mecanismos necesarios para el registro de las modificaciones presupuestarias en el Sistema Integrado de Gestión y Modernización Administrativa.
