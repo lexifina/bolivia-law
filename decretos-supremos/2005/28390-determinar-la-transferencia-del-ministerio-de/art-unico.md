@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. El presente Decreto Supremo tiene por objeto determinar la transferencia del Ministerio de Desarrollo Sostenible a la Prefectura del Departamento de Santa Cruz, a través de la “Unidad Ejecutora del Proyecto”; la administración y ejecución del Componente de Medio Ambiente, incluido en el Numeral III.1.2 del Anexo 2 del Addendum Nº 2 al “Convenio de Financiación Nº ALA/2002/2959 destinado al Programa de Apoyo a la Integración Físico Regional, Corredor Vial Bi - Oceánico: Santa Cruz - Puerto Suárez, suscrito entre la Comunidad Europea y la República de Bolivia.
+II. La Prefectura del Departamento de Santa Cruz, a través de la “Unidad Ejecutora del Proyecto”, administrará y ejecutará los fondos consignados en el Numeral V.1.2 “Asistencia Técnica Local” y en el Numeral V.4 “Información y Visibilidad” del Anexo 2 del Addendum Nº 2, correspondientes al mismo Convenio y al Acuerdo Interinstitucional de 2 de agosto de 2005.
