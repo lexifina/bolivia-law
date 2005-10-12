@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Declárese de prioridad municipal y prefectural la electrificación de los Cantones Challviri, Tacobamba, Poco Poco, Camali Provincia Cornelio Saavedra, Esmeralda Kalapampa, Queluyo, Turuchipa, Cebadillas, Linares y Ayoma, Rosario, Guadalupe, Surumi, Chayrapata, Marcoma, Toroca, Picantora, Antora y Qhesinpuku y Chalaya, Arroz Pata, Senaju, Tacarani Tomoyo, Campaya y Kari San Miguel de la provincia Chayanta, así como los Cantones de las Provincias Bilbao Rioja, Charcas y Alonso de Ibáñez del Departamento de Potosí.
