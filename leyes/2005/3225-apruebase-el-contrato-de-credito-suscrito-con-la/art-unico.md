@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a lo establecido por el artículo 59, atribución 5a de la Constitución Política del Estado, apruébase el Contrato de Crédito, suscrito entre la República de Bolivia y la Asociación Internacional de Fomento Banco Mundial, por la suma de hasta DIEZ MILLONES DE DERECHOS ESPECIALES DE GIRO (DEG 10.000.000.-), destinado a financiar el Segundo Crédito Programático para el Sector Social.
