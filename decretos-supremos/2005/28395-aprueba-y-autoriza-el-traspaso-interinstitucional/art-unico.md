@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba y autoriza el traspaso interinstitucional - Gestión 2005 destinado a reforzar la Partida 25200 “Estudios e Investigaciones” en el presupuesto del Servicio de Impuestos Nacionales, Programa 10 “Captación de Recursos Impositivos para el Estado”, por Bs.2.400.074.- (DOS MILLONES CUATROCIENTOS mil SETENTA Y CUATRO 00/100 BOLIVIANOS), con recursos de fuente 41 “Transferencias TGN” y organismo financiador 111 “Tesoro General de la Nación”, según lo establecido en el Anexo adjunto al presente Decreto Supremo.
