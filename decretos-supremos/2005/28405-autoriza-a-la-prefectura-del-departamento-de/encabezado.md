@@ -1,0 +1,12 @@
+# Encabezado
+EDUARDO RODRIGUEZ VELTZE
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que el Proyecto "Pavimentado de la Ruta Departamental 0405, Tramo Epizana - Totora", fue inicialmente licitado en noviembre del 2004 según lo establecido en el Decreto Supremo Nº 27328 de 31 de enero de 2004; el mismo que por sus características especiales de financiamiento del proponente fue cancelado por razones de perfeccionamiento del crédito público.
+- Que por razones técnicas y económicas, el alcance del Proyecto fue modificado como "Mejoramiento de la Ruta Departamental 0405, Tramo Epizana - Totora".
+- Que el Decreto Supremo Nº 27328 establece varias modalidades de presentación de ofertas, habiéndose definido la de llave en mano para esta licitación mediante Resolución de Consejo Departamental Nº 112/05 de 25 de septiembre de 2005, la misma que aprueba y autoriza al Prefecto del Departamento de Cochabamba la licitación pública bajo esta modalidad sin financiamiento del proponente.
+- Que dado que la Prefectura del Departamento de Cochabamba cuenta con los recursos económicos necesarios para la ejecución de esta obra, se hace necesario acelerar el proceso de ejecución de este proyecto de integración Departamental en beneficio de las comunidades.
+- Que para tal fin, es necesario elaborar el pliego de condiciones respectivo bajo la modalidad de contratación elegida en el marco del Decreto Supremo Nº 27328 y sus respectivos reglamentos.
+- Que tomando en cuenta lo anteriormente citado, es necesario dictar la presente norma, la misma que en el marco del Capítulo IX del Decreto Supremo Nº 27230 de 31 de octubre de 2003, fue aprobada por el Consejo Nacional de Política Económica - CONAPE en fecha 12 de octubre de 2005.
+EN CONSEJO DE GABINETE,
+DECRETA:
