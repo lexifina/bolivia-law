@@ -1,0 +1,10 @@
+# Encabezado
+EDUARDO RODRIGUEZ VELTZE
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que el Artículo 53 de la Ley Nº 3058 de 17 de mayo de 2005 — Ley de Hidrocarburos, crea el Impuesto Directo a los Hidrocarburos — IDH, que se aplica a la producción de hidrocarburos en su primera etapa de comercialización.
+- Que el Artículo 57 de la Ley de Hidrocarburos, establece la distribución del IDH entre los Departamentos Productores, Departamentos no Productores, Compensación a los Departamentos Productores que perciban menores ingresos por concepto de IDH respecto a los Departamentos no Productores, Tesoro General de la Nación — TGN, Pueblos Indígenas y Originarios, Comunidades Campesinas, Municipios, Universidades, Fuerzas Armadas, Policía Nacional y otros.
+- Que el Artículo 57 de la Ley de Hidrocarburos, en su penúltimo párrafo, establece que los beneficiarios de los recursos percibidos por concepto de IDH destinarán estos ingresos a los sectores de educación, salud, caminos, desarrollo productivo y todo lo que contribuya a la generación de fuentes de empleo.
+- Que para la adecuada aplicación del Artículo 57 de la Ley de Hidrocarburos, es necesario complementar el procedimiento de distribución del IDH definido en el Artículo 8 del Decreto Supremo Nº 28223 de 27 de junio de 2005 y el Decreto Supremo Nº 28333 de 12 de septiembre de 2005 y definir las competencias adicionales que deben ejercer los beneficiarios de los recursos percibidos por el IDH. Que la transferencia de mayores recursos y responsabilidades a nivel departamental y municipal, forma parte del proceso de descentralización, el cual es preciso continuar profundizando. Que es necesario establecer de manera clara los mecanismos de control aplicables al uso y destino de los recursos provenientes del IDH.
+- Que tomando en cuenta lo anteriormente citado, es necesario dictar la presente norma, la misma que en el marco del Capítulo IX del Decreto Supremo Nº 27230 de 31 de octubre de 2003, fue aprobada por el Consejo Nacional de Política Económica — CONAPE en fecha 20 de octubre de 2005. EN CONSEJO DE GABINETE,
+DECRETA:
