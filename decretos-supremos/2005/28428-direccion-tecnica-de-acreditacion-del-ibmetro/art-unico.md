@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. La Dirección Técnica de Acreditación del Instituto Boliviano de Metrología - IBMETRO efectuará el reconocimiento transitorio de los laboratorios de análisis de minerales y metales que reúnan condiciones básicas para su desenvolvimiento, debiendo dichos laboratorios, en su plazo máximo de 24 meses, lograr su acreditación final en base a evaluaciones intermedias y periódicas.
+II. El IBMETRO enviará trimestralmente al Servicio de Impuestos Nacionales - SIN la lista de los laboratorios con reconocimiento transitorio, a efecto de la validez de los análisis de laboratorio dentro del trámite de devolución impositiva, de acuerdo a lo dispuesto en el Artículo 16 del Decreto Supremo Nº 25465.
+III. En tanto se establezca el procedimiento transitorio de laboratorios de análisis de minerales y metales, los exportadores de minerales que hubieran solicitado CEDEIM deberán presentar, a tiempo de recoger el CEDEIM, el análisis de laboratorio, realizado por los laboratorios legalmente establecidos en el país o acreditados internacionalmente.
