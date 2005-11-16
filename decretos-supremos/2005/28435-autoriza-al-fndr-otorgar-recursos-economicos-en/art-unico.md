@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Fondo Nacional de Desarrollo Regional - FNDR otorgar recursos económicos en calidad de crédito a favor de la Prefectura del Departamento de Potosí para la ejecución del proyecto integral Uyuni Lagunas en sus componentes de Aeropuerto e Infraestructura Vial, en sus fases de Preinversión. Para el cumplimiento del objetivo establecido en parágrafo precedente, se autoriza de manera excepcional al FNDR, dada la emergencia para la disponibilidad de recursos, agilizar los procedimientos de operaciones para la aprobación del financiamiento a favor de la Prefectura del Departamento de Potosí.
+II. Se exime a la Prefectura del Departamento de Potosí el trámite de inicio y obtención del certificado de operaciones de Crédito Público, siendo suficiente el presente Decreto Supremo para la obtención del financiamiento.
