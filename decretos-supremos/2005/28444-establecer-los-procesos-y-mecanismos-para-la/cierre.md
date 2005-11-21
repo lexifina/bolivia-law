@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en sus respectivos Despachos quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los diecisiete días del mes de noviembre del año dos mil cinco.
+Fdo. EDUARDO RODRIGUEZ VELTZE, Armando Loayza Mariaca, Iván Aviles Mantilla, Gustavo Avila Bustamante, Gonzalo Méndez Gutiérrez, Waldo Gutiérrez Iriarte, Martha Bozo Espinoza, Fernándo Suárez Da Silva Ministro Interino de Desarrollo Económico, Mauricio Navarro Banzer Ministro Interino de Servicios y Obras Públicas, Jaime Eduardo Dunn Castellanos, Carmen Hada Shima, Ministra Interina de Educación, Alvaro Muñoz Reyes Navarro, Carlos A. Laguna Navarro, Guillermo Rivera Cuellar, Waldo Medrano Vallejo Ministro Interino de Minería y Metalurgia, Naya Ponce Fortín, Pedro Ticona Cruz.
