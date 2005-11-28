@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza a la Entidad Recaudadora del Aporte Patronal Público y Privado del 2% al PNSV, transferir a partir del primero de enero de 2006, de manera directa y sin intermediarios, los recursos del aporte patronal, a la cuenta del Fideicomiso constituido en el Fondo de Desarrollo del Sistema Financiero y Apoyo a la Productividad - FONDESIF, para el cumplimiento de los objetivos del Programa de Financiamiento de Vivienda.
+II. Con relación al 8% destinado a gastos operativos y administrativos del Programa de Financiamiento de Vivienda - PFV, establecido en el Decreto Supremo Nº 27525 de 25 de mayo de 2004, el Viceministerio de Desarrollo Urbano y Vivienda, solicitará periódicamente al Fideicomiso constituido en el FONDESIF, la transferencia de recursos a la Cuenta Unica del Tesoro, para proceder a la afectación de los presupuestos anuales aprobados.
+III. El Ministerio de Desarrollo Económico aprobará, mediante Resolución Ministerial, un Manual de Procedimientos Administrativo Financieros para el manejo contable del aporte patronal del 2% al PNSV.
