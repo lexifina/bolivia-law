@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- A los fines del Artículo 57 de la Ley Nº 1732 de 29 de noviembre de 1996 - Ley de Pensiones, y en el marco de lo establecido en la Resolución Ministerial Nº 476 de 31 de agosto de 2005, se aclara que la calificación de Renta de Vejez con reducción de edad en el Sistema de Reparto, que implica que la reducción del ocho (8%) por ciento, de las rentas calificadas por cada año faltante para llegar a las edades reglamentadas, tiene carácter definitivo, no correspondiendo ninguna recalificación ni recálculo posterior.
