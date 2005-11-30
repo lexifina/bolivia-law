@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza el incremento de la Partida 46200 “Estudios y Proyectos para Inversión para Construcciones de Bienes de Dominio Público” en el Presupuesto 2005 de la Prefectura del Departamento de Chuquisaca, por el monto de Bs.1.421.200.- (UN MILLON CUATROCIENTOS veintiún mil DOSCIENTOS 00/100 BOLIVIANOS), destinado al “Proyecto Construcción Aeropuerto Yamparáez”, financiado mediante un traspaso presupuestario intrainstitucional, de acuerdo al Anexo presupuestario adjunto al presente Decreto Supremo.
