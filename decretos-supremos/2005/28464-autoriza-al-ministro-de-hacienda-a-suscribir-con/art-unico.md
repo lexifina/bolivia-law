@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministro de Hacienda, a suscribir con el Kreditanstalt für Wiederaufbau - KfW de la República Federal de Alemania, en nombre del Gobierno de Bolivia, el Contrato de Préstamo por un monto de Euros 6.000.000.- (SEIS MILLONES 00/100 DE EUROS), destinados a financiar el “Programa de Reducción de la Pobreza” (cofinanciamiento del Crédito Programático para el Sector Social II - PSC II).
