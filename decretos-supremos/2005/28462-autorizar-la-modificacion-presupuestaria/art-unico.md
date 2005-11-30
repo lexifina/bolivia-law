@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. El presente Decreto Supremo tiene por objeto autorizar la modificación presupuestaria intrainstitucional que permita continuar las actividades del “Proyecto Servicios de Asistencia Técnica para Pequeños Productores - PROSAT”, del Viceministerio de Asuntos Agropecuarios y Riego del Ministerio de Asuntos Campesinos y Agropecuarios.
+II. Se autoriza el incremento por Bs.800.000.- (OCHOCIENTOS mil 00/100 BOLIVIANOS), a la 46200 “Estudios y Proyectos para Inversión para Construcciones de Bienes de Dominio Público” en el presupuesto del “Proyecto de Servicios de Asistencia Técnica para Pequeños Productores - PROSAT”, el mismo que no afectará el techo presupuestario aprobado por la Ley Financial para la gestión 2005, en merito a lo dispuesto por el Decreto Supremo Nº 27327, y de acuerdo al Anexo adjunto al presente Decreto Supremo.
