@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministro de Hacienda e indistintamente al Embajador de Bolivia en Estados Unidos, suscribir con el Banco Interamericano de Desarrollo - BID, en nombre del Gobierno de la República de Bolivia, el Contrato de Préstamo por un monto de hasta $us.13.000.000.- (TRECE MILLONES 00/100 DE DOLARES AMERICANOS), destinados a financiar el Programa de Apoyo al Sistema Nacional de Inversión Pública.
