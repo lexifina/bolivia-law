@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- A partir del primer día hábil del mes siguiente a la publicación de la presente Ley, el servicio de transporte internacional de empresas bolivianas de carga por carretera incluido el transporte de encomidas, paquetes, documentos o correspondencia, etará sujeto al régimen de tasacero en el Impuesto al Valor Agregado (IVA). La aplicación de la mencionada tasa no implica qu el sujeto pasivo sea beneficiario de la devolución del Crédito Fiscal (IVA), por no constituir exportación de servicios.
