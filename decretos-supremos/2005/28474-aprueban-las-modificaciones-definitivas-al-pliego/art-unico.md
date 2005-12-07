@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueban las modificaciones definitivas al Pliego de Condiciones y al respectivo Contrato de Riesgo Compartido, con sus consiguientes enmiendas, resultantes de las reuniones de aclaración del proceso especial de Licitación Internacional del Proyecto de exploración, explotación, fundición, industrialización, comercialización y transporte de los minerales de los yacimientos del Mutún, las mismas que como anexo forman parte del presente Decreto Supremo.
