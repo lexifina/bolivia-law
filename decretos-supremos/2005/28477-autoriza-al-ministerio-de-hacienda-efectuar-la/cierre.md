@@ -1,0 +1,4 @@
+# Cierre
+El Señor Ministro de Estado en el Despacho de Hacienda queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los dos días del mes de diciembre del año dos mil cinco.
+Fdo. EDUARDO RODRIGUEZ VELTZE, Armando Loayza Mariaca, Iván Avilés Mantilla, Gustavo Avila Bustamante, Gonzalo Méndez Gutiérrez, Waldo Gutiérrez Iriarte, Martha Bozo Espinoza, Fernando Suárez Da Silva Ministro Interino de Desarrollo Económico, Eduardo Rojas Gastelú Ministro Interino de Servicios y Obras Públicas, Sergio M. Medinaceli Monroy, Maria Cristina Mejía Barragán, Alvaro Muñoz Reyes Navarro, Carlos Antonio Laguna Navarro, Ernesto Muñoz Pereira, Ministro Interino de Asuntos Campesinos y Agropecuarios, Dionisio Garzón Martínez, Naya Ponce Fortún, Pedro Ticona Cruz.
