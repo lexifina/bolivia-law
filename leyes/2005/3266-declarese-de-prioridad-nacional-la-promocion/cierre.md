@@ -1,0 +1,5 @@
+# Cierre
+Remítase al Poder Ejecutivo, para fines constitucionales.
+Es dada en la Sala de Sesiones del Honorable Congreso Nacional, a los siete días del mes de diciembre de dos mil cinco años.
+Fdo. Sandro Stéfano Giordano García, Norah Soruco de Salvatierra, Juan Luis Choque Armijo, Gonzalo Chirveches Ledezma, Aurelio Ambrosio Muruchi, Norma Cardona de Jordán.
+Palacio de Gobierno de la ciudad de La Paz, a los ocho días del mes de enero de diciembre de dos mil cinco años.
