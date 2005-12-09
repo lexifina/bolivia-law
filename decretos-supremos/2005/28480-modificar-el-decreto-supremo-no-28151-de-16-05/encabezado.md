@@ -1,0 +1,15 @@
+# Encabezado
+EDUARDO RODRIGUEZ VELTZE
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que el Artículo 4 de la Ley Nº 2446 de 19 de marzo de 2003 - Ley de Organización del Poder Ejecutivo, establece que el Ministro de Desarrollo Económico en lo que al sector de vivienda se refiere, formulará y ejecutará políticas de vivienda y urbanismo, promoviendo planes y Programas de vivienda, priorizando las de interés social.
+- Que el Decreto Supremo Nº 27732 de 15 de septiembre de 2004, Modificaciones al Reglamento a la Ley de Organización del Poder Ejecutivo, en su Artículo 22 establece en la estructura del Ministerio de Desarrollo Económico el Viceministerio de Desarrollo Urbano y Vivienda, estableciendo, entre otras, las funciones de proponer programas y coordinar acciones que impulsen la construcción y mejoramiento de viviendas de interés socioeconómico.
+- Que el Artículo 35 de la Ley Nº 1864 de 15 de junio de 1998 - Ley de Propiedad y Crédito Popular, crea la Superintendencia de Pensiones, Valores y Seguros - SPVS, la misma, que en el marco del Artículo 37 de dicha Disposición Legal, tendrá las atribuciones establecidas, para las Superintendencias de Pensiones, Valores y de Seguros y, por las leyes de Pensiones, de Mercado de Valores, y de Seguros.
+- Que el Decreto Supremo Nº 27333 de 31 de enero de 2004 crea el Programa de Financiamiento de Vivienda - PFV, para establecer y consolidar mecanismos que faciliten el acceso a una vivienda a las familias bolivianas, priorizando aquellas de menores ingresos económicos, promoviendo la participación privada en su construcción y financiamiento y, estableciendo la nueva categoría crediticia del Mutuo Hipotecario de Vivienda.
+- Que el Artículo 6 del Decreto Supremo Nº 27934 de 20 de diciembre de 2004 establece mecanismos para incentivar la constitución de Mutuos Hipotecarios de Vivienda.
+- Que el Decreto Supremo Nº 28151 de 17 de mayo de 2005 crea los valores hipotecarios de vivienda y establece los requisitos de emisión de los mismos y de sus entidades emisoras.
+- Que el Decreto Supremo Nº 28267 de 28 de julio de 2005, modifica el Decreto Supremo Nº 28151 en lo que se refiere a la calificación de los Valores Hipotecarios de Vivienda y las inversiones en el extranjero para constituir un fondo cerrado en Bolivia.
+- Que se hace necesario facilitar la apertura del mercado de valores al sector real de la economía, mediante la creación de instrumentos idóneos que permitan el cumplimiento de la Política del Gobierno Nacional, conforme a lo establecido en el Programa de Financiamiento de Vivienda - PFV y aclarar lo referente a los valores hipotecarios de vivienda y su incentivo a través de la titularización.
+- Que tomando en cuenta lo anteriormente citado, es necesario dictar la presente norma, la misma que en el marco del Capítulo IX del Decreto Supremo Nº 27230 de 31 de octubre de 2003, fue aprobada por el Consejo Nacional de Política Económica - CONAPE en fecha 30 de noviembre de 2005.
+EN CONSEJO DE GABINETE,
+DECRETA:
