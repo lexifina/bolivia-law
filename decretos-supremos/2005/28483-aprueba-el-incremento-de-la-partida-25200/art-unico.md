@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba el incremento de la Partida 25200 “Estudios e Investigaciones” en el presupuesto 2005 del Viceministerio de Relaciones Económicas y Comercio Exterior” por el monto de Bs.38.700.- (TREINTA Y OCHO mil novecientos 00/100 BOLIVIANOS), financiados por el Tesoro General de la Nación, mediante traspaso presupuestario interinstitucional de acuerdo al anexo presupuestario adjunto al presente Decreto Supremo.
