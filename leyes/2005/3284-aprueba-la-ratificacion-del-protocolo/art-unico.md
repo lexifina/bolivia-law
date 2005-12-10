@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59º, atribución 12º de la Constitución Política del Estado, se aprueba la ratificación del “Protocolo Modificatorio del Convenio Constitutivo de la Corporación Andina de Fomento” suscrito el 24 de octubre de 2005. Conforme a lo estipulado en el Artículo IV el Protocolo Modificatorio entrará en vigencia en la fecha de déposito de los instrumentos de ratificación de todas las partes contratantes.
