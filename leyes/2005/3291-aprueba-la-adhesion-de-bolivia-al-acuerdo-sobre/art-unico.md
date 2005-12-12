@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59º, atribución 12º de la Constitución Política del Estado, se aprueba la adhesión de Bolivia al “Acuerdo sobre Privilegios e Inmunidades del Tribunal Internacional del Derecho del Mar”, aprobado en Nueva York el 23 de mayo de 1997. Conforme a lo estipulado en el Artículo XXX del Acuerdo, éste entrará en vigor 30 días despúes de la fecha en que se deposite el décimo instrumento de Ratificación o adhesión.
