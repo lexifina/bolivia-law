@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59º, atribución 5º de la Constitución Política del Estado, apruébase el Contrato de Préstamo Nº 1678/SF-BO entre la República de Bolivia y el Banco Interamericano de Desarrollo (BID), por la suma de hasta TRECE MILLONES 00/100 DOLARES AMERICANOS ($us 13.000.000.-), destinados a financiar el Programa Sectorial de Apoyo al Sistema Nacional de Inversión Pública.
