@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59º, atribución 12º de la Constitución Política del Estado, se aprueba la ratificación del “Protocolo Adicional de San Salvador”, suscrito en San Salvador, brasil, el 17 de noviembre de 1988. Conforme a lo estipulado en el Artículo 21 del Protocolo, éste entrará en vigencia tan pronto como once Estados Parte de la convención Americana sobre Derechos Humanos, hayan depositado sus respectivos instrumentos de ratificación o de adhesión.
