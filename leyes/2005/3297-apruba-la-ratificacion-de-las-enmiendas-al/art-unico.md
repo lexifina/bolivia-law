@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59º, atribución 12º de la Constitución Política del Estado, se aprueba la ratificación de las “Enmiendas al Convenio Constitutivo de la Organización Marítima Internacional, referente a la Institucionalización del Cómite de Facilitación del Tráfico Marítimo Internacional”, aprobada en el Décimo Séptimo Período de Sesiones de la Organización, celebrado en noviembre de 1991. Conforme a lo estipulado, las enmiendas entrarán en vigencia, a partir de la fecha en que 109 Estados Miembros las hayan aceptado.
