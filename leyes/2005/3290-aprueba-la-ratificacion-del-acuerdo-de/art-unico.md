@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59º, atribución 12º de la Constitución Política del Estado, se aprueba la ratificación del “Acuerdo de Cooperación Cultural y Educativa”, suscrito con el Gobierno de la República de Costa Rica, el 15 de julio de 1988. Conforme a lo estipulado en el Artículo XIV del Acuerdo, éste entrará en vigencia en la fecha de canje de los instrumentos de ratificación.
