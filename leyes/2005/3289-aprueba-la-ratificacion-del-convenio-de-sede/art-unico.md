@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59º, atribución 12º de la Constitución Política del Estado, se aprueba la ratificación del “Convenio de Sede” suscrito entre el Gobierno de la República de Bolivia y la Unión Latina, el 29 de marzo de 2004. Conforme a lo estipulado en el Acuerdo, éste entrara en vigencia en la fecha en la que el Goberno de Bolivia comunique a la Unión Latina, el cumplimiento del procedimiento interno de ratificación.
