@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59º, atribución 12º de la Constitución Política del Estado, se aprueba la ratificación del “Acuerdo de Cooperación para la Promoción de la Ciencia y la Tecnología Nucleares en América Latina y el Caribe”, Aprobado en Viena el 25 de septiembre de 1998. Conforme a los estipulado en el Acuerdo, éste entrará en vigencia luego del depósito del instrumento de ratificación por parte de diez Estados Miembros.
