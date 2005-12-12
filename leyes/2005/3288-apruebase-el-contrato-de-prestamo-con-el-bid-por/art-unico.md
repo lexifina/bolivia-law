@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59º, atribución 5º de la Constitución Política del Estado, apruébase el Contrato de Préstamo entre la República de Bolivia y el Banco Interamericano de Desarrollo (BID), por la suma de hasta $us. 15.000.000.- (QUINCE MILLONES 00/100 DOLARES AMERICANOS), destinados a financiar el Programa Sectorial de Apoyo a la Eficiencia de la Gestión Pública.
