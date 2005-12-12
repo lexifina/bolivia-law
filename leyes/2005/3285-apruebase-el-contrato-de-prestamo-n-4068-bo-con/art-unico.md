@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59º, atribución 5º de la Constitución Política del Estado, apruébase el Contrato de Préstamo Nº 4068-BO, suscrito entre la República de Bolivia y la Asociación Internacional de Fomento en fecha 7 de septiembre de 2005, por la suma de SDR 18.000.000.- DERECHOS ESPECIALES DE GIRO, equivalente a $us 28.400.000 (VEINTIOCHO MILLONES CUATROCIENTOS MIL 00/100 DOLARES AMERICANOS), destinados a financiar el Proyecto de Alianzas Rurales.
