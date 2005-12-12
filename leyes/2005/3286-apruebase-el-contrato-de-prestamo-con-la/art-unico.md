@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59º, atribución 5º de la Constitución Política del Estado, apruébase el Contrato de Préstamo entre la República Federal de Alemania a través del Kreditanstalf Fur Wiederaufbau (KFW) y la República de Bolivia, por un monto de Euros 6.000.000.00 (Seis Millones 00/100 Euros), destinados a financiar el Programa de Reducción de la Pobreza Cofinanciamiento del Crédito Prográmatico para el Sector Social II PSC II.
