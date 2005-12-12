@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59º, atribución 12º de la Constitución Política del Estado, se aprueba la rataificación del “Acuerdo de Cooperación en Materia de Turismo entre el Gobierno de la República de Bolivia y el Gobierno de la República de Panamá”, suscrito en Washington D.C. Estados Unidos, en fecha 10 de abril de 2005. Conforme a los estipulado en el Artículo 10.3 del Acuerdo, éste entrará en vigencia a partir de la fecha en que las Partes notifiquen la una a la otra los instrumentos de ratificación.
