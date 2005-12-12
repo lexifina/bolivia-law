@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59º, atribución 12º de la Constitución Política del Estado, se aprueba la ratificación del “Convenio entre el Gobierno de Bolivia y el Gobierno del Brasil para el establecimiento de un depósito franco en puerto Paranagua” suscrito en la ciudad de Brasilia, el 15 de agosto de 1990. Conforme a lo estipulado en el Artículo VI del Convenio, éste entrará en vigencia a partir de la fecha en que las partes notifiquen la una a la otra el cumplimiento con sus procedimientos constitucionales nacionales.
