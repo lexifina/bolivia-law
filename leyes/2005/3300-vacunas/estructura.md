@@ -1,0 +1,12 @@
+# Estructura
+Capítulo I: Finalidad y ámbito de aplicación  [Artículo 1]
+Capítulo II: Normas y procedimientos  [Artículo 4]
+Capítulo III: Comité Nacional de Inmunizaciones  [Artículo 5]
+Capítulo IV: Estrategias de vacunación  [Artículo 6]
+Capítulo V: Almacen central de vacunas  [Artículo 11]
+Capítulo VI: Carnet de salud infantil  [Artículo 14]
+Capítulo VII: Financiamiento  [Artículo 16]
+Capítulo VIII: Donaciones  [Artículo 19]
+Capítulo IX: Faltas y sanciones  [Artículo 20]
+Capítulo X: Disposición transitoria  [Artículo 21]
+Capítulo XI: Disposición final  [Artículo 22]
