@@ -1,0 +1,10 @@
+# Estructura
+Título I: Asentamientos humanos urbanos, armonicos y estrategicamente planificados  [Artículo 1]
+  Capítulo I: Disposiciones generales  [Artículo 1]
+  Capítulo II: Politica de asentamientos humanos  [Artículo 6]
+  Capítulo III: Politica de incentivos  [Artículo 8]
+Título II: Generacion de los rpocesos de asentamientos humanos urbanos, armonicos y estrategicamente planificados  [Artículo 11]
+  Capítulo I: Planificacion  [Artículo 11]
+Título: Disposiciones finales  [Artículo final 1]
+Título: Disposición transitoria  [Artículo transitorio único]
+Título: Disposición derogatoria  [Artículo derogatorio único]
