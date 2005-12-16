@@ -1,0 +1,13 @@
+# Estructura
+Título I: De la definición y alcances  [Artículo 1]
+  Capítulo I: De la ejecución de planes, programas, proyectos de desarrollo integral  [Artículo 1]
+  Capítulo II: De los objetivos y la ejecución  [Artículo 2]
+Título II: Puerto seco en el Departamento de Oruro  [Artículo 3]
+  Capítulo I: De la creación, definición y objetivos  [Artículo 3]
+  Capítulo II: De la naturaleza jurídica del Puerto Seco de Oruro  [Artículo 6]
+  Capítulo III: Coordinación del Puerto Seco de Oruro  [Artículo 7]
+  Capítulo IV: De la declaratoria de Prioridad Nacional  [Artículo 8]
+Título III: De los aspectos arancelarios  [Artículo 9]
+  Capítulo I: De la importación de bienes de capital  [Artículo 9]
+  Capítulo II: De las transacciones en zonas francas  [Artículo 10]
+Título IV: De las disposiciones finales  [Artículo 11]
