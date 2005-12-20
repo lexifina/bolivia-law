@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba el incremento de la Partida 25800 “Estudios e Investigaciones para Proyectos de Inversión” en el Presupuesto 2005 del Servicio de Asistencia Técnica - SAT, por un monto de Bs.86.800.- (OCHENTA Y SEIS mil novecientos 00/100 BOLIVIANOS), financiados con recursos del Tesoro General de la Nación mediante el traspaso presupuestario interinstitucional, de acuerdo al Anexo adjunto al presente Decreto Supremo.
