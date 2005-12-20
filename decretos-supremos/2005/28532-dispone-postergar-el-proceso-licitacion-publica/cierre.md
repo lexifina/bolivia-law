@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Desarrollo Económico, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno, de la Ciudad de La Paz, a los veinte días del mes de diciembre del año dos mil cinco.
+Fdo. EDUARDO RODRIGUEZ VELTZE, Hernando Velasco Tárraga Ministro Interino de RR. EE. y Culto, Iván Avilés Mantilla, Gustavo Avila Bustamante, Gonzalo Méndez Gutiérrez, Waldo Gutiérrez Iriarte, Martha Bozo Espinoza, Marco Antonio Becerra Oroza Ministro Interino de Desarrollo Económico, José Eduardo Ustariz Márquez Ministro Interino de Servicios y Obras Públicas, Sergio M. Medinaceli Monroy, Maria Cristina Mejía Barragán, Alvaro Muñoz Reyes Navarro, Carlos Antonio Laguna Navarro, Jorge Azad Ayala Ministro Interino de Asuntos Campesinos y Agropecuarios, Dionisio Garzón Martínez, Naya Ponce Fortún, Pedro Ticona Cruz.
