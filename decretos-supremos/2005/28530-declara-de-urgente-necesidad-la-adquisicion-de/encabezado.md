@@ -1,0 +1,13 @@
+# Encabezado
+EDUARDO RODRIGUEZ VELTZE
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que la Administración de Aeropuertos y Servicios Auxiliares a la Navegación Aérea - AASANA por Ley Nº 412 y Decreto Ley Nº 12965, en su calidad de institución descentralizada, tiene como objeto la planificación, de la infraestructura aeronáutica; la administración, dirección, supervisión, mejoramiento, mantenimiento e implementación de los aeropuertos abiertos al servicio público en el territorio nacional; la organización del espacio aéreo; el control del tránsito aéreo; la prestación de servicios auxiliares a las aeronaves; todos los cuales se encuentran comprendidos dentro del término genérico de infraestructura aeronáutica, además del registro de los aeropuertos no regulares en el país, de acuerdo al Anexo 2 del Convenio de Aviación Civil Internacional, suscrito en Chicago en 7 de diciembre de 1944.
+- Que como producto de la firma del Convenio de Chicago, en el desarrollo de las funciones específicas encargadas a AASANA, debe someterse a los procedimientos y normas internacionales dictadas por la O. A. C. I. y las F. A. A. en lo concerniente a la Aviación Civil y a la eficiencia en los servicios que presta a través de equipamiento que funcione óptimamente, más aún cuando están sometidas vidas humanas a la oportunidad y precisión de los mismos.
+- Que mediante informe emitido por AASANA producto de un Seminario Nacional realizado con sus profesionales técnicos, se ha constatado la obsolescencia de los equipos de comunicación con cobertura nacional.
+- Que la falta de adecuados equipos de comunicación podrían ocasionar que Bolivia pierda la Categoría 1°, por incumplir las exigencias de la Organización de la Aviación Civil Internacional - OACI.
+- Que por la urgencia de contar con estos equipos se hace necesario tramitar un proceso de contratación con plazos reducidos.
+- Que AASANA no cuenta con los recursos económicos necesarios para la adquisición de estos equipos de tecnología de punta, por lo que en mérito a lo estipulado en la Ley Nº 2902 el Estado Boliviano deberá hacerse cargo, a través del Ministerio de Hacienda, en coordinación con el Ministerio de Servicios y Obras Públicas para la provisión de fondos y financiamiento para la compra de estos equipos y sistemas.
+- Que tomando en cuenta lo anteriormente citado, es necesario dictar la presente norma, la misma que en el marco del Capítulo IX del Decreto Supremo Nº 27230 de 31 de octubre de 2003, fue aprobada por el Consejo Nacional de Política Económica - CONAPE en fecha 14 de diciembre de 2005.
+EN CONSEJO DE GABINETE,
+DECRETA:
