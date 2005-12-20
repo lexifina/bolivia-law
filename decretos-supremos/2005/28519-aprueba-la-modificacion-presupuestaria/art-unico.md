@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba la modificación presupuestaria instrainstitucional que incrementa la Partida 25800 “Estudios e Investigaciones para Proyectos de Inversión” con recursos de la Partida 75200 “Transferencias de Capital a Instituciones Privadas sin Fines de Lucro” del Presupuesto institucional del CIAT, por un monto de Bs.4.809.441.- (CUATRO MILLONES novecientos NUEVE mil CUATROCIENTOS CUARENTA Y UNO 00/100 BOLIVIANOS), destinado al pago de Consultarías y Servicios Técnicos Profesionales de Proyectos de Inversión.
