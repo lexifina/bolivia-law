@@ -1,0 +1,6 @@
+# Artículo único
+Artículo Único.-
+I. El presente Decreto Supremo tiene por objeto aprobar en toda forma de derecho la negociación entre la Comisión Negociadora del Gobierno de Bolivia y las empresas International Water (Tunari) BV y Abengoa S. A. U., accionistas mayoritarios de Aguas del Tunari S. A., así como el documento de acuerdo de compra de acciones suscrito por el Ministro de Servicios y Obras Públicas en nombre y representación del Gobierno de la República de Bolivia y por International Water (Tunari) B. V. y Befesa Construcción y Tecnología Ambiental S. A. U. accionistas mayoritarios de Aguas del Tunari S. A., y los anexos emergentes.
+II. Asimismo, autorizar el pago de Un boliviano (Bs.1.-), para cada una de éstas empresas en calidad de pago por la compra de las acciones International Water (Tunari) BV y Abengoa S. A., haciendo total de Dos bolivianos (Bs.2.-).
+III. Una vez que el Contrato de Transferencia de Acciones (Stock Purchse and General Agreement) y sus anexos y adjuntos entren en vigencia, se realizarán las acciones necesarias para concluir el proceso de arbitraje iniciado por Aguas del Tunari S. A. en contra de la República de Bolivia ante el Centro de Solución de Controversias Relativas a Inversiones (CIADI).
+IV. Se abrogan y derogan todas las disposiciones contrarias al presente Decreto Supremo.
