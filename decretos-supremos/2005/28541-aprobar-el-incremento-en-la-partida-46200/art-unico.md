@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. El presente Decreto Supremo tiene por objeto aprobar el incremento en la partida 46200 “Estudios y Proyectos para Inversión para Construcciones de Bienes de Dominio Público”, destinado al Servicio Nacional de Meteorología e Hidrología - SENAMHI por un monto de Bs.60.000.- (SESENTA mil 00/100 BOLIVIANOS), financiados con recursos del Tesoro General de la Nación - TGN, para cubrir honorarios del proyecto “Modernización y Equipamiento del SENAMHI”.
+II. El incremento en la Partida 46200 “Estudios y Proyectos para Inversión para Construcciones de Bienes de Dominio Público” señalado en el parágrafo precedente, será financiado mediante traspaso presupuestario interinstitucional dentro del Tesoro General de la Nación - TGN al Servicio Nacional de Meteorología e Hidrología - SENAMHI y de conformidad con las previsiones del Anexo que forma parte integrante del presente Decreto Supremo.
+III. El Ministerio de Hacienda establecerá los mecanismos necesarios para el registro de las modificaciones presupuestarias en el Sistema Integrado de Gestión y Modernización Administrativa - SIGMA.
