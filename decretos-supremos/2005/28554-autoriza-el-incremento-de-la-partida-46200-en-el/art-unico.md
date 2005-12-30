@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza el incremento de la Partida 46200 “Estudios y Proyectos para Inversión para Construcciones de Bienes de Dominio Público” en el Presupuesto 2005 de la Prefectura del Departamento de Potosí, por un monto de Bs.246.784.- (DOSCIENTOS CUARENTA Y SEIS mil novecientos OCHENTA Y CUATRO 00/100 BOLIVIANOS) destinados al Proyecto “Plan Departamental de Turismo” y financiado mediante presupuestario intrainstitucional, de acuerdo a anexo adjunto al presente Decreto Supremo.
