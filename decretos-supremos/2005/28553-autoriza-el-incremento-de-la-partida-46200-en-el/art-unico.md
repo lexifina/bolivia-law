@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza el incremento de la Partida 46200 “Estudios y Proyectos para Inversión para Construcciones de Bienes de Dominio Público” en el Presupuesto 2005 de la Prefectura del Departamento de Potosí, por un monto de Bs.88.846.- (OCHENTA Y OCHO mil novecientos CUARENTA Y SEIS 00/100 BOLIVIANOS) destinados al Proyecto Construcción Sistema de Riego Talacocha y financiado con recursos de crédito externo provenientes de la Corporación Andina de Fomento - CAF, de acuerdo a anexo adjunto al presente Decreto Supremo.
