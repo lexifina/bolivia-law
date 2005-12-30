@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se aprueba el Reglamento Para el Castigo de Cartera, Acreencias Varias y Cuentas por Cobrar que nos son objeto de Procesos Judiciales y Baja de Procesos Judiciales, de las entidades disueltas, liquidadas, en proceso de liquidación y entes gestores de seguridad social, emitido por el Servicio Nacional de Patrimonio del Estado - SENAPE, el mismo que en Anexo forma parte del presente Decreto Supremo. El castigo de las obligaciones de los deudores no extingue ni afectan los derechos del SENAPE o cualquier otra entidad mandante de esta institución, de ejercer o continuar acciones para la recuperación de las acreencias.
+II. El Reglamento Para el Castigo de Cartera, Documentos y Cuentas por Cobrar y Baja de Procesos Judiciales, podrá ser ajustado o modificado mediante Decreto Supremo.
