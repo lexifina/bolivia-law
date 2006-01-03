@@ -1,0 +1,11 @@
+# Estructura
+Título I: Marco general  [Artículo 1]
+  Capítulo I: Disposiciones generales  [Artículo 1]
+  Capítulo II: Definiciones  [Artículo 4]
+Título II: De las liberaciones tributarias  [Artículo 5]
+  Capítulo I: De las liberaciones del GA y del IVA para la importacion de bienes materiales de construcción de ductos y tuberías para efectuar instalaciones de gas domiciliario  [Artículo 5]
+  Capítulo II: De las liberaciones del GA y del IVA para la importacion de bienes, equipos y materiales para el cambio de matriz energética del parque automotor a GNC  [Artículo 9]
+Título III: Atribuciones institucionales  [Artículo 12]
+  Capítulo Único  [Artículo 12]
+Título IV: Disposiciones finales  [Artículo 15]
+  Capítulo Único  [Artículo 15]
