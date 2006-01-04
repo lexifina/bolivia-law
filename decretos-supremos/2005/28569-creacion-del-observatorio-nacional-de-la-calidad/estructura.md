@@ -1,0 +1,12 @@
+# Estructura
+Título I: Disposiciones institucionales  [Artículo 1]
+  Capítulo I: Marco institucional  [Artículo 1]
+  Capítulo II: Atribuciones del observatorio de la calidad de la educación  [Artículo 5]
+Título II: Estructura orgánica y funcional  [Artículo 6]
+  Capítulo I: Nivel de Dirección  [Artículo 6]
+  Capítulo II: Comité Técnico Científico  [Artículo 11]
+Título III: Régimen económico y administrativo  [Artículo 14]
+  Capítulo Único: Régimen económico  [Artículo 14]
+Título IV: Disposiciones finales  [Artículo 15]
+  Capítulo I: Disposiciones adicionales  [Artículo 15]
+  Capítulo II: Vigencia de normas  [Artículo 17]
