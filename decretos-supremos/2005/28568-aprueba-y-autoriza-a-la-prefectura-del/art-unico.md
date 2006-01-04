@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba y autoriza a la Prefectura del Departamento de Cochabamba, el incremento de Bs.7.800.- (SIETE mil novecientos 00/100 BOLIVIANOS) en la partida presupuestaria 25200 “Estudios e Investigaciones” del presupuesto de la Gestión 2005, financiado mediante el traspaso presupuestario intrainstitucional de la partida presupuestaria 31300 “Productos Agroforestales y Pecuarios”, de acuerdo al anexo presupuestario adjunto al presente Decreto Supremo.
