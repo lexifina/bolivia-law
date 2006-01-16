@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, ataribución 5º de la Constitución Política del Estado, apruébase el contrato de Préstamo Nº 1635/SF-BO, suscrito entre la República de Bolivia y el Banco Interamericano de Desarrollo (BID), en la ciudad de La Paz - Bolivia, el día 29 de agosto de 2005, por la suma de Veinte Millones 00/100 Dólares Americanos ($us. 20.000.000.-), destinados a financiar el Programa de Electrificación Rural.
