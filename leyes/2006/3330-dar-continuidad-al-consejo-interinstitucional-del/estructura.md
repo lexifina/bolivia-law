@@ -1,0 +1,11 @@
+# Estructura
+Título I: Disposiciones generales  [Artículo 1]
+  Capítulo Único: Objeto  [Artículo 1]
+Título II: Funciones y composicion  [Artículo 2]
+  Capítulo I: Funciones  [Artículo 2]
+  Capítulo II: Integrantes  [Artículo 3]
+  Capítulo III: Funcionamiento  [Artículo 4]
+Título III  [Artículo 5]
+  Capítulo Único: La Secretaria Tecnica  [Artículo 5]
+Título IV  [Artículo 8]
+  Capítulo Único: Disposiciones finales y transitorias  [Artículo 8]
