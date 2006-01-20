@@ -1,0 +1,15 @@
+# Encabezado
+EDUARDO RODRIGUEZ VELTZE
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que el inciso f) del Artículo 17 del Decreto Supremo Nº 27732 de 15 de septiembre de 2004, establece entre otras funciones del Viceministerio de Pensiones y Servicios Financieros, proponer normas y políticas relativas al Sistema de Reparto.
+- Que el Artículo 57 de la Ley Nº 1732 de 29 noviembre de 1996 - Ley de Pensiones, dispone que las prestaciones del Sistema de Reparto serán pagadas y calificadas por el Estado, en la base a las normas legales del Sistema de Reparto y a un Reglamento.
+- Que la Resolución Secretarial Nº 10.0.0.87 de 21 julio de 1997, reglamento del Artículo 57 de la Ley de Pensiones, aprueba el Manual de Prestaciones de Rentas en Curso de Pago y Adquisición, disposición que en sus Artículos 23 al 28, establece que se otorgará renta de vejez al cumplimiento de los requisitos mínimos de edad 50 años mujeres y 55 hombres o con reducción de edad hasta 45 años mujeres y 50 hombres y 180 cotizaciones al Sistema de Reparto, como mínimo, a la fecha de inicio de actividades del Seguro Social Obligatorio de Largo Plazo - 1 mayo de 1997.
+- Que en los trámites de rentas del Sistema de Reparto y Compensación de Cotizaciones, se han verificado inconsistencias en la fecha de nacimiento, tema que en el ámbito de la Seguridad Social, se encuentra regulado en los Artículos 423,477,493,594 y 595 del Reglamento del Código de Seguridad Social.
+- Que mediante Sentencia Constitucional Nº 0058 de fecha 24 de junio de 2004, el Tribunal Constitucional señala que debe cumplirse con lo dispuesto en las Sentencias Judiciales pasadas en Autoridad de Cosa Juzgada.
+- Que las Circulares de la Excelentísima Corte Suprema de Justicia Nº 2/87 de 8 julio de 1987 y Nº 01/89 de 4 enero de 1989, determinan que las demandas judiciales de rectificación de fecha de nacimiento, por ser contenciosas deben ser tramitadas en la vía ordinaria, ante Juez de Partido en lo Civil en primera instancia, cumpliendo las formalidades establecidas en el Artículo 327 del Código de Procedimiento Civil.
+- Que en cumplimiento del Decreto Supremo Nº 27991 de 28 enero de 2005, el Servicio Nacional del Sistema de Reparto - SENASIR, debe concluir con la calificación de rentas del Sistema de Reparto, hasta diciembre de 2005, para lo cual, se requiere emitir normas legales que permitan resolver los trámites pendientes.
+- Que la modificación de fechas de nacimiento, en los trámites para acceder a las prestaciones otorgadas por el Sistema de Reparto, así como, en la Compensación de Cotizaciones, ha implicado la necesidad de revisar los procesos jurídicos, en cualquier etapa en la que se encuentren.
+- Que tomando en cuenta lo anteriormente citado, es necesario dictar la presente norma, la misma que en el marco del Capítulo IX del Decreto Supremo Nº 27230 de 31 de octubre de 2003, fue aprobada por el Consejo Nacional de Política Económica - CONAPE en fecha 10 de enero de 2006.
+EN CONSEJO DE GABINETE,
+DECRETA:
