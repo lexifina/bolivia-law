@@ -1,0 +1,13 @@
+# Encabezado
+EDUARDO RODRIGUEZ VELTZE
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que el Artículo 25 del Código de Minería - Ley Nº 1777 de 17 de marzo de 1997, clasifica a la comercialización de minerales como una actividad minera.
+- Que el Artículo 30 del Código de Minería, establece que es libre e irrestricta la tenencia y comercialización de minerales y metales por cualquier persona individual o colectiva, nacional o extranjera.
+- Que la actividad de comercialización de minerales si bien es susceptible de generar impactos ambientales, no es menos evidente que es una fuente importante del sector generador de recursos para el desarrollo local y como fuente de generación de empleos.
+- Que existen deficiencias en la calidad y cantidad de información sobre la comercialización de minerales, lo que directamente repercute en la falta de control, fiscalización y decisión para definir claramente las acciones en beneficio del sector minero.
+- Que el control y regulación en lo que se refiere a actividades mineras, se halla vinculado directamente a las políticas que el Ministerio de Minería y Metalurgia plantea a nivel nacional en su calidad de ente regulador y fiscalizador con capacidad de gestión de proyectos, asistencia técnica y otros necesarios al desarrollo propiamente dicho.
+- Que el Ministerio de Minería y Metalurgia dentro una política coherente y sistemática para beneficio, reactivación y desarrollo minero debe establecer control sobre todo proceso productivo minero, del cual la comercialización de minerales forma parte.
+- Que tomando en cuenta lo anteriormente citado, es necesario dictar la presente norma, la misma que en el marco del Capítulo IX del Decreto Supremo Nº 27230 de 31 de octubre de 2003, fue aprobada por el Consejo Nacional de Política Económica - CONAPE en fecha 10 de enero de 2006.
+EN CONSEJO DE GABINETE,
+DECRETA:
