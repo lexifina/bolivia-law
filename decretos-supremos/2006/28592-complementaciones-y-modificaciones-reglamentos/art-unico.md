@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba las Normas Complementarias al Decreto Supremo Nº 24176 de 8 de diciembre de 1995, Título IX, Capítulo I del Reglamento General de Gestión Ambiental, Título IX Capítulo Unico, Artículo 169 del Reglamento de Prevención y Control Ambiental y, Título I, Capítulo II, III, Título II, Capítulo I, II y Título IV del Reglamento de Prevención y Control Ambiental, que como Anexo forma parte integrante del presente Decreto Supremo.
