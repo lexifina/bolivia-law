@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se posterga el plazo establecido en el Artículo 2 del Decreto Supremo Nº 28427 de 28 de octubre de 2005, para la aprobación de nuevas estructuras tarifarias para los Distribuidores que operan en el Mercado Eléctrico Mayorista, por parte de la Superintendencia de Electricidad, hasta que el Poder Ejecutivo establezca su viabilidad en el marco de la Política Económica Nacional.
