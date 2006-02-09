@@ -1,0 +1,4 @@
+# Cierre
+El Señor Ministro de Estado en el Despacho de Educación queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los tres días del mes de febrero del año dos mil seis.
+Fdo. EVO MORALES AIMA, David Choquehuanca Céspedes, Juan Ramón Quintana Taborga, Alicia Muñoz Alá, Walker San Miguel Rodríguez, Luis Alberto Arce Catacora, Carlos Villegas Quiroga, Celinda Sosa Lunda, Salvador Ric Riera, Andrés Solíz Rada, Félix Patzi Paco, Nila Heredia Miranda, Santiago Alex Gálvez Mamani, Hugo Salvatierra Gutiérrez, Walter Villarroel Morochi, Casimira Rodríguez Romero, Abel Mamani Marca.
