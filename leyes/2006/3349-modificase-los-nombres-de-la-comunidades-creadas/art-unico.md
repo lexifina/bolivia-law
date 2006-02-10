@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Modifícase los nombres de las comunidades creadas por Ley de 4 de mayo de 1992 del cantón Villa Esperanza, jurisdicción de la Provincia Ladislao Cabrera del Departamento de Oruro, de la siguiente manera: - Plaza Verde por el correcto de “Playa Verde Pichi Pichi” - Santa Rosa de Lapuyo por el correcto de “Santa Rosa de Lupuyo” - Villa Esperanza por el correcto de “Villa Esperanza Quinsuyo”
