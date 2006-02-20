@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se Dispone la postergación del proceso de Licitación Pública Internacional Nº MDE/ARPC/LIC/01/2005, referida a los Yacimientos del Mutún, por noventa (90) días calendario, a partir de la fecha de publicación del presente Decreto Supremo, con el objetivo de mejorar a favor del Estado las condiciones del Pliego de Condiciones y el Contrato de la referida Licitación.
