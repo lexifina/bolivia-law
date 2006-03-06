@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59º, atribución 12º, de la Constitución Política del Estado, se aprueba la ratificación del Convenio Marco para la Cooperación y Desarrollo Sostenible del Turismo entre los Gobiernos de la República de Bolivia y Perú, suscrito el 26 de enero de 2002. Conforme a lo estipulado en el Artículo XIII, el Convenio entrará en vigor al momento en que ambas Partes comuniquen por la vía diplomática, el cumplimiento de los requerimientos internos para la entrada en vigor.
