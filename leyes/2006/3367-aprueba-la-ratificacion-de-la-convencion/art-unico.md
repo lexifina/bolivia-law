@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59º, atribución 12º, de la Constitución Política del Estado, se aprueba la ratificación de la “Convención Interamericana sobre Exhortos o Cartas Rogatorias”, suscrita el 8 de febrero de 1983. Conforme a lo estipulado en el párrafo segundo del Artículo 22º de la Convención, ésta entrará en vigencia el trigésimo día a partir de la fecha en que Bolivia deposite su Instrumento de Ratificación.
