@@ -1,0 +1,6 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministerio de Hacienda inscribir el Proyecto Potosí - Uyuni en el Convenio de Crédito Recíproco - CCR y, a negociar y establecer condiciones favorables para suscribir con el Banco Nacional de Desarrollo Económico y Social - BNDES, un crédito de hasta $us.130.000.000.- (CIENTO TREINTA MILLONES 00/100 DE DOLARES AMERICANOS), destinados a la ejecución, construcción, pavimentación, supervisión y gestión operativa ambiental del Proyecto Potosí - Uyuni.
+II. Se autoriza al Servicio Nacional de Caminos proceder a la negociación, establecer las condiciones y suscribir un contrato con el Consorcio Presentador, conformado por las Empresas Brasilia Guiba Obras Publicas S. A.; Mac Engenharia Ltda. y J. Malucelli Constructora de Obras S. A.; para la ejecución de la obra en base al Proyecto Potosí - Uyuni, con el financiamiento de BNDES.
+III. Se autoriza al Servicio Nacional de Caminos iniciar el proceso de contratación de la Supervisión para lo obra caminera Potosí - Uyuni, con los recursos ya establecidos en el Parágrafo I del presente Artículo.
+IV. El presente Decreto Supremo estará sujeto a la finalización y aprobación del estudio de factibilidad Técnico Económico, Impacto Ambiental y Diseño Final del Proyecto Caminero Potosí - Uyuni.
