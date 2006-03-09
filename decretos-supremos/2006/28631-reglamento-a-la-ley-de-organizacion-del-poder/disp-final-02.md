@@ -1,0 +1,2 @@
+# Artículo final 2
+Artículo final 2°.- El Sistema de Regulación Sectorial (SIRESE), el Sistema de Regulación Financiera (SIREFI) y el Sistema de Regulación de Recursos Naturales Renovables (SIRENARE), en el marco de la tuición que ejerce el Poder Ejecutivo sobre éstos, tienen la obligación y responsabilidad de adecuar su accionar a las políticas definidas por el Poder Ejecutivo, la Ley de Organización del Poder Ejecutivo y el presente Decreto Supremo Reglamentario.
