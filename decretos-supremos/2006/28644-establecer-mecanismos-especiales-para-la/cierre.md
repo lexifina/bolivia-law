@@ -1,0 +1,4 @@
+# Cierre
+El Señor Ministro de Estado en el Despacho de la Presidencia y el Representante Presidencial para la Asamblea Constituyente y Referéndum Autonómico quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los quince días del mes de marzo del año dos mil seis.
+Fdo. EVO MORALES AYMA, David Choquehuanca Céspedes, Juan Ramón Quintana Taborga Ministro de la Presidencia e Interino de Gobierno, Walker San Miguel Rodríguez, Casimira Rodríguez Romero Ministra de Justicia e Interina de Salud y Deportes, Carlos Villegas Quiroga, Luis Alberto Arce Catacora, Celinda Sosa Lunda, Salvador Ric Riera Ministro de Obras Públicas, Servicios y Vivienda e Interino del Agua, Hugo Salvatierra Gutiérrez, Andrés Solíz Rada, Walter Villarroel Morochi, Santiago Alex Gálvez Mamani, Félix Patzi Paco.
