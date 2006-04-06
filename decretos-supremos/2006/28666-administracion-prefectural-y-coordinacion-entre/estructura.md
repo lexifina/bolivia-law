@@ -1,0 +1,12 @@
+# Estructura
+Título I: Disposiciones para la administración prefectural y la coordinación entre niveles  [Artículo 1]
+  Capítulo I: Disposiciones generales  [Artículo 1]
+Título II: Organización interna  [Artículo 7]
+Título III: De instancias de coordinación de Presidencia de la Republica y las Prefecturas de Departamento  [Artículo 11]
+  Capítulo I: De la coordinación  [Artículo 11]
+  Capítulo II: De la Comisión Técnica de Políticas Departamentales  [Artículo 16]
+Título IV: De la ausencia del Prefecto  [Artículo 19]
+  Capítulo Único: Disposicion general  [Artículo 19]
+Título V: Delegación o transferencia de competencias  [Artículo 20]
+Título VI: Régimen administrativo y financiero  [Artículo 23]
+Título VI: Disposiciones transitorias, abrogatorias, derogatorias y adecuatorias  [Artículo 29]
