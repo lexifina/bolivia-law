@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba y autoriza el traspaso interinstitucional del Ministerio de Hacienda al Ministerio de la Presidencia a favor de la Dirección Administrativa: 07 Coordinación Gubernamental, de la suma de Bs.3.226.500.- para la Partida 25200 “Estudios e Investigaciones”, correspondientes al período comprendido entre los meses de abril a diciembre de la gestión 2006, según lo establecido en el Anexo que forma parte del Presente Decreto Supremo.
