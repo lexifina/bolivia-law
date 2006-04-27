@@ -1,0 +1,6 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza a la Administración de Servicios Portuarios - Bolivia - ASP-B y la Aduana Nacional de Bolivia - ANB, la cancelación de Gastos de Homologación del Costo de Vida en el Exterior, a los servidores públicos de sus dependencias que prestan servicios fuera del país, con cargo a la Partida 26910 “Gastos de Representación” del clasificador presupuestario, de acuerdo a la Planilla y Frecuencia que anualmente serán aprobadas por los Directorios de las citadas Entidades, en función a la disponibilidad de recursos en cada Entidad.
+II. Los Gastos de Homologación referidos en el Parágrafo I, serán ajustados anualmente de acuerdo al Indice de Precios al Consumidor - IPC del país destino del funcionario y serán aprobados mediante Resolución de Directorio de la ASP-B y la ANB y serán refrendadas por una Resolución del Ministerio de Hacienda.
+III. Se Autoriza a la Administración de Servicios portuarios Bolivia - ASPB y la Aduana Nacional de Bolivia, realizar las modificaciones presupuestarias correspondientes en el marco de las disposiciones que regulan la ejecución presupuestaria.
+IV. Se abrogan y derogan las disposiciones contrarias al presente Decreto Supremo.
