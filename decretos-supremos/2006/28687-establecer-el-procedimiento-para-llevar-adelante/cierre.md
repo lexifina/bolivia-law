@@ -1,0 +1,4 @@
+# Cierre
+El Señor Ministro de Estado en el Despacho de Obras Públicas, Servicios y Vivienda, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, vienticuatro días del mes de abril del año dos mil seis.
+Fdo. EVO MORALES AYMA, David Choquehuanca Céspedes, Juan Ramón Quintana Taborga, Alicia Muñoz Alá, Walker San Miguel Rodríguez, Casimira Rodríguez Romero, Abel Mamani Marca, Celinda Sosa Lunda Ministra de Producción y Micro Empresa e Interina de Hacienda, Salvador Ric Riera Ministro de Obras Públicas, Servicios y Vivienda e Interino de Planificación del Desarrollo, Andrés Solíz Rada, Walter Villarroel Morochi, Santiago Alex Gálvez Mamani Ministro de Trabajo e Interino de Desarrollo Rural, Agropecuario y Medio Ambiente, Félix Patzi Paco, Nila Heredia Miranda.
