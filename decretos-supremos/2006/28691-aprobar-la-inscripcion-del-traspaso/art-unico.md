@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El presente Decreto Supremo tiene por objeto, aprobar la inscripción del traspaso presupuestario intrainstitucional, que incrementa la Partida 46200 del presupuesto del Servicio Nacional de Geología y Técnico de Minas - SERGEOTECMIN, por un monto de Bs.1.287.150 (UN MILLON DOSCIENTOS OCHENTA Y siete mil CIENTO CINCUENTA 00/100 BOLIVIANOS), de acuerdo al anexo adjunto.
