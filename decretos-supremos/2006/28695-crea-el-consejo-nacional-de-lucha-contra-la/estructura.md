@@ -1,0 +1,12 @@
+# Estructura
+Título I: Estructura de la organización para la lucha contra la corrupción y el enriquecimiento ilícito  [Artículo 1]
+  Capítulo I: Disposiciones generales  [Artículo 1]
+Título II: Consejo Nacional de lucha contra la corrupción, el enriquecimiento ilícito y para la investigación de Fortunas  [Artículo 4]
+  Capítulo I: Consejo Nacional  [Artículo 4]
+  Capítulo II: Ministerio Público  [Artículo 8]
+  Capítulo III: Juzgados para la lucha anticorrupción  [Artículo 12]
+  Capítulo IV: Fuerza Especial de Lucha Contra el Crimen - FELCC  [Artículo 17]
+  Capítulo V: Unidad de Inteligencia Financiera y Patrimonial  [Artículo 18]
+Título III: Contraloría General de la República  [Artículo 19]
+  Capítulo I: Control y transparencia en la declaración jurada de bienes y rentas  [Artículo 19]
+  Capítulo II: Verificación de la Declaración Jurada de bienes y rentas  [Artículo 22]
