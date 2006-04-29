@@ -1,0 +1,4 @@
+# Cierre
+Los Señores Ministros de Estado en los Despachos de Gobierno; Defensa Nacional; Justicia; Minería y Metalurgia; Desarrollo Rural, Agropecuario y Medio Ambiente; y de Trabajo quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veinte y nueve días del mes de abril del año dos mil seis.
+Fdo. ALVARO MARCELO GARCIA LINERA PRESIDENTE INTERINO DE LA REPUBLICA, Juan Ramón Quintana Taborga, Alicia Muñoz Alá, Ministra de Gobierno e Interina de Relaciones Exteriores y Cultos, Walker San Miguel Rodríguez, Carlos Villegas Quiroga, Luis Alberto Arce Catacora, Abel Mamani Marca, Celinda Sosa Lunda, Salvador Ric Riera, Hugo Salvatierra Gutiérrez, Andrés Solíz Rada, Walter Villarroel Morochi, Santiago Alex Gálvez Mamani Ministro de Trabajo e Interino de Justicia, Félix Patzi Paco, Nila Heredia Miranda.
