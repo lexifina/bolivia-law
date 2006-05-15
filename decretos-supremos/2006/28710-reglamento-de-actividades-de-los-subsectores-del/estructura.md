@@ -1,0 +1,11 @@
+# Estructura
+Capítulo I: Disposiciones generales  [Artículo 1]
+Capítulo II: Organizacion institucional  [Artículo 6]
+Capítulo III: Condiciones para la prestacion de los servicios de transporte automotor publico terrestre y de terminales terrestre  [Artículo 8]
+Capítulo IV: Regimen de tarifas  [Artículo 14]
+Capítulo V: Autorizaciones otorgadas  [Artículo 17]
+Capítulo VI: Revocatoria de autorizaciones  [Artículo 23]
+Capítulo VII: Intervencion preventiva  [Artículo 25]
+Capítulo VIII: Infracciones y sanciones  [Artículo 29]
+Capítulo IX: Tasa de regulacion  [Artículo 37]
+Capítulo X: Disposiciones finales y transitorias  [Artículo 39]
