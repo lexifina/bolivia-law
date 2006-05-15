@@ -1,0 +1,13 @@
+# Encabezado
+ALVARO MARCELO GARCIA LINERA
+PRESIDENTE INTERINO DE LA REPUBLICA
+CONSIDERANDO:
+- Que por el Principio de Soberanía todas las personas naturales y jurídicas, estantes o habitantes, deben someterse a las normas y leyes bolivianas, como requisito indispensable en el relacionamiento con la cooperación internacional.
+- Que es un requisito indispensable para el funcionamiento del sistema democrático y pilar fundamental de una gestión publica transparente, el llevar a cabo procesos licitatorios públicos, abiertos, competitivos, transparentes, los mismos que tengan el acceso abierto a toda la información de manera oportuna, completa, adecuada y veraz.
+- Que los procesos de contratación que lleven a cabo las entidades del sector publico, deben cumplir los preceptos de las Normas Básicas del Sistema de Administración de Bienes y Servicios, garantizando su transparencia, libre competitividad como fundamento de un estado de derecho democrático basado en la generación de información oportuna verificable y accesible a todos los estamentos de la sociedad.
+- Que el Artículo 1 de la Ley Nº 2704 de 21 de mayo de 2004, declara de prioridad nacional el Desarrollo Integral del Sudoeste Potosino, en el ámbito del desarrollo de la quinua, camélidos y artesanías, entre otros; así como, políticas de Educación y Salud.
+- Que el Gobierno Nacional como Política de Estado en materia de Inversión Publica Vial, ha definido priorizar la construcción de los corredores de integración, con la finalidad de abrir nuevos mercados para el País.
+- Que el tramo Potosí - Uyuni, conforme lo establece el Decreto Supremo Nº 25134 de 21 de agosto de 1998 - Sistema Nacional de Carreteras, forma parte de la Ruta Fundamental F-05, de la Red Vial del País, vinculando los Departamentos de Santa Cruz, Cochabamba, Chuquisaca, Tarija y Potosí con los Hitos 54 y 60, tramo carretero que nos comunica con el Océano Pacifico.
+- Que el inciso q) del Artículo 6 del Decreto Supremo Nº 26336 de 29 de septiembre de 2001, establece como atribución del Servicio Nacional de Caminos, ejercer la función de Organismo Ejecutor de contratos de financiamiento externo en proyectos de la Red Vial Fundamental, aplicando los procesos de contratación nacionales o internacionales, suscribir contratos para la realización de estudios de preinversión, de diseño final, factibilidad económica e impacto ambiental, de obra y de supervisión; debiendo fiscalizar o supervisar cuando corresponda, la ejecución y cumplimiento de los mismos, de acuerdo con la normativa nacional especial vigente y de acuerdo a la política del Organismo Financiador o de lo establecido en cada contrato de financiamiento.
+EN CONSEJO DE MINISTROS,
+DECRETA:
