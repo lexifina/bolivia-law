@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase excepcionalmente al Gobierno Municipal de la Sección Capital Sucre, el cambio de use de suelo del área verde de 3.754 m2 de superficie, con Código Catastral D-28, M 229, L-01, ubicado en la zona de Tucsupaya Alta, de propiedad municipal, transferido por los señores Freddy Serrudo y Mariano Soliz, a área de equipamiento para la construcción de una unidad educativa.
