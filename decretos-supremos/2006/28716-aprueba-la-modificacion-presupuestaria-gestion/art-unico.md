@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba la modificación presupuestaria - gestión 2006, por Bs.3.819.713 (TRES MILLONES novecientos diecinueve mil novecientos TRECE 00/100 BOLIVIANOS) a favor de la Prefectura del Departamento de La Paz, para incrementar la partida de gasto 46200 “Estudios y Proyectos para Inversión para Construcciones de Bienes de Dominio Público” de acuerdo al anexo adjunto y de conformidad al Articulo 8 del Decreto Supremo Nº 27327.
