@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba la modificación presupuestaria - gestión 2006, por Bs.142.277.- (CIENTO CUARENTA Y DOS mil DOSCIENTOS SETENTA Y siete 00/100 BOLIVIANOS), a favor del Fondo Nacional de Desarrollo Regional - FNDR, para incrementar la partida de gasto 25200 “Estudios e Investigaciones” del Programa 15 “PRIJ - PROGRAMA DE RECUPERACION DE INVERSIONES DEL JAPON”, de acuerdo al anexo adjunto y en conformidad al Artículo 8 del Decreto Supremo Nº 27327.
