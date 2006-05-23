@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase al Gobierno Municipal de la ciudad de Oruro, la enajenación de lotes de terreno de propiedad de la Municipalidad, a todos aquellos adjudicatarios que hubiesen iniciado sus tramites en la Municipalidad de Oruro con anterioridad a la promulgación de la Ley de Municipalidades Nº 2028 de 28 de octubre de 1999, cuyas propiedades se encuentran en posesión y habitadas por los beneficiarios o adjudicatarios de acuerdo a la Ordenanza Municipal Nº 45/2005, de fecha 8 de septiembre de 2005.
