@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De acuerdo con la atribución conferida por el Artículo 59, numeral 12 a, de la Constitución Política del Estado, se aprueba y ratifica el “Convenio de Reconocimiento y Validez de Títulos, Diplomas y Certificados Académicos de Estudios Parciales de Educación Superior, entre el Gobierno de la República de Bolivia y el Gobierno de la República de Colombia”, suscrito en la ciudad de La Paz, el 20 de agosto de 2001.
