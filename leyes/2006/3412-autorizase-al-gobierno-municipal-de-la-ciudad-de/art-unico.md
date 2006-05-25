@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En cumplimiento al artículo 59, atribución 7a, de la Constitución Política del Estado, autorízase al Gobierno Municipal de la ciudad de Sucre la transferencia, a título gratuito, de una superficie de terreno de 3403, 33 m2, ubicado en la zona del Guerreo, entre la intersección de la avenida Jaime Mendoza y prolongación de la calle Sagrado Corazón, en favor del Ministerio Público, con destino a la ejecución del Proyecto del Instituto Nacional de Investigaciones Forenses.
