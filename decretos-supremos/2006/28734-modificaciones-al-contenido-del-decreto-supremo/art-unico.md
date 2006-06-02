@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.- Introducir las siguientes modificaciones al contenido del Decreto Supremo Nº 28160 del 17 de mayo de 2005.
+1. “ARTICULO 6.(ELEGIBILIDAD DE LOS BENEFICIARIOS). Se elimina el punto siete de este artículo”.
+2. “ARTICULO 7.(ELEGIBILIDAD DE LAS PROPIEDADES). Se elimina el punto cuarto y se sustituye el punto tercero con la siguiente redacción: Propiedades en las que sus propietarios posean titulo ejecutorial o certificado de saneamiento emitidos por el Instituto Nacional de Reforma Agraria, inscritos en Derechos Reales”.
+3. “ARTICULO 8.(AREAS DE EJECUCION). Se sustituye el contenido del artículo con la siguiente redacción: Los proyectos enmarcados en el objeto del presente decreto, se ejecutarán inicialmente en tres municipios del Departamento de Santa Cruz: Mineros, Pailón y Charagua (TCO's Charagua Norte y Bajo Isoso) a través de la Unidad Técnica dependiente del Viceministerio de Tierras, por medio de la celebración de convenios de apoyo y co-ejecución con la Prefectura de Santa Cruz y los gobiernos municipales respectivos”.
