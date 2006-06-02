@@ -1,0 +1,2 @@
+# Disposiciones finales, Artículo 3
+Artículo 3°.- En todas las modalidades de saneamiento se dispone que a partir de los resultados de las pericias de campo, el INRA, a través de sus departamentos técnicos y/o legales, una vez identificadas las tierras potencialmente fiscales las inscriba preventivamente en el Registro de Derechos Reales, debiendo hacerse el respectivo control de las mismas hasta la declaratoria de área saneada. El INRA priorizará la conclusión del proceso de saneamiento, de las áreas donde se identifiquen tierras potencialmente fiscales.

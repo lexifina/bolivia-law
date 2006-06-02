@@ -1,0 +1,2 @@
+# Disposiciones finales, Artículo 2
+Artículo 2°.- Se crea el Registro Unico Nacional de Beneficiarios (RUNB), a cargo de la Dirección Nacional del INRA, en el que se inscribirán las categorías establecidas en los artículos primero y segundo del presente decreto supremo, con la finalidad de contar con información transparente y generar un proceso ordenado de distribución de tierras fiscales. El RUNB será reglamentado mediante Resolución Ministerial del Ministerio de Desarrollo Rural, Agropecuario y Medio Ambiente.

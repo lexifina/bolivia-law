@@ -1,0 +1,2 @@
+# Disposiciones finales, Artículo 5
+Artículo 5°.- Las comunidades campesinas, indígenas y originarias que sean beneficiarias del proceso de dotación, en el marco de lo establecido en el artículo 3 parágrafo III y 41 de la Ley Nº 1715, no podrán transferir las tierras objeto de la dotación. Corresponde al Viceministerio de Tierras e INRA iniciar proceso penal sin perjuicio de otra acción por este hecho.

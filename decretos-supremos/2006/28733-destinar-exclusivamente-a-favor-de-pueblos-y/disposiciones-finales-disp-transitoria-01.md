@@ -1,0 +1,2 @@
+# Disposiciones finales, Artículo transitorio único
+Artículo transitorio Único.- Los proyectos de resolución determinativa elaborados por el Director Nacional, de las tierras fiscales señaladas en el objeto del presente Decreto Supremo, deberán considerar la dotación como modalidad de distribución al momento de solicitar los dictámenes de las comisiones agrarias departamentales correspondientes. Abróganse y deróganse todas las normas y disposiciones contrarias al presente Decreto Supremo.

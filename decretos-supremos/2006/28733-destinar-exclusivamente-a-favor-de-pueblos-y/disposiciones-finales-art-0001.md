@@ -1,0 +1,2 @@
+# Disposiciones finales, Artículo 1
+Artículo 1°.- Se crea el Registro Unico Nacional de Tierras Fiscales (RUNTF), a cargo de la Dirección Nacional del INRA, en el que se inscribirán las tierras fiscales con la finalidad de transparentar la información y generar un proceso ordenado de distribución de las mismas El RUNTF será reglamentado mediante Resolución Ministerial del Ministerio de Desarrollo Rural, Agropecuario y Medio Ambiente.

@@ -1,0 +1,2 @@
+# Disposiciones finales, Artículo 6
+Artículo 6°.- Los Gobiernos Municipales y las Prefecturas de los departamentos, en el marco de sus jurisdicciones y competencias, y en concordancia con los principios rectores y atribuciones, deberán contribuir técnica y económicamente en la ejecución y consolidación de los programas de asentamientos humanos, aprobados por el Ministerio de Desarrollo Rural, Agropecuario y Medio Ambiente.
