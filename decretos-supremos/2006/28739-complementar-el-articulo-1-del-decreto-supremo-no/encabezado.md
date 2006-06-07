@@ -1,0 +1,16 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que es prioridad del Gobierno Nacional impulsar la construcción y funcionamiento de infraestructura vial en función al Plan Nacional de Desarrollo del Gobierno Central “Bolivia Digna, Soberana, Productiva para Vivir Bien”.
+- Que el Decreto Supremo Nº 25298 de 10 de febrero de 1999 crea el Fondo Vial destinado al financiamiento de aportes locales de infraestructura vial de la Red Fundamental de Carreteras que cuenten con financiamiento externo y faculta al Fondo Nacional de Desarrollo Regional - FNDR la administración de esos recursos.
+- Que los recursos del Fondo Vial se constituyen sobre la base de recuperaciones de recursos provenientes de la privatización del Sistema de Transmisión Eléctrica de la Empresa Nacional de Electricidad - ENDE, transferidos por el Ministerio de Hacienda al FNDR en cumplimiento del convenio suscrito entre ambas instituciones el 17 de marzo de 1999, así como de recuperaciones de la cartera colocada por el FNDR para diversos proyectos relacionados con el objeto del citado programa.
+- Que el Decreto Supremo Nº 28135 del 16 de mayo de 2005 autoriza al Fondo Nacional de Desarrollo Regional - FNDR la asignación de recursos a los ex - Ministerios de Desarrollo Económico y de Servicios y Obras Públicas.
+- Que el Parágrafo II del Artículo 20 de la Ley Nº 2235 de 31 de julio de 2001 - Ley del Diálogo 2000 determina, como objetivo del Fondo Nacional de Desarrollo Regional - FNDR, contribuir al desarrollo local y regional del país mediante operaciones exclusivas de crédito a las municipalidades, mancomunidades municipales y prefecturas departamentales, con prohibición de hacerlo a otras entidades que no sean las señaladas.
+- Que dentro del marco jurídico de elegibilidad y condiciones financieras del Fondo Vial, se señala que los recursos deben destinarse al financiamiento de infraestructura vial caminera y de transportes, situación que motiva ampliar los sectores de inversión para el logro de los objetivos trazados por el Gobierno Central de dotar de infraestructura aeroportuaria a los centros con potencial turístico.
+- Que a la fecha, todos los proyectos citados en el Artículo 3 del Decreto Supremo Nº 25298 fueron ejecutados con recursos del Fondo Vial, cumpliéndose de esta manera el objetivo de dotar de recursos de contraparte a las prefecturas, para la generación de infraestructura vial de la red fundamental de carreteras que contaron con financiamiento externo.
+- Que las Gerencias de Operaciones y Finanzas del Fondo Nacional de Desarrollo Regional - FNDR han efectuado el análisis de factibilidad técnica y financiera para la administración y ejecución de recursos provenientes del Fondo Vial en Proyectos del Sector de Vías y Transportes, que considere también Programas en el sector con uso intensivo de mano de obra.
+- Que se requiere de un instrumento jurídico especial que permita ejecutar proyectos con recursos del Fondo Vial para las poblaciones que así lo requieran.
+- Que en reunión del Consejo Nacional de Política Económica y Social - CONAPES del 5 de junio de 2006, se determinó aprobar el presente Decreto Supremo, a solicitud del Ministerio de Planificación del Desarrollo.
+EN CONSEJO DE MINISTROS,
+DECRETA:
