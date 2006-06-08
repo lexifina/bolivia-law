@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59, atribución 12a de la Constitución Política del Estado, se aprueba el “Acuerdo entre el Gobierno de la República de Bolivia y la Secretaria General de la Organización de los Estados Americanos en relación con la Misión Especial de Apoyo al proceso Constituyente y Autonómico en la República de Bolivia”, suscrito el 20 de abril de 2006.
