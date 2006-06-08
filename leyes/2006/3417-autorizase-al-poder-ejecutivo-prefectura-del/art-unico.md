@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorízase al Poder Ejecutivo, Prefectura del Departamento de Chuquisaca, Universidad de San Francisco Xavier de Chuquisaca y Gobierno Municipal de la Sección Capital Sucre, a contratar los Bienes y Servicios por excepción destinados a mejorar y equipar la infraestructura necesaria con destino al funcionamiento de la Asamblea Constituyente, acortando los tiempos y procedimientos establecidos en el NSABS (Normas del Sistema de Administración de Bienes y Servicios).
