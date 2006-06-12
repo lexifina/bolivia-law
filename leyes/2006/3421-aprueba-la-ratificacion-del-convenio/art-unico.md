@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atribución 12 a, de la Constitución Política del Estado, se aprueba la ratificación del “Convenio Gubernamental entre la República de Bolivia y el Reino de Dinamarca, concerniente al Programa de Apoyo al Desarrollo Sostenible, gestión de Recursos Naturales y Medio Ambiente”, suscrito el 17 de marzo de 2006. Conforme a lo estipulado en el Artículo 19, el Convenio entrara en vigencia el día en que el Estado Boliviano comunique a la otra Parte el cumplimiento de sus requisitos legales internos.
