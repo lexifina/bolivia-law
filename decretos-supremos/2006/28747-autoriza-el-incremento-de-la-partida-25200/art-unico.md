@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se Autoriza el incremento de la Partida 25200 “Estudios e Investigaciones” en el presupuesto de la Superintendencia de Transportes por Bs.109.650.- (CIENTO NUEVE mil SEISCIENTOS CINCUENTA 00/100 BOLIVIANOS), destinados al pago de la planilla de honorarios del personal contratado para la intervención del Lloyd Aéreo Boliviano, de acuerdo al anexo que forma parte indisoluble del presente Decreto Supremo.
