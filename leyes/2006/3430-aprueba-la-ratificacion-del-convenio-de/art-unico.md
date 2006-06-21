@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59, atribución 12' de la Constitución Política del Estado, se aprueba la ratificación del “Acuerdo de Cooperación en el Sector Energético entre la República Bolivariana de Venezuela y la República de Bolivia”, suscrito en la ciudad de La Paz el 23 de enero de 2006. De conformidad con el Artículo 12, el Acuerdo tiene la duración de cuatro anos y entrara en vigencia a partir de su firma, sin menoscabo del cumplimiento de los requisitos Constitucionales internos de cada país.
