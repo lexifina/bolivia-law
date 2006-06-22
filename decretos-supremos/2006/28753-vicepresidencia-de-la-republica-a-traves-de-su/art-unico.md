@@ -1,0 +1,8 @@
+# Artículo único
+Artículo Único.-
+I. La Vicepresidencia de la República a través de su Dirección General de Asuntos Administrativos estará a cargo de realizar los procesos de contratación de bienes y servicios generales necesarios para la dotación de infraestructura y equipamiento, para la fase inicial a fin de garantizar las actividades de los Constituyentes en la Asamblea Constituyente.
+II. Las contrataciones se realizarán con el presupuesto asignado para el equipamiento e instalación que esté destinado a asegurar el inicio de la Asamblea Constituyente.
+III. Las contrataciones señaladas en los Parágrafos anteriores, de acuerdo a su naturaleza, podrán realizarse a través de Agencias de Contratación o a través de la Dirección General de Asuntos Administrativos y Financieros de la Vicepresidencia de la República bajo la modalidad de excepción, en estricta observancia del procedimiento previsto en el Texto Ordenado del Decreto Supremo Nº 27328 de 31 de enero de 2004, aprobado por el Decreto Supremo Nº 28271 de 28 de julio de 2005.
+IV. La Vicepresidencia entregará todos los activos fijos, los materiales y suministros adquiridos, bajo inventariación al Responsable Administrativo de la Asamblea Constituyente.
+V. Una vez concluidas las actividades de la Asamblea Constituyente, todos los activos fijos serán transferidos al Servicio Nacional de Patrimonio del Estado - SENAPE, para que esa entidad, en coordinación con la Vicepresidencia de la República, los distribuya entre los municipios categorizados como pobres, de acuerdo a las Necesidades Básicas Insatisfechas - NBI's.
+VI. Se abrogan y derogan todas las disposiciones contrarias al presente Decreto Supremo.
