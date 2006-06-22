@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Hacienda a tomar las previsiones para presupuestar a partir de la gestión 2007, el monto de $us.6.500.000 (SEIS MILLONES QUINIENTOS mil 00/100 DOLARES DE LOS ESTADOS UNIDOS DE NORTEAMERICA), durante el tiempo en el que se desarrolle la construcción de la represa de Misicuni, permitiendo la conclusión de la Primera etapa del Proyecto Múltiple Misicuni, como aporte al financiamiento del Gobierno de Italia y de la Corporación Andina de Fomento - CAF de acuerdo a cronograma adjunto.
