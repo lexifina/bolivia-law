@@ -1,0 +1,14 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que el Ministerio de Educación y Culturas en uso de las atribuciones conferidas por el Artículo 90 de la Constitución Política del Estado y la Ley Nº 1565 de 7 de julio de 1994 - Ley de la Reforma Educativa, tiene la función de impulsar el desarrollo de la Educación Boliviana y a las instituciones educativas de Nivel Superior asegurando el cumplimiento de los fines y objetivos del Sistema Educativo Nacional, además de fomentar el desarrollo científico y tecnológico.
+- Que el Artículo 138 del Reglamento del Decreto Supremo Nº 25964 de 21 de Octubre de 2000, establece que todos los inmuebles que forma parte del patrimonio de la entidad deben ser registrados a su nombre en Derechos Reales y en el Catastro Municipal que corresponda, actividad que estará a cargo de las autoridades correspondientes.
+- Que la Ley de 15 de noviembre de 1887 y Decreto Supremo Nº 27957 de 24 de diciembre de 2004 reglamenta los requisitos exigidos para el registro en Derechos Reales, prohibiendo el mismo cuando no exista antecedente dominial.
+- Que tanto la inscripción como la publicidad constituyen los elementos imprescindibles para que el derecho sobre bienes reales sea oponible a terceros y se garantice con aquello la seguridad jurídica de las transacciones, lo que redundará en beneficio de la actividad económica del país.
+- Que el Artículo 15 de la Ley Nº 1565, el Artículo 37 del Decreto Supremo Nº 25232 de 27 de noviembre de 1998, la Resolución Ministerial Nº 92/03 de 13 de junio de 2003 y Resolución Ministerial Nº 012/06 de 12 de enero de 2006, establecen la tuición del Ministerio de Educación y Culturas sobre el Instituto Normal Superior de Educación Física - INSEF “Antonio José de Sucre”.
+- Que el Ministerio de Educación y Culturas, ha dotado al INSEF de las siguientes propiedades inmuebles para el cumplimiento de los objetivos de formación de profesionales en Actividad Física: En la Calle Francisco de Miranda Nº 2135, donde funcionaba el internado de damas y actualmente el Edificio Central desde 1978; una cancha abierta ubicada en la calle Juan Ulloa s/n, para las actividades prácticas; en la calle Juan de Vargas Nº 311, donde funcionaba el internado de varones desde el año 1956. Sin embargo, no ha transferido la propiedad, quedando en consecuencia estas propiedades bajo titularidad del Ministerio de Educación y Culturas.
+- Que es necesario regularizar la titularidad de dichos inmuebles para asegurar por parte del Gobierno Central el destino y fin para el cual han sido destinados.
+- Que en reunión del Consejo Nacional de Política Económica y Social - CONAPES del 19 de junio de 2006, se determinó aprobar el presente Decreto Supremo, a solicitud del Ministerio de Educación y Culturas.
+EN CONSEJO DE MINISTROS,
+DECRETA:
