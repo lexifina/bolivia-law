@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza el incremento de la Partida 46200, por Bs.184.635.- (CIENTO OCHENTA Y CUATRO mil SEISCIENTOS TREINTA Y CINCO 00/100 BOLIVIANOS) con la Fuentey Organismo 20-230 y Bs.303.627.- (TRESCIENTOS TRES mil SEISCIENTOS veintisiete 00/100 BOLIVIANOS) con la fuente y organismo 41-119, en favor de la Prefectura del Departamento de Potosí, para los proyectos de riego de acuerdo al anexo adjunto y de conformidad al Artículo 8 del Decreto Supremo Nº 27327.
