@@ -1,0 +1,12 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que el Artículo 208 de la Constitución Política del Estado señala que las Fuerzas Armadas de la Nación tienen por misión fundamental defender y conservar la independencia nacional, asegurando el imperio de la Constitución Política, garantizando la estabilidad del Gobierno legalmente constituido y cooperando en el desarrollo integral del país.
+- Que el Gobierno Nacional determinó la participación de las Fuerzas Armadas en la construcción de caminos y obras civiles y la lucha contra la corrupción, a los fines de promover el fortalecimiento de las instituciones estatales y el desarrollo de todas las regiones del país con el propósito de mejorar las condiciones y calidad de vida de la población boliviana.
+- Que el Decreto Supremo Nº 28271 de 28 de julio de 2005 establece principios, normas y condiciones en su Texto Ordenado “Subsistema de Contrataciones Estatales y Subsistema de Manejo y Disposición de Bienes”, autorizando la contratación de entidades públicas que se encuentren capacitadas para prestar el servicio, ejecutar la obra o producir el bien, cuando no existan empresas comerciales legalmente constituidas que puedan hacerlo.
+- Que el Decreto Supremo Nº 28271 suprime el derecho de contratar por excepción los bienes y servicios producidos y prestados por entidades públicas descentralizadas, entre ellas las del Ministerio de Defensa Nacional para contrataciones requeridas por dependencias de la misma institución.
+- Que las Fuerzas Armadas, por mandato constitucional, participan activamente y cooperan en el desarrollo integral del país, encontrándose facultadas por la normativa legal vigente para realizar obras de infraestructura social y productiva, construyendo caminos, escuelas, puestos sanitarios, captación de agua potable, alfabetización, forestación, preservación ecológica, así como la formación de mano de obra en todo el territorio nacional, particularmente en las zonas fronterizas, de acuerdo con la Ley Orgánica que las rige, es decir, están decididamente incorporadas al proceso de Participación Popular, por lo que es necesario dictar el presente Decreto Supremo a solicitud del Ministro de Defensa Nacional.
+- Que en reunión del Consejo Nacional de Política Económica y Social - CONAPES del 12 de junio de 2006, se determino aprobar el presente Decreto Supremo, a solicitud del Ministerio de Defensa Nacional.
+EN CONSEJO DE MINISTROS,
+DECRETA:
