@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza incrementar la partida presupuestaria 46200 “Estudios y Proyectos para Inversión para Construcciones de Bienes de Dominio Público”, por Bs7.820.279.- (SIETE MILLONES novecientos VEINTE mil DOSCIENTOS SETENTA Y NUEVE 00/100 BOLIVIANOS), a favor de la Prefectura del Departamento de La Paz, de acuerdo al anexo adjunto y de conformidad al Articulo 8 del Decreto Supremo Nº 27327.
