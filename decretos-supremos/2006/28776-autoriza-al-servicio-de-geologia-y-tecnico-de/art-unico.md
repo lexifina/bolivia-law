@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Servicio de Geología y Técnico de Minas - SERGEOTECMIN la inscripción del traspaso presupuestario Intrainstitucional, que incrementa la Partida 25200 por Bs1.164.000.- (UN MILLON CIENTO SESENTA Y CUATRO mil 00/100 BOLIVIANOS) con la Fuente11 - “TGN Otros Ingresos”, a favor del SERGEOTECMIN, de acuerdo al anexo adjunto y de conformidad al Artículo 8 del Decreto Supremo Nº 27327.
