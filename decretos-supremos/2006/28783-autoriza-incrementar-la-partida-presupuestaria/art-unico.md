@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza incrementar la partida presupuestaria 25200 “Estudios e Investigaciones”, por Bs.16.470.040 (DIEZ Y SEIS MILLONES CUATROCIENTOS SETENTA mil CUARENTA 00/100 BOLIVIANOS), con la fuente y organismo 71600 “Subsidios y Donaciones a Instituciones Privadas sin Fines de Lucro” del Ministerio de Hacienda, a favor de la Contraloría General de la República, de acuerdo al Anexo adjunto y de conformidad al Artículo 8 del Decreto Supremo Nº 27327 de 31 de enero de 2004.
