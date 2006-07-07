@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba el incremento de la Partida 46200 del Proyecto Medio Ambiente, Industria y Minería “PMAIM”, por $us 20.064,38.- (VEINTE mil SESENTA Y CUATRO 38/100 DOLARES AMERICANOS) equivalentes a Bs.159.913.- (CIENTO CINCUENTA Y NUEVE mil novecientos TRECE 00/100 BOLIVIANOS), con recursos remanentes existentes en la Cuenta Especial Nº 4962 del Banco Central de Bolivia, con el propósito de financiar la auditoria externa de cierre final del Proyecto “PMAIM”.
