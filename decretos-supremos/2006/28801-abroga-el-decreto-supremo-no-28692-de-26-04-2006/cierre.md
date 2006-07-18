@@ -1,0 +1,4 @@
+# Cierre
+Los Señores Ministros de Estado en los Despachos de Relaciones Exteriores y Cultos y Gobierno, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los dieciocho días del mes de julio del año dos mil seis.
+Fdo. EVO MORALES AYMA, David Choquehuanca Céspedes, Juan Ramón Quintana Taborga, Alicia Muñoz Alá, Walker San Miguel Rodríguez, Casimira Rodríguez Romero, Luis Alberto Arce Catacora Ministro de Hacienda e Interino de OO. PP. Servicios y Vivienda, Abel Mamani Marca, Celinda Sosa Lunda Ministra de Producción y Microempresa e Interina de Planificación del Desarrollo, Hugo Salvatierra Gutiérrez, Andrés Solíz Rada, Walter Villarroel Morochi, Santiago Alex Gálvez Mamani, Félix Patzi Paco, Nila Heredia Miranda.
