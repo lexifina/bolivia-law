@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministerio de Planificación del Desarrollo e indistintamente al Embajador de Bolivia en Estados Unidos de Norteamérica, a suscribir con el Banco Interamericano de Desarrollo - BID en nombre del Gobierno de la Republica de Bolivia, el Contrato modificatorio que introduce modificaciones en los prestamos 1006/SF-BO, 1020/SF-BO, 1031/SF-BO, 1118/SF-BO y 1126/SF-BO con el objeto de reorientar saldos disponibles hacia el préstamo 1075/SF-BO para complementar el componente PROPAIS y para el nuevo componente Programa para la Rehabilitación de Infraestructura - PROREINF.
+II. Se autoriza a los Ministerios de Planificación del Desarrollo y de Hacienda, a realizar las modificaciones a los Convenios Subsidiarios de los préstamos objeto del Contrato Modificatorio, una vez emitida la respectiva Ley que apruebe el Contrato Modificatorio.
