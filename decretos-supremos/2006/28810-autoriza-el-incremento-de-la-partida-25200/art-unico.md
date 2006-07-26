@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza el incremento de la partida 25200 “Estudios e Investigaciones” por Bs145.200.- (CIENTO CUARENTA Y CINCO mil DOSCIENTOS 00/100 BOLIVIANOS), con la Fuentey Organismo 25500 “Publicidad”, con fuente TGN - Otros Ingresos (recursos propios de la Dirección Nacional de Comunicación Social), a favor de la Dirección Nacional de Comunicación Social, de acuerdo al anexo adjunto y de conformidad al Artículo 8 del Decreto Supremo Nº 27327.
