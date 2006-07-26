@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza el incremento de la partida 46200 “Estudios y Proyectos para Inversión para Construcciones de Bienes de Dominio Publico”, por Bs100.000.- (CIEN mil 00/100 BOLIVIANOS) con la partida 42310 del Proyecto “Construcción Sistema de Riego Mairana”, con fuente y organismo de financiamiento 20-220 (Recursos Específicos - Regalías), a favor de la Prefectura del Departamento de Santa Cruz, para el Proyecto “Plan de Manejo Fuerte de Samaipata”, de acuerdo al anexo adjunto y de conformidad al Articulo 8 del Decreto Supremo Nº 27327.
