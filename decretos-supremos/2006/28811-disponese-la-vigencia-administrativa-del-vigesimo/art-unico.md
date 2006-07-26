@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Dispónese la vigencia administrativa del Vigésimo Tercer Protocolo Adicional al Acuerdo de Complementación Económica (MERCOSUR - Bolivia) ACE 36, suscrito el 28 de diciembre de 2005, que modifica el Artículo 19 del ACE 36, de la siguiente forma: “Los productos que incorporen en su fabricación insumos importados temporalmente, o bajo el régimen de draw back, no se beneficiarán del programa de Liberalización establecido en el presente Acuerdo, a partir del 1 de enero de 2011”.
