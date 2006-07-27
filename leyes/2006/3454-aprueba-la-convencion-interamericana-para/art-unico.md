@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59, atribución 12' de la Constitución Política del Estado, se aprueba la “Convención Interamericana para Prevenir y Sancionar la Tortura”, suscrita por Bolivia el 12 de septiembre de 1985. De conformidad con su Artículo 22, la presente Convención entrara en vigor, para Bolivia, el trigésimo día a partir de la fecha en que se haya depositado el instrumento de Ratificación.
