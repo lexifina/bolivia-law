@@ -1,0 +1,12 @@
+# Estructura
+Título I: Disposiciones generales  [Artículo 1]
+  Capítulo Único  [Artículo 1]
+Título II: Gestión de sistemas de riego  [Artículo 3]
+  Capítulo I: Gestión de sistemas de riego existentes  [Artículo 3]
+  Capítulo II: Sistemas de riego mejorados y nuevos  [Artículo 5]
+Título III: Servidumbres y uso de bienes de dominio píblico  [Artículo 14]
+  Capítulo I: Servidumbres  [Artículo 14]
+  Capítulo II: Uso de bienes de dominio público  [Artículo 17]
+Título IV: Gestión de proyectos  [Artículo 18]
+  Capítulo Único  [Artículo 18]
+  Disposiciones derogatorias  [Artículo derogatorio único]
