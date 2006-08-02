@@ -1,0 +1,4 @@
+# Artículo transitorio 4
+Artículo transitorio 4°.-
+I. Los programas y proyectos vigentes que ejecuten y promuevan proyectos de riego, bajo tuición y dependencia del Poder Ejecutivo y las Prefecturas Departamentales, serán coordinados con el SENARI y los SEDERI, adecuándose a las normas, disposiciones legales y reglamentos de la Ley Nº 2878 de Promoción y Apoyo al Sector Riego Agropecuario y Forestal. Los nuevos programas y proyectos relacionados con riego, a crearse a nivel nacional y departamental, deberán adecuarse al nuevo marco institucional y normativo de la Ley Nº 2878 de Promoción y Apoyo al Sector Riego Agropecuario y Forestal y sus reglamentos
+II. Las Direcciones y Unidades Departamentales de las Prefecturas, relacionadas con el sector riego, adecuarán igualmente sus funciones y atribuciones a las normas, disposiciones legales y reglamentos de la Ley Nº 2878, en coordinación con los directorios de SEDERI.
