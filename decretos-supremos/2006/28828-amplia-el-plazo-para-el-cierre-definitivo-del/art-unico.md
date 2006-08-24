@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se amplía el plazo para el cierre definitivo del Componente BID del Programa Nacional de Atención al Niño Niña menores de 6 años - PAN, previsto por el Decreto Supremo Nº 27928 y ampliado por los Decretos Supremos Nº 28316 y Nº 28533, hasta el 15 de septiembre de 2006. Esta ampliación no implicará un presupuesto adicional de los Recursos del Tesoro General de la Nación.
