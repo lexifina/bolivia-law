@@ -1,0 +1,13 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que el Artículo 23 de la Ley Nº 2140 de 25 de octubre de 2000 - Ley de Reducción de Riesgos y Atención de Desastres, faculta al Presidente de la República declarar, mediante Decreto Supremo, previa recomendación del Consejo Nacional de Reducción de Riesgos y Desastres y/o Emergencias - CONARADE, situaciones de emergencia clasificadas según la magnitud y efectos.
+- Que el Artículo 1º del Decreto Supremo Nº 28197 de 3 de junio de 2005, declara Emergencia Departamental en el Departamento de Potosí, en el marco del Numeral 2 del Artículo 24 de la Ley Nº 2140, debido a los severos impactos ambientales ocasionados por la contaminación minera en dicho departamento.
+- Que debido a la situación de riesgo que se presenta en la operación de los diques de colas Laguna Pampa I y Laguna Pampa II, es necesario adoptar medidas de emergencia que permitan la ejecución inmediata del Programa Ambiental Potosí, cuyo objetivo principal es la construcción del Dique de Colas San Antonio.
+- Que para cumplir el marco normativo ambiental vigente, es requisito contar con las licencias y autorizaciones respectivas, de manera que se garantice la prevención de impactos ambientales y riesgos sobre la seguridad y salud de las personas.
+- Que debido a la relevancia de la actividad minera en el Departamento de Potosí, se debe contribuir a la sostenibilidad de las actividades mineras productivas de la ciudad de Potosí, mediante la promoción de una minería limpia y responsable.
+- Que en el marco del Acta de Acuerdos Interinstitucionales, suscrita en fecha 24 de abril de 2006, referido a los requerimientos del Programa Ambiental Potosí - Plan de Acciones para Adecuar Obras del Dique de Colas San Antonio, se contempla la participación del Ministerio del Agua, a través del Viceministerio de Servicios Básicos y Viceministerio de Cuencas y Recursos Hídricos, Ministerio de Minería y Metalurgia, Ministerio de Desarrollo Rural, Agropecuario y Medio Ambiente, como instancias del Gobierno Central, además de la Prefectura de Potosí, como instancia Departamental, los Gobiernos Municipales de Potosí y Yocalla como Gobiernos Locales, la Asociación de Ingenios de Potosí y las Cooperativas Mineras, como grupos meta del proyecto, que acordaron realizar una gestión conjunta para la construcción de esta obra de mitigación ambiental, con recursos financieros de la Cooperación Alemana y contraparte de la Asociación de Ingenios Mineros de Potosí.
+- Que en reunión del Consejo Nacional de Política Económica y Social - CONAPES, del 21 de agosto de 2006, se determinó aprobar el presente Decreto Supremo, a solicitud del Ministerio de Minería y Metalurgia.
+EN CONSEJO DE MINISTROS,
+DECRETA:
