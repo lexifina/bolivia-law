@@ -1,0 +1,13 @@
+# Estructura
+Título I: Marco institucional  [Artículo 1]
+  Capítulo I: Disposiciones generales  [Artículo 1]
+Título II: Estructura orgánica y funcional  [Artículo 6]
+  Capítulo I: Estructura general  [Artículo 6]
+  Capítulo II: Directorio Interinstitucional  [Artículo 7]
+  Capítulo III: Nivel Técnico operativo  [Artículo 9]
+Título III: De los recursos del CENVICRUZ  [Artículo 15]
+  Capítulo I: Régimen económico  [Artículo 15]
+Título IV: Disposiciones especiales  [Artículo 19]
+  Capítulo I: Sistema Normativo Interno  [Artículo 19]
+  Capítulo II: Disposiciones transitorias  [Artículo transitorio 1]
+  Disposiciones abrogatorias y derogatorias  [Artículo abrogatorio único]
