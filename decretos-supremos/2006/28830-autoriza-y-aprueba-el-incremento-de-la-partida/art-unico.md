@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza y aprueba el incremento de la Partida 46200 por la suma de Bs254.189.- (DOSCIENTOS CINCUENTA Y CUATRO mil CIENTO OCHENTA Y NUEVE 00/100 BOLIVIANOS) en favor del Proyecto de Servicios de Asistencia Técnica para Pequeños Productores - PROSAT, proveniente de la Fuente10, Organismo Financiador 114, de acuerdo al anexo adjunto y de conformidad al Artículo 8 del Decreto Supremo Nº 27327 de 31 de enero de 2004.
