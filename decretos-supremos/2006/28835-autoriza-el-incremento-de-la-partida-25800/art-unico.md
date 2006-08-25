@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza el incremento de la partida 25800 “Estudios e Investigaciones para Proyectos de Inversión” por Bs1.289.633.- (UN MILLON DOSCIENTOS OCHENTA Y NUEVE mil SEISCIENTOS TREINTA Y TRES 00/100 BOLIVIANOS), con fuente de financiamiento 70 - Crédito Externo y 411 - BID, a favor del Ministerio de Salud y Deportes para el proyecto “Control (Escudo) Epidemiológico y Apoyo a la Reforma del Sector Salud” de acuerdo al anexo adjunto y de conformidad al Artículo 8 del Decreto Supremo Nº 27327.
