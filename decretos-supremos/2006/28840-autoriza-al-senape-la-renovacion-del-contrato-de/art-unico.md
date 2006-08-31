@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Servicio Nacional de Patrimonio del Estado (SENAPE) la renovación del Contrato de Comodato o Préstamo de Uso del inmueble de su propiedad, ubicado en la Av.20 de Octubre y Calle Rosendo Gutiérrez Nº 2287 de la ciudad de La Paz, a favor del Fondo para el Desarrollo de los Pueblos Indígenas de América Latina y El Caribe, por el plazo de diez (10) años, computable desde el 23 de mayo de 2006 hasta el 23 de mayo de 2016, con la finalidad de que la institución beneficiada pueda realizar sus actividades institucionales.
