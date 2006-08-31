@@ -1,0 +1,9 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que la Ley Nº 3064 de 30 de mayo de 2005, incorpora la variante de la Falda de la Queñua a la Red Vial Fundamental Nacional, declarando prioridad nacional su construcción con la autorización del Poder Ejecutivo para contratar los estudios y la construcción, con recursos nacionales y/o externos, en el marco del financiamiento PROEX que financia la carretera Santa Bárbara - Camargo - Cuchu Ingenio - Bella Vista - Vitichi.
+- Que el Decreto Supremo Nº 28403 de 20 de días del mes de octubre de 2005, autoriza al Servicio Nacional de Caminos utilizar recursos del tramo inicial de la Cuesta de Sama, en la construcción de la Variable de la Falda de la Queñua; asimismo, establece que la Prefectura del Departamento de Tarija deberá cubrir la diferencia del costo del nuevo tramo, de acuerdo a la revisión del Estudio a Diseño Final de la variante de la Falda de la Queñua, por parte del Servicio Nacional de Caminos.
+- Que el “Acuerdo de Camargo” de 10 de agosto de 2006, suscrito entre el Servicio Nacional de Caminos, la Prefectura Departamental de Tarija, Parlamentarios de la Región, Representantes del Transporte, Comité Cívico de Tarija y Autoridades Cívicas de los Pueblos del Sur, expresa la ratificación de manera unánime sobre la derogación del Parágrafo II del Artículo Unico del Decreto Supremo Nº 28403, hecho que muestra la determinación de concretar el mencionado Proyecto Vial en el marco de la proporción establecida por Ley, con la contraparte de la Prefectura del Departamento de Tarija del 30 por ciento, para contar con una carretera asfaltada en condiciones óptimas y seguras; por lo que tomando en cuenta lo anteriormente citado, es necesario dictar el presente Decreto Supremo.
+EN CONSEJO DE MINISTROS,
+DECRETA:
