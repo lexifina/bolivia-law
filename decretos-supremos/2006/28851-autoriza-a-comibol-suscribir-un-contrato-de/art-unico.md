@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza, excepcionalmente, a la Corporación Minera de Bolivia - COMIBOL, suscribir un contrato de comodato por diez (10) años, con el Gobierno Municipal de Colquiri, para el uso de terrenos del Campamento Minero de Colquiri, propiedad de COMIBOL, necesarios para la ejecución del Proyecto de Agua Potable del Sistema de Alcantarillado Sanitario y la instalación de una Planta de Aguas Residuales, en beneficio de la población de Colquiri.
