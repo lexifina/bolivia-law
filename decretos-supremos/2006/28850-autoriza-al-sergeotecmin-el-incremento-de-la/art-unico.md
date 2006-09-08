@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Servicio de Geología y Técnico de Minas - SERGEOTECMIN, el incremento de la partida 25800 “Estudios e Investigaciones para Proyectos de Inversión”, por Bs199.200.- (CIENTO NOVENTA Y NUEVE mil DOSCIENTOS 00/100 BOLIVIANOS), a ser transferidos de la partida 57100 “Incremento de Caja y Bancos” con Fuente11 - TGN “Otros Ingresos”, destinados al Programa “Investigación Geológica - Minera y Apoyo al Tramite Minero”, de acuerdo al anexo adjunto y de conformidad al Artículo 3 del Decreto Supremo Nº 28750 de 20 de junio de 2006.
+II. Se instruye al SERGEOTECMIN, coordinar con el Ministerio del Agua la tarea encomendada en el Proyecto “Generación del Sistema de Información Hidrogeológica de Bolivia” perteneciente al Programa “Investigación Geológica - Minera y Apoyo al Tramite Minero”.
