@@ -1,0 +1,4 @@
+# Cierre
+Los Señores Ministros, en los Despachos de Hacienda y Obras Públicas, Servicios y Vivienda, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veintisiete días del mes de septiembre del año dos mil seis.
+Fdo. EVO MORALES AYMA, David Choquehuanca Céspedes, Juan Ramón Quintana Taborga Ministro de la Presidencia e Interino de Defensa Nacional, Alicia Muñoz Alá, Hernando Larrazabal Córdova, Luis Alberto Arce Catacora, Abel Mamani Marca, Celinda Sosa Lunda Ministra de Producción y Microempresa e Interina de Obras Publicas, Servicios y Vivienda, Hugo Salvatierra Gutiérrez, Carlos Villegas Quiroga, Walter Villarroel Morochi, Santiago Alex Gálvez Mamani, Ministro de Trabajo e Interino de Justicia, Félix Patzi Paco, Nila Heredia Miranda.
