@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Relaciones Exteriores y Cultos, efectuar los procesos de contratación de bienes y servicios generales bajo la modalidad de excepción, de acuerdo a lo establecido en las Normas Básicas del Sistema de Administración de Bienes y Servicios - NB SABS, necesarios para la preparación y realización de la “II Reunión de Jefes de Estado de la Comunidad Sudamericana de Naciones”.
