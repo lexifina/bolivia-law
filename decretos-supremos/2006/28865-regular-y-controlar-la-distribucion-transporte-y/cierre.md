@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado, en los despachos de Gobierno, Hacienda e Hidrocarburos y Energía, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veinte días del mes de septiembre del año dos mil seis.
+Fdo. ALVARO MARCELO GARCIA LINERA PRESIDENTE INTERINO DE LA REPUBLICA, Alicia Muñoz Alá Ministra de Gobierno e Interina de RR. EE. y Cultos, Walker San Miguel Rodríguez Ministro de Defensa Nacional e Interino de la Presidencia, Casimira Rodríguez Romero, Hernando Larrazabal Córdova, Luis Alberto Arce Catacora, Celinda Sosa Lunda Ministra de Producción y Microempresa e Interina del Agua, Salvador Ric Riera, Hugo Salvatierra Gutiérrez, Carlos Villegas Quiroga, Walter Villarroel Morochi, Santiago Alex Gálvez Mamani, Félix Patzi Paco, Nila Heredia Miranda.
