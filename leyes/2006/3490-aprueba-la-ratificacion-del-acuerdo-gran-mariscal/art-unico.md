@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atribución 12a, de la Constitución Política del Estado, se aprueba la ratificación del “Acuerdo Gran Mariscal de Ayacucho”, Complementario al Convenio Básico de Cooperación Técnica entre el Gobierno de la República Bolivariana de Venezuela y el Gobierno de la República de Bolivia, en materia de Cooperación Educativa, suscrito en la ciudad de La Paz, el 26 de mayo de 2006.
