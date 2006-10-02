@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atribución 12a, de la Constitución Política del Estado, se aprueba la ratificación del “Memorando de Entendimiento entre el Ministerio de Industrias Básicas y Minería de la República Bolivariana de Venezuela y el Ministerio de Minería y Metalurgia de la República de Bolivia”, suscrito en la ciudad de La Paz, el 26 de mayo de 2006.
