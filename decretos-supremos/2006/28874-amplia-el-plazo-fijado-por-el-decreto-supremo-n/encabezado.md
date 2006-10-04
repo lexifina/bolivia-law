@@ -1,0 +1,14 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que el Parágrafo XI de la Disposición Transitoria Tercera de la Ley Nº 2492 de 2 de agosto de 2003 - Código Tributario Boliviano, faculta al Poder Ejecutivo a implementar mediante Decreto Supremo, un Nuevo Padrón Nacional de Contribuyentes.
+- Que el Artículo 25 del Decreto Supremo Nº 27149 de 2 de septiembre de 2003, crea el Número de Identificación Tributaria - NIT, sobre la base del otorgamiento de una clave única de identificación tributaria que sustituye al número de Registro Unico de Contribuyentes - RUC y que inequívocamente individualice a los contribuyentes alcanzados por los impuestos cuya recaudación, fiscalización y cobro esté a cargo del Servicio de Impuestos Nacionales - SIN, a quién se autoriza llevar adelante el Programa de Empadronamiento.
+- Que el Decreto Supremo Nº 27962 de 30 de diciembre de 2004, establece un plazo adicional para los sujetos pasivos de los Regímenes Especiales para inscribirse al NIT hasta el 31 de marzo de 2005, constituyéndose en contravención tributaria el no contar con el NIT a partir del 1 de abril de 2005.
+- Que el Decreto Supremo Nº 28061 de 1 de abril de 2005, amplía el plazo para la obligación que tienen los sujetos pasivos de los Regímenes Especiales de inscribirse en el Nuevo Padrón Nacional de Contribuyentes del Servicio de Impuestos Nacionales y obtener el Número de Identificación Tributaria - NIT, hasta el 1 de agosto de 2005.
+- Que el Decreto Supremo Nº 28314 de 26 de agosto de 2005, autoriza la inscripción en el Nuevo Padrón Nacional de Contribuyentes hasta el 30 de noviembre de 2005, para los sujetos pertenecientes a los Regímenes Tributarios Especiales.
+- Que el Decreto Supremo Nº 28479 de 2 de diciembre de 2005, amplia el plazo fijado para la inscripción en el Nuevo Padrón Nacional de Contribuyentes a las personas naturales pertenecientes a los Regímenes Especiales por ciento veinte (120) días, a partir de su publicación.
+- Que el Decreto Supremo Nº 28663 de 4 de abril de 2006, amplía el plazo fijado para la inscripción en el Nuevo Padrón Nacional de Contribuyentes a las personas naturales pertenecientes a los Regímenes Especiales, con la finalidad de obtener su Número de Identificación Tributaria - NIT, por ciento ochenta (180) días, a partir de su publicación.
+- Que es política del Gobierno Nacional, a través de las Administraciones Tributarias depurar el registro de contribuyentes, identificando a los sujetos pasivos que por su actividad y el importante volumen de sus negocios no deben pertenecer a los regímenes especiales, para lo cual se hace necesario continuar con el proceso del Registro al Número de Identificación Tributaria - NIT, por lo que resulta imprescindible ampliar el plazo de inscripción, con la finalidad de asegurar el acogimiento efectivo de este importante sector que hasta el presente no se encuentra inscrito.
+EN CONSEJO DE MINISTROS,
+DECRETA:
