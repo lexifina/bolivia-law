@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con la atribución 5a del artículo 59, de la Constitución Política del Estado, apruébase el Contrato de Préstamo entre la República de Bolivia y la Corporación Andina de Fomento CAF, por la suma de hasta Sus 25.000.000.- (VEINTICINCO MILLONES 00/100 DOLARES AMERICANOS), destinados a financiar el Proyecto “Carretera de Integración Huachacalla-Pisiga, Oruro”.
