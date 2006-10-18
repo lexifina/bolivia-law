@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Elévense a rango de Ley: la Ordenanza Municipal Nº 25/95, de fecha 18 de julio de 1995; la Ordenanza Municipal Nº 70/97, de fecha 22 de septiembre de 1997, y, la Ordenanza Municipal Nº 29/80, de 31 de diciembre de 1980, dictadas por el Gobierno Municipal de Guayaramerín, mediante las cuales se crean los símbolos: la Bandera, el Escudo y el Himno Oficial, respectivamente, de la ciudad de Guayaramerín, Capital de la Segunda Sección de la Provincia Vaca Diez del Departamento del Beni.
