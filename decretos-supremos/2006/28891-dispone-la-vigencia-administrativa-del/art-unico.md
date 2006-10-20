@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se dispone la vigencia administrativa del Decimosexto Protocolo Adicional del Acuerdo de Complementación Económica Nº 22, suscrito entre las Repúblicas de Bolivia y Chile, que incorpora al ACE Nº 22, el Acuerdo de Cooperación suscrito en fecha 18 de enero de 2006, entre el Centro de Promoción Bolivia - CEPROBOL y la Dirección General de Relaciones Económicas Internacionales del Ministerio de Relaciones Exteriores de Chile, a través de su Dirección de Promoción de Exportaciones - PROCHILE.
