@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministro de Planificación del Desarrollo e indistintamente al Embajador de Bolivia en Estados Unidos de Norteamérica, suscribir con el Banco Interamericano de Desarrollo - BID, en nombre y representación del Gobierno de la República de Bolivia, el Contrato de Préstamo por un monto de hasta $us.10.000.000.- (DIEZ MILLONES 00/100 DOLARES AMERICANOS), o su equivalente en otras monedas, destinados a financiar el Programa de Creación de un Fondo de Apoyo Empresarial, denominado “Fondo de Apoyo a las Micro y Pequeña Empresas” - FAMYPE.
+II. Una vez suscrito el Contrato de Préstamo, éste deberá ser remitido a consideración del Poder Legislativo, en cumplimiento a lo dispuesto por la Atribución 5ta del Artículo 59 de la Constitución Política del Estado.
+III. Se autoriza al Ministerio de Hacienda, la suscripción del Convenio Subsidiario con la entidad ejecutora, para la transferencia de recursos externos y ejecución del Contrato de Préstamo, a solicitud del Ministerio de Planificación del Desarrollo, a través del Viceministerio de Inversión Pública y Financiamiento Externo.
