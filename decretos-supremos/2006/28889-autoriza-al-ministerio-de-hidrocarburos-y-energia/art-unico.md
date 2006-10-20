@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Hidrocarburos y Energía, efectuar la modificación presupuestaria intrainstitucional, incrementando la partida 25200 "Estudios e Investigaciones" por Bs816.200.- (OCHOCIENTOS dieciséis mil DOSCIENTOS 00/100 BOLIVIANOS), con recursos existentes en la Partida 49100 "Activos Intangibles", con fuente de Financiamiento 11 "TGN - Otros Ingresos", de acuerdo al anexo adjunto y de conformidad al Artículo 3 del Decreto Supremo Nº 28750 de 20 de junio de 2006.
