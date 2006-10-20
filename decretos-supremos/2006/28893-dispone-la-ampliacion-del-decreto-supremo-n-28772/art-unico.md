@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se dispone la ampliación del Decreto Supremo Nº 28772 de 29 de junio de 2006, por el lapso de ciento veinte (120) días adicionales, para que YPFB continué percibiendo los recursos financieros que el permitan operar en sus actividades comerciales como único distribuidor mayorista de hidrocarburos en el país, cumpliendo con lo dispuesto por la Ley Nº 3058 de 17 de mayo de 2005 - Ley de hidrocarburos y el Decreto Supremo Nº 28701 de 1 de mayo de 2006 - Héroes del Chaco, de Nacionalización de Hidrocarburos.
