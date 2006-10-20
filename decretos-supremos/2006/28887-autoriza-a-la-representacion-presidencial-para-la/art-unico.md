@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Representación Presidencial para la Asamblea Constituyente y Referéndum Autonómico, efectuar la modificación presupuestaria intrainstitucional para incrementar la partida 25200 “Estudios e Investigaciones”, por Bs300.540.- (TRESCIENTOS mil QUINIENTOS CUARENTA 00/100 BOLIVIANOS) afectando diferentes partidas, de acuerdo al anexo adjunto que forma parte del presente Decreto Supremo y de conformidad al Artículo 3 del Decreto Supremo Nº 28750 de 20 de junio de 2006.
