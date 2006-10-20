@@ -1,0 +1,2 @@
+# Artículo derogatorio único
+Artículo derogatorio Único.- Queda derogado el Artículo 22 del Decreto Supremo Nº 27324 de 22 de enero de 2004, el Artículo 10 del Decreto Supremo Nº 27543 de 31 de mayo de 2004, el Artículo 26 del Decreto Supremo Nº 28165 de 31 de mayo de 2005, el inciso a) del Artículo 17 del Decreto Supremo Nº 25293 de 30 de enero de 1999, el Artículo 21 del Decreto Supremo Nº 26069 de 9 de febrero de 2001 y demás disposiciones contrarias a la presente disposición.
