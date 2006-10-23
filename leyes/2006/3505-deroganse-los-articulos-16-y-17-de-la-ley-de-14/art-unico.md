@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Deróganse los Artículos 16 y 17 de la Ley de 14 de diciembre de 1956 del Código de Seguridad Social y 39 y 40 de su Reglamento, aprobado por Decreto Supremo Nº 5315 de 30 de septiembre de 1959; 11 del Decreto Ley Nº 14643 de 3 de junio de 1977 y 16 del Decreto Ley Nº 10173 de 28 de marzo de 1972, así como todos aquellos que, en esta materia, afecten al Derecho a la Salud y a la Vida consagrado en la Constitución Política del Estado.
