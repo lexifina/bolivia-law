@@ -1,0 +1,4 @@
+# Cierre
+Los Señores Ministros de Estado, en los Despachos de Planificación del Desarrollo y Hacienda, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los ocho días del mes de noviembre del año dos mil seis.
+Fdo. EVO MORALES AYMA, David Choquehuanca Céspedes, Juan Ramón Quintana Taborga Ministro de la Presidencia e Interino de Gobierno, Walker San Miguel Rodríguez, Casimira Rodríguez Romero, Luis Alberto Arce Catacora Ministro de Hacienda e Interino de Producción y Microempresa, Abel Mamani Marca, Salvador Ric Riera Ministro de Obras Públicas, Servicios y Vivienda e Interino de Planificación del Desarrollo, Hugo Salvatierra Gutiérrez, Carlos Villegas Quiroga, José Guillermo Dalence Salinas, Santiago Alex Gálvez Mamani, Félix Patzi Paco, Nila Heredia Miranda.
