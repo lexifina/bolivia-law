@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Desarrollo Rural, Agropecuario y Medio Ambiente, incrementar la partida 25200 “Estudios e Investigaciones”, en su presupuesto institucional, por Bs1.110.116.- (UN MILLON CIENTO DIEZ mil CIENTO dieciséis 00/100 BOLIVIANOS) con fuente 70 y organismo financiador 415 “Agencia Internacional de Fomento - AIF del Banco Mundial, para el “Proyecto Tierras y Desarrollo Agrario”, a ser ejecutado por el Viceministerio de Tierras, de acuerdo al anexo adjunto y de conformidad al Artículo 3 del Decreto Supremo Nº 28750.
