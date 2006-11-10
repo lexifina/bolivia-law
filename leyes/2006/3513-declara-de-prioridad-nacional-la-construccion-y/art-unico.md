@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En concordancia con el artículo 59, atribución la de la Constitución Política del Estado, se declara de prioridad nacional la construcción y asfaltado del Camino Carretero Huari - Uyuni - Tupiza, y se instruye al Ministerio del ramo, Servicio Nacional de Caminos y a la Prefectura del Departamento de Potosí viabilizar y gestionar el financiamiento y ejecución, en cumplimiento de la presente Ley.
