@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Instituto Nacional de Reforma Agraria - INRA, efectuar la modificación presupuestaria intrainstitucional, incrementando la partida 25800 “Estudios e Investigaciones para Proyectos de Inversión”, por Bs1.173.000.- (UN MILLON CIENTO SETENTA Y TRES mil 00/100 BOLIVIANOS), para el Proyecto “Saneamiento Apoyo a la Continuidad del Saneamiento en Santa Cruz”, afectando diferentes partidas, de acuerdo al Anexo adjunto y de conformidad al Artículo 3 del Decreto Supremo Nº 28750 de 20 de junio de 2006
