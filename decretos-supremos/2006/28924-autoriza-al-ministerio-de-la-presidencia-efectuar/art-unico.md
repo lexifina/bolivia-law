@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de la Presidencia, efectuar la modificación presupuestaria intrainstitucional, incrementando la partida 25800 "Estudios e Investigaciones para Proyectos de Inversión", por Bs222.500.- (DOSCIENTOS veintidós mil QUINIENTOS 00/100 BOLIVIANOS), para el “Proyecto de Inversión Rural Participativa - PDCR II”, afectando diferentes partidas, de acuerdo al Anexo adjunto y de conformidad al Artículo 3 del Decreto Supremo Nº 28750 de 22 de junio de 2006.”
