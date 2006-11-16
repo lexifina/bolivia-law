@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza el incremento en la Partida 46200 “Para Construcciones de Bienes de Dominio Público”, por Bs24.000.- (VEINTICUATRO mil 00/100 BOLIVIANOS), con Fuentey Organismo de Financiamiento 10 - 111 “Recursos del Tesoro General de la Nación”, a favor del Proyecto Forestal - Aprovechamiento Forestal, de acuerdo al Anexo adjunto y de conformidad al Artículo 3 del Decreto Supremo Nº 28750 de 22 de junio de 2006.
