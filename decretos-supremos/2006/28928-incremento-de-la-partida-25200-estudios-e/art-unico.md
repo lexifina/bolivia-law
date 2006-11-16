@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. El incremento de la partida 25200 “Estudios e Investigaciones” destinados al pago de la planilla de honorarios del personal contratado para la intervención del Lloyd Aéreo Boliviano, establecido en el Decreto Supremo Nº 28747 de 9 de junio de 2006, será financiado con recursos provenientes del Tesoro General de la Nación - TGN, afectando la partida 71600 “Subsidios y donaciones a Instituciones Privadas sin Fines de Lucro” a favor del Ministerio de Obras Públicas, Servicios y Vivienda.
+II. A su vez, el Ministerio de Obras Públicas, Servicios y Vivienda, transferirá Bs109.650.- (CIENTO NUEVE mil SEISCIENTOS CINCUENTA 00/100 BOLIVIANOS) a la Superintendencia de Transportes, para dar cumplimiento a lo establecido en el Decreto Supremo Nº 28747 de 9 de junio de 2006, de acuerdo al Anexo adjunto y de conformidad al Artículo 3 del Decreto Supremo Nº 28750 de 20 de junio de 2006.
