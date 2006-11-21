@@ -1,0 +1,10 @@
+# Estructura
+  Capítulo I: Del objeto y alcances de la ley  [Artículo 1]
+  Capítulo II: De la soberania alimentaria  [Artículo 6]
+  Capítulo III: Marco institucional Consejo Nacional de Producción Ecológica  [Artículo 9]
+  Capítulo IV: Estructura del Sistema Nacional de Control  [Artículo 18]
+  Capítulo V: Sobre el Sello Nacional de Productos Ecologicos  [Artículo 21]
+  Capítulo VI: Del reconocimiento de la certificacion  [Artículo 23]
+  Capítulo VII: Del fomento e incentivos  [Artículo 24]
+Título II: Disposiciones finales y transitorias  [Artículo 26]
+  Capítulo I: Disposiciones transitorias  [Artículo 26]
