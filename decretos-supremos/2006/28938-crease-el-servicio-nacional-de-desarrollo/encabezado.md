@@ -1,0 +1,15 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+SERVICIO NACIONAL PARA EL DESARROLLO PRODUCTIVO
+(SENADEPRO)
+CONSIDERANDO:
+- Que el Plan Nacional de Desarrollo - PND, tiene como finalidad la construcción del Estado Social Comunitario, buscando el fortalecimiento de un Estado promotor y eje del desarrollo, distribuidor de riqueza y oportunidades; productor directo, en unos casos y en otros como socio mayoritario; asimismo, busca establecer la convivencia entre las economías comunitaria y privada, definiendo para ello la Estrategia Económica: Bolivia Productiva, sobre la base de los sectores que constituyen la matriz productiva y organizativa, coadyuvando en su funcionamiento.
+- Que el Gobierno Nacional reconoce que el mayor porcentaje de generación de empleo en nuestro país está directamente relacionado al sector de los micros y pequeños productores y a las organizaciones comunitarias productivas.
+- Que la actual estructura del gasto público no impacta sobre los procesos productivos, por lo que es prioritario reorientarlo hacia las actividades relacionadas con el desarrollo productivo, especialmente en lo que refiere a las organizaciones de micros y pequeños productores y a las organizaciones comunitarias productivas.
+- Que se hace necesario mejorar los niveles de productividad y competitividad, renovando y fortaleciendo el acceso de los micros y pequeños productores y de las organizaciones comunitarias productivas al desarrollo tecnológico, en complementariedad de saberes, fortalecimiento productivo y de gestión, inserción a mercados locales, regionales y de exportación, profesionalización, tecnificación, especialización y capacitación práctica.
+- Que existe la necesidad de liquidar el Servicio de Asistencia Técnica - SAT y el Instituto Boliviano de la Pequeña Industria y Artesanía - INBOPIA, y crear un nuevo servicio que se ajuste a la realidad productiva de los pequeños productores y de las organizaciones comunitarias productivas, generando políticas y programas que mejoren la capacidad productiva nacional.
+- Que el Decreto Supremo Nº 28631 de 8 de marzo de 2006, en su Disposición Transitoria Segunda, dispone que el Servicio Nacional de Micro y Pequeña Empresa - SNDMPE, se conformará sobre la base del ex Servicio de Asistencia Técnica - SAT y el Servicio Nacional de Organizaciones Económicas Campesinas, Artesanías, Asociaciones y Cooperativas Productivas - SNPAACP, sobre la base del Instituto Boliviano de Pequeña Industria y Artesanía - INBOPIA.
+- Que los alcances, funciones y objetivos de los Servicios señalados, establecidos mediante Decreto Supremo Nº 28631 de 8 de marzo de 2006, son coincidentes. En este sentido y dando cumplimiento a los principios de eficiencia, eficacia, economía y austeridad y en el marco de la política del Gobierno Nacional, se ha determinado crear una única institución que fortalezca al sector de los pequeños productores, en el marco del Plan Nacional de Desarrollo.
+EN CONSEJO DE MINISTROS,
+DECRETA:
