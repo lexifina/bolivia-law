@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministro de Planificación del Desarrollo, suscribir con la Corporación Andina de Fomento - CAF, en representación del Gobierno de la República de Bolivia, la Adenda al Contrato de Préstamo CFA-3299 “Tercer Programa de Apoyo al Sector Transporte - PAST III”, con el objeto de reducir la tasa de interés inicialmente pactada de Tasa Libor + 1.95% a Tasa Libor + 1.80%.
+II. Se autoriza al Ministro de Planificación del Desarrollo, suscribir con la Corporación Andina de Fomento - CAF, en representación del Gobierno de la República de Bolivia, la Adenda al Contrato de Préstamo CFA-3300 “Corredor Vial Santa Cruz - Puerto Suárez, tramos Roboré - El Carmen - Arroyo Concepción”, con el objeto de reducir la tasa de interés inicialmente pactada de Tasa Libor + 2.50% a Tasa Libor + 1.80%.
