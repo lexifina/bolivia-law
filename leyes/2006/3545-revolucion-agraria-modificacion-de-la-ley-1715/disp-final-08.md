@@ -1,0 +1,2 @@
+# Artículo final 8
+Artículo final 8°.- (Equidad de Género) Se garantiza y prioriza la participación de la mujer en los procesos de saneamiento y distribución de tierras. En caso de matrimonios y uniones conyugales libres o de hecho, los títulos ejecutoriales serán emitidos a favor de ambos cónyuges o convivientes que se encuentren trabajando la tierra, consignando el nombre de la mujer en primer lugar. Igual tratamiento se otorgará en los demás casos de copropietarios mujeres y hombres que se encuentren trabajando la tierra, independientemente de su estado civil.

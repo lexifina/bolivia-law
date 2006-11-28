@@ -1,0 +1,2 @@
+# Artículo transitorio 5
+Artículo transitorio 5°.- (Procedimiento Especial de Saneamiento sin más Trámite) Se establece el procedimiento especial de saneamiento sin más trámite para las propiedades tituladas, en trámite y posesiones legales cuya superficie sea igual o menor a la pequeña propiedad agrícola así como para comunidades indígenas o campesinas, siempre que no vulneren derechos legítimos de terceros ni exista conflicto. Su procedimiento será regulado en el Reglamento de esta Ley.

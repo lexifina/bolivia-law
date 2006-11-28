@@ -1,0 +1,2 @@
+# Artículo final 11
+Artículo final 11°.- (Apoyo a Comunidades Dotadas con Tierras Fiscales) El Estado apoyará técnica y económicamente a las comunidades campesinas, indígenas y originarias, beneficiadas con dotación de tierras fiscales, para el efectivo desarrollo de sus potencialidades productivas, conforme al uso sostenible de la tierra, de conformidad con el Artículo 168 de la Constitución Política del Estado.

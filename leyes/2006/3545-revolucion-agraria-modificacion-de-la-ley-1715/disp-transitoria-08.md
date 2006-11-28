@@ -1,0 +1,2 @@
+# Artículo transitorio 8
+Artículo transitorio 8°.- (Posesiones Legales) Las superficies que se consideren con posesión legal, en saneamiento, serán aquellas que, siendo anteriores a la vigencia de la Ley Nº 1715 de 18 de octubre de 1996, cumplan efectivamente con la función social o la función económico social, según corresponda, de manera pacífica, continuada y sin afectar derechos legalmente adquiridos o reconocidos.

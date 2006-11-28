@@ -1,0 +1,2 @@
+# Artículo transitorio 9
+Artículo transitorio 9°.- (Servidumbres Administrativas) Mientras dure la ejecución del proceso de. saneamiento de la propiedad agraria, el Instituto Nacional de Reforma Agraria podrá reconocer o establecer, en los casos que corresponda, servidumbres de carácter administrativo relativas a gasoductos, oleoductos y poliductos, que hubiesen sido constituidas con anterioridad al año 1996. El Reglamento establecerá las condiciones y el procedimiento.
