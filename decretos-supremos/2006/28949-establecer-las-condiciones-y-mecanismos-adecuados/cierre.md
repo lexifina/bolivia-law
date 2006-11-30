@@ -1,0 +1,3 @@
+# Cierre
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veinticinco días del mes de noviembre del año dos mil seis.
+Fdo. EVO MORALES AYMA, Alicia Muñoz Alá Ministra de Gobierno e Interina de RR. EE. y Cultos, Walker San Miguel Rodríguez Ministro de Defensa e Interino de la Presidencia, Casimira Rodríguez Romero Ministra de Justicia e Interina de Educación y Culturas, Hernando Larrazabal Córdova, Luis Alberto Arce Catacora, Abel Mamani Marca, Celinda Sosa Lunda, Salvador Ric Riera, Hugo Salvatierra Gutiérrez, Carlos Villegas Quiroga, José Guillermo Dalence Salinas, Santiago Alex Gálvez Mamani, Nila Heredia Miranda.
