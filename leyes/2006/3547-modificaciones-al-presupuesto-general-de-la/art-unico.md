@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se abroga la Ley Nº 3247, de fecha de 25 de noviembre del 2005, por la que se autorizó al Poder Ejecutivo a negociar, establecer las condiciones y suscribir la contratación de préstamo entre la República de Bolivia y la República Federativa del Brasil, representada por su agente financiero Banco Nacional de Desarrollo Económico y Social (BNDS), por la suma de hasta 130 millones de dólares americanos a través del consorcio presentador, destinado a la ejecución, construcción y pavimentación de la carretera Potosí - Uyuni.
