@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorizar de manera excepcional la ampliación de la retroactividad establecida en el Artículo 16 del Decreto Supremo Nº 25255 de 18 de diciembre de 1998, desde el mes de marzo hasta julio de 2006, única y exclusivamente para el pago de los Subsidios de Zona y Frontera de la gestión 2006, a favor de las unidades educativas según hayan sido excluidas sin justificación, como señala el Anexo que forma parte del presente Decreto Supremo.
