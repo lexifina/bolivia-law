@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atribución 12a de la Constitución Política del Estado, se aprueba la adhesión de Bolivia al Convenio suscrito entre los Gobiernos de la República Argentina, República Federativa del Brasil, República de Chile, República del Paraguay y República Oriental del Uruguay, sobre la Constitución del Comité Regional de Sanidad Vegetal, suscrito el 9 de marzo de 1989.
