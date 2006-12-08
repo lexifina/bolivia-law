@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado, en los Despachos de Hacienda, de Planificación del Desarrollo, Producción y Microempresa, quedan encargadas de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, al primer día del mes de diciembre del año dos mil seis.
+Fdo. ALVARO MARCELO GARCIA LINERA PRESIDENTE INTERINO DE LA REPUBLICA, David Choquehuanca Céspedes, Alicia Muñoz Alá, Walker San Miguel Rodríguez Ministro de Defensa Nacional e Interino de la Presidencia, Casimira Rodríguez Romero, Hernando Larrazabal Córdova, Luis Alberto Arce Catacora Ministro de Hacienda e Interino de Producción y Microempresa, Abel Mamani Marca, Salvador Ric Riera Ministro de Obras Públicas, Servicios y Vivienda e Interino de Hidrocarburos y Energía, Hugo Salvatierra Gutiérrez, José Guillermo Dalence Salinas, Santiago Alex Gálvez Mamani, Félix Patzi Paco, Nila Heredia Miranda.
