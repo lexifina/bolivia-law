@@ -1,0 +1,5 @@
+# Cierre
+Los Señores Ministros de Estado, en los Despachos de Planificación del Desarrollo, Hacienda, Producción y Microempresa, y Desarrollo Rural, Agropecuario y Medio Ambiente, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los seis días del mes de diciembre del año dos mil seis.
+FDO. EVO MORALES AYMA, David Choquehuanca Céspedes, Juan Ramón Quintana Taborga, Walker San Miguel Rodríguez, Casimira Rodríguez Romero Ministra de Justicia e Interina de Gobierno, Abel Mamani Marca, Celinda Sosa Lunda Ministra de Producción y Microempresas e Interina de Hacienda, Salvador Ric Riera Ministro de Obras Públicas, Servicios y Vivienda e Interino de Planificación del Desarrollo, Hugo Salvatierra Gutiérrez, Carlos Villegas Quiroga, José Guillermo Dalence Salinas, Santiago Alex Gálvez Mamani, Félix Patzi Paco, Nila Heredia Miranda.
+Reglamento para la importacion de vehiculos automotores, aplicacion del arrepentimiento eficaz y la politica de incentivos y desincentivos mediante la aplicacion del impuesto a los consumos especificos ICE

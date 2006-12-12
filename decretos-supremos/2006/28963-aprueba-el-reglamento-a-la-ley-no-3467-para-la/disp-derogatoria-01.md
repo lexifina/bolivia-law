@@ -1,0 +1,2 @@
+# Artículo derogatorio único
+Artículo derogatorio Único.- Se deroga el Numeral III del Artículo 2 del Decreto Supremo Nº 27341 de 31 de enero de 2004. Se deja sin efecto la Resolución Multiministerial Nº 003 de 6 de marzo de 2006 y todas las Resoluciones emitidas en cumplimiento al Numeral III del Artículo 2 del Decreto Supremo Nº 27341. Se derogan todas las disposiciones contrarias al presente Decreto Supremo
