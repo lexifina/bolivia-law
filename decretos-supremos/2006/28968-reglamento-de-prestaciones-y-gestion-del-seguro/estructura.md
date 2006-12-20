@@ -1,0 +1,11 @@
+# Estructura
+Capítulo I: De las instituciones responsables y del regimen de afiliacion  [Artículo 1]
+Capítulo II: De las prestaciones  [Artículo 11]
+Capítulo III: De la red de servicios  [Artículo 17]
+Capítulo IV: Gestion del seguro de salud para el adulto mayor  [Artículo 19]
+Capítulo V: Fiscalizacion  [Artículo 23]
+Capítulo VI: Control social  [Artículo 25]
+Capítulo VII: Financiamiento y procedimiento para el pago de primas de cotizaciones del seguro de salud para el adulto mayor  [Artículo 33]
+Capítulo VIII: Sanciones  [Artículo 46]
+Capítulo IX: Disposiciones transitorias  [Artículo 47]
+Capítulo X: Disposiciones finales  [Artículo final 1]
