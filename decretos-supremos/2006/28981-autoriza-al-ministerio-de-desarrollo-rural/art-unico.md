@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Desarrollo Rural, Agropecuario y Medio Ambiente - MDRAyMA, efectuar la modificación presupuestaria intrainstitucional, incrementando la partida 25200 “Estudios e Investigaciones”, por Bs84.200.- (OCHENTA Y CUATRO mil DOSCIENTOS 00/100 BOLIVIANOS) para la Unidad de Pequeños Agricultores y Productores Campesinos - UPAPC, afectando diferentes partidas, de acuerdo al Anexo adjunto y de conformidad al Artículo 3 del Decreto Supremo Nº 28750 de 20 de junio de 2006.
