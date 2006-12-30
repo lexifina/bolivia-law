@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza el incremento de las partidas 46200 “Para Construcciones de Bienes de Dominio Público” y 25200 “Estudios e Investigaciones”, por Bs14.484.785.- (CATORCE MILLONES CUATROCIENTOS OCHENTA Y CUATRO mil novecientos OCHENTA Y CINCO 00/100 BOLIVIANOS) a favor de la Prefectura del Departamento de Santa Cruz, destinado al pago de consultorías en Proyectos de Inversión y en el Servicio Prefectural de Caminos de acuerdo al Anexo adjunto, de conformidad al Artículo 3 del Decreto Supremo Nº 28750 de 20 de junio de 2006.
