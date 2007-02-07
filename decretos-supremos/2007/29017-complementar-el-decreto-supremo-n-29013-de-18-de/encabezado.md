@@ -1,0 +1,13 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que en cumplimiento de lo normado en el Inciso a) del Artículo 3 de la Ley Nº 2140 de 25 de octubre de 2000 - Ley para la Reducción de Riesgos y Atención de Desastres, que establece: “Obligatoriedad e Interés Colectivo. La reducción de riesgos y atención de desastres y/o emergencias son de interés colectivo y las medidas establecidas para este fin son de carácter obligatorio” entre otros; debiendo las Prefecturas presupuestar los recursos para atender estas situaciones.
+- Que el Gobierno Nacional ha emitido el Decreto Supremo Nº 29013 de 18 de enero de 2007, declarando Estado de Emergencia a nivel nacional por los efectos climáticos adversos provocados por el fenómeno del Niño en las gestiones 2006 - 2007.
+- Que es necesario dar cumplimiento a lo establecido por el Decreto Supremo Nº 29013, ampliando la disponibilidad de recursos económicos a favor de la Administradora Boliviana de Carreteras - ABC, para que encare las consecuencias originadas por los fenómenos naturales y que actualmente afectan los tramos de la Red Vial Fundamental, perjudicando la transitabilidad y atentando contra la seguridad vial, lo cual deriva en pérdidas económico - sociales.
+- Que el Artículo 1 de la Ley Nº 1654 de 28 de julio de 1995 - Ley de Descentralización Administrativa, regula el régimen de descentralización administrativa del Poder Ejecutivo a nivel departamental, que conforme el Sistema Unitario de la República consiste en la transferencia y delegación de atribuciones de carácter técnico - administrativo, no privativas del Poder Ejecutivo a nivel nacional.
+- Que el Artículo 2 del Decreto Supremo Nº 28666 de 5 de abril de 2006, establece que los Prefectos de Departamento, en el ejercicio de sus atribuciones y competencias, armonizaran las políticas departamentales con las nacionales y que en caso de duda o contradicción prevalecerán las políticas nacionales, en sujeción a la Constitución Política del estado.
+- Que en atención a lo determinado en el Informe Técnico INF/GCV/2007-035 de fecha 30 de enero del 2007, emitido por la Gerencia de Conservación Vial de la Administradora Boliviana de Carreteras, se establece los tramos afectados y la necesidad de efectuar trabajos de emergencia en varios sitios críticos de la Red Vial Fundamental.
+- Que es atribución del Gobierno Nacional atender los requerimientos de la población afectada, priorizando sus demandas de rehabilitación y mantenimiento de carreteras a través de las instituciones correspondientes, por lo que se dicta el presente decreto supremo.
+EN CONSEJO DE MINISTROS,
+DECRETA:
