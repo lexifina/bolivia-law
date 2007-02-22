@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza a las Prefecturas de Departamento, canalizar el uso en forma inmediata de hasta el uno por ciento (1%) de la suma total de los recursos señalados en los incisos a), b) y c) del Artículo 20 de la Ley Nº 1654 de 28 de julio de 1995 - Ley de Descentralización Administrativa y de los recursos provenientes del Impuesto Directo a los Hidrocarburos, exclusivamente para la ejecución de programas y proyectos de emergencia, a cuya finalidad efectuarán los ajustes presupuestarios pertinentes, previa autorización del Ministerio de Hacienda y Ministerio de Defensa Nacional.
+II. El gasto al que se hace referencia en el Parágrafo Anterior será imputado a las asignaciones del 85% de los recursos a los que se hace referencia en el artículo 21 de la Ley Nº 1654 de Descentralización Administrativa.
