@@ -1,0 +1,2 @@
+# Artículo transitorio único
+Artículo transitorio Único.- Se autoriza al Ministerio de Educación y Culturas reponer el descuento efectuado a los docentes y administrativos, a quienes se pagó el Bono Fusión en junio de 2006 sin haber cumplido el requisito establecido en el Parágrafo I. del Artículo 2 del Decreto Supremo Nº 28690, sólo en la cuota que hubiera correspondido al que se denominaba Bono “Pro - Libro”.
