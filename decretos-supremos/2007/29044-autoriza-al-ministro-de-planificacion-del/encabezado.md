@@ -1,0 +1,14 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que entre los objetivos del Proyecto de Infraestructura Urbana está el de trabajar en el Mejoramiento Integral de Barrios de La Paz, a cargo del Gobierno Municipal de La Paz.
+- Que entre los objetivos del Proyecto de Infraestructura Urbana está contemplado el desarrollo de un Programa de Planificación Urbana Estratégica y de Mejoramiento Integral del transporte en El Alto y el Programa de Alcantarillado y de Agua para Santa Cruz de la Sierra con la Cooperativa de Servicios Públicos Santa Cruz - SAGUAPAC.
+- Que en el marco de la Ley Nº 2649 de 8 de abril de 2004, las Entidades Prestadoras de Servicios de Agua Potable y Alcantarillado Sanitario son sujetos de crédito público y susceptibles de beneficiarse directamente de transferencias, tanto de recursos de financiamiento externo como otros recursos financieros para el desarrollo de las inversiones en infraestructura de operación para los servicios de agua y saneamiento.
+- Que para tal efecto, el Banco Mundial a través de la Asociación Internacional de Fomento - AIF ha acordado conceder a la República de Bolivia un crédito de DEGs 20.500.000.- (VEINTE MILLONES QUINIENTOS mil DERECHOS ESPECIALES GIRO), equivalentes a $us30.000.000.- (TREINTA MILLONES 00/100 DÓLARES AMÉRICANOS) destinados a financiar el Proyecto Infraestructura Urbana.
+- Que es responsabilidad del Gobierno Nacional asegurar el uso adecuado de los recursos públicos.
+- Que el Inciso c) del Artículo 4 de la Ley Nº 3351 de 21 de febrero de 2006 - Ley de Organización del Poder Ejecutivo, establece que es atribución del Ministerio del Agua plantear, ejecutar, evaluar, fiscalizar las políticas y planes de servicios de agua potable y saneamiento básico, riego y manejo de cuencas, aguas internacionales y transfronterizas, así como el aprovechamiento de todos los usos de agua, en coordinación con los Ministerios de Relaciones Exteriores y Cultos y Planificación del Desarrollo.
+- Que es preciso autorizar la suscripción del respectivo Convenio de Crédito con el Banco Mundial a través de la Asociación Internacional de Fomento - AIF, a objeto de materializar el financiamiento.
+- Que bajo la actual estructura del Poder Ejecutivo, el mecanismo de contratación de recursos externos y su canalización a las entidades ejecutoras y/o programas corresponde al Ministerio de Planificación del Desarrollo, encargado de la contratación del financiamiento externo a través del Viceministerio de Inversión Pública y Financiamiento Externo, permaneciendo las obligaciones del Ministerio de Hacienda en materia de administración y control de la deuda pública nacional, por lo que se hace necesaria su participación en el proceso de canalización y transferencia de los recursos externos para la continuidad de las operaciones.
+EN CONSEJO DE MINISTROS,
+DECRETA:
