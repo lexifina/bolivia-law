@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se dispone la ampliación del Decreto Supremo Nº 28893 de 18 de octubre de 2006, por el lapso de un (1) año adicional computable a partir del 1 de marzo de 2007, para que YPFB continúe percibiendo los recursos financieros que el permitan operar en sus actividades comerciales como único distribuidor mayorista de hidrocarburos en el país, cumpliendo con lo dispuesto con la Ley Nº 3058 de 17 de mayo de 2005 - Ley de Hidrocarburos y con el Decreto Supremo Nº 28701 de 1 de mayo de 2006, de Nacionalización de Hidrocarburos “Héroes del Chaco”.
