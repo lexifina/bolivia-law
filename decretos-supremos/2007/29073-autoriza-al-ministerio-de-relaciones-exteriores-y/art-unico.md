@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Relaciones Exteriores y Cultos la inscripción de recursos provenientes del crédito externo BID 1118/SF-BO refrendado por Ley Nº 2764 de 23 de junio de 2004, a fin de incrementar la partida 25200 “Estudios e Investigaciones” en su presupuesto de la gestión 2007, para el “Proyecto de Apoyo Institucional para el Fortalecimiento del Comercio Exterior”, por el monto de Bs2.196.698.- (DOS MILLONES CIENTO NOVENTA Y SEIS mil SEISCIENTOS NOVENTA Y OCHO 00/100 BOLIVIANOS).
