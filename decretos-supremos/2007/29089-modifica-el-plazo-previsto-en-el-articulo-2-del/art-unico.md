@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El presente Decreto Supremo tiene por objeto modificar el plazo previsto en el Artículo 2 del Decreto Supremo Nº 26983 de 1 de abril de 2003, ampliando con carácter excepcional y solamente por la presente gestión, el período de contrataciones y reasignaciones de ítems del personal docente en todas las Direcciones Distritales de Educación del país, hasta el 30 de mayo de 2007.
