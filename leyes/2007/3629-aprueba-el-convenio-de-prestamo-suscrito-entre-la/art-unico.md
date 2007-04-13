@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atribución 5ª, de la Constitución Política del Estado, apruébase el Convenio de Préstamo suscrito entre la República de Bolivia y la Corporación Andina de Fomento - CAF, por la suma de hasta Sus. 42.000.000.- (CUARENTA Y DOS MILLONES 00/100 ROLARES AMERICANOS), destinados a financiar el Proyecto “Carretera de Integración Guayaramerín - Riberalta”.
