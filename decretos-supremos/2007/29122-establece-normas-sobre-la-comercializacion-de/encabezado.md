@@ -1,0 +1,14 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que la Ley Nº 3058 de 17 de mayo de 2005, de Hidrocarburos, establece las normas generales y principios que regulan las actividades hidrocarburíferas, y dispone que el aprovechamiento de los hidrocarburos deberá promover el desarrollo integral sustentable y equitativo del país, garantizar el abastecimiento de hidrocarburos al mercado interno, incentivar la expansión del consumo en todos los sectores de la sociedad y promover la exportación de excedentes en condiciones que favorezcan a los intereses del Estado.
+- Que de conformidad con el Artículo 11 de la Ley Nº 3058, uno de los objetivos principales de la política hidrocarburífera es utilizar a éstos como un factor de desarrollo nacional e integral.
+- Que los Artículos 24 y 25 de la Ley Nº 3058 disponen que es la Superintendencia de Hidrocarburos el Ente Regulador de las actividades de Refinación, y entre sus atribuciones específicas está la de otorgar concesiones, licencias y autorizaciones para actividades sujetas a regulación.
+- Que en el marco del Artículo 100 de la Ley Nº 3058, la refinación debe asegurar su continuidad; garantizar el abastecimiento de los productos en volumen y calidad, bajo el principio de eficiencia económica, permitir a los operadores, una administración racional, prudente y eficiente, percibir los ingresos suficientes para cubrir todos sus costos operativos, depreciaciones, inversiones, costos financieros e impuestos, con excepción del impuesto a la remisión de utilidades al exterior y obtener un rendimiento adecuado y razonable; e incentivar la expansión de las unidades de proceso y de servicios para garantizar la seguridad energética.
+- Que el Decreto Supremo Nº 28701 de 1 de mayo de 2006, dispone la nacionalización de los recursos naturales hidrocarburíferos, la recuperación de su propiedad, posesión y el control total y absoluto de éstos.
+- Que el mismo Decreto Supremo también establece que el Estado toma el control y la dirección de la producción, transporte, refinación, almacenaje, distribución, comercialización e industrialización de los hidrocarburos en el país.
+- Que el Parágrafo II del Artículo 2 del Decreto Supremo Nº 28701 establece que YPFB, a nombre y en representación del Estado, en ejercicio pleno de la propiedad de todos los hidrocarburos producidos en el país, asume su comercialización, definiendo las condiciones, volúmenes y precios, tanto para el mercado interno como para la exportación.
+- Que es prioridad del Gobierno Nacional precautelar y garantizar el servicio público de refinación de hidrocarburos en el marco de la Ley Nº 3058 y de los objetivos del Decreto Supremo Nº 28701, en función de los intereses del Estado y del pueblo boliviano.
+EN CONSEJO DE MINISTROS,
+DECRETA:
