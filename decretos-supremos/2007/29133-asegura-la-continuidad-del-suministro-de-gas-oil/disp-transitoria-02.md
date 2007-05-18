@@ -1,0 +1,5 @@
+# Artículo transitorio 2
+Artículo transitorio 2°.-
+I. Con el objeto de asegurar la continuidad del suministro de electricidad en los sistemas aislados que cuenten con asignaciones de Gas Oil, Petrobrás Bolivia de Refinación - PBR S. A., a instancias de YPFB, asegurará la comercialización de los volúmenes de gas oil asignados, sin alterar el precio de comercialización vigente, hasta que se cumpla lo establecido en la disposición transitoria primera del presente decreto.
+II. Petrobrás Bolivia de Refinación - PBR S. A, recibirá la compensación derivada del diferencial de precios existente entre el diesel oil y el gas oil y costos inherentes a su comercialización, determinados en la Resolución señalada en el Artículo 8 del presente Decreto Supremo, a través de YPFB, de acuerdo a lo establecido en el mismo Artículo.
+III. El cumplimiento de la presente disposición transitoria, no impide la aplicación del Parágrafo I del Artículo 3 del presente Decreto Supremo. Disposiciones abrogatorias y derogatorias
