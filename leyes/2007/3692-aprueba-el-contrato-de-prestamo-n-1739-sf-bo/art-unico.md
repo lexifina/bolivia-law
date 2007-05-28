@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con lo establecido en el artículo 59, atribución 5a, de la Constitución Política del Estado, apruebase el Contrato de Préstamo Nº 1739/SF-BO suscrito entre la República de Bolivia y el Banco Interamericano de Desa rrollo (BID), el 23 de noviembre de 2006 en la ciudad de La Paz-Bolivia, por la suma de hasta DIEZ MILLONES 00/100 de DOLARES AMERICANOS ($us. 10.000.000.-), destinados a financiar el Programa para la Creación de un Fondo de Apoyo Empresarial: Fondo de Apoyo a las Micro y Pequeñas Empresas - FAMYPE.
