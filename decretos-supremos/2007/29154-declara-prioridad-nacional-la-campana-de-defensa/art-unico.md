@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Declarar prioridad nacional la “Campaña de Defensa del Deporte en la Altura”, para lo cual se autoriza al Ministerio de Hacienda realizar el traspaso presupuestario interinstitucional hasta de Bs1.000.000.- (UN MILLÓN 00/100 BOLIVIANOS), a favor del Fondo de Inversión para el Deporte, para llevar adelante la referida campaña y la “Cumbre del Deporte” a realizarse el 6 de junio de la presente gestión.
