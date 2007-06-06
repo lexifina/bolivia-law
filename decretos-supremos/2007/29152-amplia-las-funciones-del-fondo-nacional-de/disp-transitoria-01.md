@@ -1,0 +1,2 @@
+# Artículo transitorio 1
+Artículo transitorio 1°.- El DUF realizará las acciones y previsiones necesarias para el cumplimiento del contrato suscrito con la CTB para la conclusión de los proyectos en ejecución y de la entrega de toda la documentación, información y los compromisos asumidos por la gerenciadora en el marco del PROPAIS, en observancia de los Artículos 5 y 9 del Decreto Supremo Nº 27331.
