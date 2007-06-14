@@ -1,0 +1,3 @@
+# Artículo adicional 2
+Artículo adicional 2°.- Se modifica el Artículo 9 del Decreto Supremo Nº 28380 de 5 de octubre de 2005, con el siguiente texto:
+“ARTÍCULO 9.- (PROHIBICIÓN DE LA EXISTENCIA DE TALLERES DE CONVERSIÓN DE VEHICULOS al USO DE GLP COMO COMBUSTIBLE). Se prohíbe el funcionamiento de talleres de conversión de vehículos al uso de GLP como combustible, debiendo la Policía Nacional, a través de sus organismos operativos correspondientes, proceder al decomiso y destrucción pública de los equipos (kit) y los instrumentos utilizados para dicho propósito, mismos que se efectuarán en presencia del representante del Ministerio Público y de la Superintendencia de Hidrocarburos.”
