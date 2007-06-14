@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Prefectura del Departamento de Potosí efectuar la modificación presupuestaria intrainstitucional, incrementando la partida 46200 “Para Construcciones de Bienes de Dominio Público”, por Bs897.108.- (OCHOCIENTOS NOVENTA Y siete mil CIENTO OCHO 00/100 BOLIVIANOS), afectando la partida 57100 “Incremento de Caja y Bancos”, para estudios de preinversión de ocho (8) proyectos de riego, de acuerdo al Anexo adjunto y de conformidad al Artículo 8 del Decreto Supremo Nº 27327 de 31 de enero de 2004.
