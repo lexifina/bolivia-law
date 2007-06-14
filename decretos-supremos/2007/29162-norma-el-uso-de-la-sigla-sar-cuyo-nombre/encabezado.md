@@ -1,0 +1,14 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que el Artículo 208 de la Constitución Política del estado, determina que las Fuerzas Armadas de la Nación están sujetas a las leyes y reglamentos militares.
+- Que el Artículo 1 de la Ley Nº 1759 de 26 de febrero de 1997, referida a convenios sobre Aviación Civil Internacional, eleva a rango de Ley el Decreto Supremo Nº 722 de 13 de febrero de 1947, por el que Bolivia se adhiere al convenio sobre Aviación Civil Internacional, suscrito el 7 de diciembre de 1994, mediante el cual se compromete a implementar y proporcionar la asistencia, búsqueda, rescate y salvamento de personas, tripulaciones y aeronaves públicas o privadas, nacionales o extranjeras, en el territorio nacional, en casos de accidentes e incidentes aéreos, debiendo contar para el efecto con personal especializado y voluntarios capacitados en las diferentes especialidades
+- Que el Artículo 168 de la Ley Nº 2902 de 29 de octubre de 2004, de Aeronáutica Civil, determina que de conformidad con el Convenio de Chicago sobre Aviación Civil Internacional, el Estado prestará el Servicio de Búsqueda, Asistencia y Salvamento de Aeronaves, dentro del territorio nacional, señalando en su segundo parágrafo que la Fuerza Aérea Boliviana es la responsable de la organización y la operación del Servicio de Búsqueda, Asistencia y Salvamento, para lo cual incluirá a los organismos necesarios.
+- Que la Fuerza Aérea Boliviana, en cumplimiento al compromiso asumido por el Estado, ha participado en operaciones de Búsqueda, Asistencia y Salvamento, habiéndose creado oficialmente el primer Grupo SAR, sobre la base del Grupo de Búsqueda y Salvamento “51” dependiente de la FAB, con sede en la ciudad de Cochabamba, contando a la fecha con Grupos de Voluntarios especializados SAR en todo el territorio nacional.
+- Que en forma complementaria y como apoyo a la comunidad, los grupos SAR de la Fuerza Aérea Boliviana desarrollan sus actividades en situaciones preventivas y atención de desastres, luchando por salvar la mayor cantidad de vidas posibles y de esta forma brindar una ayuda necesaria y totalmente desinteresada a la sociedad.
+- Que actualmente existen otros grupos de voluntarios en búsqueda y rescate que distorsionan la verdadera esencia de los Grupos SAR, además de confundir a organismos nacionales e internacionales que brindan su colaboración y apoyo, interpretando que son parte integrante de la Fuerza Aérea Boliviana, aspecto que debe modificarse para un adecuado cumplimiento de las operaciones y tareas.
+- Que es necesario normar las actividades que desarrollan los Grupos de Voluntarios SAR y delimitar el uso de la sigla.
+- Que en reunión del Consejo Nacional de Política Económica y Social - CONAPES, de 11 de junio de 2007, se determinó aprobar el presente Decreto Supremo, a solicitud del Ministerio de Defensa Nacional.
+EN CONSEJO DE MINISTROS,
+DECRETA:
