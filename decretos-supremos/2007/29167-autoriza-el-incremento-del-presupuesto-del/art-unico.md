@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza el incremento del presupuesto del Ministerio de la Presidencia, para el funcionamiento de la Unidad de Desarrollo Integral Amazónico, por Bs1.505.780.- (UN MILLÓN QUINIENTOS CINCO mil novecientos OCHENTA 00/100 BOLIVIANOS), de los cuales Bs880.330.- (OCHOCIENTOS OCHENTA mil TRESCIENTOS TREINTA 00/100 BOLIVIANOS) incrementarán la partida 25200 “Estudios e Investigaciones”. El monto total será financiado a través del traspaso interinstitucional que efectuará el Tesoro General de la Nación, de acuerdo al Anexo adjunto.
