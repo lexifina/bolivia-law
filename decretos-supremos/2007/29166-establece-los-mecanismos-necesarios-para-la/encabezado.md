@@ -1,0 +1,18 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que el Artículo 10 en su inciso d) de la Ley Nº 3058 de 17 de mayo de 2005, de Hidrocarburos, determina que las actividades hidrocarburíferas en el país son regidas por principios, entre los cuales se encuentra el de continuidad, que obliga a satisfacer la demanda del mercado interno de manera permanente e ininterrumpida.
+- Que el Artículo 11 en su inciso a) de la Ley Nº 3058, establece como uno de los objetivos de la Política Nacional de Hidrocarburos el utilizar los hidrocarburos como factor de desarrollo nacional e integral de forma sostenible y sustentable en todas las actividades económicas y servicios, tanto públicos como privados.
+- Que el Artículo 11 en su inciso d) de la Ley Nº 3058, establece como uno de los objetivos de la Política Nacional de Hidrocarburos, garantizar a corto, mediano y largo plazo la seguridad energética, satisfaciendo adecuadamente la demanda nacional de hidrocarburos.
+- Que el Artículo 11 en su inciso f) de la Ley Nº 3058, establece como uno de los objetivos de la Política Nacional de Hidrocarburos fomentar el aprovechamiento racional de los hidrocarburos, abasteciendo con prioridad a las necesidades internas del país.
+- Que el Artículo 17 en su Parágrafo VI de la Ley Nº 3058 establece que la importación de hidrocarburos será realizada por Yacimientos Petrolíferos Fiscales Bolivianos - YPFB, por sí o por contratos celebrados con personas individuales o colectivas, públicas o privadas, o asociado con ellas, sujeto a reglamentación.
+- Que ante la urgencia de abastecer continua e ininterrumpidamente con Gas Licuado de Petróleo - GLP a la población, YPFB está extremando sus recursos técnicos y económicos para evitar el desabastecimiento de ese combustible; por lo que es necesario establecer los procedimientos para la importación de volúmenes de GLP que permitan cumplir con el abastecimiento interno del territorio nacional.
+- Que la Ley de Hidrocarburos, define como Productos Regulados a cualquier producto derivado de los hidrocarburos que tiene un precio final regulado por la autoridad competente.
+- Que la Ley de Hidrocarburos determina los principios del régimen de hidrocarburos, instituyendo que las actividades petroleras se regirán por los principios de Eficiencia, Transparencia, Calidad, Continuidad, Neutralidad, Competencia y Adaptabilidad.
+- Que el inciso d) del Artículo 25 de la Ley de Hidrocarburos establece como atribución de la Superintendencia de Hidrocarburos autorizar la importación de Hidrocarburos
+- Que el Decreto Supremo Nº 28797 de 14 de julio de 2006 autoriza al Presidente Ejecutivo de YPFB a suscribir contratos de suministro de hidrocarburos destinados al abastecimiento del mercado interno, así como a realizar las contrataciones necesarias de manera directa, tanto en el territorio nacional como en el exterior, para concretar la importación de hidrocarburos y su logística necesaria para garantizar el abastecimiento del mercado interno.
+- Que mediante Decreto Supremo Nº 29013 de 18 de enero de 2007 se dispone la declaratoria de estado de emergencia a nivel nacional en el marco de la Ley Nº 2140 de 25 de octubre de 2000, para la reducción de riesgos y atención de desastres, con una vigencia de 6 meses computables desde su fecha de emisión.
+- Que el Artículo 5 de la Decisión 370 de la Comunidad Andina de Naciones - CAN establece que un país miembro podrá diferir la aplicación del Arancel Externo Común por un periodo máximo de 3 meses prorrogables a juicio de la Secretaría General de esa Comunidad, para atender situaciones de Emergencia Nacional.
+EN CONSEJO DE MINISTROS,
+DECRETA:
