@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba el reglamento de Desarrollo Parcial a la Ley Nº 2369 de 10 de mayo de 2002 que autoriza a la Corporación Minera de Bolivia - COMIBOL, transferir a título gratuito bienes inmuebles ubicados en la comunidad de Santa Lucía del Municipio de Yocalla, de propiedad de la ex Planta de Volatilización de la Palca, a favor de la Prefectura del Departamento de Potosí, de acuerdo al Anexo que forma parte del presente Decreto Supremo.
