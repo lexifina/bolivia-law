@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- (De la Naturaleza) Declarase de prioridad nacional y necesidad departamental, el mejoramiento y asfaltado del “Camino Etnoecoturistico Vial de la Provincia Manco Kapac, Ruta 8”, del Departamento de La Paz, en sus tra mos: San Pedro de Tiquina (Segunda Sección Municipal) - Tito Yupanqui (Tercera Sección Municipal)- Copacabana (Primera Sección Municipal) que une al 80% de las Co munidades y 3 Secciones de la Provincia Manco Kapac, que se encuentran en las riberas del Lago Sagrado Titicaca (de los Incas).
