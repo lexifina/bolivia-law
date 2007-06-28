@@ -1,0 +1,4 @@
+# Cierre
+Los Señores Ministros de Estado, en los Despachos de la Presidencia, Hacienda y Salud y Deportes, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veintisiete días del mes de junio del año dos mil siete.
+Fdo. ALVARO MARCELO GARCÍA LINERA, Juan Ramón Quintana Taborga, Alfredo Octavio Rada Vélez MINISTRO DE GOBIERNO É INTERINO DE RR. EE. Y CULTOS, Walker San Miguel Rodríguez, Celima Torrico Rojas, Gabriel Loza Tellería, Luis Alberto Arce Catacora, Celinda Sosa Lunda, Jerges Mercado Suárez MINISTRO DE OO. PP. SERVICIOS Y VIVIENDA É INTERINO DEL AGUA, Susana Rivero Guzmán, Carlos Villegas Quiroga, Luis Alberto Echazú Alvarado, Walter Delgadillo Terceros, Maria Magdalena Cajías de la Vega, Nila Heredia Miranda.
