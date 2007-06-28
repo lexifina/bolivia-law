@@ -1,0 +1,12 @@
+# Encabezado
+ÁLVARO MARCELO GARCÍA LINERA
+PRESIDENTE INTERINO DE LA REPÚBLICA
+CONSIDERANDO:
+- Que el Artículo 20 del Presupuesto General de la Nación, gestión 2007, referido a gastos declarados no elegibles por la Cooperación Internacional, establece que se prohíbe utilizar recursos del Tesoro General de la Nación - TGN para cubrir aquellos gastos ejecutados por las entidades públicas, al margen de lo establecido en los respectivos convenios y declarados como inelegibles por la Cooperación Internacional.
+- Que el Artículo 20 de la Ley Nº 2042 de 21 de diciembre de 1999, de Administración Presupuestaria, autoriza al Ministerio de Hacienda, a través del Viceministerio del Tesoro y Crédito Público, debitar automáticamente de las cuentas fiscales correspondientes a las entidades que realizan transferencias de recursos al TGN, cuando éstas no efectúen los depósitos respectivos en las cuentas dispuestas para tal efecto y en los plazos establecidos mediante disposiciones legales.
+- Que el Artículo 21 de la Ley Nº 2042 faculta al Ministerio de Hacienda, a través del Viceministerio del Tesoro y Crédito Público, debitar automáticamente de las cuentas correspondientes a las entidades que tuvieran deuda interna y/o externa a través del TGN y no procedieran a la cancelación de la misma en los plazos establecidos mediante convenios y disposiciones legales.
+- Que en el marco de las disposiciones señaladas, aquellos gastos declarados inelegibles por la Cooperación Internacional, independientemente de la causa, generan la obligación de devolución o reembolso de estos recursos por parte de la República de Bolivia a favor del organismo o país cooperante o financiador.
+- Que la responsabilidad por la correcta administración de los recursos provenientes de la Cooperación Internacional y cumplimiento del régimen jurídico vigente, así como de los convenios suscritos por la República de Bolivia y convenios interinstitucionales, reglamentos y demás obligaciones, corresponde a la entidad ejecutora y/o beneficiaria de los mismos, siendo ésta la responsable por las consecuencias emergentes de la declaratoria de no elegibilidad, por observaciones del cooperante en su administración.
+- Que es preciso autorizar al Ministerio de Hacienda, para que a través del Viceministerio del Tesoro y Crédito Público debite a las entidades ejecutoras y/o beneficiarias, responsables de las acciones u omisiones de la declaratoria de no elegibilidad por la Cooperación Internacional.
+EN CONSEJO DE MINISTROS,
+DECRETA:
