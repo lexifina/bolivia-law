@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se declara e instituye como Símbolo Cultural Cruceño al Sombrero de Sao, elaborado artesanalmente con las hojas de la palmera de Sao (Trithrinax Schizophyll), exhortando a las personas y autoridades públicas y privadas usarlo como muestra de respeto e identificación con los valores crúcenos en todos los actos cívicos patrios, efemérides departamental, feriados y fiestas religiosas notables.
