@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al Artículo 59, atribución 12a, de la Constitución Política del Estado, se aprueba la ratificación del “Acuerdo entre el Alto Comisionado de las Naciones Unidas para los Derechos Humanos y el Gobierno de la República de Bolivia relativo al establecimiento de una Oficina en Bolivia”, suscrito en las ciudades de Ginebra y La Paz, en fecha 13 de febrero de 2007.
