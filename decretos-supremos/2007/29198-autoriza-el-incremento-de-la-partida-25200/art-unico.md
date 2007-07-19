@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza el incremento de la partida 25200 “Estudios e Investigaciones” por Bs102.700.- (CIENTO DOS mil novecientos 00/100 BOLIVIANOS) a favor del Centro de Promoción Bolivia - CEPROBOL, dependiente del Ministerio de Relaciones Exteriores y Cultos, utilizando recursos de las fuentes 41 - TGN y 20 - Recursos Específicos, a fin de contratar personal técnico de línea que permita alcanzar las metas y objetivos institucionales, de acuerdo al Anexo adjunto y de conformidad al Artículo 8 del Decreto Supremo Nº 27327 de 31 de enero de 2004.
