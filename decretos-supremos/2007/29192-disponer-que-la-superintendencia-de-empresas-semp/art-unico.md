@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El presente Decreto Supremo tiene por objeto disponer que la Superintendencia de Empresas - SEMP, suspenda temporalmente la admisión de solicitudes de aquellas empresas dispuestas a acogerse al Procedimiento de Reestructuración Voluntaria, en el marco de la Ley Nº 2495 de 4 de agosto de 2003, de Reestructuración Voluntaria, hasta que la SEMP conozca los resultados de la Evaluación Externa del Programa de Reestructuración Voluntaria, recomiende la continuidad del programa y establezca modificaciones a la normativa vigente.
