@@ -1,0 +1,11 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que el Proyecto “Programa Vial la 'Y' de Integración”, tiene como objetivo principal mejorar e incrementar la infraestructura vial nacional, a fin de promocionar e incentivar la integración física nacional e internacional, en el marco de la estrategia de Desarrollo Económico y Social, elaborada por el Gobierno Nacional.
+- Que en este programa se destacan los siguientes objetivos específicos: i) Progreso social de las comunidades que conforman la Mancomunidad de Municipios (Cochabamba, Chuquisaca y Santa Cruz), catorce municipios en total con aproximadamente dos millones de habitantes, ii) Impulsar la economía nacional, reduciendo costos de transporte, incentivando la producción de cemento hacia Santa Cruz y el consumo interno de productos, iii) Reducir la vulnerabilidad del Corredor Este - Oeste, al distribuir el tráfico entre Cochabamba y Santa Cruz, iv) Constituir una alternativa, junto a las carreteras antigua y nueva que unen las ciudades de Cochabamba y Santa Cruz de la Sierra, de parte del llamado Corredor Bioceánico que unirá los puertos del Atlántico y del Pacífico, permitiendo que en el futuro, países como Brasil, Perú y Chile, tengan acceso rápido a los puertos de los océanos sobre los cuales no tienen costas, v) Cerrar el circuito turístico con eje en la ciudad de Sucre, Chuquisaca, vi) Contribuir a romper el aislamiento y marginación social y económica en que se encuentran la mayoría de las provincias de los Departamentos por donde atraviesa la carretera.
+- Que el Proyecto “Programa Vial la 'Y' de Integración” está ubicado sobre las rutas F - 23 y F - 5 de la Red Vial Fundamental, la cual conecta las capitales de los Departamentos de Cochabamba, Chuquisaca y Santa Cruz. En su recorrido, atraviesa las Provincias Punata, Araní, Mizque y Campero del Departamento de Cochabamba y Caballero del Departamento de Santa Cruz.
+- Que la Corporación Andina de Fomento - CAF, ha acordado conceder a la República de Bolivia un crédito de hasta $us70.000.000.- (SETENTA MILLONES 00/100 DÓLARES ESTADOUNIDENSES), destinados a apoyar el financiamiento del citado proyecto.
+- Que es preciso autorizar la suscripción del respectivo Contrato de Préstamo con la CAF, a objeto de materializar el financiamiento.
+EN CONSEJO DE MINISTROS,
+DECRETA:
