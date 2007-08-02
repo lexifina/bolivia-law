@@ -1,0 +1,4 @@
+# Artículo transitorio 8
+Artículo transitorio 8°.- (Subsanación de datos de títulos ejecutoriales) I. Se procederá a la subsanación de Títulos Ejecutoriales otorgados a favor de Tierras Comunitarias de Origen que en su denominación no tenga concordancia plena con las personalidades jurídicas correspondientes a los pueblos indígenas u originarios objeto de saneamiento.
+I. La rectificación de datos en Títulos Ejecutoriales, por causas sobrevivientes a los procedimientos de saneamiento y distribución de tierras, únicamente serán ejecutadas y cumplidas por el Instituto Nacional de Reforma Agraria, cuando se funde en disposiciones de autoridades competentes.
+II. Para el trámite administrativo de sustanciación de los casos descritos precedentemente se regulará mediante norma internas del Instituto Nacional de Reforma Agraria.

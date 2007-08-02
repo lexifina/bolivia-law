@@ -1,0 +1,2 @@
+# Artículo final 12
+Artículo final 12°.- (Capacidad jurídica de comunidades, pueblos y colonizadores) En los procesos agrarios se reconoce y garantiza la personalidad jurídica de las comunidades campesinas, indígenas, pueblos originarios y colonizadores, quienes están facultados para adquirir derechos y contraer obligaciones en todo el territorio nacional, con arreglo a las disposiciones vigentes.

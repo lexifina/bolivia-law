@@ -1,0 +1,2 @@
+# Artículo final 18
+Artículo final 18°.- (Contribución económica de las municipalidades y prefecturas) Los Gobiernos Municipales y las Prefecturas de los departamentos, en el marco de sus jurisdicciones y competencias, y en concordancia con los principios rectores y atribuciones, podrán contribuir técnica y económicamente en la ejecución de procesos de saneamiento y consolidación de los programas de asentamientos humanos, aprobados por el Ministerio de Desarrollo Rural, Agropecuario y Medio Ambiente.

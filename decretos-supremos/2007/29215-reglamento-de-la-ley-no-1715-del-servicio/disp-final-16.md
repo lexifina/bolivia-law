@@ -1,0 +1,2 @@
+# Artículo final 16
+Artículo final 16°.- (Relaciones laborales en propiedades agrarias) No se admite ninguna prestación de servicios personales, gratuitos o compensatorios en propiedades agrarias y se establece el sistema de salario, en todos los contratos individuales o colectivos, como norma de remuneración irrenunciable. El Estado tutelará las condiciones contractuales de las relaciones laborales en el ámbito agrario, forestal y ganadero.

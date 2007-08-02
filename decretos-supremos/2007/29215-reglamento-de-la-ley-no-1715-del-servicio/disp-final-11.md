@@ -1,0 +1,4 @@
+# Artículo final 11
+Artículo final 11°.- (Entrega y retención de títulos ejecutoriales) I. El Instituto Nacional de Reforma Agraria, a solicitud de parte, entregará los Títulos Ejecutoriales emitidos con anterioridad a la vigencia de la Ley Nº 1715 que cursen en su poder, cuando su objeto no se encuentre en áreas de saneamiento determinadas, sin que la entrega impida su posterior saneamiento.
+I. El Instituto Nacional de Reforma Agraria, retendrá a los efectos de la ejecución del saneamiento los Títulos Ejecutoriales emitidos con anterioridad a la vigencia de la Ley Nº 1715, que cursen en su poder, cuando su objeto se encuentre en áreas de saneamiento determinadas.
+II. El Instituto Nacional de Reforma Agraria, podrá determinar como área de Saneamiento Simple (SAN – SIM) de oficio la superficie consignada en Títulos Ejecutoriales emitidos con anterioridad a la vigencia de la Ley Nº 1715, que cursen en su poder.

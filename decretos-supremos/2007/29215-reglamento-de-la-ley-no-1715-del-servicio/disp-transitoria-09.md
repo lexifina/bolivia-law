@@ -1,0 +1,2 @@
+# Artículo transitorio 9
+Artículo transitorio 9°.- (Tierras fiscales emergentes de procedimientos de saneamiento en curso) Para los fines previstos en la Disposición Transitoria Décimo Primera de la Ley Nº 3545, las tierras fiscales identificadas o por identificar en los procedimientos de saneamiento en curso, comprenden todas aquellas las que se encuentren en las áreas con resolución determinativa de área en cualesquiera de sus modalidades, a la fecha de vigencia de la normativa citada.

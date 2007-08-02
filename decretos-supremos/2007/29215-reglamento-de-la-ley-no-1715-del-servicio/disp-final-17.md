@@ -1,0 +1,2 @@
+# Artículo final 17
+Artículo final 17°.- (Creación de registro marcas, señales y carimbos) Se establece el registro obligatorio de marca, señales y carimbos de ganado, de altas y bajas del hato ganadero cada primer trimestre anual, a cargo del SENASAG y bajo tuición del Ministerio de Desarrollo Agropecuario Rural y Medio Ambiente. Su funcionamiento e implementación será regulado mediante resolución ministerial.
