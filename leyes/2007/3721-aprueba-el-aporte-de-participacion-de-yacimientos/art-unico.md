@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba el aporte de participación de Yacimientos Petrolíferos Fiscales Bolivianos - YPFB en la sociedad “YPFB - PETROANDINA S.A.M.” mismo que alcanza a Bs. 480.000.- (Cuatrocientos Ochenta Mil 00/100 Bolivianos), monto suscrito y pagado conforme a lo dispuesto en el Artículo 430° del Código de Comercio. Este aporte proviene de los recursos propios de Yacimientos Petrolíferos Fiscales Bolivianos.
