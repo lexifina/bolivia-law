@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atribución 5' de la Constitución Política del Estado, apruebase el Contrato de Préstamo Nº 1833/SF-BO, suscrito entre la República de Bolivia y el Banco Interamericano de Desarrollo - BID, el 11 de abril de 2007, en la ciudad de La Paz - Bolivia, por la suma de hasta $us 120.000.000.-(Ciento Veinte Millones 00/100 de Mares Americanos), destinados a financiar el Pro grama de Mejoramiento del Tramo Santa Bárbara - Rurrenabaque, del Corredor Norte.
