@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atribución 5a, de la Constitución Política del Estado, apruébase el Convenio de Préstamo Nº 1743/SF-BO, suscri to entre la República de Bolivia y el Banco Interamericano de Desarrollo - BID, el 23 de noviembre de 2006, en la ciudad de La Paz, por la suma de hasta $us. 15.000.000.-(Quince Millones 00/100 Dólares Americanos), destinados a financiar el Programa de Consolidación de Reformas en el Área de Ingresos Públicos.
