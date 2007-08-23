@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Planificación del Desarrollo la inscripción de recursos de crédito externo por organismo financiador Fondo Nórdico para el Desarrollo NFD N° 160 refrendado por Ley Nº 1693 de 2 de julio de 1996, para incrementar la partida 46200 “Estudios y Proyectos para Inversión para Construcciones de Bienes de Dominio Público” por Bs10.980.- (DIEZ mil novecientos OCHENTA 00/100 BOLIVIANOS), a fin de concluir las actividades de cierre del Proyecto Preservación del Medio Ambiente, Industria y Minería - PMAIM.
