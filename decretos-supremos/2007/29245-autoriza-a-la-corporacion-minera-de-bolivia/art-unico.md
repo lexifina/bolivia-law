@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Corporación Minera de Bolivia - COMIBOL adquirir bajo la modalidad de excepción los equipos y maquinaria necesarios, para la implementación del Proyecto Hidrometalúrgico del Centro Minero Coro Coro que no formen parte de los considerados en el contrato de “Llave en Mano” autorizado mediante Resolución N° 3656/2007 de 21 de agosto de 2007, cumpliendo estrictamente las disposiciones legales que rigen la materia.
