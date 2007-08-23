@@ -1,0 +1,2 @@
+# Artículo final único
+Artículo final Único.- Se modifican los Parágrafos I y I. del Artículo 4 del Decreto Supremo Nº 28899 de 26 de octubre de 2006, pasando la Unidad Ejecutora para la gestión y entrega del Bono “Juancito Pinto” a depender del Ministerio de Educación y Culturas, transfiriéndose a esa cartera de Estado las funciones y competencias que inicialmente fueron asignadas al Ministerio de Planificación del Desarrollo.
