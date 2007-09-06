@@ -1,0 +1,20 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que el Parágrafo VI del Artículo 17 de la Ley Nº 3058 de 17 de mayo 2005, de Hidrocarburos, en el marco de la Ejecución de la Política de los Hidrocarburos, establece que la importación de hidrocarburos será realizada por Yacimientos Petrolíferos Fiscales Bolivianos - YPFB, por sí o por contratos celebrados con personas individuales o colectivas, públicas o privadas, o asociados con ellas, sujeto a reglamentación.
+- Que el Artículo 20 de la Ley Nº 3058 de 17 de mayo 2005, de Hidrocarburos, dispone que el Ministerio de Hidrocarburos es la autoridad competente que elabora, promueve y supervisa las políticas estatales en materia de hidrocarburos.
+- Que el inciso d) del Artículo 25 de la Ley Nº 3058 de 17 de mayo 2005, de Hidrocarburos, faculta a la Superintendencia de Hidrocarburos a autorizar la importación de hidrocarburos.
+- Que debido a factores externos, como la subida del precio del petróleo y sus derivados, entre ellos el diesel oil, la reducción de la producción mundial, la especulación, la necesidad de abastecimiento, las condiciones de entrega y otros, YPFB debe adquirir este producto de países con los cuales la República de Bolivia no tiene suscritos convenios ni acuerdos de exención del Gravamen Arancelario.
+- Que mediante Decreto Supremo Nº 25885 de 29 de agosto de 2000 y Decreto Supremo Nº 25893 de 8 de septiembre de 2000, se autorizó al Ministerio de Hacienda a emitir Notas de Crédito Fiscal Negociables a favor de las empresas importadoras de diesel oil que cumplan con los requisitos establecidos en dichas disposiciones.
+- Que el Artículo 26 de la Ley Nº 1990 de 28 de julio de 1999, General de Aduanas y el Artículo 7 del Código Tributario Boliviano aprobado por la Ley Nº 2492 de 2 de agosto de 2003, facultan al Poder Ejecutivo establecer la alícuota del Gravamen Arancelario, así como los derechos que correspondan en dicha materia.
+- Que mediante Decreto Supremo Nº 27738 de 22 de septiembre de 2004 se autorizó al Ministerio de Hacienda emitir Notas de Crédito Fiscal con cargo al Presupuesto General de la Nación, a favor de todas aquellas empresas importadoras de Diesel Oil, cuyas importaciones de diesel oil sean alcanzadas por el Gravamen Arancelario, por el monto de dicho tributo efectivamente pagado.
+- Que la Decisión 669 de la Comunidad Andina de Naciones establece que a partir de la entrada en vigencia de esta decisión y hasta el 31 de enero del 2008, los países miembros no estarán obligados a aplicar las Decisiones 370, 371 y 465.
+- Que es función del Gobierno Nacional precautelar el normal abastecimiento en el país, tanto de la producción nacional así como de la importación de hidrocarburos líquidos, por lo que el corresponde establecer los mecanismos necesarios.
+- Que la normativa para la certificación y emisión de Notas de Crédito Fiscal está en función a las empresas privadas importadoras de hidrocarburos líquidos, las cuales ya no realizan esta operación.
+- Que por tal motivo, es preciso actualizar y perfeccionar las medidas necesarias para que la certificación por parte del Ministerio de Hidrocarburos y Energía y la emisión de las mismas por parte del Ministerio de Hacienda estén en función a YPFB, como único importador de Diesel Oil.
+- Que acorde con el proceso de nacionalización y en aplicación del principio de facilitación del comercio, es necesario facultar a la Aduana Nacional de Bolivia aprobar un Reglamento de Importación de Hidrocarburos aplicable a las importaciones a cargo de YPFB.
+- Que además de lo señalado en el Párrafo anterior, se debe establecer plazos más amplios para la presentación de trámites por concepto de la Importación de diesel oil ante las instituciones involucradas, para la emisión de Notas de Crédito Fiscal a su favor.
+- Que el Gobierno Nacional, en el marco de su política económica y social, considera necesario contar con un instrumento que permita una solución integral a los problemas señalados, los cuales se relacionan a un normal abastecimiento de Diesel Oil, siendo necesaria la emisión de esta norma.
+EN CONSEJO DE MINISTROS,
+DECRETA:
