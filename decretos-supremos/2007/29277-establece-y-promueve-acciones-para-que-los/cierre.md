@@ -1,0 +1,4 @@
+# Cierre
+Los Señores Ministros de Estado, en los Despachos de Relaciones Exteriores y Cultos, Gobiemo. Hacienda. y el Presidente de la Corte Nacional Electoral, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobiemo de la ciudad de La Paz, a los trece días del mes de septiembre del año dos mil siete.
+FDO. EVO MORALES AYMA, Juan Ramón Quintana Taborga MINISTRO DE LA PRESIDENCIA E INTERINO DE GOBIERNO, Walker San Miguel Rodriguez MINISTRO DE DEFENSA NAL. E INTERINO DE RELACIONES EXTERIORES Y CULTOS. Gabriel Loza Telleria, Luis Alberto Arce Catacora, Celinda Sosa Lunda, José Kinn Franco MINISTRO DE OO.PP. SERVICIOS Y VIVIENDA É INTERINO DEL AGUA, Susana Rivero Guzmán, Carlos Villegas Quiroga, Luis Alberto Echazú Alvarado, Walter Dclgadillo Terceros MINISTRO DE TRABAJO E INTERINO DE JUSTICIA, María Magdalena Cajias de la Vega, Nila Heredia Miranda.
