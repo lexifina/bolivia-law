@@ -1,0 +1,4 @@
+# Cierre
+El Señor Ministro de Estado, en el Despacho de la Presidencia, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los trece días del mes de septiembre del año dos mil Siete.
+FDO. EVO MORALES AYMA, Juan Ramón Quintana Taborga MINISTRO DE LA PRESIDENCIA E INTERINO DE GOBIERNO, Walker San Miguel Rodríguez MINISTRO DE DEFENSA NAL. E INTERINO DE RELACIONES EXTERIORES Y CULTOS, Gabriel ÍJO78 Tellería. Luis Alberto Arce Catacora. Celinda Sosa Lunda, José Kinn Franco MINISTRO DE OO.PP. SERVICIOS Y VIVIENDA E INTERINO DEL AGUA, Susana Rivero Guzmán, Carlos Villegas Quiroga, Luis Alberto Echazú Alvarado, Walter Delgadillo Terceros MINISTRO DE TRABAJO E INTERINO DE JUSTICIA, Maria Magdalena Catias de la Vega, Nila Heredia Miranda.
