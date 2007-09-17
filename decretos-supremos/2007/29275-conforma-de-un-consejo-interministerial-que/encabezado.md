@@ -1,0 +1,16 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que mediante Ley Nº 3506 de 27 de octubre de 2006, se dispuso la liquidación del Servicio Nacional de Caminos.
+- Que mediante Ley Nº 3507 de 27 de octubre de 2006, se creó la Administradora Boliviana de Carreteras, encargada de la planificación y gestión de la Red Vial Fundamental en el marco del fortalecimiento del proceso de descentralización.
+- Que medianto Decreto Supremo Nº 28947 de 25 de noviembre de 2006, se reglamentó la Ley Nº 3507, facultando a dicha entidad a realizar todas las actividades administrativas, técnicas, económicas y legales para el pleno cumplimiento de su misión institucional.
+- Que mediante bey N° 2491 de 18 de julio de 2003 se autorizó al Poder Ejecutivo a establecer las condiciones para la ampliación de un contrato de Préstamo con la República Federativa de Brasil para el financiamiento de los Proyectos de Construcción y Pavimentación del tramo Santa Bárbara — Camargo — Cucho Ingenio de la carretera Tarija — Potosí y la construcción y pavimentación del tramo Bella Vista — Vitichi de la carretera Potosí — Villazón.
+- Que los Decretos Supremos Nº 27260 y Nº 27261 de 28 de noviembre de 2003, autorizaron al Ministerio de Hacienda a la ampliación del Convenio de Crédito PROEX con la República Federativa de Brasil, y al ex Servicio Nacional de Caminos a la ampliación del Contrato de Obra con la Contratista Queiroz Galvao.
+- Que el ex Servicio Nacional de Caminos suscribió en fecha 18 de noviembre de 2003 el contrato ampliatorio de la obra “La Mamora — Emborozu” para ejecutar las obras del Proyecto “ConStrucción del Tramo vial Cuchu Ingenio — Santa Bárbara y Bella Vista — Cotagaita” con la Empresa Constructora Queiroz Galvao, contrato que ha sido subrogado por la Administradora Boliviana de Carreteras.
+- Que de acuerdo a informes técnicos y legales elaborados por la Administradora Boliviana de Carreteras, la empresa contratista Queiroz Galvao habría incurrido en graves irregularidades e incumplimiento de oontrato, por lo que la Administradora Boliviana de Carreteras determinó asumir acciones tendientes a precautelar los intereses del Estado, CONSIDERANDO que el avance físico a la fecha es inferior al programado y que existe un alto porcentaje de trabajos defectuosos.
+- Que en el marco descrito la ABC procedió a la resolución del contrato suscrito con al empresa Queiroz Galvao situación que pone en riesgo la ejecución del proyecto “ConstrucCión del Tramo vial Cuchu lngenio — Santa Barbara y Bella Vista — Cotagaita” y genera peligro de inestabilidad social y afecta el desarrollo de las actividades económicas del pais, puesto que el proyecto carretero involucra a los Departamentos de Tarija, Potosí y Chuquisaca.
+- Que la defensa y resguardo del patrimonio nacional; así como la lucha frontal contra la corrupción, constituyen políticas centrales del Gobierno Nacional.
+- Que de conformidad con lo dispuesto por el Articulo 37 del Decreto Supremo Nº 2863l de 8 de marzo de 2006, Reglamento a la Ley de Organización del Poder Ejecutivo, los Ministros de Estado podrán constituir consejos interministeriales para coordinar y concertar asuntos de competencia concurrente o de responsabilidad compartida.
+EN CONSEJO DE MINISTROS,
+DECRETA:
