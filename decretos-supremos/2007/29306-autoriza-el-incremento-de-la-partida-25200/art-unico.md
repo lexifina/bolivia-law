@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza el incremento de la partida 25200 “Estudios e Investigaciones” por Bs85.412.- (OCHENTA Y CINCO mil CUATROCIENTOS doce 00/100 BOLIVIANOS) en el presupuesto de la Agencia para el Desarrollo de la Sociedad de la Información en Bolivia - ADSIB, afectando partidas de los grupos 20000 y 30000, para contratar consultorías de apoyo a las actividades de la ADSIB, de acuerdo al Anexo adjunto y de conformidad al Artículo 8 del Decreto Supremo Nº 27327 de 31 de enero de 2004.
