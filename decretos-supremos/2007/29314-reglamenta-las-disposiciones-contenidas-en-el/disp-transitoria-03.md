@@ -1,0 +1,2 @@
+# Artículo transitorio 3
+Artículo transitorio 3°.- La realización de reuniones del Directorio del FRF o la designación de sus síndicos, bajo ninguna circunstancia constituirá un obstáculo o demora, para la realización por parte del BCB de los débitos de los aportes de las entidades de intermediación financiera y los abonos a la cuenta del FRF, conforme lo dispuesto en la Ley Nº 1488, modificada por la Ley Nº 2297 y la Ley Nº 3076.

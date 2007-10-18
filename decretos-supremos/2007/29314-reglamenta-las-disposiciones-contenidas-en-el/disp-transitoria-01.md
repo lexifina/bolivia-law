@@ -1,0 +1,2 @@
+# Artículo transitorio 1
+Artículo transitorio 1°.- El plazo para la designación y acreditación de los primeros síndicos titulares y suplentes del FRF, no excederá el término de treinta (30) días calendario a partir de la publicación del presente Decreto Supremo. La designación y acreditación de los síndicos siguientes, deberá realizarse con anticipación de al menos diez (10) días del vencimiento del mandato de los síndicos salientes, cumpliendo el mismo procedimiento previsto en el Artículo 11 del presente Decreto Supremo.
