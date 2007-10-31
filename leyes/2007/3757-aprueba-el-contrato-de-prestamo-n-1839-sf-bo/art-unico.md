@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atribución 5°, de la Cons titución Política del Estado, apruebase el Contrato de Préstamo Nº 1839/SF-BO, suscri to entre la república de Bolivia y el Banco Interamericano de Desarrollo (BID) el 16 de mayo de 2007, en la ciudad de La Paz, Bolivia, por la suma de hasta $us. 10.000.000.- (DIEZ MILLONES 00/100 DOLARES AMERICANOS), destinados a financiar el Apoyo al Programa de Protección Social y Desarrollo Integral Comunitario: Comunidades en Acción y Comunidades Recíprocas.
