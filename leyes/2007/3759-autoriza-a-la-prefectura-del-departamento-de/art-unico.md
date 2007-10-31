@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atribución 7ª, de la Constitución Política del Estado, se autoriza a la Prefectura del Departamento de Pando a transferir, a título gratuito, el terreno de la ex Petty Ray, ubicado en la avenida 9 de Febrero, de la ciudad de Cobija y con una extensión superficial de 12.503,90 m2, a favor del Gobierno Municipal de Cobija, cuya administración estará sujeta a lo que establece el Decreto Supremo Nº 27328, de 28 de julio de 2005.
