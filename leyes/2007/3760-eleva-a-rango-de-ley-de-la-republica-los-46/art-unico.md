@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atribución 12ª, de la Constitución Política del Estado, se elevan a rango de Ley de la República los 46 artículos de la Declaración de las Naciones Unidas sobre los derechos humanos de los pueblos indígenas, aprobada en la 62ª Sesión de la Asamblea General de la Organiza ción de las Naciones Unidas (ONU), realizada en Nueva York el 13 de septiembre de 2007.
