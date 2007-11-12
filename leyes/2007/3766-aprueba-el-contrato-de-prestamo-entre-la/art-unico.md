@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a lo establecido por el Artículo 59, atribución 5ª, de la Constitución Política del Estado, apruébese el Contrato de Préstamo entre la República de Bolivia y la Corporación Andina de Fomento (CAF), por la suma de hasta $us. 70.000:000.- (Setenta Millones 00/100 Dólares Americanos), destinados a financiar el Proyecto “Programa Vial la Y de Integración”.
