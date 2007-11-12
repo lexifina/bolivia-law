@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59, atribución de la Cons titución Política del Estado, se aprueba el Contrato de Préstamo entre la República de Bolivia y la Corporación Andina de Fomento (CAF), por la suma de hasta $us. 21.000.000.- (Veintiún Millones 00/100 Dólares Americanos), destinados a financiar el Proyecto “Rehabilitación de la Carretera La Guardia-Comarapa”.
