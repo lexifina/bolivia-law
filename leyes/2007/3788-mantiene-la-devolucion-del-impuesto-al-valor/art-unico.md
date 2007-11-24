@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se mantiene la devolución del Impuesto al Valor Agregado, del Impuesto a los Consumos Específicos y del Gravamen Arancelario, a las exportaciones de productos primarios de hidrocarburos, minerales concentrados, minerales no industrializados, productos derivados de hidrocarburos, productos industrializados de minera-les. Se comprende en esta norma a 1ós productos. no industrializados e industrializados de madera. Quedan derogadas todas las disposiciones contrarias a la presente Ley.
