@@ -1,0 +1,15 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que el Decreto Supremo Nº 27327 de 31 de enero de 2004, establece el marco de austeridad racionalizando el gasto de las entidades públicas comprendidas en el Artículo 3 de la Ley Nº 1178 de 20 de julio de 1990, de Administración y Control Gubernamentales.
+- Que el Parágrafo IV del Artículo 17 del Decreto Supremo Nº 27327, dispone que todo remanente de vehículos cuya compra haya sido financiada con recursos del Tesoro General de la Nación - TGN, debe ser transferido al Servicio Nacional de Patrimonio del Estado - SENAPE, los demás deberán ser asignados para uso operativo de entidades públicas de salud y de seguridad ciudadana o rematados. Por otra parte, el Artículo 21 dispone que la compra o nuevos alquileres de bienes inmuebles para funcionamiento de las entidades del sector público, solo será posible en casos de extrema necesidad, previo informe técnico del SENAPE, que acredite la inexistencia de un bien inmueble para ser asignado.
+- Que el Artículo 20 del Decreto Supremo Nº 27327, prohíbe a las entidades públicas la compra o alquiler de vehículos.
+- Que el Decreto Supremo Nº 28565 de 22 de diciembre de 2005, establece los principios de organización y funcionamiento del SENAPE, estableciendo que su misión institucional es la de efectuar el registro de los bienes del Estado y promover el saneamiento y la valoración de los mismos. Asimismo, disponer de los bienes recibidos de otras instituciones, administrar el activo exigible de las entidades disueltas o en proceso de liquidación y concluir los procesos de liquidación de ex entidades estatales y entes gestores de la seguridad social.
+- Que el Artículo 167 del Decreto Supremo Nº 29190 de 11 de julio de 2007, Normas Básicas del Sistema de Administración de Bienes y Servicios, dispone que la enajenación es la transferencia definitiva del derecho propietario de un bien a otra persona natural o jurídica.
+- Que el Artículo 170 del Decreto Supremo Nº 29190, establece que las formas de enajenación podrán ser a título gratuito u oneroso, bien sea mediante transferencia onerosa o gratuita entre entidades públicas, donación o remate.
+- Que los vehículos de propiedad del Estado, no necesariamente fueron adquiridos con recursos del TGN, ya que muchos de ellos provienen de donaciones y de proyectos concluidos.
+- Que es necesario establecer la modalidad de disposición de los vehículos revertidos al Estado Boliviano por efecto del presente Decreto Supremo, en base a la normativa existente, para lo cual se efectúan modificaciones al Decreto Supremo Nº 27327, en el marco del principio de austeridad cuyo objetivo es evitar gastos superfluos y dispendiosos además de hacer uso racional y adecuada disposición de todos los bienes, servicios y recursos económicos del Estado.
+- Que en reunión del Consejo Nacional de Política Económica y Social - CONAPES, de 29 de noviembre de 2007, se determinó aprobar el presente Decreto Supremo, a solicitud del Ministerio de Hacienda.
+EN CONSEJO DE MINISTROS,
+DECRETA:
