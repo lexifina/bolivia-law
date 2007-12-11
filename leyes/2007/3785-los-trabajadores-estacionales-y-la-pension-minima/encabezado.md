@@ -1,0 +1,7 @@
+# Encabezado
+LEY DE 23 DE NOVIEMBRE DE 2007
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+Por cuanto, el Honorable Congreso Nacional, ha sancionado la siguiente Ley:
+EL HONORABLE CONGRESO NACIONAL,
+DECRETA:
