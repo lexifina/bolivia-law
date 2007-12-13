@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Empresa Tarijeña del Gas - EMTAGAS, efectuar la modificación presupuestaria intrainstitucional, incrementando la partida 25200 “Estudios e Investigaciones” por Bs35.000.- (TREINTA Y CINCO mil 00/100 BOLIVIANOS), afectando la partida 85100 “Tasas”, para la ejecución de la Auditoria Externa de los registros y Estados Financieros de la gestión 2006, de acuerdo al Anexo adjunto y de conformidad al Artículo 8 del Decreto Supremo Nº 27327 de 31 de enero de 2004.
