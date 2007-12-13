@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio del Agua, incrementar la partida 46200 “Estudios y Proyectos para Inversión para Construcciones de Bienes de Dominio Público” por Bs63.130.- (SESENTA Y TRES mil CIENTO TREINTA 00/100 BOLIVIANOS) en el presupuesto del Programa de Saneamiento Básico para Pequeños Municipios - PROAGUAS, a través del traspaso intrainstitucional que afecta su partida 22100 “Pasajes”, para financiar consultorías del PROAGUAS, de acuerdo al Anexo adjunto y de conformidad al Artículo 8 del Decreto Supremo Nº 27327 de 31 de enero de 2004.
