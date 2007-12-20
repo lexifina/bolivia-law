@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. En tanto el Poder Ejecutivo apruebe la reglamentación de la Ley Nº 3787 de 24 de noviembre de 2007, la liquidación y pago de la Regalía Minera, se efectuará en base al procedimiento establecido para la cancelación del anticipo del Impuesto sobre las Utilidades de las Empresas - IUE determinado en el Artículo 19 del Decreto Supremo Nº 24780 de 31 de julio de 1997, facultándose al Servicio de Impuestos Nacionales a realizar el cobro de la mencionada Regalía.
+II. El producto de la recaudación obtenida por concepto de Regalía Minera será distribuido en forma automática mediante la Red Bancaria autorizada, de acuerdo a lo dispuesto por el Artículo 100 de la Ley Nº 3787, debiendo ser abonado a las cuentas de las Prefecturas y Municipios productores respectivamente.
