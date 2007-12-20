@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Instituto Nacional de Reforma Agraria - INRA, incrementar la partida 25200 “Estudios e Investigaciones”, por un monto de Bs41.089.- (CUARENTA Y UN mil OCHENTA Y NUEVE 00/100 BOLIVIANOS), a través del traspaso intrainstitucional que afecta la partida 43100 “Equipo de Oficina y Muebles”, para el Programa “Fortalecimiento Institucional para el Saneamiento de Tierras de Producción Forestal - BOLFOR”, de acuerdo al Anexo adjunto y de conformidad al Artículo 8 del Decreto Supremo Nº 27327 de 31 de enero de 2004.
