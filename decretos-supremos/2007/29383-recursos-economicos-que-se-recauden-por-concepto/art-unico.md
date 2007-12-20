@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Los recursos económicos que se recauden por concepto de multas, atrasos y otras sanciones disciplinarias, depositados en el Fondo Social a favor de los trabajadores de las instituciones públicas, que se hallan a cargo de las Direcciones Administrativas de cada entidad, para la entrega de presentes y/o regalos de fin de año, sólo podrán ser destinados a la adquisición de bienes y servicios de industria nacional.
