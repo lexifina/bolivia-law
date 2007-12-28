@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Corporación Minera de Bolivia - COMIBOL, incrementar la partida 25200 “Estudios e Investigaciones” por Bs4.090.500.- (CUATRO MILLONES NOVENTA mil QUINIENTOS 00/100 BOLIVIANOS), para la cancelación de consultorías, a través del traspaso intrainstitucional que afecta la partida de gasto 57100 “Incremento de Caja y Bancos”, de conformidad al Artículo 8 del Decreto Supremo Nº 27327 de 31 de enero de 2004 y de acuerdo al Anexo adjunto.
