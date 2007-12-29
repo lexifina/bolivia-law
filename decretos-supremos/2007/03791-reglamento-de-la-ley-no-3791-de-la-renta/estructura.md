@@ -1,0 +1,10 @@
+# Estructura
+Capítulo I: Fondo de Renta Universal de Vejez  [Artículo 2]
+Capítulo II: De las inversiones  [Artículo 6]
+Capítulo II: Renta Dignidad  [Artículo 11]
+Capítulo III: Gastos Funerales  [Artículo 21]
+Capítulo IV: Base de datos beneficiarios de la Renta Universal de Vejez, Renta Dignidad y Gastos Funerales (BDRD)  [Artículo 26]
+Capítulo V: De las obligaciones y sanciones  [Artículo 30]
+Capítulo VI: Pago de BONOSOL y Gastos Funerarios  [Artículo 35]
+Capítulo VII: Disposiciones transitorias  [Artículo transitorio único]
+Capítulo VIII: Disposiciones finales  [Artículo final 1]

@@ -1,0 +1,2 @@
+# Artículo transitorio único
+Artículo transitorio Único.- (Depositos correspondientes al mes de enero de 2008) Con el objeto de realizar el pago de la Renta Universal de Vejez (Renta Dignidad) correspondiente al mes de enero de 2008, el Ministerio de Hacienda podrá efectuar transferencias directas a las cuentas de las entidades gestoras de la administración y pago de la Renta Dignidad y Gastos Funerales a ser contratadas por la Entidad encargada de la Regulación.

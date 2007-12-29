@@ -1,0 +1,2 @@
+# Artículo final 1
+Artículo final 1°.- (Comisión de las administradoras de fondos de pensiones) La comisión máxima que cada una de las Administradoras de Fondos de Pensiones podrán cobrar por el servicio que presta dentro de los alcances del Decreto Supremo Nº 28926 de 15 de noviembre de 2006 y durante el período establecido en el mismo, será de cero punto ochenta y cinco por ciento (0.85 %) sobre el monto de primas recaudadas y acreditadas.
