@@ -1,0 +1,12 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que, como es de conocimiento público, se produjeron en Sucre actos violentos de oposición a las deliberaciones de la Asamblea Constituyente, impidiendo su desarrollo normal, propugnando la introducción de temas sin rango constitucional, con la finalidad de entrabar definitivamente esta institución democrática, atentando contra la decisión popular mayoritaria expresada en las urnas de llevar adelante la Asamblea Constituyente, para que redacte una nueva Constitución Política del estado acorde con el cambio histórico que vive el País.
+- Que, las principales autoridades Municipales de la ciudad de Sucre, instigaron públicamente a provocar los actos vandálicos, utilizando inclusive vehículos oficiales del Gobierno Municipal y obligando a funcionarios municipales a realizar esta actividades.
+- Que, a partir del mes de agosto del presente se produjo un constante y reiterado cerco y asedio al Teatro “Gran Mariscal Sucre”, lugar donde sesionaba la Asamblea y, con actos de racismo, intolerancia y violencia se impidieron las sesiones, por lo que la Directiva de la Asamblea Constituyente determinó convocar a sesionar en el “Liceo Militar Edmundo Andrade”, ubicado en La Glorieta de la ciudad de Sucre y solicitó al Poder Ejecutivo brinde las garantías necesarias para su funcionamiento.
+- Que, el Gobierno Nacional dispuso el operativo de seguridad necesario a cargo de la Policía Nacional, en aplicación de la disposición final segunda de la Ley Nº 3728 de 4 de agosto de 2007, resguardando el lugar determinado para las sesiones, a fin de garantizar el desarrollo de las mismas y la seguridad de los Constituyentes, durante los días 23, 24 y 25 de noviembre del presente año.
+- Que, por cumplir el rol que el atribuye la Constitución Política del estado, la Policía Nacional fue objeto de cobardes y delictivas agresiones, habiéndose tomado por grupos vandálicos todas sus dependencias en la ciudad de Sucre, siendo objeto de saqueos, quema y destrozo de activos, movilidades y documentación lo que obligó al repliegue temporal de todos sus efectivos en resguardo de su integridad física.
+- Que, es necesario disponer la reparación de esos daños que la Institución Policial sufrió como resultado de determinaciones de autoridades locales que indujeron a la violencia y el vandalismo, por lo que es necesario dictar la normativa correspondiente.
+EN CONSEJO DE MINISTROS,
+DECRETA:
