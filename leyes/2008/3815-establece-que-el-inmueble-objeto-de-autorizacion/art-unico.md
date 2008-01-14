@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atribución 1º, de la Consti tución Política del Estado, se establece que el inmueble objeto de autorización de trans ferencia señalado en el artículo 1 de la Ley Nº 1389, de 9 de diciembre de 1992, está ubicado en la avenida Pedro Arraya de la ciudad de Tupiza, cuyas colindancias son: al Norte, con la calle 9 de abril; al Sur, con la calle Suipacha; al Este, con la avenida Ba rrientos; y al Oeste con la avenida Pedro Arraya.
