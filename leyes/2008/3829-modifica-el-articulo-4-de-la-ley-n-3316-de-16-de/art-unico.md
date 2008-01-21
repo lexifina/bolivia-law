@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- Se modifica el Artículo 4° de la Ley Nº 3316 de 16 de diciembre de 2005, en los siguientes términos:
+“Artículo 4º (De la Definición) El Puerto Seco es un espacio territorial del De partamento de Oruro como polo de desarrollo con instalaciones e infraestructura necesarias para el acopio, manipuleo, distribución y selección de mercaderías y bienes de importación, exportación, en tránsito e internación temporal para su transporte a su destino final en contenedores y otros elementos de transporte y embalaje de acuerdo a normas nacionales e internacionales en actual vigencia. Realiza comercio nacional e internacional, servicios de transporte de nexo bi oceánico y otras actividades propias de su naturaleza y esencia.”
