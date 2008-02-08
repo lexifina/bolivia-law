@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Relaciones Exteriores y Cultos y/o al Ministerio de Planificación del Desarrollo, según corresponda, la suscripción de Convenios de Donación considerando las características establecidas en la normativa vigente de los organismos multilaterales, agencias de cooperación y/o gobiernos para las donaciones que otorgan correspondientes a su gestión fiscal 2007.
