@@ -1,0 +1,4 @@
+# Cierre
+Los Señores Ministros de Estado, en los Despachos de Planificación del Desarrollo; Producción y Microempresa; y de Desarrollo Rural, Agropecuario y Medio Ambiente, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los trece días del mes de febrero del año dos mil ocho.
+Fdo. EVO MORALES AYMA, David Choquehuanca Céspedes, Juan Ramón Quintana Taborga, Alfredo Rada Vélez, Walker San Miguel Rodríguez, Celima Torrico Rojas, Graciela Toro Ibáñez, Walter Valda Rivera, Oscar Coca Antezana MINISTRO DE OBRAS PÚBLICAS, SERVICIOS Y VIVIENDA É INTERINO DE HIDROCARBUROS Y ENERGÍA Y PRODUCCIÓN Y MICROEMPRESA, Susana Rivero Guzmán MINISTRA DE DESARROLLO RURAL AGROPECUARIO Y MEDIO AMBIENTE E INTERINA DE HACIENDA, Luis Alberto Echazú Alvarado, Walter J. Delgadillo Terceros, Maria Magdalena Cajias de la Vega, Walter Selum Rivero.
