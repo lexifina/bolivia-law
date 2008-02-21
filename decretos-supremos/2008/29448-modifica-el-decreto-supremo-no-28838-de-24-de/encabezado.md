@@ -1,0 +1,12 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DE LA REPUBLICA
+CONSIDERANDO:
+- Que mediante Decreto Supremo Nº 28838 de 24 de agosto de 2006 se ha establecido el marco institucional bajo el cual se ejecutará el Programa denominado “Cuenta del Desafío del Milenio” en Bolivia, creándose el Consejo de la Cuenta del Desafío del Mileno en Bolivia, como la máxima instancia de decisión para la ejecución del Programa.
+- Que el Artículo 4 del Decreto Supremo Nº 28838 establece la creación de la Unidad Ejecutora del Programa de la Cuenta del Desafío del Milenio en Bolivia, como unidad desconcentrada dependiente del Ministerio de Planificación del Desarrollo, y responsable de la coordinación de la ejecución del Programa de la Cuenta del Desafío del Milenio, con la función de elaborar la propuesta Boliviana para la Corporación del Desafío del Milenio del Gobierno de los Estados Unidos de Norte América.
+- Que la Unidad Ejecutora de la Cuenta del Desafío del Milenio, ha elaborado la Propuesta que deberá presentar el país a la Corporación del Desafío del Milenio del Gobierno de los Estados Unidos - MCC, la cual podrá ser ajustada, complementada o modificada, de acuerdo a la evaluación que de la misma realice la MCC, así como de las conversaciones y negociaciones subsiguientes que hagan las partes para la suscripción del Convenio del Desafío del Milenio.
+- Que es preciso continuar con el desarrollo de la Propuesta País, en congruencia con las necesidades y potencialidades de la Región Norte del País, a fin de posibilitar mediante el Programa financiado por la MCC de los Estados Unidos, el crecimiento económico y la reducción de la pobreza en la referida región.
+- Que para este propósito, es necesario efectuar modificaciones a la organización y atribuciones del Consejo de la Cuenta del Desafío del Milenio así como a las atribuciones inicialmente asignadas a la Unidad Ejecutora, las cuales deben corresponder sólo a la fase de elaboración y afinamiento de la Propuesta País hasta su aceptación por la MCC y la suscripción del Convenio de Donación, diferenciando esta fase de la ejecución misma de los Componentes de la Propuesta País.
+- Que en reunión del Consejo Nacional de Política Económica y Social - CONAPES de 17 de diciembre de 2007, se determinó aprobar el presente Decreto Supremo, a propuesta del Ministro de Planificación del Desarrollo.
+EN CONSEJO DE MINISTROS,
+DECRETA:
