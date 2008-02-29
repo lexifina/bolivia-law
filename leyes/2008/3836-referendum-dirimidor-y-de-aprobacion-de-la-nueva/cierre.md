@@ -1,0 +1,6 @@
+# Cierre
+Es dada en la Sala de Sesiones del Honorable Congreso Nacional, a los veintiocho días del mes de febrero de dos mil ocho años.
+Fdo. Alvaro Marcelo García Linera, Fredy Omar Fernandez Quiroga, Heriberto Lázaro Barcaya.
+Por tanto, la promulgo para que se tenga y cumpla como Ley de la República.
+Palacio de Gobierno de la ciudad de La Paz, a los veintinueve días del mes de febrero de dos mil ocho años.
+Fdo. EVO MORALES AYMA, Juan Ramón Quintana Taborga.
