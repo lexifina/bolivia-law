@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se derogan los Artículos 8 y 9 del Decreto Supremo Nº 27334 de 31 de enero de 2004. Por consiguiente, a partir de la vigencia del presente Decreto Supremo, las empresas mineras podrán deducir sus gastos de exploración y las demás erogaciones inherentes al giro de su negocio en la gestión fiscal, de acuerdo al Artículo 15 del Decreto Supremo Nº 24051 de 29 de junio de 1995, no reconociéndose la doble deducción aunque ésta se haya declarado en gestiones anteriores.
