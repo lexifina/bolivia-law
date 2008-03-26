@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se establece el 30 de abril de 2008, como fecha definitiva para concluir negociaciones, suscribir documentos de transferencia y acuerdos necesarios, para la adquisición de las acciones conforme a lo dispuesto en el Parágrafo II del Artículo 7 del Decreto Supremo Nº 28701, de Nacionalización de Hidrocarburos "Héroes del Chaco".
+II. Los accionistas de la Empresa Petrolera Chaco S. A., Empresa Petrolera Andina S. A., Transporte de Hidrocarburos S. A.- Transredes S. A. y Compañía Logística de Hidrocarburos Boliviana S. A., deberán suscribir con YPFB hasta la fecha que indica el parágrafo precedente, los documentos indicados, asimismo deberán respetar el patrimonio de éstas Sociedades, manteniendo la participación que éstas tienen en otras sociedades, sean nacionales o extranjeras.
