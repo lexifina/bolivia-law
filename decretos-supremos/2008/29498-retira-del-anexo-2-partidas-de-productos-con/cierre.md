@@ -1,0 +1,4 @@
+# Cierre
+Los Señores Ministros de Estado, en los Despachos de Gobierno; de Defensa Nacional; de Hacienda; de Producción y Microempresa; y de Desarrollo Rural, Agropecuario y Medio Ambiente, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, al primer día del mes de abril del año dos mil ocho.
+Fdo. EVO MORALES AYMA, David Choquehuanca Cespedes, Juan Ramón Quintana Taborga, Alfredo Octavio Rada Vélez, Walker San Miguel Rodríguez, Celima Torrico Rojas, Graciela Toro Ibañez, Luis Alberto Arce Catacora, René Gonzalo Orellana Halkyer, Angel Javier Hurtado Mercado, Oscar Coca Antezana MINISTRO DE OBRAS PÚBLICAS, SERVICIOS Y VIVIENDA, É INTERINO DE HIDROCARBUROS Y ENERGÍA, Susana Rivero Guzmán, Luis Alberto Echazú Alvarado, Walter J. Delgadillo Terceros, Maria Magdalena Cajías de la Vega, Walter Selum Rivero.
