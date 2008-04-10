@@ -1,0 +1,2 @@
+# Artículo final único
+Artículo final Único.- En cumplimiento de lo establecido en el artículo 6 (Transparencia de la Información) de la Ley Nº 3740 de 30 de agosto de 2007, de Desarrollo Sostenible del Sector de Hidrocarburos, una vez que YPFB concluya con la revisión y aprobación de Costos Recuperables, éstos deberán ser publicados en la página web de YPFB. Se abrogan y derogan todas las disposiciones contrarias al presente Decreto Supremo.
