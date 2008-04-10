@@ -1,0 +1,12 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+CONSIDERANDO:
+- Que la Ley Nº 3058, de 17 de mayo de 2005, de Hidrocarburos, articulo 6, determina la refundación de Yacimientos Petrolíferos Fiscales Bolivianos (YPFB), recuperando la propiedad estatal de las acciones de los bolivianos en las empresas petroleras capitalizadas, de manera que esta Empresa Estatal pueda participar en toda la cadena productiva de los hidrocarburos.
+- Que el artículo 10, incisos a), c), d), y g), de la mencionada Ley, establece los Principios de Eficiencia, Calidad, Continuidad y Adaptabilidad del Régimen de Hidrocarburos que rigen toda actividad petrolera y obligan a YPFB, a cumplir sus objetivos con optima asignación y utilización de sus recursos, los requisitos técnicos y de seguridad para garantizar el abastecimiento de los hidrocarburos y promover la incorporación de tecnología y sistemas de administración modernos.
+- Que asimismo, en su artículo 11, inciso e), establece como uno de los objetivos de la Política Nacional de Hidrocarburos, fortalecer, técnica y económicamente a YPFB como la empresa estatal encargada de ejecutar la Política Nacional de Hidrocarburos para garantizar el aprovechamiento soberano de la industria hidrocarburífera.
+- Que el Decreto Supremo Nº 29364, de 5 de diciembre de 2007, artículo 2, parágrafo III, sustituye el artículo 20 del Decreto Supremo Nº 27327 de 31 de enero de 2004 y determina la prohibición a las entidades públicas de compra o alquiler de vehículos, excepcionalmente en casos de extrema necesidad, previa justificación y certificación del SENAPE, que acredite la inexistencia de los vehículos requeridos.
+- Que para el cumplimiento del apoyo logístico en las actividades de fiscalización y administración de los campos petroleros, la comercialización de hidrocarburos y la distribución de gas natural, YPFB prevé la necesidad de compra de vehículos livianos que cumplan la normativa internacional de seguridad, requeridas en el sector de hidrocarburos para las áreas de administración y fiscalización de contratos, operación, comercialización, exploración y explotación de hidrocarburos, tendido de redes y distribución de gas natural, que permitan el cabal cumplimiento de este objetivo.
+- Que el Servicio Nacional de Patrimonio del Estado (SENAPE), mediante Certificado 038/08 de 17/03/2008, manifiesta la inexistencia de camionetas doble cabina requeridas por YPFB para desarrollar sus funciones y actividades.
+EN CONSEJO DE MINISTROS,
+DECRETA:
