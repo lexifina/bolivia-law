@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de Hacienda e Hidrocarburos y Energía quedan encargados de dar ejecución y cumplimiento al presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los nueve días del mes de abril del año dos mil ocho.
+Fdo. EVO MORALES AYMA, David Choquehuanca Cespedes, Juan Ramón Quintana Taborga, Alfredo Octavio Rada Vélez, Walker San Miguel Rodríguez, Celima Torrico Rojas, Luis Alberto Arce Catacora, René Gonzalo Orellana Halkyer, Angel Javier Hurtado Mercado MINISTRO DE PRODUCCIÓN Y MICROEMPRESA É INTERINO DE PLANIF. DEL DESARROLLO, Oscar Coca Antezana, Susana Rivero Guzmán, Carlos Villegas Quiroga, Luis Alberto Echazú Alvarado, Walter J. Delgadillo Terceros MINISTRO DE TRABAJO É INTERINO DE SALUD Y DEPORTES, Maria Magdalena Cajías de la Vega.
