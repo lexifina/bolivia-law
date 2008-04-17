@@ -1,0 +1,2 @@
+# Artículo adicional 1
+Artículo adicional 1°.- (Cooperación y coordinación con otras entidades) El IBMETRO y la Superintendencia de Empresas, en el cumplimiento de las funciones específicas a las que se refiere el presente Decreto Supremo, podrán solicitar la cooperación de entidades especializadas o que por su naturaleza contribuyan a sus objetivos y coordinar con ellas, las estrategias de regulación de la competencia y de defensa del consumidor.
