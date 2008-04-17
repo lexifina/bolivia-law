@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- Se modifica el Artículo 57 del Reglamento de Concesiones, Licencias y Licencias Provisionales aprobado por el Decreto Supremo Nº 24043 de 28 de junio de 1995, de la siguiente manera:
+“ARTÍCULO 57.- (INTERVENTOR EN EL PROCEDIMIENTO DE CADUCIDAD Y REVOCATORIA). El Acto Administrativo que disponga la apertura del procedimiento de caducidad y revocatoria podrá, en caso necesario, disponer la designación de un interventor en el procedimiento de caducidad y revocatoria, con facultades de administración hasta que se proceda a la adjudicación del nuevo Titular de Concesión o Licencia”
