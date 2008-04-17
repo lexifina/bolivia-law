@@ -1,0 +1,4 @@
+# Cierre
+El Señor Ministro de Estado, en el Despacho de Producción y Microempresa, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en Palacio de Gobierno de la ciudad de La Paz, a los dieciséis días del mes de abril del año dos mil ocho.
+Fdo. EVO MORALES AYMA, David Choquehuanca Cespedes, Juan Ramón Quintana Taborga, Alfredo Octavio Rada Vélez, Walker San Miguel Rodríguez MINISTRO DE DEFENSA NACIONAL E INTERINO DE JUSTICIA, Graciela Toro Ibañez, Luis Alberto Arce Catacora, René Gonzalo Orellana Halkyer, Angel Javier Hurtado Mercado, Oscar Coca Antezana, Susana Rivero Guzmán, Carlos Villegas Quiroga, Luis Alberto Echazú Alvarado, Walter J. Delgadillo Terceros, Maria Magdalena Cajías de la Vega, Walter Selum Rivero.
