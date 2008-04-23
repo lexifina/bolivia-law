@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de la Presidencia, incrementar la subpartida 25220 “Consultores en Línea” por la suma de Bs144.000.- (CIENTO CUARENTA Y CUATRO mil 00/100 BOLIVIANOS), a través del traspaso interinstitucional que efectuará el Tesoro General de la Nación - TGN, afectando la partida 99200 “Provisiones para Gastos Corrientes” para el Componente Transversalización del Programa Apoyo a los Derechos de los Pueblos Indígenas, de acuerdo al Anexo adjunto y de conformidad al Artículo 12 de la Ley del Presupuesto General de la Nación 2008.
