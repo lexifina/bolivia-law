@@ -1,0 +1,4 @@
+# Cierre
+Los Ministros de Estado. en los Despachos de Planificación del Desarrollo; de Hacienda; de Desarrollo Rural. Agropecuario y Medio Ambiente; de Obras Públicas. Servicios y Vivienda; y del Agua. quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobiemo de la Ciudad de La Paz a los veinticinco dias del mes de abril del año dos mil ocho.
+FDO. EVO MORALES AYMA, Juan Ramón Quintana Taborga MINISTRO DE LA PRESIDENCIA E INTERINO DE DEFENSA NACIONAL. Alfredo Octavio Rada Vélez MINISTRO DE GOBIERNO E INTERINO DE RELACIONES EXTERIORES Y CULTOS, Cclima Torrico Rojas, Graciela Toro Ibañez, Luis Alberto Arce Catacora, René Gonzalo Orellana Halkyer, Angel Javier Hurtado Mercado, Oscar Coca Antezana. Susana Rivero Guzmán, Carlos Villegas Quiroga. Luis Alberto Echazú Alvarado, Walter J. Delgadillo Terceros, Maria Magdalena Cajias de la Vega. Walter Selum Rivero.
