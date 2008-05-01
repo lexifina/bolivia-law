@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Autorizar al Ministerio de Hacienda efectuar a favor de los beneficiarios del Ex - Fondo Complementario de Seguridad Social Fabril, la transferencia de activos, pasivos y patrimonio que asciendan a la suma de Bs3.747.510, 96 (TRES MILLONES novecientos CUARENTA Y siete mil QUINIENTOS DIEZ 96/100 BOLIVIANOS) según corresponda, de los regimenes especiales administrados por este Ex - Fondo.
