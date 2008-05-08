@@ -1,0 +1,2 @@
+# Artículo transitorio 1
+Artículo transitorio 1°.- El Comité Nacional de Despacho de Carga, adecuará sus Estatutos y demás normativa interna a las disposiciones contenidas en el presente Decreto Supremo, y los remitirá al Organismo Regulador para su correspondiente aprobación, conforme al procedimiento establecido, dentro del plazo de treinta (30) días hábiles administrativos a partir de la publicación del presente Decreto Supremo.
