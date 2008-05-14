@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59, atribución 5a, de la Consti tución Política del Estado, apruébase el Contrato de Préstamo Nº 1926/BL-BO, suscrito entre la República de Bolivia y el Banco Interamericano de Desarrollo (BID) el 10 de enero de 2008, en la ciudad de La Paz, Bolivia, por la suma de hasta $us 20.000.000.-(Veinte Millones 00/100 Dólares Estadounidenses), destinados a financiar el “Programa de Drenaje Pluvial de La Paz”.
