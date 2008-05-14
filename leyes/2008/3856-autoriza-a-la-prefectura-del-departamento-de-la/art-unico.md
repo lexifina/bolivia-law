@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Prefectura del Departamento de La Paz, la ejecución de las siguientes obras de infraestructura vial en la Provincia Murillo del Departamento de La Paz, a nivel de preinversión e inversión: - Apertura y ampliación del tramo final Av. Buenos Aires - Mallasilla; - Ampliación y construcción de la carretera Cota Cota - Lipari; y, - Mejoramiento y asfaltado doble vía tramo Río Seco - San Roque.
