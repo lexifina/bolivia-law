@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atribución 5a de la Constitu ción Política del Estado, apruébase el Contrato de Préstamo Nº 1937/BL-BO, suscrito entre la República de Bolivia y el Banco Interamericano de Desarrollo (BID) el 10 de enero de 2008, en la ciudad de La Paz, Bolivia, por la suma de hasta Sus. 12.300.000.-(Doce Millones Trescientos Mil 00/100 Dólares Estadounidenses), destinados a financiar el “Marco Programático de Apoyo a la Implementación del Sistema Nacional de Financiamiento para el Desarrollo y Primer Programa”.
