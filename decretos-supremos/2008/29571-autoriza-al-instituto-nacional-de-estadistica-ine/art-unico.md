@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Instituto Nacional de Estadística - INE, bajo tuición del Ministerio de Planificación del Desarrollo, alquilar treinta y uno (31) camionetas doble cabina tipo estándar, destinadas a realizar funciones operativas en las áreas urbana y rural para el desarrollo de la Encuesta Nacional Agropecuaria; y cinco (5) camionetas doble cabina tipo estándar, destinadas a funciones operativas en las áreas urbana y rural para el desarrollo de la Encuesta de Hogares 2008; alquiler que durará el tiempo que demande las encuestas.
+II. El alquiler de los vehículos se realizará en el marco del Decreto Supremo Nº 29190 de 11 de julio de 2007, Normas Básicas del Sistema de Administración de Bienes y Servicios y se financiará con recursos del INE provenientes de donación externa.
