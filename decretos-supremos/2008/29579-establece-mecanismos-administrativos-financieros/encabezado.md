@@ -1,0 +1,12 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+CONSIDERANDO:
+- Que el Plan Nacional de Desarrollo - PND “Bolivia Digna, Soberana, Productiva y Democrática para Vivir Bien”, prevé la implementación de la Política de Protección Social y Desarrollo Integral Comunitario, con el objetivo de erradicar la pobreza extrema y la exclusión de las personas, familias y comunidades, con medidas estructurales en el corto y largo plazo. Asimismo, con el fin de Generar Oportunidades y Activos Sociales, se constituye dentro del componente Jóvenes en Acción, el Programa “Mi Primer Empleo Digno”.
+- Que en el marco de las atribuciones conferidas por la Ley Nº 3351 de 21 de febrero de 2006, de Organización del Poder Ejecutivo, el Ministerio de Trabajo ha asumido la implementación del Programa “Mi Primer Empleo Digno”.
+- Que la Política de Protección Social y Desarrollo Integral Comunitario prevista por Decreto Supremo Nº 29246 de 22 de agosto de 2007, tiene como objetivo contribuir a erradicar las causas estructurales de la pobreza, exclusión, vulnerabilidad y riesgos de personas, familias y comunidades, focalizando la inversión productiva y social en: i) comunidades y municipios más pobres ubicados en el área rural; ii) población con mayores niveles de vulnerabilidad; y iii) zonas periurbanas de las ciudades más pobladas.
+- Que el Artículo 7 del Decreto Supremo Nº 29246, implementa la Red de Protección Social y Desarrollo Integral Comunitario, que contempla entre sus estrategias y programas a “Mi Primer Empleo Digno”, que está dirigido a incrementar la inserción laboral de jóvenes, mujeres y varones, de escasos recursos, bachilleres de áreas peri - urbanas, mejorando sus condiciones de empleabilidad en el mercado de trabajo, mediante programas de capacitación y pasantía, por constituirse en un grupo vulnerable con elevado nivel de desempleo.
+- Que existen saldos de recursos financieros en la Unidad de Coordinación del Programa - UCP, dependiente del Ministerio de Hacienda, derivados de la operación del Programa de Ajuste Estructural para la Descentralización - PSAC, asignados como Donación TF 028328 con la fuente 80, de libre disponibilidad, mismos que deben ser utilizados de manera eficiente, transparente y eficaz en beneficio de la población boliviana.
+- Que mediante Decreto Supremo Nº 29499 de 2 de abril del año 2008, se reglamenta las transferencias público - privadas, en el marco de lo establecido en los Artículos 36 y 39 del Presupuesto General de la Nación - 2008.
+EN CONSEJO DE MINISTROS,
+DECRETA:
