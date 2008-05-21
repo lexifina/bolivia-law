@@ -1,0 +1,2 @@
+# Artículo transitorio 2
+Artículo transitorio 2°.- (Regularización de coparticipación) Las Prefecturas de los Departamentos productores que percibieron ingresos por anticipos del IUE en el periodo señalado en la Disposición Transitoria Primera precedente, deberán efectuar la coparticipación como RM a los Municipios productores en los porcentajes señalados en el Artículo 100 del Código de Minería modificado por Ley Nº 3787.
