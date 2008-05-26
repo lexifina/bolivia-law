@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- Modifícase el Artículo 0° de la Ley Nº 1404 de 18' de diciembre de 1992, en los siguientes términos:
+“Se autoriza al Poder Ejecutivo la transferencia, a título oneroso, del inmueble de propiedad del ex Banco Minero de Bolivia, ubicado en la calle Suipacha s/n de la ciudad de Tupiza, Provincia Sud Chichas del Departamento de Potosí, cu yas colindancias son: al Norte con la calle 9 de abril; al Sur, con la calle Suipa cha; al Este, con la avenida Barrientos, y; al Oeste, con la avenida Pedro Arraya, a favor de la Alcaldía Municipal de Tupiza y con destino al funcionamiento del Centro Integrado de Educación de Adultos y No Formal “Juan Justo Arano”.”
