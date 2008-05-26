@@ -1,0 +1,7 @@
+# Encabezado
+LEY DE 26 DE MAYO DE 2008
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+Por cuanto, el Honorable Congreso Nacional, ha sancionado la siguiente Ley:
+EL HONORABLE CONGRESO NACIONAL,
+DECRETA:
