@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Corporación Minera de Bolivia (COMIBOL), efectuar la modificación presupuestaria intrainstitucional, incrementado el Grupo de Gasto 10000 “Servicios Personales”, partida presupuestaria 15300 “Creación de Ítems”, por un monto de Bs. 9.901.060 (Nueve millones novecientos un mil sesenta 00/100 Bolivianos), costo anual que representa la creación de ciento noventa y cuatro (194) ítems, con cargo a recursos existentes en el Programa 97 “Gastos Financieros”, partida 57100 “incremento de Caja y Bancos”, de acuerdo al Anexo adjunto.
