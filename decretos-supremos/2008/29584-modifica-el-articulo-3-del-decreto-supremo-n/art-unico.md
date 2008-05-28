@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.- Se modifica el Artículo 3 del Decreto Supremo Nº 29263 de 5 de septiembre de 2007, que incorpora el Artículo 6 al Decreto Supremo Nº 29231 de 17 de agosto de 2007, con el siguiente texto:
+“ARTÍCULO 6.- (DE LA ENTIDAD EJECUTORA).
+I. Se designa como entidad ejecutora del proceso de importación y entrega de vaquillas, dentro del Programa de Repoblamiento Ganadero Bovino al Ministerio de Desarrollo Rural, Agropecuario y Medio Ambiente a través de la Unidad Desconcentrada EMPODERAR-PAR.
+II. Se Autoriza al FONDESIF en su calidad de Fiduciario, a realizar los desembolsos de los recursos del Fideicomiso destinados al pago de los gastos emergentes de los procesos de selección, compra, importación y posterior entrega de vaquillas, de acuerdo a los contratos suscritos por el Ministerio de Desarrollo Rural, Agropecuario y Medio Ambiente a través de la Unidad Desconcentrada EMPODERAR-PAR, en sujeción a las directrices impartidas por el Fideicomitente, de acuerdo a las políticas y estrategias definidas para el Programa de Repoblamiento Ganadero”
