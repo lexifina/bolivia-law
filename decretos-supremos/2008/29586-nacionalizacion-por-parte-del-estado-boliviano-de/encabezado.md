@@ -1,0 +1,14 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+CONSIDERANDO:
+- Que el Artículo 133 de la Constitución Política del estado dispone que el régimen económico propenderá al fortalecimiento de la independencia nacional mediante la defensa y el aprovechamiento de los recursos naturales y humanos, en resguardo de la seguridad del Estado y en procura del bienestar del pueblo boliviano.
+- Que de acuerdo a lo dispuesto por el Artículo 139 de la Constitución Política del estado, la exploración, explotación, comercialización y transporte de los hidrocarburos y sus derivados corresponden al Estado y este derecho lo ejercerá mediante entidades autárquicas o a través de concesiones y contratos por tiempo limitado a sociedades mixtas de operación conjunta o a personas privadas, conforme a Ley.
+- Que de conformidad a los artículos 24 y 135 de la Constitución Política del estado, todas las empresas establecidas en el país se consideran nacionales y están sometidas a la soberanía, leyes y autoridades de la República.
+- Que el Artículo 2 de la Ley Nº 1182 de Inversiones de 17 de septiembre de 1990, reconoce al inversionista extranjero y a la empresa o sociedad en que este participe, los mismos derechos, deberes y garantías que las Leyes y Reglamentos otorgan a los inversionistas nacionales, sin otra limitación que la establecida por Ley.
+- Que por Decreto Supremo Nº 28701 de 1 de mayo de 2006 de Nacionalización de los Hidrocarburos “Héroes del Chaco” se nacionalizan las acciones necesarias para que Yacimientos Petrolíferos Fiscales Bolivianos - YPFB posea como mínimo 50% más 1 de las acciones de las empresas Chaco S. A., Andina S. A., Transredes S. A., Petrobras Bolivia Refinación S. A. y Compañía Logística de Hidrocarburos Boliviana S. A.- CLHB.
+- Que mediante Decreto Supremo Nº 29541 de fecha 1 de mayo de 2008, se dispone la concreción de la adquisición del 50% más uno de las acciones nacionalizadas del paquete accionario de las sociedades: Empresa Petrolera Chaco Sociedad Anónima y Transredes - Trasporte de Hidrocarburos Sociedad Anónima y se establecen las condiciones a las que se sujetan la transferencias.
+- Que habiendo transcurrido el plazo establecido por el Decreto Supremo Nº 29541 de fecha 1 de mayo de 2008, para el cumplimiento de sus disposiciones, corresponde al Gobierno Nacional, asumir las decisiones pertinentes para asegurar el desarrollo de las operaciones e inversiones de TRANSREDES - Transporte de Hidrocarburos Sociedad Anónima, en beneficio de la población boliviana.
+- Que en estricta sujeción a la Constitución Política del estado, en función del objetivo antes señalado y en atención al interés público, el Gobierno Nacional ha decidido nacionalizar la totalidad de las acciones que corresponden a TR HOLDINGS LTDA., en el capital social de TRANSREDES - Transporte de Hidrocarburos Sociedad Anónima.
+EN CONSEJO DE MINISTROS,
+DECRETA:
