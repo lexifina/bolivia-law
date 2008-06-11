@@ -1,0 +1,2 @@
+# Artículo adicional 2
+Artículo adicional 2°.- Para el cálculo de la variación de precios de cemento asfáltico, acero, acero de construcción, acero liso, cable para puentes, calamina, malla de alambre tejido, tubería (PVC), conductores eléctricos de aluminio y/o cobre, el MOPVS y el Ministerio de Hacienda en el plazo de treinta (30) días calendario, publicarán los precios a partir del segundo trimestre de la gestión 2004; su aprobación será mediante Resolución Bi Ministerial.
