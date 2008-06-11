@@ -1,0 +1,10 @@
+# Estructura
+Título I: Marco general  [Artículo 1]
+  Capítulo I: Objetivo, principios y estrategia  [Artículo 1]
+Título II: Modelo de atención de salud  [Artículo 5]
+  Capítulo I: Modelo de atención de salud  [Artículo 5]
+  Capítulo II: Estructura de la red de salud  [Artículo 10]
+Título III: Modelo de gestión en salud  [Artículo 14]
+  Capítulo I: Modelo de gestión en salud  [Artículo 14]
+  Capítulo II: Disposiciónes transitorias  [Artículo transitorio único]
+  Disposiciones abrogatorias y derogatorias  [Artículo derogatorio único]
