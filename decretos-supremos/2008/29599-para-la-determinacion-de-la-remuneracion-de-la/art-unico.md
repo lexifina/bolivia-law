@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. Para la determinación de la remuneración de la generación de electricidad en el Sistema Interconectado Nacional, las unidades generadoras que utilicen combustible líquido y cuya potencia no supere el mínimo establecido, tendrán el mismo tratamiento que el de las unidades forzadas de acuerdo a lo dispuesto en los Artículos 1 y 63 del Reglamento de Operación del Mercado Eléctrico - ROME aprobado mediante Decreto Supremo Nº 26093 de 2 de marzo de 2001.
+II. La potencia mínima a la que se hace referencia en el numeral anterior, inicialmente será de uno por ciento (1%) de la potencia de punta máxima registrada en el sistema durante la gestión 2007. Dicho porcentaje podrá ser modificado por la Superintendencia de Electricidad a partir de un estudio y mediante Resolución Administrativa expresa.
+III. Las unidades generadoras que utilicen combustible líquido y cuya participación no supere el mínimo establecido en el Parágrafo II del presente Decreto Supremo, serán remuneradas como generación forzada de acuerdo a lo señalado en el Artículo 67 del Decreto Supremo Nº 26093.
