@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atribución 5° de la Consti tución Política del Estado, apruébase el Convenio de Crédito Nº 4378-BO, suscrito en tre la República de Bolivia y la Asociación Internacional de Fomento (AIF) -Banco Mundial el 11 de febrero de 2008, por la suma de hasta DEG's 12.800.000 (Doce Millo nes Ochocientos Mil Derechos Especiales de Giro), destinados a financiar el “Proyecto Desarrollo Concurrente Regional PDCR”.
