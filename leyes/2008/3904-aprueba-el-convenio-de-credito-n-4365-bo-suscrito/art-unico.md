@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atribución 5° de la Consti tución Política del Estado, apruébase el “Convenio de Crédito Nº 4365 - BO, suscrito entre la República de Bolivia y la Asociación Internacional de Fomento (AIF) - Banco Mundial” el 11 de febrero de 2008, por la suma de hasta DEGs 6.500.000 (Seis Millones Quinientos Mil Derechos Especiales de Giro), destinados a financiar el “Proyecto Transformación de la Educación Secundaria - Gobierno Municipal de La Paz”.
