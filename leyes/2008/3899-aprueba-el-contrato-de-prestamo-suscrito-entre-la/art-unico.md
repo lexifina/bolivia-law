@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atribución 5° de la Consti tución Política del Estado, se aprueba el Contrato de Préstamo suscrito entre la Repúbli ca de Bolivia y la Corporación Andina de Fomento (CAF), por la suma de hasta $us 22.440.000.- (Veintidós Millones Cuatrocientos Cuarenta' Mil 00/100 Dólares America nos), destinados a financiar el “Cuarto Programa de Apoyo al Sector Transporte-PAST IV”.
