@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con lo establecido en el artículo 59, atribución 5 de la Constitución Política del Estado, apruebase el Convenio de Crédito Nº 4377-BO, suscrito entre la República de Bolivia y la Asociación Internacional de Fomento (AIF) - Banco Mundial el 11 de febrero de 2008, por la suma de hasta DEG's 8.000.000 (Ocho Millones de Derechos Especiales de Giro), destinados a financiar el “Proyecto Recuperación de Emergencias y Gestión de Desastres”.
