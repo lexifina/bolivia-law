@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con lo establecido en el artículo 59, atribución 5a de la Constitución Política del Estado, apruébase el “Convenio de Crédito, suscrito con el Banco de la Nación Argentina”, el 28 de febrero de 2008, por la suma de has-ta Sus. 7.000.000.- (Siete Millones 00/100 Dólares Estadounidenses), destinados al financiamiento de las importaciones de bienes de capital nuevos y sin uso de origen argentino, a favor del Ejército de Bolivia.
