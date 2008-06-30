@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con lo establecido en el artículo 59, atribución 5a de la Constitución Política del Estado, apruébase el “Convenio de Crédito Nº 4379 - BO, suscrito entre la República de Bolivia y la Asociación Internacional de Fomento (AIF) - Banco Mundial” el 11 de febrero de 2008, por la suma de hasta DEGs 12.800.000 (Doce Millones Ochocientos Mil Derechos Especiales de Giro), destinados a financiar el “Proyecto de Desarrollo Sostenible del Lago Titicaca”.
