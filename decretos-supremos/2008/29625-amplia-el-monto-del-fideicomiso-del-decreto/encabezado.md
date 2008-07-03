@@ -1,0 +1,12 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+CONSIDERANDO:
+- Que el Decreto Supremo Nº 29195 de 18 de julio de 2007, autoriza al Ministerio de Hacienda, en su condición de fideicomitente, suscribir un contrato de Fideicomiso con recursos del Tesoro General de la Nación - TGN, a ser administrados por el Banco de Desarrollo Productivo S. A. M.- BDP S. A. M., en calidad de fiduciario, para que con dichos recursos se proceda a la compra, importación y comercialización de harina de trigo, para su venta a través de la Secretaría Ejecutiva PL - 480.
+- Que el Decreto Supremo Nº 29340 de 14 de noviembre de 2007, autoriza a la Secretaría Ejecutiva PL - 480 la compra, importación y comercialización de arroz, semi blanqueado o blanqueado, incluso pulido o glaseado, destinado al consumo doméstico, ampliando para este efecto el alcance al Decreto Supremo Nº 29195 y establece los procedimientos para el pago de tributos de importación, comercialización interna de este producto y de los despachos aduaneros.
+- Que el Decreto Supremo Nº 29446 de 20 de febrero del 2008, amplia el destino de los recursos y vigencia del fideicomiso, establecido por el Decreto Supremo Nº 29195 y Decreto Supremo Nº 29340, para la compra, importación y comercialización de arroz, manteca, maíz y harina de trigo a cargo de la Secretaría Ejecutiva PL - 480.
+- Que el Decreto Supremo Nº 29576 de 21 de mayo de 2008, tiene por objeto autorizar a las Empresas Públicas Nacionales Estratégicas - EPNE, de acuerdo a su naturaleza jurídica, rubro, giro comercial, actividades principales y secundarias, la contratación directa de Obras, Bienes, Servicios Generales y Servicios de Consultoría, la importación de bienes para su acopio y comercialización en el mercado interno, cuando su oferta sea insuficiente o no se produzcan en el país, de acuerdo a sus procesos productivos y disponibilidad de recursos, entre otros.
+- Que el Decreto Supremo Nº 29230 de 15 de agosto de 2007, crea la Empresa de Apoyo a la Producción de Alimentos - EMAPA, como Empresa Pública, con personería jurídica y patrimonio propio.
+- Que en virtud a que el mercado nacional de alimentos de primera necesidad, esta siendo abastecido por una parte, con la producción nacional promovida por EMAPA y por otra, con importaciones efectuadas por la Secretaria Ejecutiva PL - 480, es necesario autorizar a la Secretaría Ejecutiva PL - 480 la complementación en sus ventas y compras con las Empresas Públicas Nacionales.
+EN CONSEJO DE MINISTROS,
+DECRETA:
