@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con lo establecido en el artículo 59, atribución 5ª de la Constitución Política del Estado, apruébase el “Convenio de Crédito Nº 4366 - BO, suscrito entre la República de Bolivia y la Asociación Internacional de Fomento (AIF) - Banco Mundial el 11 de febrero de 2008, por la suma de hasta DEGs 9.800.000 (Nueve Millones novecientos mil Derechos Especiales de Giro), destinados a financiar el “Proyecto Tierras para el Desarrollo Agrícola”.
