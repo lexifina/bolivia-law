@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atribución 12° de la Constitución Política del Estado, se aprueba la ratificación del “Acuerdo entre el Gobierno de la República de Bolivia y el Gobierno de la República Federativa del Brasil, para la construcción de un puente sobre el Río Mamoré, entre las ciudades de Cuajara - Merin y Guayaramerín”, suscrito en la ciudad de Brasilia, en fecha 14 de febrero de 2007.
