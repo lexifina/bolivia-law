@@ -1,0 +1,2 @@
+# Artículo transitorio 4
+Artículo transitorio 4°.- En base a la evaluación realizada por el Ministerio de Desarrollo Rural, Agropecuario y Medio Ambiente, sobre el Manejo Forestal Comunitario, realizada dentro de los dos (2) años de la aprobación del presente Decreto Supremo y en el marco de la implementación paulatina del Plan para el Manejo Integral del Bosque, se podrá disponer la ampliación del ámbito territorial de aplicación a otras regiones del país, que será realizada mediante Resolución Ministerial del Ministerio de Desarrollo Rural, Agropecuario y Medio Ambiente.
