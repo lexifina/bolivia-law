@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado, en los Despachos de Defensa Nacional y de Planificación del Desarrollo, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los diez días del mes de julio del año dos mil ocho.
+Fdo. EVO MORALES AYMA, David Choquehuanca Céspedes, Juan Ramón Quintana Taborga, Walker San Miguel Rodriguez, Alfredo Octavio Rada Vélez, Celima Torrico Rojas, Graciela Toro Ibañez, René Gonzalo Orellana Halkyer, Oscar Coca Antezana, Susana Rivero Guzmán MINISTRA DE DESARROLLO RURAL, AGROPECUARIO Y MEDIO AMBIENTE E INTERINA DE HACIENDA, Carlos Villegas Quiroga, Luis Alberto Echazú Alvarado, Walter J. Delgadillo Terceros, Maria Magdalena Cajías de la Vega, Walter Selum Rivero, Hector E. Arce Zaconeta
