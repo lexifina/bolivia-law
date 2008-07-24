@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado, en los Despachos de Hacienda y de Obras Públicas, Servicios y Vivienda, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veintitrés días del mes de julio del año dos mil ocho.
+Fdo. EVO MORALES AYMA, David Choquehuanca Céspedes, Juan Ramón Quintana Taborga, Alfredo O. Rada Velez, Walker San Miguel Rodriguez, Celima Torrico Rojas, Luis Alberto Arce Catacora, René Gonzalo Orellana Halkyer MINISTRO DEL AGUA É INTERINO DE PLANIFICACIÓN DEL DESARROLLO, Oscar Coca Antezana, Susana Rivero Guzmán, Carlos Villegas Quiroga, Luis Alberto Echazú Alvarado, Walter J. Delgadillo Terceros MINISTRO DE TRABAJO É INTERINO DE PRODUCCIÓN Y MICROEMPRESA, Maria Magdalena Cajías de la Vega, Walter Selum Rivero, Héctor E. Arce Zaconeta.
