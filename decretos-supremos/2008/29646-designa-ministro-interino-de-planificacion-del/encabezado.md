@@ -1,0 +1,7 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+CONSIDERANDO:
+- Que la Sra. Graciela Toro Ibáñez, Ministra de Planificación del Desarrollo, designada mediante Decreto Presidencial Nº 29369 como Ministra de Producción y Microempresa interina, debe ausentarse del país en misión oficial del 20 al 24 de julio de 2008, a Washington D. C.- Estados Unidos de Norteamérica, a objeto de asistir a la Audiencia Pública del ATPDEA: Plan de Acción e Informe a Comisión de Estados Unidos.
+- Que es necesario designar Ministro Interino para la continuidad administrativa del mencionado Despacho, de conformidad a lo dispuesto por el parágrafo II del Artículo 2, de la Ley Nº 3351 de 21 de febrero de 2006.
+DECRETA:
