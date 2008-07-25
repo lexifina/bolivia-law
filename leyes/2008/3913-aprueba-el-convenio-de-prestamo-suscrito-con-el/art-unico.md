@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atribución 5a de la Constitución Política del Estado, apruébase el Convenio de Préstamo suscrito con el Fondo Internacional de Desarrollo Agrícola (FIDA) por DEG' S 4.800.000.- (Cuatro Mi llones Ochocientos Mil 00/100 Derechos Especiales de Giro), destinados a financiar el Proyecto de Apoyo, a la Valorización de la Economía Campesina de Camélidos (VALE).
