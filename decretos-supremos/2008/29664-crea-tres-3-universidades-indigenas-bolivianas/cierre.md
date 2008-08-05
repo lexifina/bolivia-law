@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado, en los Despachos de Hacienda, de Trabajo y de Educación y Culturas, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los dos días del mes de agosto del año dos mil ocho.
+FDO. EVO MORALES AYMA, David Choquehuanca Céspedes, Juan Ramón Quintana Taborga, Alfredo O. Rada Velez, Walker San Miguel Rodríguez, Celima Torrico Rojas, Graciela Toro Ibáñez MINISTRA DE PLANIFICACIÓN DEL DESARROLLO É INTERINA DE PRODUCCIÓN Y MICROEMPRESA, Luís Alberto Arce Catacora, René Gonzalo Orellana Halkyer, Oscar Coca Antezana, Susana Rivero Guzmán, Carlos Villegas Quiroga, Luís Alberto Echazú Alvarado, Walter J. Delgadillo Terceros, Maria Magdalena Cajías de la Vega, Walter Selum Rivero, Héctor E. Arce Zaconeta.
