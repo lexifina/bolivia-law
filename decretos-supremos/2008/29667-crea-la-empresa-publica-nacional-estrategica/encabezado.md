@@ -1,0 +1,13 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+CONSIDERANDO:
+- Que las políticas de recuperación de los recursos naturales generan para el Estado excedentes extraordinarios, favorecidos por el aumento de precios en la exportación de materias primas en el contexto internacional.
+- Que el Plan Nacional de Desarrollo - PND aprobado por Decreto Supremo Nº 29272 de 12 de septiembre de 2007, establece como estrategia de desarrollo económico la reestructuración de la matriz productiva, para lo cual se define que el Estado tendrá una participación importante en el proceso de desarrollo, utilizando instrumentos de planificación y ejecución, a fin de establecer su papel de promotor e impulsor del Desarrollo.
+- Que el Desarrollo Productivo, impulsado por el Gobierno Nacional, fortalece la industrialización, conlleva la transformación y agrega valor a los recursos naturales, considerando tanto la sustentabilidad ambiental, así como la satisfacción equilibrada de las necesidades individuales y colectivas.
+- Que la Ley Nº 3351 de 21 de febrero de 2006, de Organización del Poder Ejecutivo, determina como una de las atribuciones específicas del Ministro de Producción y Microempresa, construir una matriz productiva con capacidad de asegurar la generación de empleos estables, formular y ejecutar políticas dirigidas a promover encadenamientos productivos en todo el territorio nacional.
+- Que el Artículo 34 del Decreto Supremo Nº 28631 de 8 de marzo de 2006, Reglamento a la Ley de Organización del Poder Ejecutivo, establece que las empresas del sector público se hallan constituidas con capital del Estado, que su estructura empresarial estará sujeta a las normas de su creación y el desarrollo de sus actividades al control del Ministerio del sector, las que se sujetaran a criterios de eficiencia económica y administrativa, y que deberán ser autosostenibles.
+- Que el Decreto Supremo Nº 29576 de 21 de mayo de 2008, autoriza a las Empresas Públicas Nacionales Estratégicas - EPNE, de acuerdo a su naturaleza jurídica, rubro, giro comercial, actividades principales y secundarias a la contratación directa de obras, bienes, servicios generales y de consultoría, así como a la ejecución de obras de infraestructura productiva.
+- Que el cemento es un insumo básico para la construcción de infraestructura social y productiva, por lo que es deber del Gobierno Nacional impulsar su producción y comercialización, para lo cual es necesario crear una empresa pública nacional estratégica dedicada a la producción y comercialización del cemento.
+EN CONSEJO DE MINISTROS,
+DECRETA:
