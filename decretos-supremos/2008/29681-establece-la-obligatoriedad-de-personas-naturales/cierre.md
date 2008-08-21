@@ -1,0 +1,4 @@
+# Cierre
+El Señor Ministro de Estado en el Despacho de Hacienda queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veinte días del mes de agosto del año dos mil ocho.
+Fdo. EVO MORALES AYMA, David Choquehuanca Céspedes, Juan Ramón Quintana Taborga, Alfredo Octavio Rada Vélez, Walker Sixto San Miguel Rodríguez, Celima Torrico Rojas, Graciela Toro Ibáñez MINISTRA DE PLANIFICACIÓN DEL DESARROLLO E INTERINA DE PRODUCCIÓN Y MICROEMPRESA, Luis Alberto Arce Catacora, René Gonzalo Orellana Halkyer, MINISTRO DEL AGUA É INTERINO DE SIN CARTERA RESPONSABLE DE LA DEFENSA LEGAL DE LAS RECUPERACIONES ESTATALES, Oscar Coca Antezana, Susana Rivero Guzmán, Carlos Villegas Quiroga, Luís Alberto Echazú Alvarado, Walter J. Delgadillo Terceros, María Magdalena Cajías de la Vega, Walter Selum Rivero.

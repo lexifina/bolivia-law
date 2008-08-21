@@ -1,0 +1,12 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+CONSIDERANDO:
+- Que el Artículo 19 de la Ley Nº 1670 de 31 de octubre de 1995, del Banco Central de Bolivia, determina que el ente emisor establecerá el régimen cambiario y ejecutará la política cambiaria, normando la conversión de la moneda nacional en relación a las monedas de otros países y los procedimientos para determinar los tipos de cambio correspondientes, teniendo para tal efecto la facultad de normar las operaciones financieras con el extranjero, realizadas por personas o entidades públicas o privadas.
+- Que el Artículo 4 de la Ley Nº 3351 de 21 de febrero de 2006, de Organización del Poder Ejecutivo, establece que el Ministerio de Hacienda tiene la atribución de coordinar la política monetaria, bancaria y crediticia con el Banco Central de Bolivia.
+- Que la Ley Nº 1768 de 10 de marzo de 1997, de Modificaciones al Código Penal, introduce el régimen penal y administrativo de la legitimación de ganancias ilícitas, como un elemento esencial en la lucha contra la delincuencia organizada y transnacional.
+- Que el Artículo 185 de la Ley Nº 1768 crea la Unidad de Investigaciones Financieras, como órgano encargado de ejecutar medidas de prevención y control para evitar la legitimación de ganancias ilícitas dentro del sistema financiero nacional, delegando al Poder Ejecutivo el establecimiento mediante Decreto Supremo de la organización, atribuciones, procedimientos y el régimen de infracciones administrativas de la Unidad de Investigaciones Financieras.
+- Que el Decreto Supremo Nº 24771 de 31 de julio de 1997, dispone que la Unidad de Investigaciones Financieras forma parte de la estructura orgánica de la Superintendencia de Bancos y Entidades Financieras como órgano desconcentrado con autonomía funcional, administrativa y operativa, encargado de recibir, solicitar, analizar y, en su caso, transmitir a las autoridades competentes la información necesaria debidamente procesada vinculada a la legitimación de ganancias ilícitas.
+- Que es necesario que las operaciones de internación y salida física de divisas del territorio nacional, realizadas por personas naturales y jurídicas, públicas, privadas o mixtas, sean de conocimiento de los órganos competentes, a efectos de registro y consideración en las operaciones de análisis de variables macroeconómicas, así como también de control de actividades ilícitas.
+EN CONSEJO DE MINISTROS,
+DECRETA:
