@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza a la Ministra de Planificación del Desarrollo e indistintamente al Embajador de Bolivia en la República Bolivariana de Venezuela, a suscribir con la Corporación Andina de Fomento - CAF, en nombre y representación del Gobierno de la República de Bolivia, el Contrato de Préstamo por un monto de hasta $us250.000.000.- (DOSCIENTOS CINCUENTA MILLONES 00/100 DÓLARES ESTADOUNIDENSES) “Programa de Infraestructura Social y Económica en Zonas Marginadas”, recursos destinados a reconocer y financiar proyectos de inversión ejecutados y en ejecución correspondientes a las gestiones 2007 - 2008.
+II. Una vez suscrito el Contrato de Préstamo, deberá ser remitido a consideración del Poder Legislativo, en cumplimiento a lo dispuesto por la Atribución 5ª del Artículo 59 de la Constitución Política del estado.
