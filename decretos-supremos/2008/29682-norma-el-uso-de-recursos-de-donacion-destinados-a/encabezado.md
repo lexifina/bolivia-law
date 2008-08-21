@@ -1,0 +1,15 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+CONSIDERANDO:
+- Que el Gobierno Nacional, en el marco del Plan Nacional de Desarrollo, ha fijado como una de sus políticas prioritarias preservar el orden público, la defensa de la sociedad y la garantía del cumplimiento de las Leyes, a través del equipamiento, modernización y mejoramiento de la infraestructura de la Policía Nacional.
+- Que el Artículo 8 de la Ley Nº 2042 de 21 de diciembre de 1999, de Administración Presupuestaria, modificado por la Ley Nº 3547 de 1 de diciembre de 2006, autoriza al Poder Ejecutivo, a través del Ministerio de Hacienda, incorporar en los Presupuestos Institucionales para su ejecución correspondiente, los recursos provenientes de donación y crédito externo de la gestión y los saldos de gestiones anteriores, para financiar gastos de capital, gastos corrientes y aplicaciones financieras, debiendo el Ministerio de Hacienda informar sobre la inscripción de estos recursos al Honorable Congreso Nacional semestralmente.
+- Que el Artículo 216 de la Constitución Política del estado, concordante con el Artículo 4 de la Ley Nº 734 de 8 de abril de 1985, Ley Orgánica de la Policía Nacional, señala que la Policía Nacional depende del Presidente de la República, quien ejerce autoridad por intermedio del Ministro de Gobierno.
+- Que la Policía Nacional tiene entre sus atribuciones principales la de prevenir los delitos, faltas, contravenciones y otras manifestaciones antisociales.
+- Que el Artículo 20 de la Ley Nº 1178 de 20 de julio de 1990, de Administración y Control Gubernamentales, establece que todos los sistemas de que trata la mencionada Ley serán regidos por los órganos rectores correspondientes, los cuáles emitirán normas y reglamentos básicos para cada sistema.
+- Que el Artículo 4 de la Ley Nº 3351 de 21 de febrero de 2006, de Organización del Poder Ejecutivo, determina las atribuciones del Ministro de Hacienda, entre las que se encuentra la de ejercer las facultades de Autoridad Fiscal y Órgano Rector de los Sistemas de Programación de Operaciones, Organización Administrativa, Presupuesto, Administración de Personal, Administración de Bienes y Servicios, Tesorería y Crédito Público y Contabilidad Integrada.
+- Que es necesario fortalecer los mecanismos que permitan a la Policía Nacional la ejecución de la modernización, equipamiento y mejoramiento de la infraestructura de la Policía Nacional, como un medio para implementar la política de preservar el orden público, la defensa de la sociedad y la garantía del cumplimiento de las Leyes.
+- Que mediante el Decreto Supremo Nº 28050 de 24 de marzo de 2005, se autoriza a la Prefectura del Departamento de La Paz, llevar adelante la construcción y equipamiento de la Villa Sudamericana.
+- Que a la fecha, la construcción y equipamiento de la Villa Sudamericana ANAPOL se encuentra paralizada, por lo que se hace necesario y urgente dar continuidad al proyecto de “Construcción Villa Sudamericana - ANAPOL”, denominada también “Construcción Villa Olímpica Academia Nacional de Policías Següencoma”.
+EN CONSEJO DE MINISTROS,
+DECRETA:
