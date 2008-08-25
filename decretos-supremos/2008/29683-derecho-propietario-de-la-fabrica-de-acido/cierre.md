@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Defensa Nacional, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veintidós días del mes de agosto de dos mil ocho años.
+Fdo. EVO MORALES AYMA, David Choquehuanca Céspedes, Alfredo Octavio Rada Vélez, Walker Sixto San Miguel Rodríguez, MINISTRO DE DEFENSA NACIONAL E INTERINO DE LA PRESIDENCIA, Celima Torrico Rojas, Graciela Toro Ibáñez, MINISTRA DE PLANIFICACIÓN DEL DESARROLLO E INTERINA DE PRODUCCIÓN Y MICROEMPRESA, Luis Alberto Arce Catacora, René Gonzalo Orellana Halkyer, Oscar Coca Antezana, Susana Rivero Guzmán, Carlos Villegas Quiroga, Luís Alberto Echazú Alvarado, Walter J. Delgadillo Terceros, María Magdalena Cajías de la Vega, Walter Selum Rivero, Hector E. Arce Zaconeta.
