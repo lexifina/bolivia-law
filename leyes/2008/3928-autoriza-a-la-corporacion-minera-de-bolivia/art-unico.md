@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con lo establecido por el artículo 59, atribución 7a de la Constitución Política del Estado, se autoriza a la Corporación Minera de Bolivia (COMIBOL) transferir, a título gratuito, una Pala Mecánica marca Caterpillar, modelo 930-Z, serie 41K7691, motor Nº 2P940, arranque Nº 3V 300 y una Vagoneta marca Toyota Land Cruiser color azul, modelo F160LV-K052, motor Nº (2F) 11411-61013, a favor del Gobierno Municipal de Quime, Segunda Sección de la Provincia In quisivi del Departamento de La Paz.
