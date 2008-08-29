@@ -1,0 +1,2 @@
+# Artículo final 1
+Artículo final 1°.- La Corte Nacional Electoral y los demás órganos electorales que señala el Artículo 225 del Código Electoral organizarán y ejecutarán hasta la conclusión el Referéndum Dirimitório y Aprobatorio de la Constitución Política del estado, las elecciones para la Selección de Prefectos Departamentales que fueron revocados en el Referéndum Revocatorio de Mandato Popular realizado el 10 de agosto de 2008 y las Elecciones para la Selección de Consejeros Departamentales y Subprefectos, conforme a las normas que regulan la materia.

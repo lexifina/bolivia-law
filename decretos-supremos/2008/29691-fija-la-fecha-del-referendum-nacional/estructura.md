@@ -1,0 +1,10 @@
+# Estructura
+Capítulo I: Objeto  [Artículo 1]
+Capítulo II: Referéndum Dirimitorio y Aprobatorio de la Nueva Constitución Política Del Estado  [Artículo 2]
+Capítulo III: Elecciones para la selección de Prefectos Departamentales  [Artículo 3]
+Capítulo IV: Selección de Consejeros Departamentales y Subprefectos  [Artículo 5]
+  Sección I: Selección de Consejeros Departamentales  [Artículo 5]
+  Sección II: Selección de Subprefectos  [Artículo 8]
+  Disposiciones transitorias  [Artículo transitorio único]
+  Disposiciones finales  [Artículo final 1]
+  Disposiciones abrogatorias y derogatorias  [fin]
