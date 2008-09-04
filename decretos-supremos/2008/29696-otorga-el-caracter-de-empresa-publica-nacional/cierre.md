@@ -1,0 +1,4 @@
+# Cierre
+El Señor Ministro de Estado, en el Despacho de Minería y Metalurgia, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los tres días del mes de septiembre del año dos mil ocho.
+Fdo. ÁLVARO MARCELO GARCÍA LINERA, David Choquehuanca Céspedes, Juan Ramón Quintana Taborga MINISTRO DE LA PRESIDENCIA E INTERINO DE DEFENSA NACIONAL, Alfredo Octavio Rada Vélez, Celima Torrico Rojas, Graciela Toro Ibáñez MINISTRA DE PLANIFICACIÓN DEL DESARROLLO É INTERINA DE PRODUCCIÓN Y MICROEMPRESA Y DEL AGUA, Luís Alberto Arce Catacora MINISTRO DE HACIENDA É INTERINO DE HIDROCARBUROS Y ENERGÍA, Oscar Coca Antezana, Susana Rivero Guzmán, Luís Alberto Echazú Alvarado, Walter J. Delgadillo Terceros, María Magdalena Cajías de la Vega, Walter Selum Rivero, Héctor E. Arce Zaconeta.
