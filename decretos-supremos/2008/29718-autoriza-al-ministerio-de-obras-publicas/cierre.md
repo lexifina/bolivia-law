@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado, en los Despachos de Hacienda y de Obras Públicas, Servicios y Vivienda, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los vienticuatro días del mes de septiembre del año dos mil ocho.
+Fdo. ÁLVARO MARCELO GARCÍA LINERA, Juan Ramón Quintana Taborga MINISTRO DE LA PRESIDENCIA É INTERINO DE RELACIONES EXTERIORES Y CULTOS, Alfredo Octavio Rada Vélez MINISTRO DE GOBIERNO É INTERINO DE DEFENSA NACIONAL, Celima Torrico Rojas MINISTRA DE JUSTICIA É INTERINA DE SIN CARTERA RESPONSABLE DE LA DEFENSA LEGAL DE LAS RECUPERACIONES ESTATALES, Carlos Villegas Quiroga, Luís Alberto Arce Catacora, René Gonzalo Orellana Halkyer, Susana Rivero Guzmán, Oscar Coca Antezana, Carlos Romero Bonifaz, Saúl Ávalos Cortez, Luís Alberto Echazú Alvarado, Walter J. Delgadillo Terceros, María Magdalena Cajías de la Vega, Jorge Ramiro Tapia Sainz.
