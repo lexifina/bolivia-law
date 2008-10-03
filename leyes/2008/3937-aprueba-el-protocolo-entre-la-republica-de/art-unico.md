@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad con el artículo 59, atribución 5a de la Constitución Política del Estado, apruébase el Protocolo entre la República de Bolivia y la República Federativa del Brasil, sobre el financiamiento del Proyecto de la Carretera “Hacia el Norte”, suscrito el 18 de julio de 2008 en la ciudad de Riberalta - Beni, por la suma de hasta $us 230.000.000.- (Doscientos treinta millones 00/100 de Dólares Estadoúnidenses).
+II. Considerando que las operaciones bajo este Protocolo de Financiamiento serán cursadas mediante el Convenio de Pagos y Créditos Recíprocos de la Asociación Latinoamericana de Integración - ALADI, de manera extraordinaria el Banco Central de Bolivia (BCB) queda exento de la aplicación del Artículo 22° de la Ley Nº 1670, del Banco Central de Bolivia, de fecha 31 de octubre de 1995.
