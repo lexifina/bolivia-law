@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atribución 5a de la Constitución Política del Estado, apruébase el Contrato de Préstamo suscrito entre la República de Bolivia y la Corporación Andina de Fomento (CAF) el 19 de junio de 2008, en la ciudad de La Paz, Bolivia, por la suma de hasta $us 20.000.000.-(Veinte Millones 00/100 Dólares Estadounidenses), destinados a financiar el Programa “Atención de las Emergencias Naturales, Bolivia 2008.”
