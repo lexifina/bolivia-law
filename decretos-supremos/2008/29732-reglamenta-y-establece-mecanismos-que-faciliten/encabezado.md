@@ -1,0 +1,14 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+CONSIDERANDO:
+- Que el inciso d) del Artículo 10 de la Ley Nº 3058 de 17 de mayo de 2005, de Hidrocarburos, establece como principio general del régimen de los hidrocarburos el de Continuidad, que obliga a que el abastecimiento de los hidrocarburos y los servicios de transporte y distribución aseguren satisfacer la demanda del mercado interno de manera permanente.
+- Que el Artículo 11 de la Ley Nº 3058, señala entre los objetivos de la Política Nacional de Hidrocarburos garantizar a corto, mediano y largo plazo la seguridad energética, satisfaciendo adecuadamente la demanda nacional de hidrocarburos, así como fomentar el aprovechamiento racional de los hidrocarburos, abasteciendo con prioridad las necesidades internas del país.
+- Que el Parágrafo VI del Artículo 17 de la Ley Nº 3058, dispone que la importación de hidrocarburos será realizada por Yacimientos Petrolíferos Fiscales Bolivianos - YPFB, por sí o mediante contratos celebrados con personas individuales o colectivas, públicas o privadas, o asociado con ellas, sujeto a reglamentación.
+- Que el inciso b) del Artículo 25 de la Ley Nº 1990 de 28 de julio de 1999, Ley General de Aduanas, establece que los tributos aduaneros de importación son los impuestos internos aplicables a la importación, establecidos por Ley.
+- Que mediante Decreto Supremo Nº 29257 de 5 de septiembre de 2007, se establecieron mecanismos de importación de Hidrocarburos Líquidos para YPFB, disponiéndose facultades para la Aduana Nacional, así como las autorizaciones al Ministerio de Hacienda para la emisión de Notas de Crédito Fiscal - NOCRE's, con cargo al Presupuesto General de la Nación.
+- Que el Artículo Único del Decreto Supremo Nº 29697 de 3 de septiembre de 2008, modifica el Artículo 5 del Decreto Supremo Nº 29257, que a su vez modifica el Artículo 3 del Decreto Supremo Nº 28416 de 21 de octubre de 2005, señalando la documentación que debe ser presentada por YPFB al Ministerio de Hidrocarburos y Energía después de cada importación de diesel oil concluida ante la Aduana Nacional.
+- Que es función del Gobierno Nacional precautelar el normal abastecimiento de hidrocarburos en el país sean de producción nacional o de importación, siendo aún necesario mejorar los mecanismos para prevenir el desabastecimiento de diesel oil en el mercado interno.
+- Que ante la obligación de garantizar el abastecimiento continuo e ininterrumpido de hidrocarburos líquidos en el mercado interno y existiendo la necesidad de que YPFB recupere las inversiones realizadas en la importación de Diesel Oil, mediante NOCRE's, por la subvención que efectúa el Estado boliviano, corresponde modificar la normativa legal que permita facilitar, viabilizar y agilizar el cobro de las mismas.
+EN CONSEJO DE MINISTROS,
+DECRETA:
