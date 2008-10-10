@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Superintendencia General del Sistema de Regulación de Recursos Naturales Renovables incrementar la subpartida 25230 “Auditorias Externas” en Bs69.000.- (SESENTA Y NUEVE mil 00/100 BOLIVIANOS), a través del traspaso intrainstitucional que afecta la partida 57100 “Incremento de Caja y Bancos”, para la contratación de auditorias externas para las gestiones 2003, 2004, 2005 y 2006, de acuerdo al Anexo adjunto y de conformidad a lo establecido en el Artículo 12 del Presupuesto General de la Nación Gestión 2008.
