@@ -1,0 +1,4 @@
+# Cierre
+Los Señores Ministros de Estado. en los Despachos de Gobiemo. de Defensa Nacional. de Hacienda, Obras Públicas. Servicios y Vivienda y de Hidrocarburos y Energia. quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobiemo de la ciudad de La Paz. a los veintidós días del mes de octubre del año dos mil ocho.
+FDO. EVO MORALES AYMA, David Choquehuanca Céspedes. Juan Ramón Quintana Taborga. Alfredo Octavio Rada Vélez. Walker Sixto San Miguel Rodríguez. Celima Torrico Rojas. Carlos Villegas Quiroga MINISTRO DE PLANIFICACIÓN DEL DESARROLLO E INTERINO DE IIACIENDA. René Gonzalo Orellana Halkyer. Susana Rivero Guzmán. Oscar Coca Antezana. Carlos Romero Bonifaz. Saúl Ávalos Cortez. Luís Alberto Echazú Alvarado. Walter J. Delgadillo Terceros. Maria Magdalena Cajiasde la Vega. Jorge Ramiro Tapia Sainz. Héctor E. Arce Zaconcta.
