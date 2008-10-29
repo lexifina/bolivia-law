@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado, en los Despachos de Hacienda y de Hidrocarburos y Energía, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veinte y nueve días del mes de octubre del año dos mil ocho.
+Fdo. ÁLVARO MARCELO GARCÍA LINERA, Juan Ramón Quintana Taborga MINISTRO DE LA PRESIDENCIA É INTERINO DE RR. EE. Y CULTOS Y DEFENSA NACIONAL, Alfredo Octavio Rada Vélez, Celima Torrico Rojas, Carlos Villegas Quiroga MINISTRO DE PLANIFICACIÓN DEL DESARROLLO E INTERINO DE OO. PP. SERVICIOS Y VIVIENDA, Luis Alberto Arce Catacora MINISTRO DE HACIENDA É INTERINO DE PRODUCCIÓN Y MICROEMPRESA, René Gonzalo Orellana Halkyer, Carlos Romero Bonifaz, Saúl Ávalos Cortez, Luís Alberto Echazú Alvarado, Walter J. Delgadillo Terceros, María Magdalena Cajías de la Vega, Jorge Ramiro Tapia Sainz, Héctor E. Arce Zaconeta.
