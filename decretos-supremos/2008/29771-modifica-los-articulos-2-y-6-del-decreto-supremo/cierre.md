@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado, en el Despacho de Obras Públicas, Servicios y Vivienda, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la Ciudad de La Paz a los treinta días del mes de octubre del año dos mil ocho.
+Fdo. ÁLVARO MARCELO GARCÍA LINERA, Juan Ramón Quintana Taborga MINISTRO DE LA PRESIDENCIA É INTERINO DE RR. EE. Y CULTOS, Alfredo Octavio Rada Vélez, Walker Sixto San Miguel Rodríguez, Celima Torrico Rojas, Carlos Villegas Quiroga, Luis Alberto Arce Catacora MINISTRO DE HACIENDA É INTERINO DE PRODUCCIÓN Y MICROEMPRESA, René Gonzalo Orellana Halkyer, Oscar Coca Antezana, Carlos Romero Bonifaz, Saúl Ávalos Cortez, Luís Alberto Echazú Alvarado, Walter J. Delgadillo Terceros, María Magdalena Cajías de la Vega, Jorge Ramiro Tapia Sainz, Héctor E. Arce Zaconeta.
