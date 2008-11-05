@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado, en el Despacho del Agua, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los cinco días del mes de noviembre del año dos mil ocho.
+Fdo. EVO MORALES AYMA, David Choquehuanca Céspedes, Juan Ramón Quintana Taborga, Alfredo Octavio Rada Vélez, Walker Sixto San Miguel Rodríguez, Celima Torrico Rojas MINISTRA DE JUSTICIA É INTERINA SIN CARTERA RESPONSABLE DE LA DEFENSA LEGAL DE LAS RECUPERACIONES ESTATALES, Carlos Villegas Quiroga, Luis Alberto Arce Catacora, René Gonzalo Orellana Halkyer, Susana Rivero Guzmán, Oscar Coca Antezana, Saúl Ávalos Cortez, Luís Alberto Echazú Alvarado, Walter J. Delgadillo Terceros, MINISTRO DE TRABAJO É INTERINO DE DESARROLLO RURAL, AGROPECUARIO Y MEDIO AMBIENTE, María Magdalena Cajías de la Vega, Jorge Ramiro Tapia Sainz.
