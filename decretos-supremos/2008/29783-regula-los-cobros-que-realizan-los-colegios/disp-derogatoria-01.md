@@ -1,0 +1,2 @@
+# Artículo derogatorio único
+Artículo derogatorio Único.- Se derogan las siguientes disposiciones: - El primer párrafo del Artículo Único del Decreto Supremo Nº 26084 de 23 de febrero del 2001, que modifica los Artículos 9 y 10 del Decreto Supremo Nº 26052 de 19 de enero de 2001. - Los Artículos 9 y 10 del Decreto Supremo Nº 26052 de 19 de enero de 2001. - El numeral 5) del Artículo 6 y Artículo 16 del Decreto Ley Nº 16793 de 19 de julio de 1979. Se abrogan y derogan todas las disposiciones contrarias al presente Decreto Supremo.
