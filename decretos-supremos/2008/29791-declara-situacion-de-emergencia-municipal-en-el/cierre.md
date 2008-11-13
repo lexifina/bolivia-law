@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado, en sus respectivos Despachos, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno en la ciudad de La Paz, a los trece días del mes de noviembre del año dos mil ocho.
+Fdo. EVO MORALES AYMA, David Choquehuanca Céspedes, Walker Sixto San Miguel Rodríguez MINISTRO DE DEFENSA NACIONAL E INTERINO DE LA PRESIDENCIA, Celima Torrico Rojas MINISTRA DE JUSTICIA É INTERINA DE GOBIERNO, Carlos Villegas Quiroga, Luis Alberto Arce Catacora, René Gonzalo Orellana Halkyer, Susana Rivero Guzmán, Oscar Coca Antezana MINISTRO DE OO. PP. SERVICIOS Y VIVIENDA E INTERINO DE HIDROCARBUROS Y ENERGÍA, Carlos Romero Bonifaz, Luís Alberto Echazú Alvarado, Walter J. Delgadillo Terceros, Roberto I. Aguilar Gómez, Jorge Ramiro Tapia Sainz, Hector E. Arce Zaconeta.
