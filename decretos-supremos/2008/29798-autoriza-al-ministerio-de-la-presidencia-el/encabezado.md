@@ -1,0 +1,15 @@
+# Encabezado
+ÁLVARO MARCELO GARCÍA LINERA
+PRESIDENTE INTERINO DE LA REPÚBLICA
+CONSIDERANDO:
+- Que conforme a lo establecido en el Parágrafo III del Artículo 147 de la Constitución Política del estado, se aprobó el Presupuesto General de la Nación Gestión 2008 que determina los límites de gasto de las entidades públicas.
+- Que la Ley Nº 2042 de 21 de diciembre de 1999, de Administración Presupuestaria, establece normas generales a las que debe regirse el proceso de administración presupuestaria de cada ejercicio fiscal.
+- Que de acuerdo al Informe Técnico elaborado por la Secretaría Departamental de Hacienda de la Prefectura del Departamento de Pando establece la existencia de recursos presupuestarios en la partida 57100 “Incremento de Caja y Bancos” que requieren ser transferidos a la partida 25230 “Auditorias Externas”, a fin de contratar los servicios de firmas auditoras.
+- Que el Artículo 8 del Decreto Supremo Nº 27327 de 31 de enero de 2004, señala que cualquier incremento independientemente de la fuente de financiamiento, para las partidas 25200 “Estudios e Investigaciones”, 25800 “Estudios e Investigaciones para Proyectos de Inversión” y 46200 “Estudios y Proyectos para Inversión para Construcciones de Bienes de Dominio Público”, deberá ser aprobado mediante Decreto Supremo.
+- Que la Prefectura del Departamento de Pando, a través de la Secretaria de Auditoria Interna, no cuenta con las condiciones necesarias para realizar procesos de auditoria adicionales a las programadas.
+- Que la Prefectura del Departamento de Pando, mediante informes correspondientes, justificó la necesidad de realizar Auditorias Externas de manera inmediata a través de la contratación de Firmas auditoras externas.
+- Que de acuerdo al Artículo 4 de la Ley Nº 3351 de 21 de febrero de 2006, de Organización del Poder Ejecutivo, el Ministro de la Presidencia esta facultado para coordinar las acciones político - administrativas de la Presidencia de la República con los Ministros de Estado, Prefecturas de Departamento, Municipios y Comunidades, así como para formular, ejecutar y coordinar políticas dirigidas a fortalecer la gestión y el desarrollo departamental y municipal, con las Prefecturas, Gobiernos Municipales.
+- Que de acuerdo al Artículo 45 del Decreto Supremo Nº 28631 de 8 de marzo de 2006, Reglamento a la Ley de Organización del Poder Ejecutivo, el Viceministerio de Descentralización del Ministerio de la Presidencia esta facultado para hacer seguimiento al cumplimiento de responsabilidades, objetivos e indicadores de la inversión pública y servicios en prefecturas y municipios, en coordinación con los ministerios correspondientes.
+- Que el Decreto Supremo Nº 29190 de 11 de julio de 2007, Normas Básicas de Administración de Bienes y Servicios, tiene por objeto establecer los principios, normas y condiciones que regulan los procesos de administración de bienes y servicios y las obligaciones y derechos que derivan de estos, en el marco de la Ley Nº 1178.
+EN CONSEJO DE MINISTROS,
+DECRETA:
