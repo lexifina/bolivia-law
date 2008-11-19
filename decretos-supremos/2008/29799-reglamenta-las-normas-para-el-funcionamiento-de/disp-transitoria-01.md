@@ -1,0 +1,2 @@
+# Artículo transitorio 1
+Artículo transitorio 1°.- (Regulación) El Ministerio de Obras Públicas, Servicios y Vivienda, mediante Resolución Ministerial, normará todos los aspectos que se requieran para la operativización y aplicación del presente Decreto Supremo, así como la determinación de las facultades y potestades de la Autoridad competente. La Resolución Ministerial a ser emitida por el órgano rector, deberá ser expedida en el plazo de treinta (30) días hábiles a partir de la publicación del presente Decreto Supremo.
