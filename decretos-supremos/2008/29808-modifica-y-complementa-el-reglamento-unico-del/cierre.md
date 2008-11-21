@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado, en el Despacho de Hacienda, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veintiún días del mes de noviembre del año dos mil ocho.
+Fdo. EVO MORALES AYMA, David Choquehuanca Céspedes, MINISTRO DE RR. EE. Y CULTOS É INTERINO DE GOBIERNO, Juan Ramón Quintana Taborga, MINISTRO DE LA PRESIDENCIA É INTERINO DE DEFENSA NACIONAL, Carlos Villegas Quiroga, Luis Alberto Arce Catacora, René Gonzalo Orellana Halkyer, MINISTRO DEL AGUA É INTERINO SIN CARTERA RESP. DE LA DEFENSA LEGAL DE LAS RECUPERACIONES ESTATALES, Susana Rivero Guzmán, Oscar Coca Antezana, Carlos Romero Bonifaz, Saúl Ávalos Cortez, Luís Alberto Echazú Alvarado, Walter J. Delgadillo Terceros MINISTRO DE TRABAJO É INTERINO DE JUSTICIA Roberto I. Aguilar Gómez, Jorge Ramiro Tapia Sainz
