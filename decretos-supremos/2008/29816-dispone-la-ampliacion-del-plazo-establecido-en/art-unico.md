@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se dispone, la ampliación del plazo establecido en las Disposiciones Transitorias Tercera y Quinta del Decreto Supremo Nº 29611 de 25 de junio de 2008, para la adecuación de la estructura, atribuciones y funcionamiento del Programa Nacional de Semillas - PNS, Unidad de Coordinación del Programa de Servicios Agropecuarios - UCPSA y el Centro Nacional de Producción de Semillas de Hortalizas - CNPSH, al Instituto Nacional de Innovación Agropecuaria y Forestal - INIAF, hasta el 31 de diciembre de 2008.
