@@ -1,0 +1,2 @@
+# Artículo final único
+Artículo final Único.- Se deja sin efecto todas las competencias, autorizaciones y facultades otorgadas al Instituto Boliviano de Normalización y Calidad - IBNORCA, en el Reglamento para la importación de vehículos aprobado mediante Decreto Supremo Nº 28963 y en disposiciones conexas. El Ministerio de Hacienda, mediante Resolución Ministerial dispondrá la entidad que asumirá estas funciones.
