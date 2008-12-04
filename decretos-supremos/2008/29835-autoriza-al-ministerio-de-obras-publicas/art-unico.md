@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministerio de Obras Públicas, Servicios y Vivienda incrementar la Sub Partida 25220 “Consultores en Línea” por un monto de Bs47.000.- (CUARENTA Y siete mil 00/100 BOLIVIANOS), afectando la Partida 75100 “Transferencias de Capital a Personas” con Fuentede Financiamiento 10, destinado al pago de Consultores de la Unidad Ejecutora del Plan de Rehabilitación y Reconstrucción de Viviendas, de acuerdo al Anexo adjunto y de conformidad a lo dispuesto en la Ley del Presupuesto General de la Nación - Gestión 2008.
+II. Se autoriza a la Unidad Ejecutora del Plan de Rehabilitación y Reconstrucción de Viviendas, efectuar las trasferencias público - privadas a efectos de la ejecución de los recursos asignados mediante Decreto Supremo Nº 29532 de 25 de abril de 2008.
