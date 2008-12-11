@@ -1,0 +1,6 @@
+# Artículo transitorio 1
+Artículo transitorio 1°.-
+I. A partir de la publicación del presente Decreto Supremo, se autoriza a la Cámara Nacional de Exportadores - CANEB emitir los Certificados de Origen por el lapso de cuarenta y cinco (45) días calendario, fecha a partir de la cual concluirán definitivamente sus actividades.
+II. Los archivos de registro, la documentación y bases de datos de la emisión de Certificados de Origen de las mercancías de exportación y la emisión del Registro de Exportadores de Café-ICO, generados con anterioridad y durante el periodo de funciones encomendadas del ex SIVEX a la CANEB deben ser entregados de forma inmediata a la publicación del presente Decreto Supremo, sin costo alguno y con inventariación, al SENAVEX.
+III. En caso de obstaculización en la entrega de los registros, certificados de origen, archivos de registro, documentación y bases de datos de emisión de Certificados de Origen de las mercancías de exportación, Registro de Exportadores de Café-ICO, y otros, durante la transición, los registros y certificados serán emitidos por SENAVEX.
+IV. Durante la gestión 2009, el SENAVEX deberá depositar a la cuenta del Tesoro General de la Nación que el Ministerio de Hacienda habilite, todos los recursos generados por prestación de servicios.
