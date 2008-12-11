@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Rindiendo justo homenaje a los “Colorados de Bolivia”, caídos en la Batalla del Alto de la Alianza, durante la injusta guerra del Pacificó de 1879 - 1880, se dispone que cada 26 de mayo las embajadas, consulados, Fuerzas Armadas, centros educativos, entidades públicas y privadas, efectúen un solemne acto de homena je con el respectivo enbanderamiento en todo el territorio nacional.
