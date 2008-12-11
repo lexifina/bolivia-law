@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Servicio Nacional de Áreas Protegidas - SERNAP, Institución Desconcentrada del Ministerio de Desarrollo Rural, Agropecuario y Medio Ambiente, la compra de dos (2) camionetas doble cabina 4x4, y seis (6) motocicletas de características estándar, para el “Proyecto de Protección Ambiental y Social en el Corredor Santa Cruz - Puerto Suárez - PPAS”, con el fin de realizar patrullajes, mejorar el control de ingreso y garantizar la eficiencia en el trabajo de protección ambiental en el Parque Nacional y Área Natural de Manejo Integrado Otuquis y el Área Natural de Manejo Integrado San Matías, bajo las normas del Banco Interamericano de Desarrollo - BID.
+II. La compra se financiará con recursos del Contrato de Crédito Externo BID 1099/SF-BO en un ochenta y cuatro por ciento (84%), inscritos en el Presupuesto del SERNAP y dieciséis por ciento (16%) de aporte local del Tesoro General de la Nación - TGN.
