@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 59, atribución 12° de la Constitución Política del Estado, se aprueba el “Convenio Sede entre el Gobierno de la República de Bolivia y la Organización del Convenio Andrés Bello para el funcionamiento del Instituto Internacional de Integración del Convenio Andrés Bello en Bolivia”, suscrito en la ciudad de La Paz, a los dieciséis días del mes de mayo del año 2003.
