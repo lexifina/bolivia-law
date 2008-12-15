@@ -1,0 +1,14 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+CONSIDERANDO:
+- Que el Artículo 208 de la Constitución Política del estado establece que las Fuerzas Armadas de la Nación tienen como misión fundamental defender y conservar la independencia nacional, la seguridad y estabilidad de la República, el honor y soberanía nacionales, asegurar el imperio de la Constitución Política del estado y cooperar en el desarrollo integral del país.
+- Que el Artículo 6 de la Ley Nº 1405 de 30 de diciembre de 1992, Ley Orgánica de las Fuerzas Armadas, señala que es atribución y responsabilidad de las mismas, defender, controlar y conservar la integridad territorial, las aguas territoriales y el espacio aéreo, así como contribuir a la protección del medio ambiente, los recursos naturales y de todo el patrimonio nacional.
+- Que el Artículo 58 de la Ley Nº 1405, dispone que la Fuerza Aérea Boliviana constituye la expresión permanente del poder aeroespacial, siendo parte de sus funciones, asegurar la soberanía y defensa del espacio aéreo nacional.
+- Que el Artículo 22 de la Ley Nº 1405, establece que el Ministerio de Defensa Nacional tiene entre sus funciones la intervención en la política de integración aeroespacial para asuntos estratégicos.
+- Que el Plan Nacional de Desarrollo, aprobado mediante Decreto Supremo Nº 29272 de 12 de septiembre de 2007, incluye la Estrategia Bolivia Segura y Soberana, contemplando una política de defensa en función a la protección, resguardo y desarrollo de los altos intereses nacionales y su población, a través del Programa de Equipamiento y Modernización de las Fuerzas Armadas, el cual se encuentra estrechamente relacionado con el Programa de Control y Vigilancia Aérea de todo el territorio nacional, con la finalidad de lograr la protección y vigilancia de nuestros recursos estratégicos, con aeronaves de instrucción, reconocimiento y combate.
+- Que debido a la falta de atención de anteriores gestiones gubernamentales, no se ha asignado a la Fuerza Aérea Boliviana recursos económicos destinados a la adquisición de aeronaves de instrucción, reconocimiento y combate, por lo que las aeronaves con las que cuenta actualmente son obsoletas.
+- Que mediante informe de 10 de noviembre de 2008, el Comando General de la Fuerza Aérea Boliviana, previa evaluación de diferentes alternativas, ha recomendado la adquisición de aviones L-159 de procedencia checa, por satisfacer las necesidades actuales de dicha institución para el logro de los objetivos fijados por el Estado Nacional.
+- Que el mercado de oferta de aeronaves tiene características especiales en cuanto a modalidades de pago y tipo de financiamiento, por lo que las contrataciones efectuadas deben estar enmarcadas en el respeto a la soberanía nacional.
+EN CONSEJO DE MINISTROS,
+DECRETA:
