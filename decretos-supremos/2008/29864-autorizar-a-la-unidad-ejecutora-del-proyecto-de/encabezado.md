@@ -1,0 +1,14 @@
+# Encabezado
+PRESIDENTE INTERINO DE LA REPÚBLICA
+CONSIDERANDO:
+- Que por Ley Nº 3351 de 21 de febrero de 2006, de Organización del Poder Ejecutivo, se determinan las atribuciones y competencias del Ministro de la Presidencia.
+- Que mediante Ley Nº 2375 de 22 de mayo de 2002, se aprueba el Contrato de Préstamo entre la República de Bolivia y el Banco Interamericano de Desarrollo - BID, signado con el Nº BO-0033 y Nº 1099/SF-BO, por la suma de $us21.000.000.- (VEINTIÚN MILLONES 00/100 DOLARES ESTADOUNIDENSES), destinado a financiar el Proyecto de Protección Ambiental y Social en el Corredor Santa Cruz - Puerto Suárez, a ser ejecutado por el Ministerio de Desarrollo Sostenible y Planificación, actual Ministerio de Planificación del Desarrollo, a través de la Unidad Ejecutora.
+- Que el Decreto Supremo Nº 27585 de 21 de junio de 2004, transfiere a la Prefectura del Departamento de Santa Cruz la ejecución del Proyecto de Protección Ambiental y Social en el Corredor Santa Cruz - Puerto Suárez.
+- Que la Resolución Prefectural Nº 407/04 de 27 de septiembre de 2004, crea la Unidad Ejecutora del Proyecto de Protección Ambiental y Social en el Corredor Santa Cruz - Puerto Suárez, bajo dependencia de la Prefectura del Departamento de Santa Cruz.
+- Que el Artículo 2 del Decreto Supremo Nº 29364 de 5 de diciembre de 2007, modificatorio del Decreto Supremo Nº 27327 de 31 de enero de 2004, prohíbe a las entidades públicas la compra o alquiler de vehículos y autoriza excepcionalmente ese tipo de adquisiciones sólo en casos de extrema necesidad, previa justificación y certificación del Servicio Nacional de Patrimonio del Estado - SENAPE, que acredite la inexistencia de los vehículos requeridos.
+- Que en el marco de la Ley Nº 2375 de 22 de mayo de 2002, se contempla la adquisición de los vehículos para dar cumplimiento a los componentes de los programas inmersos dentro del Proyecto de Protección Ambiental y Social en el Corredor Santa Cruz - Puerto Suárez; beneficiando a las nueve (9) Organizaciones Indígenas comprendidas en el área de influencia del Proyecto.
+- Que la política del Gobierno Nacional, contempla las transferencias público - privadas y público - público, las cuales se encuentran reglamentadas por Decreto Supremo.
+- Que la compra de seis (6) vehículos permitirá a las Organizaciones Indígenas Beneficiarias, contar con el transporte necesario para consolidar el uso de su territorio, aprovechamiento integral del mismo, seguimiento a los impactos ambientales producidos por la carretera y promover su propio desarrollo productivo.
+- Que el Servicio Nacional de Patrimonio de Estado - SENAPE, mediante certificado número 108/08 de 17 de julio de 2008, establece la inexistencia de seis (6) vehículos tipo camioneta doble cabina, tracción 4x4, para ser entregados a las Organizaciones Indígenas Beneficiarias - OIB's que se encuentran en el área de influencia del Corredor Santa Cruz - Puerto Suárez.
+EN CONSEJO DE MINISTROS,
+DECRETA:
