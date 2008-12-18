@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado, en los Despachos de Hacienda y de Desarrollo Rural, Agropecuario y Medio Ambiente, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los diecisiete días del mes de diciembre del año dos mil ocho.
+Fdo. ÁLVARO MARCELO GARCÍA LINERA, Juan Ramón Quintana Taborga MINISTRO DE LA PRESIDENCIA E INTERINO DE RR. EE. Y CULTOS Y DEFENSA NACIONAL, Alfredo Octavio Rada Vélez, Celima Torrico Rojas, Carlos Villegas Quiroga MINISTRO DE PLANIFICACIÓN DEL DESARROLLO É INTERINO DE HACIENDA, René Gonzalo Orellana Halkyer MINISTRO DEL AGUA É INTERINO SIN CARTERA RESP. DE LA DEFENSA LEGAL DE LAS RECUPERACIONES ESTATALES, Susana Rivero Guzmán, Oscar Coca Antezana, Carlos Romero Bonifaz, Saúl Ávalos Cortez, Luís Alberto Echazú Alvarado, Walter J. Delgadillo Terceros, Roberto I. Aguilar Gómez, Jorge Ramiro Tapia Sainz.

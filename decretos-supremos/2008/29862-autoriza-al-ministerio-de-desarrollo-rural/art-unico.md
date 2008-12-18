@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministerio de Desarrollo Rural, Agropecuario y Medio Ambiente incrementar la partida 25810 “Consultorías por Producto” en Bs522.702.- (QUINIENTOS VEINTIDÓS mil novecientos DOS 00/100 BOLIVIANOS), en el presupuesto del Servicio Nacional de Sanidad Agropecuaria e Inociudad Alimentaría - SENASAG, a través de traspasos intrainstitucionales que afectan partidas de los grupos 20000, 30000 y 40000, con Fuentede Financiamiento 41 - Transferencias del TGN y Organismo Financiador 119 - TGN-IDH, para financiar consultorías del Programa Nacional de Erradicación de la Fiebre Aftosa - PRONEFA, de acuerdo al Anexo adjunto y de conformidad a lo establecido en el Artículo 12 de la Ley del Presupuesto General de la Nación - Gestión 2008.
+II. La contratación de las Consultorías por Producto se financiarán con recursos presupuestados para la gestión 2008.
