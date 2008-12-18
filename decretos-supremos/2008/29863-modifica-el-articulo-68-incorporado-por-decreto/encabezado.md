@@ -1,0 +1,15 @@
+# Encabezado
+ÁLVARO MARCELO GARCÍA LINERA
+PRESIDENTE INTERINO DE LA REPÚBLICA
+CONSIDERANDO:
+- Que la Ley Nº 1604 de 21 de diciembre de 1994, de Electricidad, norma las actividades de la industria eléctrica y establece los principios para la fijación de precios y tarifas de electricidad en todo el territorio nacional.
+- Que mediante Decreto Supremo Nº 26394 de 17 de noviembre de 2001, se modificó el Reglamento de Precios y Tarifas de la Ley de Electricidad aprobado mediante Decreto Supremo Nº 26094 de 2 de marzo de 2001, incorporando el Artículo 68 relativo a la extensión del peaje estampilla al Capítulo VII Disposiciones Finales y Transitorias.
+- Que el mencionado Artículo, incorpora al valor del peaje total atribuible a los consumos del Sistema Troncal de Interconexión - STI, el costo anual de las líneas: Punutuma - Telamayo, Telamayo - Chilcobija, Chilcobija - Tupiza, Chuquiaguillo - Chuspipata, Chuspipata - Caranavi, Caranavi - Guanay y Chuspipata - Chojlla, por un período de siete (7) años que concluye el 17 noviembre de 2008, fecha a partir de la cual los consumidores que utilizan estas instalaciones deberán remunerar las mismas, con el consiguiente impacto en su tarifa de electricidad.
+- Que esta disposición no ha considerado las instalaciones de transmisión que suministran electricidad a la población de Villazón, que son remuneradas por los consumidores de esta región a través de su tarifa.
+- Que es necesario establecer un mecanismo para la remuneración de estas instalaciones en las mismas condiciones que las establecidas para otras instalaciones de esta región y homogeneizar las condiciones de suministro de electricidad para todos los consumidores de esta región.
+- Que la distribución del costo de las instalaciones del Sistema Troncal de Interconexión a través del peaje, ha evitado las oscilaciones y brechas en los precios de transmisión entre los agentes consumidores, incentivando y facilitando las decisiones de los agentes de solicitar ampliaciones de la red de transmisión sin distorsionar las señales económicas de la generación.
+- Que los actuales consumos conectados a las instalaciones de transmisión fuera del Sistema Troncal de Interconexión, corresponden a poblaciones menores y con actividades productivas que requieren condiciones equitativas a las disponibles en las capitales de departamento y que además permita ampliar sus servicios a las poblaciones rurales, para cuyo fin es necesario unificar la metodología de pago por concepto de uso de la transmisión fuera del Sistema Troncal de Interconexión con una similar a la aplicada en el Sistema Troncal de Interconexión.
+- Que el Artículo 68 del Reglamento de Precios y Tarifas de la Ley de Electricidad, dispone adicionalmente, que el mismo podrá ser modificado mediante Decreto Supremo, en función a la evolución de la demanda de energía eléctrica en las líneas mencionadas.
+- Que el Artículo 67 de la Ley Nº 1604 faculta al Poder Ejecutivo disponer su Reglamentación.
+EN CONSEJO DE MINISTROS,
+DECRETA:
