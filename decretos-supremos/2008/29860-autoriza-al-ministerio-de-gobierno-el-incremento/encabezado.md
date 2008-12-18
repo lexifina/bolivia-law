@@ -1,0 +1,12 @@
+# Encabezado
+ÁLVARO MARCELO GARCÍA LINERA
+PRESIDENTE INTERINO DE LA REPÚBLICA
+CONSIDERANDO:
+- Que mediante Convenio de Financiación Específico Nº DCI/2007/19010, suscrito entre el Gobierno de Bolivia y la Comunidad Europea, se crea el Programa Apoyo al Control Social de la Producción de la Hoja de Coca, a fin de implementar un mecanismo de control social para la racionalización del cultivo de la hoja de coca, siendo el organismo ejecutor el Viceministerio de Defensa Social y Sustancias Controladas, dependiente del Ministerio de Gobierno.
+- Que el numeral 4.2 (Suministros y Equipos), del Anexo II de las Disposiciones Técnicas y Administrativas - DTA'S del referido Convenio, establece que se destinarán recursos para la compra de vehículos necesarios para garantizar el desplazamiento de los equipos técnicos, de la sede y subsede del proyecto en las áreas de intervención.
+- Que el Protocolo Nº 1 (Disposiciones Fiscales) del “Convenio - Marco relativo a la ejecución de la ayuda financiera y técnica de la Cooperación Económica en la República de Bolivia en virtud del Reglamento ALA” establece que los impuestos, derechos y tasas quedan excluidos de la financiación de la Comunidad.
+- Que el numeral 3.1 del Convenio de Financiación Específico Nº DCI/2007/19010, señala que las importaciones necesarias para la ejecución de un contrato de suministros se admitirán en el Estado del Beneficiario con exención de derechos de aduana, de derechos de entrada, de gravámenes arancelarios, impuestos internos o impuestos y derechos fiscales de efecto equivalente.
+- Que el Artículo 2 del Decreto Supremo Nº 29364 de 5 de diciembre de 2007, modificatorio del Decreto Supremo Nº 27327 de 31 de enero de 2004, prohíbe a las entidades públicas la compra o alquiler de vehículos y autoriza excepcionalmente ese tipo de adquisiciones sólo en casos de extrema necesidad, previa justificación y certificación del Servicio Nacional de Patrimonio del Estado - SENAPE, que acredite la inexistencia de los vehículos requeridos.
+- Que es necesario que el Programa de Apoyo al Control Social de la Producción de la Hoja de Coca, adquiera cinco (5) vehículos, a fin de que pueda desarrollar sus actividades de realización de estudios, planes de relacionamiento con otras instituciones y con los beneficiarios, trabajo de campo en la mediación de plantación de hoja de coca, que deban desarrollarse en la sede y subsedes del país, con eficiencia y eficacia.
+EN CONSEJO DE MINISTROS,
+DECRETA:
