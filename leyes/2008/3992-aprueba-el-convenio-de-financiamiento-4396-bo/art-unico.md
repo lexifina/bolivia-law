@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 59, atribución 5°, de la Constitución Política del Estado, apruébase el Convenio de Financiamiento 4396-BO, entre la República de Bolivia y el Banco Mundial (AIF), suscrito el 31 de julio de 2008, por la suma de DEG 10.900.000.- (Diez Millones Novecientos Mil Derechos Especiales de Giro), destinados a financiar el “Proyecto de Inversión en Niños y Jóvenes”.
