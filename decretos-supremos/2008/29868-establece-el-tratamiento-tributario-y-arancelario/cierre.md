@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado, en los Despachos de Hidrocarburos y Energía, de Hacienda y de Gobierno quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veinte días del mes de diciembre del año 2008.
+Fdo. EVO MORALES AYMA, David Choquehuanca Céspede, Juan Ramón Quintana Taborga, Alfredo Octavio Rada Vélez, Walker Sixto San Miguel Rodríguez, Carlos Villegas Quiroga, Luis Alberto Arce Catacora, René Gonzalo Orellana Halkyer MINISTRO DEL AGUA É INTERINO SIN CARTERA RESP. DE LA DEFENSA LEGAL DE LAS RECUPERACIONES ESTATALES, Susana Rivero Guzmán, Oscar Coca Antezana MINISTRO DE OO. PP. SERVICIOS Y VIVIENDA E INTERINO DE HIDROCARBUROS Y ENERGIA, Carlos Romero Bonifaz, Luís Alberto Echazú Alvarado, Walter J. Delgadillo Terceros MINISTRO DE TRABAJO É INTERINO DE JUSTICIA, Roberto I. Aguilar Gómez, Jorge Ramiro Tapia Sainz.
