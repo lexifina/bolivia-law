@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se amplía por un (1) año calendario el plazo dispuesto por el Parágrafo I del Artículo 3 del Decreto Supremo Nº 28999 de 1 de enero de 2007, modificado por el Decreto Supremo Nº 29395 de 28 de diciembre de 2007, para que el Banco de Desarrollo Productivo S. A. M.- BDP S. A. M.- Banco de Segundo Piso continúe realizando, a su costo, las auditorias y evaluaciones técnico - legales referidas a los contratos y activos del Fondo de Desarrollo del Sistema Financiero y de Apoyo al Sector Productivo - FONDESIF.
