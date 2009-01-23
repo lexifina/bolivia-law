@@ -1,0 +1,14 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DE LA REPÚBLICA
+CONSIDERANDO:
+- Que el Artículo 133 de la Constitución Política del Estado dispone que el régimen económico propenderá al fortalecimiento de la independencia nacional mediante la defensa y el aprovechamiento de los recursos naturales y humanos, en resguardo de la seguridad del Estado y en procura del bienestar del pueblo boliviano.
+- Que de acuerdo a lo dispuesto por el Artículo 139 de la Constitución Política del Estado, la exploración, explotación, comercialización y transporte de los hidrocarburos y sus derivados corresponden al Estado y este derecho lo ejercerá mediante entidades autárquicas o a través de concesiones y contratos por tiempo limitado a sociedades mixtas de operación conjunta o a personas privadas, conforme a ley.
+- Que de acuerdo con lo dispuesto por los Artículos 24 y 135 de la Constitución Política del Estado, todas las empresas establecidas en el país se consideran nacionales y están sometidas a la soberanía, leyes y autoridades de la República.
+- Que mediante Decreto Supremo Nº 28701 de 1 de mayo de 2006, de Nacionalización de los Hidrocarburos “Héroes del Chaco” se nacionalizan las acciones necesarias para que Yacimientos Petrolíferos Fiscales Bolivianos — YPFB, controle como mínimo cincuenta por ciento más uno (50% + 1) de las acciones de las empresas Chaco S.A., Andina S.A., Transredes S.A., Petrobras Bolivia Refinación S.A. y Compañía Logística de Hidrocarburos Boliviana S.A. — CLHB.
+- Que por Decreto Supremo Nº 29541 de 1 de mayo de 2008, se dispuso la concreción de la adquisición de al menos el cincuenta por ciento mas uno (50% + 1) de las acciones nacionalizadas del paquete accionario de las sociedades Empresa Petrolera Chaco Sociedad Anónima y Transredes - Transporte de Hidrocarburos Sociedad Anónima, por parte del Estado boliviano, estableciendo la obligación de efectuar el endoso de las acciones las cuales es propietaria AMOCO BOLIVIA OIL & GAS AB, accionista de CHACO S.A. y las condiciones de la transferencia.
+- Que el señalado Decreto Supremo Nº 29541 establece el número y precios de las acciones de la sociedad AMOCO BOLIVIA Oil & GAS AB en la Empresa Petrolera Chaco Sociedad Anónima.
+- Que habiendo transcurrido el plazo establecido por el Decreto Supremo Nº 29541, para el cumplimiento de sus disposiciones, corresponde al Gobierno Nacional, asumir las decisiones pertinentes para asegurar el desarrollo de las operaciones e inversiones de la Empresa Petrolera Chaco Sociedad Anónima, en beneficio de la población boliviana.
+- Que en cumplimiento de lo establecido por la Constitución Política del Estado, las disposiciones normativas antes señaladas y en función del interés público, el Gobierno Nacional ha decidido nacionalizar la totalidad de las acciones de la sociedad AMOCO BOLIVIA OIL & GAS AB en la Empresa Petrolera Chaco S.A.
+EN CONSEJO DE MINISTROS,
+DECRETA:
