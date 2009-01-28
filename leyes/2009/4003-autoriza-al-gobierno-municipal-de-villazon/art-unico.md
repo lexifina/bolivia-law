@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a lo establecido por el Artículo 59, atribución 7a, de la Constitución Política del Estado, se autoriza al Gobierno Municipal de Villazón transferir, 1 título oneroso, el terreno que está ubicado en la Zona Ferrocarril, Manzano Nº 28, Predio Nº 1, de la ciudad de Villazón, a favor de los afiliados de la Asociación de Comerciantes Minoristas y Ramas Anexas, “Mercado Heliodoro Villazón”, para que los vendedores y vendedoras puedan continuar con sus actividades habituales en beneficio de los habitantes de Villazón.
