@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. Autorizar a las Fuerzas Armadas de la Nación, a través del Ministerio de Defensa Nacional, a otorgar en calidad de Préstamo de Uso o Comodato por el plazo excepcional de cuarenta (40) años, predios de su propiedad a favor de la Corporación Minera de Bolivia — COMIBOL, previo cumplimiento del Artículo 126 de la Ley Nº 1405 de 30 de diciembre de 1992, Ley Orgánica de las Fuerzas Armadas de la Nación.
+II. Los predios objeto del préstamo de uso o comodato se encuentran signados con el código catastral 07140101002108, tienen una extensión de 171.2656 hectáreas (ciento setenta y un hectáreas con dos mil seiscientos cincuenta y seis metros cuadrados), están ubicados en el Cantón Puerto Suárez, Sección Primera, Provincia Germán Busch del Departamento de Santa Cruz.
+III. Se autoriza a COMIBOL hacer uso de los predios mencionados para el desarrollo del proyecto siderúrgico conforme a la cláusula Décima Segunda, numeral 12.6 del Contrato Mutún R.C. aprobado mediante Ley Nº 3789 de 24 de noviembre de 2007.
