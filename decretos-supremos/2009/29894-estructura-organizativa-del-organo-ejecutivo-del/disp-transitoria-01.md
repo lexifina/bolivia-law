@@ -1,0 +1,5 @@
+# Artículo transitorio 1
+Artículo transitorio 1°.- (Del costo de la readecuacion)
+I. La creación de nuevos Ministerios, ajustes y readecuaciones establecidos en el presente Decreto Supremo no implicarán costos adicionales al Tesoro General de la Nación, debiendo ajustarse al techo presupuestario fijado para todo el sector público en el Presupuesto General de la Nación 2009.
+II. El presupuesto, ítems del personal, bienes, activos y pasivos del personal de los Ministerios o Viceministerios suprimidos deberán formar parte de las transferencias en las nuevas estructuras ministeriales. Los servidores públicos responsables entregarán la documentación y toda la información que le concierna a la nueva autoridad.
+III. Las actividades administrativas y recursivas de los Ministerios y Viceministerios que son parte de los ajustes y readecuaciones, no sufrirán paralización alguna, debiendo los Ministerios receptores dar continuidad a estas actividades, comprendiendo procesos licitatorios, modificaciones presupuestarias, relaciones contractuales y procesos y recursos administrativos.
