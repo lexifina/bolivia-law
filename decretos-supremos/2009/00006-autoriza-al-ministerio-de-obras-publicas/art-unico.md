@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.- :
+I. Se autoriza al Ministerio de Obras Públicas, Servicios y Vivienda y a la Administradora Boliviana de Carreteras, iniciar el proceso de contratación, bajo la modalidad de licitación pública, de empresas constructoras y proveedoras de bienes y servicios de nacionalidad brasileñas, necesarias para la ejecución del proyecto de construcción de la carretera “Hacia el Norte”, en sus Tramos 1: Rurrenabaque-Santa Rosa-Australia-El Chorro y Tramo 2: El Chorro-Riberalta.
+II. Para el cumplimiento de lo establecido en el parágrafo I del presente Decreto Supremo, se autoriza la incorporación, en el Modelo de Contrato y en los Términos de Referencia que forman parte del Documento Base de Contrataciones, una cláusula de condición suspensiva que sujeta la eficacia y validez del contrato a la aprobación y suscripción del cumplimiento de las formalidades legales de las Repúblicas de Bolivia y Brasil.
+III. En el marco de lo establecido en la Ley Nº 3507, la ejecución de las obras contempladas en el Parágrafo I del presente Decreto Supremo estará a cargo de la Administradora Boliviana de Carreteras.
