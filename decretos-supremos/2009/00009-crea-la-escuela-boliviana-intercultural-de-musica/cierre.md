@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado, en sus respectivos Despachos, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los catorce días del mes de febrero del año dos mil nueve.
+Fdo. EVO MORALES AYMA, David Choquehuanca Céspedes, Juan Ramón Quintana Taborga MINISTRO DE LA PRESIDENCIA E INTERINO DE DEFENSA, Nardy Suxo Iturry, Carlos Romero Bonifaz, Hector E. Arce Zaconeta, Noel Ricardo Aguirre Ledesma, Luis Alberto Arce Catacora, Susana Rivero Guzmán, Walter Juvenal Delgadillo Terceros MINISTRO DE OO PP, SERVICIOS Y VIVIENDA E INTERINO DE HIDROCARBUROS Y ENERGIA, Luis Alberto Echazú Alvarado, Celima Torrico Rojas MINISTRA DE JUSTICIA É INTERINA DE GOBIERNO, Calixto Chipana Callizaya, Jorge Ramiro Tapia Sainz, René, Gonzalo Orellana Halkyer, Roberto Iván Aguilar Gómez, Julia D. Ramos Sánchez, Pablo César Groux Canedo.
