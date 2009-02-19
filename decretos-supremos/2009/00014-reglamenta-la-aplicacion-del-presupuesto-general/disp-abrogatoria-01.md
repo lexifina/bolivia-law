@@ -1,0 +1,2 @@
+# Artículo abrogatorio único
+Artículo abrogatorio Único.- Se derogan las siguientes disposiciones: - El Artículo 50 del Reglamento de Exenciones Tributarias para Importaciones, aprobado por Decreto Supremo Nº 22225 de 13 de junio de 1989. - Los Parágrafos I y II del Artículo 39 del Decreto Supremo Nº 27944 de 20 de diciembre de 2004. Quedan sin efecto todas las disposiciones contrarias al presente Decreto Supremo.
