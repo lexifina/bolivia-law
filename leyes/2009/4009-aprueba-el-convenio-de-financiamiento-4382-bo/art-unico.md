@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a lo establecido en la Constitución Política. del Estado, apruébase el Convenio de Financiamiento 4382-BO, entre la República de Bolivia y el Banco Mundial (AIF), suscrito el 19 de septiembre de 2008, por la suma de DEG 11.700,000 (Once Millones Setecientos Mil 00/100 Derechos Especiales de Giro), destinados a financiar el “Proyecto de Expansión de Acceso a Servicios de Salud para Disminuir las Inequidades (APL III)”.
