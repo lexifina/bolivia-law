@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a lo establecido en la Constitución Política del Estado, apruébase el Contrato de Préstamo entre la República de Bolivia y la Corporación Andina de Fomento (CAF), por la suma de hasta $us 44.000.000.- (Cuarenta y Cuatro Millones 00/100 Dólares Estadounidenses), destinados a financiar el Proyecto “Interconexión Eléctrica de Tarija al Sistema Interconectado Nacional”.
