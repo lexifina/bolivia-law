@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministro de Planificación del Desarrollo e indistintamente al Embajador de Bolivia en la República de Austria, a suscribir con The Opec Fund for International Development - OFID, en nombre y representación del Gobierno de Bolivia, el Contrato de Préstamo por un monto de hasta $us.15.000.000.- (QUINCE MILLONES 00/100 DÓLARES ESTADOUNIDENSES) destinados ha apoyar el financiamiento de las obras de complementación para la distribución eléctrica del Proyecto de Línea de Transmisión Eléctrica Caranavi - Trinidad.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas la suscripción del Convenio Subsidiario con la entidad ejecutora, para la transferencia de recursos externos y ejecución del Convenio de Préstamo, a solicitud del Ministerio de Planificación del Desarrollo a través del Viceministerio de Inversión Pública y Financiamiento Externo.
