@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministro de Planificación del Desarrollo, para que en nombre y representación del Gobierno del Estado Plurinacional, suscriba con el Banco Interamericano de Desarrollo - BID, el Contrato de Préstamo por $us.34.300.000.00.-(TREINTA Y CUATRO MILLONES TRESCIENTOS mil 00/100 DÓLARES ESTADOUNIDENSES), destinados a financiar el “Programa Nacional de Riego con Enfoque de Cuenca” a ser ejecutado por el Ministerio de Medio Ambiente y Agua, a través del Viceministerio de Recursos Hídricos y Riego.
+II. Se autoriza al Ministerio de Planificación del Desarrollo y al Ministerio de Economía y Finanzas Públicas la suscripción del Convenio Subsidiario con el Ministerio de Medio Ambiente y Agua, para la transferencia de recursos externos y ejecución del Contrato de Préstamo, a solicitud del Ministerio de Planificación del Desarrollo a través del Viceministerio de Inversión Pública y Financiamiento Externo.
