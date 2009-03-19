@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministro de Planificación del Desarrollo, para que en nombre y representación del Gobierno de Bolivia, suscriba con el Banco Interamericano de Desarrollo - BID, un Contrato de Préstamo por un monto de hasta $us10.000.000.- (DIEZ MILLONES 00/100 DÓLARES ESTADOUNIDENSES), destinados a financiar el Programa de Sanidad Agropecuaria e Inociudad Alimentaria.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas y al Ministerio de Planificación del Desarrollo, la suscripción del Convenio Subsidiario con el Organismo Ejecutor identificado en el Contrato de Préstamo, para la transferencia de recursos externos y para la ejecución del Contrato de Préstamo, a solicitud del Ministerio de Planificación del Desarrollo, a través del Viceministerio de Inversión Pública y Financiamiento Externo.
