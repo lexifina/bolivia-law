@@ -1,0 +1,5 @@
+# Cierre
+Los señores Ministros de Estado, en los Despachos de Planificación del Desarrollo; de Economía y Finanzas Públicas; y de Obras Públicas, Servicios y Vivienda, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veinte días del mes de marzo del año dos mil nueve.
+Fdo. EVO MORALES AYMA, David Choquehuanca Céspedes, Juan Ramón Quintana Taborga, Nardy Suxo Iturry, Alfredo Octavio Rada Vélez, Walker Sixto San Miguel Rodríguez, Noel Ricardo Aguirre Ledezma, Luis Alberto Arce Catacora,
+Oscar Coca Antezana, Patricia A. Ballivián Estenssoro, Walter Juvenal Delgadillo Terceros MINISTRO DE OO. PP. SERVICIOS Y VIVIENDA E INTERINO DE MEDIO AMBIENTE Y AGUA, Luis Alberto Echazú Alvarado, Celima Torrico Rojas MINISTRA DE JUSTICIA É INTERINA DE DEFENSA LEGAL DEL ESTADO, Calixto Chipana Callizaya, Jorge Ramiro Tapia Sainz, Roberto Iván Aguilar Gómez MINISTRO DE EDUCACIÓN É INTERINO DE AUTONOMIA, Julia D. Ramos Sánchez, Pablo César Groux Canedo.
