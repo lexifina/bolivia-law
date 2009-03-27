@@ -1,0 +1,2 @@
+# Artículo transitorio único
+Artículo transitorio Único.- Todos los casos no contemplados o previstos en el presente Decreto Supremo, serán resueltos con carácter excepcional por la Junta Evaluadora y Calificadora en el lapso de ciento veinte (120) días a partir de la aprobación del presente Decreto Supremo y a solicitud formulada por el interesado. La resolución adoptada por la Junta tendrá carácter definitivo.

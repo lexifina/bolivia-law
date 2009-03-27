@@ -1,0 +1,11 @@
+# Estructura
+Disposiciones transitorias  [Artículo transitorio único]
+Disposiciones abrogatorias y derogatorias  [Artículo abrogatorio único]
+Disposiciones derogatorias  [fin]
+Anexo: Reglamento de la Junta Evaluadora y Calificadora de Méritos  [fin]
+Anexo: Reglamento del Escalafón Diplomático  [fin]
+Anexo: Reglamento de evaluacion de la eficiencia  [fin]
+Anexo: Reglamento de la Junta de Procesos  [fin]
+Anexo: Reglamento de la Academia Diplomática  [fin]
+Anexo: Reglamento del Escalafón Administrativo  [fin]
+Anexo: Reglamento de disponibilidad y licencias  [fin]
