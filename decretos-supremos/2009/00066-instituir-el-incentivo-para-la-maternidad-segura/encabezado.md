@@ -1,0 +1,16 @@
+# Encabezado
+Decreto Supremo Nº 0066
+EVO MORALES AYMA
+PRESIDENTE DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que la Constitución Política del Estado establece en el Artículo 9 que uno fines y funciones esenciales del Estado es el de garantizar el bienestar el desarrollo, la seguridad y la protección e igual dignidad de las personas, las naciones, los pueblos y las comunidades y fomentar el respeto mutuo y el diálogo intracultural, intercultural y plurilingüe.
+- Que la Constitución Política del Estado en el Artículo 16 establece que el Estado tiene la obligación de garantizar la seguridad alimentaria a través de una alimentación sana, adecuada y suficiente para toda la población.
+- Que la Constitución Política del Estado en el Artículo 18 establece que todas las personas tienen derecho a la salud, y que el Estado garantiza la inclusión y el acceso a la salud de todas las personas, sin exclusión ni discriminación alguna.
+- Que la Constitución Política del Estado, en el Artículo 45 parágrafo V establece que las mujeres tienen derecho a la maternidad segura, con una visión y práctica intercultural; gozarán de especial asistencia y protección del Estado durante el embarazo, parto y en los períodos prenatal y postnatal.
+- Que la Constitución Política del Estado en el Artículo 59 parágrafo I establece que toda niña, niño y adolescente tiene derecho a su desarrollo integral.
+- Que la Constitución Política del Estado en el Artículo 306 parágrafo V establece el Estado tiene como máximo valor al ser humano y asegurará el desarrollo de la redistribución equitativa de los excedentes económicos en políticas sociales, de salud, educación, cultura y la reinversión en desarrollo económico productivo.
+- Que el Decreto Supremo Nº 29272 de 12 de septiembre de 2007, aprueba el Plan Nacional de Desarrollo 2006 - 2010 con sus pilares: Bolivia Digna, Soberana, Productiva y Democrática para Vivir Bien, con el propósito de promover el desarrollo integral a través de la construcción de un nuevo patrón de desarrollo diversificado e integral y la erradicación de la pobreza, desigualdad social y exclusión.
+- Que cerca del 74% de la población nacional no está cubierta por la seguridad social de corto plazo, siendo este porcentaje mayor en el área rural, afectando principalmente a las mujeres y los niños; lo cual se evidencia en las elevadas tasas de mortalidad materna e infantil, y en los niveles de incidencia de desnutrición crónica en la población menor de dos años, que a su vez restringen las posibilidades de superación de la exclusión y la pobreza intergeneracional en la que se encuentra esta población.
+- Que como parte de las políticas sociales de redistribución del ingreso que viene implementando el Estado, corresponde incorporar una política orientada a garantizar el ejercicio del derecho fundamental a la vida y la salud, con la vigencia del derecho de las mujeres a la maternidad segura, así como el derecho inherente de toda niña o niño al proceso de desarrollo integral y la satisfacción de sus necesidades, intereses y aspiraciones consagrados en la Constitución Política del Estado, coadyuvando a la disminución de la mortalidad de las mujeres gestantes, y la desnutrición crónica de niños y niñas menores de dos años.
+EN CONSEJO DE MINISTROS,
+DECRETA:
