@@ -1,0 +1,12 @@
+# Encabezado
+Decreto Supremo Nº 0070
+EVO MORALES AYMA
+PRESIDENTE DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que de conformidad a lo dispuesto en el Parágrafo I del Artículo 361 de la Constitución Política del Estado, Yacimientos Petrolíferos Fiscales Bolivianos - YPFB es una empresa autárquica de derecho público, inembargable, con autonomía de gestión administrativa, técnica y económica, en el marco de la política estatal de hidrocarburos. YPFB, bajo tuición del Ministerio del ramo y como brazo operativo del Estado, es la única facultada para realizar las actividades de la cadena productiva de hidrocarburos y su comercialización.
+- Que la Ley Nº 1178 de 20 de julio de 1990, de Administración y Control Gubernamentales, dispone que el Sistema de Administración de Bienes y Servicios, establecerá la forma de contratación, manejo y disposición de bienes y servicios.
+- Que el Artículo 12 del Decreto Supremo Nº 27327 de 31 de enero de 2004, establece la prohibición de contratar abogados externos o asesores jurídicos para cumplir labores inherentes a las funciones propias de las unidades jurídicas, también señala, que en los casos de contratación de abogados externos o bufete de abogados para atención de procesos judiciales con terceros, la entidad con carácter previo a la contratación, requerirá un informe de la unidad jurídica que justifique la necesidad de la contratación. Finalmente establece que el proceso de contratación se regirá por lo establecido en las normas vigentes de contratación de bienes y servicios.
+- Que el Decreto Supremo Nº 29190 de 11 de julio 2007, establece los principios y condiciones que regulan los procesos de administración de bienes y servicios y las obligaciones y derechos que derivan de estos, así como los elementos esenciales de organización, funcionamiento y control interno relativos a la administración de bienes y servicios.
+- Que YPFB, por su naturaleza empresarial, y a fin de lograr el desarrollo de las actividades de la cadena de hidrocarburos, cuenta con normas que responden a los requerimientos y necesidades de fortalecimientos y reestructuración de la empresa, normas que no incorporan la contratación de servicios técnicos y jurídicos especializados tales como abogados externos, asesores externos, bufetes de abogados, peritos nacionales o internacionales, árbitros nacionales o internacionales para asesorar en las labores institucionales de la empresa, así como patrocinar o coadyuvar en procesos judiciales, no judiciales, administrativos o arbitrales.
+EN CONSEJO DE MINISTROS,
+DECRETA:
