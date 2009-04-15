@@ -1,0 +1,8 @@
+# Encabezado
+Ley Nº 4018
+LEY DE 9 DE ABRIL DE 2009
+EVO MORALES AYMA
+PRESIDENTE DEL ESTADO PLURINACIONAL DE BOLIVIA
+Por cuanto, el Honorable Congreso Nacional, ha sancionado la siguiente Ley:
+EL HONORABLE CONGRESO NACIONAL
+DECRETA:

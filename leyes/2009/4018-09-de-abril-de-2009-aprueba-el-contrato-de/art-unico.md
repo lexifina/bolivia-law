@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 158, atribución 10, de la Constitución Política del Estado, apruébase el Contrato de Préstamo suscrito entre la República de Bolivia y la República Bolivariana de Venezuela, el 4 de agosto de 2008 en la ciudad de La Paz – Bolivia, por la suma de hasta $us.300.000.000.- (Trescientos Millones 00/100 Dólares Estadounidenses), destinados a financiar los Proyectos Camineros: Santa Bárbara – Caranavi: Caranavi – Sapecho; Sapecho – Quiquibey; Sucre – Ravelo; Llallagua – Ravelo; así como proyectos productivos.
