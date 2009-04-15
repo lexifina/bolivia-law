@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 158, parágrafo 1, atribución 12°, de la Constitución Política del Estado, se aprueba el Contrato de Riesgo Compartido, suscrito entre la Empresa Estatal Coreana, Korea Resources Corporation (KORES) y la Corporación Minera de Bolivia, en fecha 18 de junio de 2008, que comprende dos etapas para explotar, beneficiar y comercializar los minerales de cobre contenidos en el yacimiento minero cuprífero Corocoro, hasta la producción de cobre electrolítico de alta pureza.
