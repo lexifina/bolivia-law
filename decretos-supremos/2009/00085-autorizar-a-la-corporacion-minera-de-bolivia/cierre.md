@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado, en el Despacho de Minería y Metalurgia, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los dieciocho días del mes de abril del año dos mil nueve.
+Fdo. ÁLVARO MARCELO GARCÍA LINERA, Nardy Suxo Iturry, Carlos Romero Bonifaz, Walker Sixto San Miguel Rodríguez, MINISTRO DE DEFENSA E INTERINO DE RELACIONES EXTERIORES Y GOBIERNO, Hector E. Arce Zaconeta, Noel Ricardo Aguirre Ledezma, Luis Alberto Arce Catacora, Oscar Coca Antezana, Patricia A. Ballivián Estenssoro, Walter Juvenal Delgadillo Terceros MINISTRO DE OO. PP. SERVICIOS Y VIVIENDA E INTERINO DE LA PRESIDENCIA, Luis Alberto Echazú Alvarado, Calixto Chipana Callizaya MINISTRO DE TRABAJO, EMPLEO Y P. S. E INTERINO DE JUSTICIA, Jorge Ramiro Tapia Sainz, René Gonzalo Orellana Halkyer, Roberto Ivan Aguilar Gómez, Julia D. Ramos Sánchez, Pablo César Groux Canedo.
