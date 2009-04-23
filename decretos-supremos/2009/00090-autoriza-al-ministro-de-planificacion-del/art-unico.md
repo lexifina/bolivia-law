@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministro de Planificación del Desarrollo suscribir con la Asociación Internacional de Fomento - AIF del Banco Mundial, en nombre y representación del Gobierno del Estado Plurinacional de Bolivia, el Convenio de Crédito de hasta DEG’s 19.900.000.- (DIECINUEVE MILLONES novecientos mil 00/100 DERECHOS ESPECIALES DE GIRO) destinados a ampliar el financiamiento del Proyecto de Alianzas Rurales, establecido en el Contrato de Crédito Nº 4068-BO.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas y al Ministerio de Planificación del Desarrollo, la suscripción del Convenio Subsidiario con el Ministerio de Desarrollo Rural y Tierras, en su condición de Entidad Ejecutora, a solicitud del Ministerio de Planificación del Desarrollo a través del Viceministerio de Inversión Pública y Financiamiento Externo.
