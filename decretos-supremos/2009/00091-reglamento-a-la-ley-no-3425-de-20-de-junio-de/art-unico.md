@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se aprueba el Reglamento a la Ley Nº 3425, de 20 de junio de 2006, para el Aprovechamiento y Explotación de Áridos y Agregados, en sus diez (10) Capítulos, treinta y seis (36) Artículos, una (1) Disposición Transitoria y cinco (5) Disposiciones Finales, instrumento que forma parte integrante del presente Decreto Supremo.
+II. Se aprueba el Reglamento Ambiental para el Aprovechamiento de Áridos y Agregados - RAAA, en sus cinco (5) Títulos, cuarenta y seis (46) Artículos, tres (3) Disposiciones Transitorias, seis (6) Disposiciones Finales y el Anexo 1 Formulario para la Explotación Menor de Áridos y Agregados - EMAR en Lechos y/o Márgenes de los Ríos, instrumentos que forman parte integrante del presente Decreto Supremo. Disposiciones abrogatorias y derogatorias
