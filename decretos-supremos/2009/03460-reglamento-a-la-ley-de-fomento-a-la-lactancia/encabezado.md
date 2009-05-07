@@ -1,0 +1,17 @@
+# Encabezado
+Decreto Supremo Nº 0115
+EVO MORALES AYMA
+PRESIDENTE DEL ESTADO PLURINACIONAL DE BOLIVIA
+REGLAMENTO A LA Ley Nº 3460 , DE 15 DE AGOSTO DE 2006, DE FOMENTO A LA LACTANCIA MATERNA Y COMERCIALIZACIÓN DE SUS SUCEDÁNEOS
+CONSIDERANDO:
+- Que el Parágrafo I del Artículo 35 de la Constitución Política del Estado, señala que el Estado, en todos sus niveles, protegerá el derecho a la salud, promoviendo políticas públicas orientadas a mejorar la calidad de vida, el bienestar colectivo y el acceso gratuito de la población a los servicios de salud.
+- Que el Artículo 75 de la Constitución Política del Estado, dispone que las usuarias y los usuarios y las consumidoras y los consumidores gozan del derecho al suministro de alimentos, fármacos y productos en general, en condiciones de inociudad, calidad, y cantidad disponible adecuada y suficiente, con prestación eficiente y oportuna del suministro, así como a la información fidedigna sobre las características y contenidos de los productos que consuman y servicios que utilicen.
+- Que los Artículos 61 y 62 de la Ley General del Trabajo de 8 de diciembre de 1942, disponen que las mujeres durante el periodo de lactancia tendrán pequeños períodos de descanso al día, no inferiores en total a una hora, y que las empresas que ocupen más de 50 obreros, mantendrán salas cunas, conforme a los planes que se establezcan.
+- Que el Artículo 63 de la Ley General del Trabajo establece que los patronos que tengan a su servicio mujeres y niños, tomarán todas las medidas conducentes a garantizar su salud física y comodidad en el trabajo.
+- Que el Artículo 8 de la Ley Nº 3131, de 8 de agosto de 2005, del Ejercicio Profesional Médico, establece como funciones principales la Promoción de la salud, Prevención de la enfermedad, Recuperación de la salud y Rehabilitación del paciente.
+- Que la Ley Nº 1737, de 17 de diciembre de 1996, del Medicamento, regula la fabricación, elaboración, importación, comercialización, control de calidad, registro, selección, adquisición, distribución, prescripción y dispensación, de medicamentos de uso humano, medicamentos especiales, dispositivos médicos y otros.
+- Que la leche materna se constituye en el primer alimento que recibe el ser humano, por lo que incrementar la práctica de la lactancia materna en forma exclusiva hasta los seis meses de edad del recién nacido es indispensable para disminuir la desnutrición infantil.
+- Que la Ley Nº 3460, de 15 de agosto 2006, de Fomento a la Lactancia Materna y Comercialización de sus Sucedáneos, tiene por finalidad promover, proteger y apoyar la práctica de la lactancia materna en forma exclusiva hasta los seis (6) meses de edad y prolongada hasta los dos (2) años, siendo sus objetivos coadyuvar al estado físico y mental del binomio madre - niño, mediante la promoción, apoyo, fomento y protección de la lactancia natural y la regulación de la comercialización de sucedáneos de la leche materna y otros productos relacionados, así como normar y controlar la información, distribución, publicidad, venta y otros aspectos inherentes a la comercialización de sucedáneos de la leche materna, alimentación complementaria, biberones, chupones y chupones de distracción.
+- Que es necesario establecer mecanismos técnicos y administrativos que permitan aplicar las disposiciones contenidas en la Ley Nº 3460, de Fomento a la Lactancia Materna y Comercialización de sus Sucedáneos, considerada política de Estado.
+EN CONSEJO DE MINISTROS,
+DECRETA:
