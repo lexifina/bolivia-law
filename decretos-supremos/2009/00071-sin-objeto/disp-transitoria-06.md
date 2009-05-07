@@ -1,0 +1,2 @@
+# Artículo transitorio 6
+Artículo transitorio 6°.- (Transferencia de saldos bancarios) Se dispone la transferencia de los saldos bancarios de las cuentas vigentes de las Superintendencias de Transportes; de Telecomunicaciones; de Saneamiento Básico; de Electricidad; Forestal; Agraria; de Empresas; y de Pensiones, Valores y Seguros, así como los saldos correspondientes a las Superintendencias Generales al Tesoro General de la Nación, luego de deducir los gastos que hubieran sido devengados y no pagados a la fecha de la vigencia del presente Decreto Supremo.

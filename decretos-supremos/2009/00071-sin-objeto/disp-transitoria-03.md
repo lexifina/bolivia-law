@@ -1,0 +1,2 @@
+# Artículo transitorio 3
+Artículo transitorio 3°.- (Otros ingresos) Los recursos provenientes de multas, así como otros ingresos, que percibían las Superintendencias, a partir de la vigencia del presente Decreto Supremo serán recaudados por las Autoridades de Fiscalización y Control Social y depositados en su totalidad en una cuenta del Tesoro General de la Nación, respetando las asignaciones establecidas por ley.

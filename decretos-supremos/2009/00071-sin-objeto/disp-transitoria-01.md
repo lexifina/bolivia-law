@@ -1,0 +1,4 @@
+# Artículo transitorio 1
+Artículo transitorio 1°.- (Tasa de regulación)
+I. Los recursos provenientes de las tasas de regulación se asignarán conforme lo establecido en la normativa vigente.
+II. A partir de la vigencia del presente Decreto Supremo, los recursos que percibía la Superintendencia de Pensiones, Valores y Seguros, provenientes de las tasas de regulación en materia de Pensiones serán recaudados por la Autoridad de Fiscalización y Control Social de Pensiones; y en materia de Valores y Seguros, serán recaudados por la Autoridad de Supervisión del Sistema Financiero. En ambos casos los recursos serán depositados en su totalidad en una cuenta del Tesoro General de la Nación, para ser distribuidos entre la Autoridad de Fiscalización y Control Social de Pensiones y la Autoridad de Supervisión del Sistema Financiero, de acuerdo al presupuesto asignado para las actividades de fiscalización y control social.
