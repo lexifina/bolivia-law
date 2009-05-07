@@ -1,0 +1,2 @@
+# Artículo transitorio 2
+Artículo transitorio 2°.- (Derechos y patentes) Los recursos provenientes de los derechos y patentes que percibían las Superintendencias Sectoriales, a partir de la vigencia del presente Decreto Supremo serán recaudados por las Autoridades de Fiscalización y Control Social que asumen las atribuciones y competencias de éstas, y depositados en su totalidad en una cuenta del Tesoro General de la Nación, respetando las asignaciones establecidas por ley.

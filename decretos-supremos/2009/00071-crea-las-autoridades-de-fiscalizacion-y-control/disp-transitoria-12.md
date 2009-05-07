@@ -1,0 +1,4 @@
+# Artículo transitorio 12
+Artículo transitorio 12°.- (Garantías)
+I. Las boletas de garantía bancaria y pólizas de seguro presentadas en el marco de la normativa de los sectores regulados, a las extintas Superintendencias de Telecomunicaciones, de Electricidad, de Empresas, de Pensiones, Valores y Seguros; y de Transportes, vigentes o emergentes de los contratos suscritos por éstas, dentro de los procedimientos de otorgación de Licencias Provisionales, Licencias, Concesiones y Procesos de Adecuación; serán asumidas y reconocidas a favor de las Autoridades de Fiscalización y Control Social respectivas y la Autoridad de Supervisión del Sistema Financiero.
+II. La renovación de las boletas de garantía bancaria y pólizas de seguro a nombre de las Autoridades de Fiscalización y Control Social y la Autoridad, de Supervisión del Sistema Financiero correspondientes, deberá realizarse con la debida anticipación a la fecha de su vencimiento.

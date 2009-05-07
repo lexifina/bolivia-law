@@ -1,0 +1,2 @@
+# Artículo transitorio 8
+Artículo transitorio 8°.- (Recursos humanos) El personal de las ex Superintendencias Sectoriales y Generales podrá ser incorporado a las Autoridades de Fiscalización y Control Social, Autoridad de Supervisión del Sistema Financiero o a los Ministerios que asuman las competencias y atribuciones de estas ex Superintendencias, previa evaluación y acorde a estructura y escala salarial aprobadas.
