@@ -1,0 +1,4 @@
+# Artículo transitorio único
+Artículo transitorio Único.- Lo dispuesto en el presente Decreto Supremo no es aplicable en los siguientes casos:
+a) A los vehículos automotores en proceso de importación al territorio aduanero nacional que se haya iniciado con el embarque, antes de la vigencia del presente Decreto Supremo.
+b) A los vehículos que se encuentren en tránsito aduanero iniciado con destino a zonas francas industriales o comerciales, y a los que se encuentren almacenados en éstas, con anterioridad a la vigencia del presente Decreto Supremo. Para ambos casos, la Aduana Nacional, en el marco de sus competencias, establecerá los mecanismos de control adecuados para determinar la fecha de internación de los vehículos a zonas francas y el inicio del proceso de importación con el embarque de la mercancía.

@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- Se incorpora en el Parágrafo I del Artículo 9 del Anexo aprobado por Decreto Supremo Nº 28963, de 6 de diciembre de 2006, el siguiente inciso:
+“i) Vehículos automotores de la partida arancelaria 87.06 y de las subpartidas 8705.10,8705.90 y 8701.20.00.00 del Arancel Aduanero de Bolivia 2009, con antigüedad mayor a siete (7) años, a través del proceso regular de importación durante el primer año de vigencia del presente Decreto Supremo; con antigüedad de seis (6) años para el segundo año de vigencia del presente Decreto Supremo; y de cinco (5) años a partir del tercer año de vigencia del presente Decreto Supremo.”
