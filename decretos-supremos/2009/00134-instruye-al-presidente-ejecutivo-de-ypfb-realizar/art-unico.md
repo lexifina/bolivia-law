@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. En el marco de la nacionalización de los hidrocarburos mediante la cual el Estado Plurinacional de Bolivia ejerce el control y dirección de toda la cadena de los hidrocarburos a través de Yacimientos Petrolíferos Fiscales Bolivianos - YPFB, se instruye al Presidente Ejecutivo de YPFB realizar todas las gestiones ejecutivas, técnicas, administrativas, financieras, legales y operativas de la sociedad Compañía Logística de Hidrocarburos Boliviana S. A.- CLHB.
+II. A efectos de lo establecido en el Parágrafo anterior, el Presidente Ejecutivo de YPFB deberá designar de manera interina mediante Resolución Administrativa de YPFB, a las autoridades ejecutivas y administrativas necesarias para garantizar el control y dirección de la sociedad Compañía Logística de Hidrocarburos Boliviana S. A.- CLHB.
