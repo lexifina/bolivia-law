@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza la exención del pago total de los tributos de importación de las mercaderías de donación, consistente en material sanitario, equipamiento de camas, alimentos e implementos para aseo personal, comprendidas en el contenedor GVCU405513-8, precinto Nº Ley Nº 545567, puesto en recinto aduanero de la ciudad de Sucre. Donación efectuada por la “ONG para el Desarrollo” de Madrid-España a favor del Instituto Nacional de Psiquiatría “Gregorio Pacheco”.
