@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 158, atribuciones 10, 14 y artículo 322 de la Constitución Política del Estado, apruébase el Convenio de Crédito, suscrito entre la República de Bolivia y el Banco Mundial (AIF), por la suma de DEGs 2.700.000.- (Dos Millones Setecientos Mil 00/100 Derechos Especiales de Giro, equivalentes a Sus. 4.410.000.- (Cuatro Millones Cuatrocientos Diez Mil 00/100 Dólares Estadounidenses), destinados a ampliar el financiamiento del Proyecto “Recuperación de Emergencias y Gestión de Desastres”.
