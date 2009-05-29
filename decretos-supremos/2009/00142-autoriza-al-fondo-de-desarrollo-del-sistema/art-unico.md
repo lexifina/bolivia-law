@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Fondo de Desarrollo del Sistema Financiero y de Apoyo al Sector Productivo - FONDESIF incrementar la subpartida 25230 “Auditorías Externas” en Bs1.200.000.- (UN MILLÓN DOSCIENTOS mil 00/100 BOLIVIANOS) a través del traspaso interinstitucional que realizará el Tesoro General de la Nación - TGN afectando la partida 99200 “Provisiones para Gastos Corrientes”, para la realización de la Auditoría Especial Financiera y Legal a las operaciones realizadas por el CITIBANK N. A.
