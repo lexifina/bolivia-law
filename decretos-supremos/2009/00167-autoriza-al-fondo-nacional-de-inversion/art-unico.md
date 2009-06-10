@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Fondo Nacional de Inversión Productiva y Social - FPS, entidad bajo tuición del Ministerio de Planificación del Desarrollo, la compra de diez (10) camionetas 4x4 doble cabina, de características estándar, destinadas al seguimiento, fiscalización y monitoreo de los programas y proyectos de inversión, con el fin de garantizar la buena ejecución y el cumplimiento de los cronogramas de cada proyecto, en el marco de las Normas Básicas del Sistema de Administración de Bienes y Servicios, y de acuerdo al Anexo adjunto.
+II. La compra de seis (6) camionetas doble cabina, se financiará con recursos provenientes de donación externa del Gobierno de Suiza, en el marco del Convenio Subsidiario de Transferencia - Programa de Desarrollo Concurrente Regional.
+III. La compra de cuatro (4) camionetas doble cabina, se financiará con recursos provenientes de crédito externo del Banco Interamericano de Desarrollo, en el marco del Convenio de Préstamo Nº 1927/BL-BO del Programa “Agua para Pequeñas Comunidades”.
