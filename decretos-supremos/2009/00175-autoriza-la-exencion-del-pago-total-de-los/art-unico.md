@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza la exención del pago total de los tributos de importación a la donación de diez (10) unidades de ambulancias de marca: IVECO NJ2045 4x4, Tipo ONU, Clase Ambulancia, Año de fabricación 2008, Modelo 2009, provenientes de la donación de la República Bolivariana de Venezuela a favor del Ministerio de Gobierno con destino a la Policía Boliviana.
+II. Las diez (10) ambulancias recibidas por el Ministerio de Gobierno, en calidad de donación serán transferidas a la Policía Boliviana, quedando exenta ésta del pago de tributos de importación y de los impuestos por transferencias.
+III. Se excluye del alcance de los Decretos Supremos Nº 28141, de 17 de mayo de 2005 y Nº 28308, de 26 de agosto de 2005, a la importación de los diez (10) vehículos automotores (ambulancias) que utilizan diesel oil como combustible, recibidos en calidad de donación de la República Bolivariana de Venezuela a favor del Ministerio de Gobierno con destino a la Policía Boliviana.
