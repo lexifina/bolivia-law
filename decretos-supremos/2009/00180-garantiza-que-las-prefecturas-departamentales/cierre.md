@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado, en los Despachos de Gobierno y de Economía y Finanzas Públicas, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno en la ciudad de La Paz, a los vienticuatro días del mes de junio del año dos mil nueve.
+Fdo. ÁLVARO MARCELO GARCÍA LINERA, Juan Ramón Quintana Taborga, Nardi Suxo Iturry, Carlos Romero Bonifaz, Alfredo Octavio Rada Vélez, Walker Sixto San Miguel Rodríguez MINISTRO DE DEFENSA E INTERINO DE RELACIONES EXTERIORES, Héctor E. Arce Zaconeta, Noel Ricardo Aguirre Ledezma MINISTRO DE PLANIFICACION DEL DESARROLLO E INTERINO DE ECONOMIA Y FINANZAS PUBLICAS, Oscar Coca Antezana, Patricia A. Ballivián Estenssoro, Walter Juvenal Delgadillo Terceros, Luis Alberto Echazú Alvarado, Celima Torrico Rojas, Calixto Chipana Callisaya, Jorge Ramiro Tapia Sainz, René Gonzalo Orellana, Halkyer, Roberto Iván Aguilar Gómez, Julia D. Ramos Sánchez, Pablo Cesar Groux Canedo.
