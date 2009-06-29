@@ -1,0 +1,2 @@
+# Artículo adicional 8
+Artículo adicional 8°.- El Ministerio de Desarrollo Productivo y Economía Plural, en el plazo de ciento veinte (120) días calendario, computables a partir de la publicación de las presentes NB-SABS, implementará los mecanismos necesarios para la Certificación del Costo Bruto de Producción y Certificación de Bienes Producidos en el País Independientemente del Origen de los Insumos. Esto no implicará recursos adicionales para el Tesoro General de la Nación.

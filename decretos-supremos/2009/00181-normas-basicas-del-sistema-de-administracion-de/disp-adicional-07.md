@@ -1,0 +1,2 @@
+# Artículo adicional 7
+Artículo adicional 7°.- El Ministerio de Desarrollo Productivo y Economía Plural, en el plazo de ciento veinte (120) días calendario, computables a partir de la publicación de las presentes NB-SABS, implementará los mecanismos necesarios de registro y acreditación de las Micro y Pequeñas Empresas, Asociaciones de Pequeños Productores Urbanos y Rurales, Organizaciones Económicas Campesinas - OECAS y otras de características similares, que permita su participación en los procesos de contratación establecidos en las presentes NB-SABS.

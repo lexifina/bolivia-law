@@ -1,0 +1,2 @@
+# Artículo abrogatorio único
+Artículo abrogatorio Único.- A partir de la vigencia de las presentes NB-SABS, quedan abrogadas las siguientes disposiciones: - Decreto Supremo Nº 29190 de 11 de julio de 2007. - Decreto Supremo Nº 29576 de 21 de mayo de 2008. - Decreto Supremo Nº 29603 de 11 de junio de 2008. - Decreto Supremo Nº 29661 de 30 de julio de 2008. - Decreto Supremo Nº 29834 de 3 de diciembre de 2008. - Decreto Supremo Nº 0101 de 29 de abril de 2009. Y otras disposiciones contrarias al presente Decreto Supremo.

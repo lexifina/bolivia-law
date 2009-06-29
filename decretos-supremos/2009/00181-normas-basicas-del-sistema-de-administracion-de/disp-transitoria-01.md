@@ -1,0 +1,2 @@
+# Artículo transitorio 1
+Artículo transitorio 1°.- Las convocatorias públicas de contratación y los recursos administrativos de impugnación iniciados con anterioridad a la vigencia de las presentes NB-SABS, deberán concluir conforme a las normas vigentes al momento de su inicio. Todas las convocatorias publicadas a partir de la vigencia de las presentes NB-SABS, incluyendo segundas o siguientes convocatorias de procesos declarados desiertos y nuevas convocatorias de procesos de contratación anulados, se realizarán en el marco de las presentes NB-SABS.
