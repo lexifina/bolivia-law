@@ -1,0 +1,11 @@
+# Encabezado
+Decreto Supremo Nº 0186
+EVO MORALES AYMA
+PRESIDENTE DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Artículo 22 del Presupuesto General de la Nación - Gestión 2009, autoriza al Órgano Ejecutivo, a través del Ministerio de Hacienda actual Ministerio de Economía y Finanzas Públicas, inscribir y/o incrementar el gasto en las partidas 25200 “Estudios e Investigaciones”, 25800 “Estudios e Investigaciones para Proyectos de Inversión” y 46200 “Estudios y Proyectos para Inversión”, cuyo financiamiento provenga de recursos de donación externa, crédito externo y/o contraparte nacional, según lo establecido en los convenios respectivos. Para las demás fuentes de financiamiento y los casos que no corresponda a contraparte nacional, deberá aprobarse mediante Decreto Supremo específico, que autorice el incremento de estas partidas de gasto.
+- Que el Artículo 5 de la Ley Nº 2042, de 21 de diciembre de 1999, de Administración Presupuestaria, señala que las entidades públicas no podrán comprometer ni ejecutar gasto alguno con cargo a recursos no declarados en sus presupuestos aprobados.
+- Que el Reglamento de Modificaciones Presupuestarias aprobado por Decreto Supremo Nº 29881, de 7 de enero de 2009, establece los procedimientos y responsables para elaborar, presentar, aprobar y registrar las modificaciones al Presupuesto General de la Nación, así como las competencias de aprobación según el tipo y alcance de las modificaciones presupuestarias.
+- Que el Ministerio de Transparencia Institucional y Lucha Contra la Corrupción cuenta con el Programa de Transparentación de la Gestión Prefectural y Municipal, que se basa fundamentalmente en la necesidad de hacer seguimiento al manejo de recursos destinados a los gobiernos departamentales y municipales, por lo que el presente proyecto piloto se constituye en el modelo único en Latinoamérica que pretende impulsar la actuación ética y transparente de los servidores públicos que tienen bajo su responsabilidad el manejo y administración de recursos de la población, incorporando acciones orientadas a verificar el destino de dichos recursos así como a fortalecer los instrumentos para la sanción efectiva de los actos de corrupción.
+EN CONSEJO DE MINISTROS,
+DECRETA:
