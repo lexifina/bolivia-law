@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Justicia incrementar la subpartida 25220 “Consultores en Línea” en Bs139.200.- (CIENTO TREINTA Y NUEVE mil DOSCIENTOS 00/100 BOLIVIANOS) mediante traspaso interinstitucional del Tesoro General de la Nación -TGN, para la contratación de cinco (5) profesionales que permitan coadyuvar en la implementación del Decreto Supremo Nº 100, de 29 de abril de 2009.
