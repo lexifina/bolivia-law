@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se amplía la vigencia del Decreto Supremo Nº 28815, de 26 de julio de 2006 y de las demás normas administrativas emitidas para la aplicación del Impuesto a las Transacciones Financieras - ITF creado mediante Ley Nº 3446, de 21 de julio de 2006, de acuerdo a lo dispuesto en el Artículo 53 del Presupuesto General de la Nación - Gestión 2009, que prorroga la vigencia del Impuesto, por el plazo de treinta y seis (36) meses a partir del 24 de julio de 2009.
