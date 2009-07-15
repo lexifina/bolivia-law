@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se difiere temporalmente a cero por ciento (0%) el pago del Gravamen Arancelario - GA para la importación de Gas Licuado de Petróleo - GLP y Jet Fuel, conforme al Arancel de Importaciones vigente, por el plazo de un (1) año computable desde la fecha de publicación del presente Decreto Supremo. Las sub-partidas arancelarias correspondientes a los indicados productos serán establecidas por el Ministerio de Economía y Finanzas Públicas y el Ministerio de Hidrocarburos y Energía mediante Resolución Bi-Ministerial.
