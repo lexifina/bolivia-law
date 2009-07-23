@@ -1,0 +1,4 @@
+# Artículo transitorio único
+Artículo transitorio Único.-
+I. Los vehículos automotores con antigüedad mayor a veinticinco (25) años y sin identificación de su número de chasís que se encuentran en depósitos aduaneros bajo el Programa Transitorio, Voluntario y Excepcional establecido por la Ley Nº 2492, modificado por la Ley Nº 2626, de 22 de diciembre de 2003, podrán ser nacionalizados previa remarcación definitiva del chasís por DIPROVE de la Policía Boliviana, dentro del plazo de noventa (90) días calendario computables a partir de la publicación del presente Decreto Supremo.
+II. Los vehículos que no sean nacionalizados en el plazo establecido en el párrafo precedente, serán declarados en abandono para su disposición por la Aduana Nacional, de acuerdo al procedimiento establecido en los Artículos 275,276 y 278 del Reglamento a la Ley General de Aduanas aprobado por Decreto Supremo Nº 25870.
