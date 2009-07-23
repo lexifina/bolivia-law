@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El presente Decreto Supremo tiene por objeto autorizar al Ministerio de Obras Públicas, Servicios y Vivienda a contratar directamente las obras, bienes y servicios necesarios para la conclusión del Polideportivo Olímpico, la Piscina Olímpica y el Poligimnasio Olímpico que se construyen en la ciudad de Sucre para la realización de los XVI Juegos Deportivos Bolivarianos.
