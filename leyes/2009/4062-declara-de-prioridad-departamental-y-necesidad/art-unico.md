@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Declárase de prioridad departamental y necesidad regional, la apertura del tramo carretero Toromonas - Miranda - Esperanza del Madidi de la Provincia Abel Iturralde del Departamento de La Paz, facultando a la Prefectura del Departamento de La Paz, la elaboración de los estudios de preinversión y la ejecución de la citada obra vial, incorporándola a la Red Departamental de Carreteras.
