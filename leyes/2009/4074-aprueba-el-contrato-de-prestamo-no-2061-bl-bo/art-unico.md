@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 158, atribución 10° de la Constitución Política del Estado, apruébase el Contrato de Préstamo Nº 2061/BL-BO, entre el Estado Plurinacional de Bolivia y el Banco Interamericano de Desarrollo (BID), suscrito el 27 de marzo de 2009, por la suma de hasta $us. 10.000.000.- (Diez Millones 00/100 Dólares Americanos), destinados a financiar el “Programa de Sanidad Agropecuaria e Inocuidad Alimentaria”.
