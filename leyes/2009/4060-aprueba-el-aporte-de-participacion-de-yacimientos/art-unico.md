@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba el aporte de participación de Yacimientos Petrolíferos Fiscales Bolivianos - YPFB en la sociedad YPFB - GTLI S. A. M.”, mismo que alcanza a Bs.480.000.- (Cuatrocientos Ochenta mil 00/100 Bolivianos), monto suscrito y pagado conforme a lo dispuesto por el artículo 430 del Código de Comercio. Este aporte proviene de los recursos propios de Yacimientos Petrolíferos Fiscales Bolivianos.
