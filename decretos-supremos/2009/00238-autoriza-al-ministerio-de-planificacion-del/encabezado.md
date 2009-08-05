@@ -1,0 +1,13 @@
+# Encabezado
+Decreto Supremo Nº 0238
+EVO MORALES AYMA
+PRESIDENTE DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Artículo 22 del Presupuesto General de la Nación - Gestión 2009, aprobado por fuerza de Ley por expresa disposición del Artículo 147 de la Constitución Política del Estado vigente hasta el 6 de febrero de 2009, autoriza al Órgano Ejecutivo, a través del Ministerio de Hacienda actual Ministerio de Economía y Finanzas Públicas, a inscribir y/o incrementar el gasto en las partidas 25200 “Estudios e Investigaciones”, 25800 “Estudios e Investigaciones para Proyectos de Inversión” y 46200 “Estudios y Proyectos para Inversión”, cuyo financiamiento provenga de recursos de donación externa, crédito externo y/o contraparte nacional, según lo establecido en los convenios respectivos. Para las demás fuentes de financiamiento y los casos que no corresponda a contraparte nacional deberá aprobarse mediante Decreto Supremo específico, que autorice el incremento de estas partidas de gasto.
+- Que el Artículo 5 de la Ley Nº 2042, de 21 de diciembre de 1999, de Administración Presupuestaria, señala que las entidades públicas no podrán comprometer ni ejecutar gasto alguno con cargo a recursos no declarados en sus presupuestos aprobados.
+- Que el Reglamento de Modificaciones Presupuestarias aprobado por Decreto Supremo Nº 29881, de 7 de enero de 2009, establece los procedimientos y responsables para elaborar, presentar, aprobar y registrar las modificaciones al Presupuesto General de la Nación, así como las competencias de aprobación según el tipo y alcance de las modificaciones presupuestarias.
+- Que el Decreto Supremo Nº 29894, de 7 de febrero de 2009, Organización del Órgano Ejecutivo, establece atribuciones al Viceministerio de Inversión Pública y Financiamiento Externo dependiente del Ministerio de Planificación del Desarrollo.
+- Que a fin de mejorar los niveles y la calidad de inversión a nivel territorial se requiere contratar cinco (5) consultores individuales de línea para que asesoren y orienten a los actores territoriales, en la perspectiva de iniciar un proceso de desconcentración, congruente con los nuevos retos del Estado Plurinacional de Bolivia y las atribuciones conferidas al Viceministerio de Inversión Pública y Financiamiento Externo.
+- Que el Presupuesto del Ministerio de Planificación del Desarrollo, no contempla recursos para la contratación de cinco (5) consultores de línea, por lo que se requiere incrementar la subpartida 25220 “Consultores en Línea”, para la contratación de las consultorías señaladas.
+EN CONSEJO DE MINISTROS,
+DECRETA:

@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Planificación del Desarrollo incrementar la subpartida 25220 "Consultores en Línea" en Bs200.000.00.- (DOSCIENTOS mil 00/100 BOLIVIANOS), a través del traspaso interinstitucional que realizará el Tesoro General de la Nación - TGN afectando la partida 99200 "Provisiones para Gastos Corrientes", para financiar la contratación de cinco (5) consultores en línea en el Viceministerio de Inversión Pública y Financiamiento Externo, que coadyuvarán al mejoramiento de los niveles de inversión territorial.
