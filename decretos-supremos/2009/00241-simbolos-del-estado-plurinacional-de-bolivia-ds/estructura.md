@@ -1,0 +1,12 @@
+# Estructura
+Capítulo I: Disposiciones generales  [Artículo 1]
+Capítulo II: De las características y usos de los Símbolos del Estado Plurinacional de Bolivia  [Artículo 5]
+  Sección I: De la Bandera Tricolor  [Artículo 5]
+  Sección II: Del Himno boliviano  [Artículo 14]
+  Sección III: Del Escudo de Armas  [Artículo 21]
+  Sección IV: De la Wiphala  [Artículo 27]
+  Sección V: De la Escarapela  [Artículo 35]
+  Sección VI: De la Kantuta y la flor del Patujú  [Artículo 38]
+Capítulo III: Régimen sancionatorio  [Artículo 42]
+  Disposiciones transitorias  [Artículo transitorio único]
+  Disposiciones abrogadas y derogatorias  [Artículo abrogatorio único]

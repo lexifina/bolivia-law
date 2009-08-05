@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado, en sus respectivos Despachos, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz a los cinco días del mes de agosto del año dos mil nueve.
+FDO. EVO MORALES AYMA, David Choquehuanca Céspedes, Juan Ramón Quintana Taborga. Nardy Suxo Iturry, Carlos Romero Bonifaz. Alfredo Octavio Rada Vélez, Walker Sixto San Miguel Rodríguez. Héctor E, Arce Zaconeta. Noel Ricardo Aguirre Ledezma. Luis Alberto Arce Catacora. Óscar Coca Antezana, Patricia Alejandra Ballivián Estenssoro, Walter Juvenal Delgadillo Terceros. Luis Alberto Echazú Alvarado. Celima Torrico Rojas. Calixto Chipana Calizaya. Jorge Ramiro Tapia Sainz. René Gonzalo Orellana Halkyer, Roberto Iván Aguilar Gómez. Julia D. Ramos Sánchez, Pablo Groux Canedo.
