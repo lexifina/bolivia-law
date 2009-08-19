@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Economía y Finanzas Públicas a través del Servicio Nacional de Patrimonio del Estado - SENAPE, la transferencia a titulo gratuito de un lote de terreno de 11.034,60 m2 de superficie, ubicado en la calle Martín Cárdenas Nº 109 de la zona Ferropetrol de la ciudad de El Alto, inscrito en la oficina de Derechos Reales a nombre del ex Banco del Estado, bajo la matrícula Nº 201.4.01.0059988, a favor del Ministerio de Defensa Legal del Estado, con destino a la construcción de la Procuraduría General del Estado.
