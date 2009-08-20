@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con lo establecido por el Artículo 158, parágrafo I, atribución 13, de la Constitución Política del Estado, se autoriza a la Corporación Minera de Bolivia (COMIBOL) la transferencia, a título gratuito, de una extensión superficial de 700.00 m2, ubicada en la avenida Sevilla de la ciudad de Potosí y colindante con la "Barraca Ravest" en favor de la Universidad Autónoma Tomás Frías, para ser destinada exclusivamente a la construcción de un edificio y a la ampliación de áreas deportivas y de recreación.
