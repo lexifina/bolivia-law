@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Modificase el Artículo Primero de la Ley Nº 3526 de la siguiente manera: "Se autoriza al Poder Ejecutivo, a través de la Caja Nacional de Salud la transferencia, a título oneroso, de un terreno de su propiedad, con una extensión superficial de 857,67 m2., ubicado en el histórico pueblo de Suipacha del Departamento de Potosí, a favor del Gobierno Municipal de Tupiza, con destino a la construcción del Museo Histórico Militar".
