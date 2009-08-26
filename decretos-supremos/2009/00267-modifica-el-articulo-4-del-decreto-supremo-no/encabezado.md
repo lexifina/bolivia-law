@@ -1,0 +1,13 @@
+# Encabezado
+Decreto Supremo Nº 0267
+EVO MORALES AYMA
+PRESIDENTE DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Parágrafo I del Artículo 378 de la Constitución Política del Estado establece que las diferentes formas de energía y sus fuentes constituyen un recurso estratégico, su acceso es un derecho fundamental y esencial para el desarrollo integral y social del país, y se rige por los principios de eficiencia, continuidad, adaptabilidad y preservación del medio ambiente.
+- Que el Parágrafo II del Artículo 378 del texto Constitucional determina que es facultad privativa del Estado el desarrollo de la cadena productiva energética en las etapas de generación, transporte y distribución, a través de empresas públicas, mixtas, instituciones sin fines de lucro, cooperativas, empresas privadas, y empresas comunitarias y sociales, con participación y control social. La cadena productiva energética no podrá estar sujeta exclusivamente a intereses privados ni podrá concesionarse, y la participación privada será regulada por la ley.
+- Que el Plan Nacional de Desarrollo - PND aprobado por Decreto Supremo Nº 29272, de 12 de septiembre de 2007, establece que dentro las políticas y estrategias del Sector Eléctrico se encuentra la consolidación de la participación del Estado en el desarrollo de la industria con soberanía y equidad social.
+- Que el Artículo 3 del Decreto Supremo Nº 29644, de 16 de julio de 2008 dispone que la Empresa Nacional de Electricidad - ENDE en representación del Estado Boliviano, tiene como objetivo principal y rol estratégico, la participación en toda la cadena productiva de la industria eléctrica, así como en actividades de importación y exportación de electricidad en forma sostenible, con criterios de promoción del desarrollo social y económico del País.
+- Que el Articulo 4 del Decreto Supremo Nº 29644, establece los niveles Directivo y Ejecutivo de ENDE, señalando que está dirigido por un Directorio, que será el máximo organismo de decisión y que está compuesto por representantes del Ministerio de Hidrocarburos y Energía, Ministerio del Agua actual Ministerio de Medio Ambiente y Agua, Ministerio de Obras Públicas, Servicios y Vivienda y Ministerio de Planificación del Desarrollo.
+- Que habiéndose aprobado la nueva estructura del Órgano Ejecutivo mediante Decreto Supremo Nº 29894, de 7 de febrero de 2009, es necesario realizar ajustes en la conformación del Directorio de ENDE, y consecuentemente aprobar sus Estatutos, a fin de dotar a la empresa de un marco normativo acorde con las nuevas políticas y estrategias definidas para el sector eléctrico en el PND.
+EN CONSEJO DE MINISTROS,
+DECRETA:
