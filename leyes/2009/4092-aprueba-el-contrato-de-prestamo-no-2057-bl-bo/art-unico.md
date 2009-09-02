@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 158, atribución 10°, de la Constitución Política del Estado, apruébase el Contrato de Préstamo Nº 2057/BL-BO, suscrito entre el Estado Plurinacional de Bolivia y el Banco Interamericano de Desarrollo (BID), el 11 de marzo de 2009, por la suma de hasta $us.34.300.000.- (Treinta y Cuatro Millones Trescientos mil 00/100 Dólares Estadounidenses), destinados a financiar el “Programa Nacional de Riego con Enfoque de Cuenca”.
