@@ -1,0 +1,19 @@
+# Encabezado
+Decreto Supremo Nº 0283
+EVO MORALES AYMA
+PRESIDENTE DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Decreto Supremo Nº 27327, de 31 de enero de 2004, establece un marco de austeridad, racionalizando el gasto de las entidades públicas, determinando en los Parágrafos I y II del Artículo 17, las autoridades beneficiarias de vehículos oficiales.
+- Que el Parágrafo IV del Artículo 17 del Decreto Supremo Nº 27327, dispone que todo remanente de vehículos cuya compra haya sido financiada con recursos del Tesoro General de la Nación - TGN, debe ser transferido al Servicio Nacional de Patrimonio del Estado - SENAPE, los demás deberán ser asignados para uso operativo de entidades públicas de salud y de seguridad ciudadana, o rematados.
+- Que el Artículo 20 del Decreto Supremo señalado, prohíbe a las entidades públicas la compra o alquiler de vehículos.
+- Que el Decreto Supremo Nº 29274, de 13 de septiembre de 2007, tiene por objeto delimitar el alcance de la prohibición del Decreto Supremo señalado precedentemente, excluyendo de su aplicación la compra de vehículos que detalla, y el Decreto Supremo Nº 29347, de 21 de noviembre de 2007, amplía la exclusión a la compra de Cisternas de GLP (Tracto Camión y Tanque) y Cisternas para Líquidos (Tracto Camión y Tanque), que se encuentran contemplados en el Programa Operativo Anual - POA institucional, aprobada por Resolución Ministerial.
+- Que el Decreto Supremo Nº 29364, de 5 de diciembre de 2007, modifica el Parágrafo IV e incorpora los Parágrafos V y VI del Artículo 17, y modifica los Artículos 20 y 21 del Decreto Supremo Nº 27327, de 31 de enero de 2004, disponiendo la transferencia de vehículos al SENAPE en las condiciones técnica y legal en el que se encuentren, para su posterior transferencia a favor de instituciones interesadas y solicitantes de los mismos.
+- Que el Decreto Supremo Nº 0181, de 28 de junio de 2009, Normas Básicas del Sistema de Administración de Bienes y Servicios, prevé los principios, elementos jurídicos, técnicos y administrativos relativos a la toma de decisiones sobre el destino de los bienes de uso, de propiedad de la entidad, cuando éstos no son ni serán utilizados por la entidad pública.
+- Que el Decreto Supremo Nº 28565, de 22 de diciembre de 2005, dispone al SENAPE como entidad desconcentrada del Ministerio de Hacienda actual Ministerio de Economía y Finanzas Públicas y cumple funciones de administración de bienes de entidades públicas liquidadas y/o en proceso de liquidación.
+- Que el SENAPE no posee la facultad ni el respaldo normativo suficiente, para asignar vehículos, ya que ni la Cartera de Estado de la cual depende, posee la facultad de asignar vehículos a entidades públicas que no forman parte de su estructura.
+- Que los vehículos del Estado, no siempre fueron adquiridos con recursos provenientes del Tesoro General de la Nación - TGN, en muchas oportunidades fueron con donaciones y crédito externo, siendo aprobados por disposición legal expresa y registrados en su Programa Operativo Anual y presupuesto institucional.
+- Que los remanentes de los vehículos a ser transferidos al SENAPE en las condiciones técnico y legal en el que se encuentren, imposibilita que la transferencia definitiva de vehículos, sea consolidada a favor de entidades interesadas, toda vez que para el efecto se requiere que éstos cuenten con documentación debidamente saneada.
+- Que el Presupuesto General de la Nación prevé recursos para la adquisición de nuevos vehículos por parte de las entidades públicas, debiendo establecerse únicamente requisitos necesarios para tal efecto.
+- Que es necesario contar con una disposición normativa que permita racionalizar el parque automotor de las entidades públicas, además de normar la compra y/o alquiler de vehículos, previo cumplimiento de requisitos.
+EN CONSEJO DE MINISTROS,
+DECRETA:

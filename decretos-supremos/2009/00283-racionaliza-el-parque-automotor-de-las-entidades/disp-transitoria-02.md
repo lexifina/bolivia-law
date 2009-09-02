@@ -1,0 +1,4 @@
+# Artículo transitorio 2
+Artículo transitorio 2°.- En caso de necesidad de compra y/o alquiler de vehículos, en el plazo de ejecución establecido en el Artículo 10 del presente Decreto Supremo, la entidad deberá contar con lo siguiente:
+a) Para la compra de vehículos: Los requisitos establecidos en los incisos a), b) y c) del Artículo 12 del presente Decreto Supremo, y con relación a la compra de vehículos con recursos externos, deberá cumplir con los requisitos previstos en el Artículo 13 del presente Decreto Supremo.
+b) Para el alquiler de vehículos: Los requisitos establecidos en los incisos a), y c) del Artículo 14 del presente Decreto Supremo y con relación al alquiler de vehículos con recursos externos, deberá cumplir con los requisitos previstos en el Artículo 13 del presente Decreto Supremo. Disposiciones abrogatorias y derogatorias
