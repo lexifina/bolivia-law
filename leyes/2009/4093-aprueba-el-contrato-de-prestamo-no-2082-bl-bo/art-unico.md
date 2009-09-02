@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 158, atribución 10°, de la Constitución Política del Estado, apruébase el Contrato de Préstamo Nº 2082/BL-BO, suscrito entre el Gobierno de Bolivia y el Banco Interamericano de Desarrollo (BID), el 27 de marzo de 2009, por la suma de hasta $us.30.000.000.- (Treinta Millones 00/100 Dólares Estadounidenses), destinados a financiar el “Programa Multifase de Mejoramiento de Barrios, Fase I”.
