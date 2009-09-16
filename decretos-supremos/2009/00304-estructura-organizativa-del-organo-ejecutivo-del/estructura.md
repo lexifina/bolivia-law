@@ -1,0 +1,10 @@
+# Estructura
+Capítulo I: Consideraciones generales  [Artículo 1]
+Capítulo II: Naturaleza jurídica  [Artículo 6]
+  Sección I: Unidades desconcentradas  [Artículo 6]
+  Sección II: Instituciones descentralizadas  [Artículo 7]
+  Sección III: Entidades ejecutoras de programas y proyectos  [Artículo 11]
+Capítulo III: Estructura y niveles jerárquicos  [Artículo 12]
+Capítulo IV: Dependencia y tuición de las unidades desconcentradas e instituciones descentralizadas y Consejos de Coordinación del Órgano Ejecutivo  [Artículo 13]
+  Disposiciones adicionales  [Artículo adicional 1]
+  Disposiciones abrogatorias y derogatorias  [Artículo abrogatorio único]

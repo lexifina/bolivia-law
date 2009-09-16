@@ -1,0 +1,4 @@
+# Artículo transitorio 5
+Artículo transitorio 5°.-
+I. Se establece un período de sesenta (60) días calendario para el cierre del INASES. Una vez concluido éste, se realizará la transferencia de los bienes, activos, pasivos y presupuesto de INASES al Ministerio de Salud y Deportes. Los recursos humanos del INASES podrán ser incorporados al Ministerio de Salud y Deportes previa evaluación de la máxima autoridad ejecutiva.
+II. Se establece un período de treinta (30) días calendario para el cierre del Instituto Nacional de Salud Pública - INSP y del Instituto Boliviano del Deporte, la Educación Física y la Recreación BOLIVIA -DEPORTES. Una vez concluido éste, se realizará la transferencia de los bienes, activos, pasivos y presupuestos al Ministerio de Salud y Deportes. Los recursos humanos de ambas entidades podrán ser incorporados al Ministerio de Salud y Deportes previa evaluación de la máxima autoridad ejecutiva.
