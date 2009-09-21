@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con lo establecido por el artículo 158, parágrafo I, atribución 13a, de la Constitución Política del Estado, se autoriza al Gobierno Municipal de La Paz la enajenación del lote Nº 214, con una extensión superficial de 200,00 m2, ubicado en la avenida Nieves Linares de la zona San Isidro de la ciudad de La Paz, en favor del señor Manuel Cuentas Calle.
