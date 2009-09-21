@@ -1,0 +1,8 @@
+# Encabezado
+Ley Nº 4110
+LEY DE 16 DE SEPTIEMBRE DE 2009
+EVO MORALES AYMA
+PRESIDENTE DEL ESTADO PLURINACIONAL DE BOLIVIA
+Por cuanto, el Honorable Congreso Nacional, ha sancionado la presente Ley:
+EL HONORABLE CONGRESO NACIONAL,
+DECRETA:
