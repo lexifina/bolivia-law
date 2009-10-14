@@ -1,0 +1,12 @@
+# Estructura
+Título I: Aspectos generales  [Artículo 1]
+  Capítulo I: Del objeto, sujetos y definiciones  [Artículo 1]
+  Capítulo II: Del comité de evaluación y aprobación de licitaciones, contrataciones y adquisiciones  [Artículo 5]
+Título II: Otros aspectos del proceso de licitación, contratación y adquisición  [Artículo 14]
+Título III: Procedimientos de licitación y contratación  [Artículo 23]
+  Capítulo I: Procedimiento “A”  [Artículo 23]
+  Capítulo II: Procedimiento “B”  [Artículo 25]
+  Capítulo III: Procedimiento “C”  [Artículo 27]
+  Capítulo IV: Contratación directa y de emergencia bajo procedimientos “B” Y “C”  [Artículo 28]
+  Capítulo V: Remisión de información  [Artículo 32]
+  Disposiciones abrogatorias y derogatorias  [Artículo abrogatorio único]
