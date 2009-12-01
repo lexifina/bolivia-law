@@ -1,0 +1,8 @@
+# Encabezado
+Ley Nº 4125
+LEY DE 26 DE NOVIEMBRE DE 2009
+EVO MORALES AYMA
+PRESIDENTE DEL ESTADO PLURINACIONAL DE BOLIVIA
+Por cuanto, el Honorable Congreso Nacional, ha sancionado la siguiente Ley:
+EL HONORABLE CONGRESO NACIONAL,
+DECRETA:
