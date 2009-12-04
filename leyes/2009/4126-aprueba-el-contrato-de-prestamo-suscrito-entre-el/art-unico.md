@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a lo establecido en la atribución 10ª del artículo 158 de la Constitución Política del Estado, apruébase el Contrato de Préstamo, suscrito entre el Estado Plurinacional de Bolivia y la Corporación Andina de Fomento (CAF) el 19 de octubre de 2009, por la suma de hasta $us.250.000.000.- (DOSCIENTOS CINCUENTA MILLONES 00/100 DOLARES ESTADOUNIDENSES), destinados a apoyar el financiamiento del Proyecto Doble Vía La Paz - Oruro.
