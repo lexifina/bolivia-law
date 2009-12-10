@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministro de Planificación del Desarrollo a suscribir con el “Export - Import Bank of China”, en nombre y representación del Estado Plurinacional de Bolivia, un Contrato de Préstamo por un monto de hasta YUAN 281.000.000.- (DOSCIENTOS OCHENTA Y UN MILLONES 00/100 YUANES), destinados a financiar el “Proyecto de Equipamiento del Batallón de Ingeniería”.
+II. Suscrito el Contrato de Préstamo, deberá ser remitido a consideración del Órgano Legislativo, en cumplimiento a lo dispuesto por la Constitución Política del Estado.
+III. Se autoriza al Ministerio de Economía y Finanzas Públicas la suscripción del respectivo Convenio Subsidiario con el Comando de Ingeniería del Ejército en su condición de Entidad Ejecutora, a solicitud del Ministerio de Planificación del Desarrollo a través del Viceministerio de Inversión Pública y Financiamiento Externo. Este Convenio Subsidiario establecerá la transferencia de los recursos reembolsables, así como las condiciones que regirán para su utilización en la ejecución del Proyecto y el cumplimiento de las obligaciones definidas en el Contrato de Préstamo.
