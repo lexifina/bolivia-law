@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- Se amplía y complementa el inciso c) del Artículo 36 del Reglamento de Devolución, Selección y Retención de Áreas, aprobado mediante Decreto Supremo Nº 28420, de 21 de octubre de 2005, con el siguiente texto:
+“c) El Área deberá consistir en una superficie conformada de parcelas y sub-parcelas sin solución de continuidad. Para la aprobación de la Declaratoria de Comercialidad de Áreas que a la fecha se encuentren en Período de Retención y soliciten pasar a Explotación, se mantendrá la superficie del Área delimitada en los Contratos de Operación vigentes aprobados mediante Ley.”
