@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 158, atribución 10ª, de la Constitución Política del Estado se aprueba el “Acuerdo entre la República de Argentina y el Estado Plurinacional de Bolivia, sobre la construcción del puente en el paso fronterizo Salvador Mazza - Yacuiba”, suscrito en la ciudad de Buenos Aires, a los 29 días del mes de junio de 2006 y el Acta suscrita entre autoridades técnicas de Bolivia y Argentina en la ciudad de La Paz, en fecha 7 de septiembre de 2009.
