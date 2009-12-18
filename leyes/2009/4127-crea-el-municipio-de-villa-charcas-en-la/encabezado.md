@@ -1,0 +1,8 @@
+# Encabezado
+Ley Nº 4127
+LEY DE 4 DE DICIEMBRE DE 2009
+EVO MORALES AYMA
+PRESIDENTE DEL ESTADO PLURINACIONAL DE BOLIVIA
+Por cuanto, el Honorable Congreso Nacional a sancionado la siguiente Ley:
+EL HONORABLE CONGRESO NACIONAL,
+DECRETA:
