@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 158, atribución 10ª, de la Constitución Política del Estado, apruébase el Contrato de Préstamo Nº 1287P, suscrito entre el Estado Plurinacional de Bolivia y The Opec Fund for International Development - OFID el 10 de septiembre de 2009, por un monto de hasta $us.15.000.000.- (QUINCE MILLONES 00/100 DÓLARES ESTADOUNIDENSES), destinados a apoyar el financiamiento de las obras de complementación para la distribución eléctrica del Proyecto de Línea de Transmisión Eléctrica Caranavi - Trinidad.
