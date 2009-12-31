@@ -1,0 +1,8 @@
+# Encabezado
+Ley Nº 4141
+LEY DE 29 DE DICIEMBRE DE 2009
+EVO MORALES AYMA
+PRESIDENTE DEL ESTADO PLURINACIONAL DE BOLIVIA
+Por cuanto, el Honorable Congreso Nacional, ha sancionado la presente Ley:
+El HONORABLE CONGRESO NACIONAL,
+DECRETA:
