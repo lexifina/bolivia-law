@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Prefectura del Departamento de Tarija, la adquisición, con recursos provenientes de las Regalías Departamentales de la gestión 2009, del bien inmueble de propiedad de la Congregación de las Religiosas Adoratrices de la Sangre de Cristo, ubicado en la calle Ayoroa Nº 722 del barrio Avaroa de la ciudad de Tarija, para el funcionamiento del “Albergue Transitorio Integral para Niños, Niñas y Adolescentes de la Calle” bajo la dependencia del Servicio Departamental de Gestión Social (SEDEGES).
