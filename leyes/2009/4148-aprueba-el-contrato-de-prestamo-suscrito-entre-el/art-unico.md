@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 158, atribución 10ª, de la Constitución Política del Estado, apruébase el Contrato de Préstamo suscrito entre el Estado Plurinacional de Bolivia y la Corporación Andina de Fomento CAF, el 20 de noviembre de 2009, por la suma de $us 75.000.000.- (SETENTA Y CINCO MILLONES 00/100 DOLARES ESTADOUNIDENSES), destinados a apoyar el financiamiento del Proyecto Tramos Carreteros de la Diagonal Jaime Mendoza, que comprende los tramos: Tarabuco-Zudañez, Zudañez- Padilla y Monteagudo- Ipatí.
