@@ -1,0 +1,2 @@
+# Artículo final único
+Artículo final Único.- Quedan vigentes las disposiciones establecidas en favor del Fideicomiso aprobado mediante Decreto Supremo Nº 29195, de 18 de julio de 2007, modificado por los Decretos Supremos Nº 29340, de 14 de noviembre de 2007, Nº 29446, de 20 de febrero de 2008, Nº 29625, de 2 de julio de 2008 y Nº 0144 de 28 de mayo de 2009, en todo lo que no contravenga a lo dispuesto en el presente Decreto Supremo.

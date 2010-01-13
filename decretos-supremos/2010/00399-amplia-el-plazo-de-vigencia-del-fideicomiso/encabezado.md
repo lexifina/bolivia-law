@@ -1,0 +1,14 @@
+# Encabezado
+Decreto Supremo Nº 0399
+EVO MORALES AYMA
+PRESIDENTE DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que mediante Decreto Supremo Nº 29195, de 18 de julio de 2007, se autorizó al Ministerio de Hacienda actual Ministerio de Economía y Finanzas Públicas, en su condición de fideicomitente, a suscribir un contrato de Fideicomiso con recursos del Tesoro General de la Nación - TGN, a ser administrado por el Banco de Desarrollo Productivo S. A. M.- BDP S. A. M., para que con dichos recursos se proceda a la compra, importación y comercialización de harina de trigo, para su venta a través de la Secretaría Ejecutiva PL-480 actualmente denominada INSUMOS-BOLIVIA.
+- Que los Decretos Supremos Nº 29340, de 14 de noviembre de 2007, Nº 29446, de 20 de febrero de 2008, Nº 29625, de 2 de julio de 2008 y Nº 0144, de 28 de mayo de 2009, modifican el Decreto Supremo Nº 29195 con relación a la ampliación de su alcance, la vigencia y monto del contrato de fideicomiso, entre otros.
+- Que el Artículo 22 de la Ley Nº 1405, de 30 de diciembre de 1992, Ley Orgánica de las Fuerzas Armadas, dispone que el Ministerio de Defensa es el organismo político y administrativo de las Fuerzas Armadas, estableciendo entre sus responsabilidades principales, consignar dentro del presupuesto del sector sus necesidades en tiempo de paz o guerra, entre las que se encuentran la adquisición de artículos de primera necesidad para la alimentación de la tropa, personal de institutos militares y de cuadros de las Fuerzas Armadas.
+- Que la Policía Boliviana, tiene como misión específica la defensa de la sociedad, la conservación del orden público y el cumplimiento de las leyes en todo el territorio boliviano, ejerciendo la función policial de manera integral, indivisible y bajo mando único, bajo dependencia del Presidente del Estado por intermedio del Ministro de Gobierno, conforme establecen los Artículos 251 y 252 de la Constitución Política del Estado.
+- Que el Decreto Supremo Nº 0181, de 28 de junio de 2009, Normas Básicas del Sistema de Administración de Bienes y Servicios, regula la modalidad de contratación directa de bienes y servicios, estableciendo las condiciones para su aplicación en las entidades públicas.
+- Que en base a un análisis de mercado y en función a las necesidades de consumo de harina de trigo, arroz y manteca en el país, así como al actual volumen de reserva de estos productos, se ha establecido la existencia de un almacenamiento significativo de los mismos, producido principalmente por la regulación de los precios en el mercado interno.
+- Que INSUMOS-BOLIVIA mediante el Programa de Apoyo a la Importación de Harina de Trigo, Arroz, Manteca y Maíz, debe comercializar los saldos existentes y recuperar los recursos del Fideicomiso, para lo cual es necesario ampliar el plazo del Fideicomiso establecido en el Decreto Supremo Nº 29195 y sus Decretos Supremos modificatorios.
+EN CONSEJO DE MINISTROS,
+DECRETA:
