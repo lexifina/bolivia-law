@@ -1,0 +1,3 @@
+# Cierre
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los trece días del mes de enero del año dos mil diez.
+FDO. EVO MORALES AYMA
