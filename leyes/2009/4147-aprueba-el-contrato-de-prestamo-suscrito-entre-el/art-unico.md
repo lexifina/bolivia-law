@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a lo establecido en la atribución 10ª del artículo 158 de la Constitución Política del Estado, apruébase el contrato de Préstamo suscrito entre el Estado Plurinacional de Bolivia y la Corporación Andina de Fomento (CAF), el 10 de noviembre de 2009, por la suma de hasta $us.42.600.000, -(CUARENTA Y DOS MILLONES SEISCIENTOS mil 00/100 DOLARES ESTADOUNIDENSES), destinados a apoyar el financiamiento del Programa Especial de Insumos Para Proyectos Viales- PEIVI.
