@@ -1,0 +1,6 @@
+# Artículo único
+Artículo Único.-
+I. El Gobierno del Estado Plurinacional de Bolivia, en solidaridad con la hermana República de Haití, autoriza la donación de hemocomponentes de sangre segura consistentes en plasma congelado y paquetes globulares, considerados productos biológicos no transmisibles de enfermedades infecciosas, así como las cámaras de refrigeración y conservación en las que sea transportada, con un peso total de dos toneladas métricas (2 Tn), como parte de la política de asistencia y solidaridad con la hermana República de Haití.
+II. Para el cumplimiento de lo establecido en el Parágrafo I del presente Artículo, se instruye:
+  a) al Ministerio de Salud y Deportes, a realizar todos los trámites y gestiones correspondientes para efectivizar esta donación. Los costos que demanden los trámites serán imputados a su presupuesto institucional.
+  b) A Transportes Aéreos Bolivianos - TAB, a transportar la donación de hemocomponentes de sangre segura consistentes en plasma congelado y paquetes globulares, así como las cámaras de refrigeración y conservación en las que sea transportada, hasta el lugar de entrega o lugar de efectivización de la donación. Los gastos operativos que demande el transporte serán cubiertos por el Ministerio de Defensa con cargo al presupuesto del Viceministerio de Defensa Civil.
