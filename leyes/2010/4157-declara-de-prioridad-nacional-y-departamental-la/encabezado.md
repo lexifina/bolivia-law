@@ -1,0 +1,8 @@
+# Encabezado
+Ley Nº 4157
+LEY DE 12 DE ENERO DE 2010
+EVO MORALES AYMA
+PRESIDENTE DEL ESTADO PLURINACIONAL DE BOLIVIA
+Por cuanto, el Honorable Congreso Nacional, ha sancionado la siguiente Ley:
+EL HONORABLE CONGRESO NACIONAL,
+DECRETA:
