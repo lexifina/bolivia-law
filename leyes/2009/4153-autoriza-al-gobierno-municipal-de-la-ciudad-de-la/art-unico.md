@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En cumplimiento al artículo 158, numeral 13ª de la Constitución Política del Estado, se autoriza al Gobierno Municipal de la ciudad de La Paz efectuar la transferencia, a título gratuito, de un lote de terreno de 1.900 m2 de superficie, en la zona de Achumani Alto, de la ciudad de La Paz, en favor de Aldeas Infantiles S. O. S. Bolivia, con destino al funcionamiento de reparticiones inherentes a sus objetivos.
