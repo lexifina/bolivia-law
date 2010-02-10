@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Salud y Deportes a incrementar la partida 25200 “Estudios, Investigaciones, Auditorias Externas y Revalorizaciones”, a través de los traspasos interinstitucionales que realice el Ministerio de Economía y Finanzas Públicas con recursos del Tesoro General de la Nación - TGN u otras fuentes de financiamiento, para la contratación de hasta ochocientos (800) médicos con dedicación exclusiva, que permitan coadyuvar en la implementación del Bono Madre Niño - Niña “Juana Azurduy”.
