@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se excluye del alcance del inciso g) del Parágrafo I del Artículo 9 del Decreto Supremo Nº 28963, de 6 de diciembre de 2006, incorporado por el Artículo 3 del Decreto Supremo Nº 29836, de 3 de diciembre de 2008, a la importación de treinta y siete (37) BUSES HIGER KLQ6702 y veintiún (21) camionetas DF-Nissan ZN2031UBS Pick-Up Truck, que utilizan diesel oil como combustible, recibidos en calidad de donación de la República Popular de China a favor del Ministerio de Defensa.
