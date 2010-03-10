@@ -1,0 +1,16 @@
+# Encabezado
+Decreto Supremo Nº 0444
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Artículo 355 de la Constitución Política del Estado establece que la industrialización y comercialización de los recursos naturales será prioridad del Estado; las utilidades obtenidas por la explotación e industrialización de los recursos naturales serán distribuidas y reinvertidas para promover la diversificación económica en los diferentes niveles territoriales del Estado. La distribución porcentual de los beneficios será sancionada por la Ley; y los procesos de industrialización se realizarán con preferencia en el lugar de origen de la producción y crearán condiciones que favorezcan la competitividad en el mercado interno e internacional.
+- Que el Parágrafo II del Artículo 369 de la Constitución Política del Estado establece que los recursos naturales no metálicos existentes en los salares, salmueras, evaporíticos, azufres y otros, son de carácter estratégico para el país.
+- Que el Artículo 2 de la Ley Nº 2564, de 9 de diciembre de 2003, declara en reserva fiscal el Gran Salar de Uyuni.
+- Que la Ley Nº 2704, de 21 de mayo de 2004, “Plan de Desarrollo Regional Integral del Sud Oeste Potosino - PDRISOP” declara de prioridad nacional el desarrollo integral del Sud Oeste Potosino, que comprende las Provincias Sud Lípez, Nor Lípez, Enrique Baldivieso, Antonio Quijarro y Daniel Campos en el ámbito del desarrollo social, económico y del aprovechamiento racional de los recursos naturales renovables y no renovables desde el punto de vista sostenible.
+- Que el Decreto Supremo Nº 29117, de 1 de mayo de 2007 declara reserva fiscal la totalidad del territorio nacional, respetando las concesiones mineras preconstituidas, complementado y regulado por el Decreto Supremo Nº 29164, de 13 de Junio de 2007.
+- Que el Parágrafo I del Artículo 34 del Decreto Supremo Nº 28631, de 8 de marzo de 2006, menciona que las empresas del sector público se hallan constituidas con capital del Estado. Su estructura empresarial estará sujeta a las normas de su creación y el desarrollo de sus actividades al control del ministerio del sector. Sus operaciones obedecerán a los mandatos constitucionales y las leyes respectivas del sector, deben desarrollar sus actividades con criterios de eficiencia económica y administrativa, y tener la capacidad de ser autosostenibles.
+- Que el Artículo 1 del Decreto Supremo Nº 29496, de 1 de abril de 2008, declara de prioridad nacional la industrialización del Salar de Uyuni para el desarrollo productivo, económico y social del Departamento de Potosí.
+- Que el Plan Nacional de Desarrollo aprobado mediante Decreto Supremo Nº 29272, de 12 de septiembre de 2007, establece en el pilar de la Bolivia Productiva la política de desarrollo y diversificación del potencial minero metalúrgico con la estrategia de generación de valor agregado e industrialización en el sector minero, plasmada en el programa de aprovechamiento de los recursos evaporíticos del Salar de Uyuni.
+- Que la importancia estratégica de los recursos evaporíticos requiere la creación de una empresa especializada que realice la exploración, explotación, industrialización y comercialización a nombre del Estado.
+EN CONSEJO DE MINISTROS,
+DECRETA:
