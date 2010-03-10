@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado, en sus respectivos Despachos, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los diez días del mes de marzo del año dos mil diez.
+Fdo. EVO MORALES AYMA, David Choquehuanca Céspedes, Oscar Coca Antezana, Rubén Saavedra Soto MINISTRO DE DEFENSA E INTERINO DE GOBIERNO, Elizabeth Arismendi Chumacero, Elba Viviana Caro Hinojosa, Luís Alberto Arce Catacora, Luís Fernando Vincenti Vargas, Antonia Rodríguez Medrano, Walter Juvenal Delgadillo Terceros, José Antonio Pimentel Castillo, Nilda Copa Condori, Carmen Trujillo Cárdenas, Sonia Polo Andrade, María Esther Udaeta Velásquez, Roberto Iván Aguilar Gómez, Nemecia Achacollo Tola, Carlos Romero Bonifaz, Nardy Suxo Iturry, Zulma Yugar Párraga.
