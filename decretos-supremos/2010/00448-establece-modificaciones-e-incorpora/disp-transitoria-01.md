@@ -1,0 +1,2 @@
+# Artículo transitorio único
+Artículo transitorio Único.- Las Estaciones de Servicio de GNV que tengan pagos pendientes de los montos correspondientes al Precio del Gas Natural al Minorista establecido en el Decreto Supremo Nº 29629 de fecha 2 de Julio de 2008, dispondrán de un plazo máximo de treinta días (30) calendario a partir de la publicación del presente Decreto Supremo, para efectivizar dichos pagos, caso contrario serán pasibles a las sanciones establecidas en la normativa vigente.
