@@ -1,0 +1,17 @@
+# Encabezado
+Decreto Supremo Nº 0459
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Artículo 360 de la Constitución Política del Estado establece que el Estado definirá la política de hidrocarburos, promoverá su desarrollo integral, sustentable y equitativo y garantizará la soberanía energética.
+- Que el Parágrafo I del Artículo 362 de la Constitución Política del Estado autoriza a Yacimientos Petrolíferos Fiscales Bolivianos - YPFB suscribir contratos, bajo el régimen de prestación de servicios, con empresas públicas, mixtas o privadas, bolivianas o extranjeras, para que dichas empresas, a su nombre y en su representación, realicen determinadas actividades de la cadena productiva a cambio de una retribución o pago por sus servicios y que la suscripción de estos contratos no podrá significar en ningún caso pérdidas para YPFB o para el Estado.
+- Que el Parágrafo II del Artículo 362 de la Constitución Política del Estado dispone que los contratos referidos a actividades de exploración y explotación de hidrocarburos, conforme lo establecido en la Constitución Política del Estado, deberán contar con previa autorización y aprobación expresa de la Asamblea Legislativa Plurinacional y que en caso de no obtener esta autorización serán nulos de pleno derecho, sin necesidad de declaración judicial ni extrajudicial alguna.
+- Que el Parágrafo II del Artículo 363 de la Constitución Política del Estado determina que YPFB podrá conformar asociaciones o sociedades de economía mixta para la ejecución de las actividades de exploración, explotación, refinación, industrialización, transporte y comercialización de los hidrocarburos. En estas asociaciones o sociedades, YPFB contará obligatoriamente con una participación accionaria no menor al cincuenta y uno por ciento del total del capital social.
+- Que el Artículo 34 de la Ley Nº 3058, de 17 de mayo de 2005, de Hidrocarburos, establece que se reservarán áreas de interés hidrocarburífero tanto en Zonas Tradicionales como No Tradicionales a favor de YPFB para que desarrolle actividades de Exploración y Explotación por sí o en asociación con terceros.
+- Que el Decreto Supremo Nº 29130, de 13 de mayo de 2007, Reglamento de Áreas Reservadas a favor de YPFB, tiene por objeto reservar y adjudicar áreas de interés hidrocarburífero en Zonas Tradicionales y No Tradicionales a favor de Yacimientos Petrolíferos Fiscales Bolivianos - YPFB y establecer los mecanismos de asociación a ser aplicados para que desarrolle actividades de exploración y explotación por sí o en asociación.
+- Que el Decreto Supremo Nº 29371, de 12 de diciembre de 2007, modifica el inciso b) del Parágrafo I del Artículo 3 y el Artículo 5 del Decreto Supremo Nº 29130.
+- Que el Decreto Supremo Nº 28324, de 1 de septiembre de 2005, aprueba los Estatutos de YPFB y su Estructura Orgánica.
+- Que es de prioridad nacional contar con mayores niveles de producción de hidrocarburos para garantizar el abastecimiento del mercado interno, cumplir con los mercados de exportación y la política de industrialización. Por lo que se debe impulsar la exploración y explotación de hidrocarburos en el territorio nacional.
+- Que es necesario otorgar al Ministerio de Hidrocarburos y Energía facultades para definir lineamientos y aspectos generales para adecuar los actuales mecanismos y la ejecución de las actividades de exploración y explotación en Áreas Reservadas a favor de YPFB, al mandato que establece la Constitución Política del Estado.
+EN CONSEJO DE MINISTROS,
+DECRETA:

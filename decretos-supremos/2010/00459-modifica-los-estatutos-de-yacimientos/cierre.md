@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado, en el Despacho de Hidrocarburos y Energía, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los vienticuatro días del mes de marzo del año dos mil diez.
+Fdo. EVO MORALES AYMA, David Choquehuanca Céspedes, Oscar Coca Antezana MINISTRO DE LA PRESIDENCIA E INTERINO DE DEFENSA, Sacha Sergio Llorentty Soliz, Elizabeth Arismendi Chumacero, Elba Viviana Caro Hinojosa, Luís Alberto Arce Catacora, Luís Fernando Vincenti Vargas, Walter Juvenal Delgadillo Terceros, José Antonio Pimentel Castillo, Nilda Copa Condori, Carmen Trujillo Cárdenas MINISTRA DE TRABAJO, EMPLEO Y P. S. E INTERINA DE DESARROLLO PROD. Y ECONOMIA PLURAL, Sonia Polo Andrade, María Esther Udaeta Velásquez, Roberto Iván Aguilar Gómez MINISTRO DE EDUCACION E INTERINO DE TRANSPARENCIA INST. Y LUCHA CONTRA LA CORRUPCIÓN, Nemecia Achacollo Tola, Carlos Romero Bonifaz, Zulma Yugar Párraga.
