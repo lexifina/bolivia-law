@@ -1,0 +1,2 @@
+# Artículo final 1
+Artículo final 1°.- Las acciones de investigación y juzgamiento de delitos permanentes de corrupción y vinculados a ésta, establecidos en el Artículo 25 numerales 2) y 3) de la presente Ley, deben ser aplicados por las autoridades competentes en el marco del Artículo 123 de la Constitución Política del Estado. Los numerales 1), 4), 5), 6), 7) y 8) del Artículo 25, serán tramitados en el marco del Artículo 116, parágrafo II de la Constitución Política del Estado.
