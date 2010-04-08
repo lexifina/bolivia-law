@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en la atribución 10ª del artículo 158 de la Constitución Política del Estado, apruébase el Protocolo de Financiamiento suscrito entre el Estado Plurinacional de Bolivia y la República Federativa del Brasil el 22 de agosto de 2009, por la suma de hasta $us.332.000.000.- (TRESCIENTOS TREINTA Y DOS MILLONES 00/100 DÓLARES ESTADOUNIDENSES), destinados al proyecto Carretero Villa Tunari- San Ignacio de Moxos.
+II. Considerando que las operaciones bajo este crédito serán cursadas mediante el Convenio de pagos y créditos recíprocos de la Asociación Latinoamericana de Integración-ALADI, de manera extraordinaria el Banco Central de Bolivia (BCB), queda exento de la aplicación del artículo 22 de la Ley Nº 1670, del Banco Central de Bolivia, de fecha 31 de octubre de 1995.
