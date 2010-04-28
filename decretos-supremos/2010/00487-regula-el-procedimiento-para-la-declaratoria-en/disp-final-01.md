@@ -1,0 +1,2 @@
+# Artículo final único
+Artículo final Único.- En un plazo no mayor a quince (15) días hábiles a partir de la publicación del presente Decreto Supremo, el Ministerio de Educación reglamentará el procedimiento para la Declaración en Comisión de Servicio con o sin goce de haberes de maestras y maestros que participen en procesos, programas y proyectos del Sistema Educativo Plurinacional; así como el retorno a sus cargos anteriores en el Servicio de Educación Pública inmediatamente después de finalizado el período de contratación.
