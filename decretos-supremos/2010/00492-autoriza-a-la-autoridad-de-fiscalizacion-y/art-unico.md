@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Autoridad de Fiscalización y Control Social de Electricidad - AE disponer la intervención de la Empresa de Luz y Fuerza Eléctrica Cochabamba S. A.- ELFEC S. A. en caso que medidas de hecho o conmoción que pongan en riesgo la continuidad del servicio, disponiendo para ello la habilitación de oficio de días y horas extraordinarios para sus actuaciones administrativas.
