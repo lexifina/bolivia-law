@@ -1,0 +1,15 @@
+# Encabezado
+Decreto Supremo Nº 0498
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Artículo 49 de la Constitución Política del Estado, dispone que la Ley regulará entre otros derechos sociales, los salarios mínimos generales, sectoriales e incrementos salariales.
+- Que el Artículo 251 de la Constitución Política del Estado, determina que la Policía Boliviana como fuerza pública, tiene como misión específica la defensa de la sociedad y la conservación del orden público, así como el cumplimiento de las leyes en todo el territorio boliviano.
+- Que es prioridad del Gobierno, la atención de la salud y educación, para lo cual es necesario preservar y mejorar los ingresos de los trabajadores del sector salud y del magisterio fiscal, a través de un incremento salarial dentro de las condiciones de austeridad y posibilidades de financiamiento del Tesoro General de la Nación.
+- Que las Fuerzas Armadas del Estado tienen por misión fundamental, defender y conservar la independencia, seguridad y estabilidad del Estado, su honor y soberanía; así como participar en el desarrollo integral del país.
+- Que el Artículo 251 de la Constitución Política del Estado determina que la Policía Boliviana, como fuerza pública, tiene la misión específica de la defensa de la sociedad y la conservación del orden público, y el cumplimiento de las leyes en todo el territorio boliviano. Ejercerá la función policial de manera integral, indivisible y bajo mando único, en conformidad con la Ley Orgánica de la Policía Boliviana y las demás leyes del Estado.
+- Que por las atribuciones que cumplen las Fuerzas Armadas del Estado y la Policía Boliviana, debe brindarse a dichos sectores el incentivo necesario para optimizar el cumplimiento eficiente de sus actividades, por lo que es pertinente mejorar los ingresos de sus miembros con la aplicación de un incremento salarial dentro de las posibilidades de financiamiento del Tesoro General de la Nación.
+- Que el Artículo 19 del Presupuesto General del Estado - Gestión 2010, aprobado por expresa disposición del numeral 11 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, establece que el incremento salarial que disponga el Órgano Ejecutivo, sumado al sueldo básico de los servidores públicos, no debe ser igual ni superior a la remuneración básica mensual percibida por el Presidente del Estado Plurinacional, debiéndose establecer acciones administrativas necesarias que permitan cumplir lo mencionado.
+- Que el Artículo 30 de la Ley Nº 2042, de 21 de diciembre de 1999, dispone que una vez aprobado por Decreto Supremo el incremento salarial para el Sector Público, se autoriza al Ministerio de Hacienda, actual Ministerio de Economía y Finanzas Públicas, realizar las modificaciones presupuestarias de todos los grupos de gasto, al grupo 10000 “Servicios Personales”, incorporar en el presupuesto y realizar su ejecución presupuestaria sin contravenir el Artículo 6 de la referida Ley.
+EN CONSEJO DE MINISTROS,
+DECRETA:
