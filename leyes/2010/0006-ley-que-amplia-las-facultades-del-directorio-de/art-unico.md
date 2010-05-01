@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Elevase a rango de Ley el Decreto Supremo Nº 28719 de 17 de mayo de 2006, con las modificaciones establecidas mediante Decreto Supremo Nº 041 de 18 de marzo de 2009, así como el Decreto Ley Nº 13214 de 24 de diciembre de 1975, en todo lo que está vigente hasta la fecha y no contravenga la Constitución Política del Estado y los Sistemas de Administración y de Control de los recursos del Estado.
