@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado, en los Despachos de Desarrollo Productivo y Economía Plural; y de Desarrollo Rural y Tierras, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los cinco días del mes de mayo del año dos mil diez.
+Fdo. EVO MORALES AYMA, David Choquehuanca Céspedes, Oscar Coca Antezana, Sacha Sergio Llorentty Soliz, Rubén Aldo Saavedra Soto, Elizabeth Arismendi Chumacero, Elba Viviana Caro Hinojosa, Luís Alberto Arce Catacora, Luís Fernando Vincenti Vargas, Antonia Rodríguez Medrano MINISTRA DE DES. PROD. Y ECONOMIA PLURAL E INTERINA DE DESARROLLO RURAL Y TIERRAS, Walter Juvenal Delgadillo Terceros, José Antonio Pimentel Castillo, Nilda Copa Condori, Carmen Trujillo Cárdenas, Sonia Polo Andrade, María Esther Udaeta Velásquez, Roberto Iván Aguilar Gómez, Carlos Romero Bonifaz, Nardy Suxo Iturry, Zulma Yugar Párraga.

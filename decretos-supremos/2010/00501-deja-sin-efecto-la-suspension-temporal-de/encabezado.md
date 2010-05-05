@@ -1,0 +1,16 @@
+# Encabezado
+Decreto Supremo Nº 0501
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Parágrafo II del Artículo 16 de la Constitución Política del Estado, establece que el Estado tiene la obligación de garantizar la seguridad alimentaria, a través de una alimentación sana, adecuada y suficiente para toda la población.
+- Que el Artículo 407 de la Constitución Política del Estado señala que la política de desarrollo rural integral del Estado, realizada en coordinación con las entidades territoriales autónomas y descentralizadas busca entre otros objetivos, garantizar la soberanía y seguridad alimentaria, priorizando la producción y el consumo de alimentos producidos en el territorio boliviano.
+- Que el Plan Nacional de Desarrollo, aprobado por Decreto Supremo Nº 29272, de 12 de septiembre de 2007, establece como una de las prioridades del Estado Plurinacional, garantizar la seguridad y la soberanía alimentaria en el país.
+- Que el Artículo 99 de la Ley Nº 1990, de 28 de julio de 1999, Ley General de Aduanas, garantiza la libre exportación de mercancías, con excepción de aquellas que estén sujetas a prohibición expresa.
+- Que el inciso i) del Artículo 109 del Decreto Supremo Nº 29894, de 7 de febrero de 2009, Organización del Órgano Ejecutivo establece como atribución de la Ministra(o) de Desarrollo Rural y Tierras la de apoyar al sector empresarial agropecuario y a los pequeños y medianos productores, así como al sector comunitario, en sus iniciativas económicas orientadas al mercado interno y a la exportación.
+- Que el Gobierno del Estado Plurinacional ha definido una política socioeconómica de carácter plural para lograr la seguridad alimentaria de la población, que considera mecanismos de excepción y de control adicionales de flujos comerciales de exportación e importación de los principales productos de la canasta familiar y su comercialización en el mercado interno, y de aquellos insumos necesarios para garantizar el abastecimiento de la demanda interna de alimentos en el menor plazo posible.
+- Que con la finalidad de apoyar a la producción nacional, y resguardar la seguridad y soberanía alimentaria, el Gobierno en el marco de las políticas públicas ha determinado regular la exportación de determinados productos alimenticios cuando estos registran elevación en los precios para el consumidor final, en ese marco se emitió el Decreto Supremo Nº 29460, de 27 de febrero de 2008.
+- Que el Decreto Supremo Nº 435, de 24 de febrero de 2010, suspende de manera excepcional y temporal la exportación de maíz y sorgo e instruye operativos de control a las Fuerzas Armadas y a la Policía Boliviana, facultando el comiso inmediato de los productos cuando corresponda, en coordinación con la Aduana Nacional.
+- Que conforme a información del Sistema de Información y Seguimiento a la Producción y Precios de los Productos Agropecuarios en los Mercados - SISPAM, dependiente del Ministerio de Desarrollo Rural y Tierras, se ha establecido que existe suficiente abastecimiento interno de maíz para siembra y que sus precios se encuentran dentro de la banda consignada para el efecto.
+EN CONSEJO DE MINISTROS,
+DECRETA:
