@@ -1,0 +1,2 @@
+# Artículo final único
+Artículo final Único.- La autoridad jurisdiccional o administrativa que tenga que aplicar una norma del ordenamiento jurídico boliviano, deberá hacerlo, en todos los casos, con sujeción a la Constitución Política del Estado tomando en consideración los principios, valores y fines que sustentan al Estado, siéndole vinculante la jurisprudencia constitucional, solo en aquello que no contradiga dichos postulados de la norma suprema.
