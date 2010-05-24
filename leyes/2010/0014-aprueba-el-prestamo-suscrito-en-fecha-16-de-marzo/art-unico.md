@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con la atribución 10ª del artículo 158 de la Constitución Política del Estado, apruébase el Préstamo suscrito en fecha 16 de marzo de 2010 por el Estado Plurinacional de Bolivia y el Export - Import Bank of China (Banco de Exportación e Importación de China - EXIMBANK), por un monto de hasta YUAN281.000.000.- (DOSCIENTOS OCHENTA Y UN MILLONES 00/100 YUANES), destinados a apoyar el financiamiento del “Proyecto de Equipamiento del Batallón de Ingeniería”.
