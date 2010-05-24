@@ -1,0 +1,8 @@
+# Encabezado
+Ley Nº 013
+LEY DE 24 DE MAYO DE 2010
+EVO MORALES AYMA
+PRESIDENTE DEL ESTADO PLURINACIONAL DE BOLIVIA
+Por cuanto, la Asamblea Legislativa Plurinacional, ha sancionado la siguiente Ley:
+LA ASAMBLEA LEGISLATIVA PLURINACIONAL,
+DECRETA:
