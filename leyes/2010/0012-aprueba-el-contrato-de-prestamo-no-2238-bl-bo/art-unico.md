@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con la atribución 10ª del artículo 158 de la Constitución Política del Estado, apruébase el Contrato de Préstamo Nº 2238/BL-BO, suscrito entre el Estado Plurinacional de Bolivia y el Banco Interamericano de Desarrollo- BID, el 27 de noviembre de 2009, por un monto de hasta $us 101.000.000.- ( CIENTO UN MILLONES 00/100 DOLARES ESTADOUNIDENSES), destinado a apoyar el financiamiento “Programa Hidroeléctrico de Energía Renovable Misicuni”.
