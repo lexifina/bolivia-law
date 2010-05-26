@@ -1,0 +1,2 @@
+# Artículo final único
+Artículo final Único.- En el caso de contratos y subcontratos autorizados de obras, bienes, servicios y de consultoría con entidades y empresas públicas en el marco de las Normas Básicas del Sistema de Administración de Bienes y Servicios, única y exclusivamente el contratista, proveedor o consultor asumirá la responsabilidad del cumplimiento de obligaciones sociolaborales derivadas del contrato principal o subcontrato con el Estado, en relación a su personal y/o terceros.

@@ -1,0 +1,13 @@
+# Encabezado
+Decreto Supremo Nº 0521
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el numeral 1 del Parágrafo I del Artículo 46 de la Constitución Política del Estado determina que toda persona tiene derecho al trabajo digno, sin discriminación y con remuneración o salario justo, equitativo y satisfactorio, que el asegure para sí y su familia una existencia digna; asimismo, en su Parágrafo II, señala que el Estado protegerá el ejercicio del trabajo en todas sus formas.
+- Que el Artículo 48 de la Constitución Política del Estado, establece que las disposiciones sociales y laborales son de cumplimiento obligatorio; que las normas laborales se interpretarán y aplicarán bajo los principios de protección de las trabajadoras y los trabajadores como principal fuerza productiva de la sociedad; de primacía de la relación laboral; de continuidad y estabilidad laboral y de no discriminación; disponiendo que los derechos y beneficios reconocidos a favor de las trabajadoras y los trabajadores no pueden renunciarse siendo nulas las convenciones contrarias o que tiendan a burlar sus efectos.
+- Que el Artículo 4 de la Ley General del Trabajo, de 8 de diciembre de 1942, reconoce la irrenunciabilidad de los derechos de los trabajadores, así como la nulidad de cualquier convención en contrario.
+- Que el Capítulo I del Título VI del Código Procesal del Trabajo establece el procedimiento a seguir en cuanto a Infracción de Leyes Sociales.
+- Que los Artículos 1 y 2 del Decreto Supremo Nº 23570, de 26 de julio 1993 y los Artículos 2 y 3 del Decreto Supremo Nº 28699, de 1 de mayo de 2006, establecen que constituyen características esenciales de la relación laboral a) La relación de dependencia y subordinación del trabajador respecto al empleador, b) La prestación de trabajo por cuenta ajena y c) La percepción de remuneración o salario, en cualquiera de sus formas de manifestación. Asimismo, que toda persona natural, que preste servicios intelectuales o materiales a otra, sea esta natural o jurídica, en cuya relación concurran las características señaladas, se encuentra dentro del ámbito de aplicación de la Ley General del Trabajo y goza de todos los derechos reconocidos en ella, sea cual fuere el rubro o actividad que se realice, así como la forma expresa del contrato o de la contratación verbal si fuere el caso.
+- Que contrariamente a lo establecido en el Artículo 31 de la Ley General del Trabajo, han proliferado las modalidades de subcontratación, tercerización, externalización, contratos de enganche y otras modalidades como estrategias para evadir relaciones típicamente laborales que requieren protección del Estado.
+EN CONSEJO DE MINISTROS,
+DECRETA:
