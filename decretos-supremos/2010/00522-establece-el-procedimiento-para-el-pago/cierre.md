@@ -1,0 +1,4 @@
+# Cierre
+La señora Ministra de Estado, en el Despacho de Trabajo, Empleo y Previsión Social, queda encargada de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veintiséis días del mes de mayo del año dos mil diez.
+Fdo. EVO MORALES AYMA, David Choquehuanca Céspedes, Oscar Coca Antezana, Sacha Sergio Llorentty Soliz MINISTRO DE GOBIERNO E INTERINO DE DEFENSA, Elizabeth Arismendi Chumacero, Luís Alberto Arce Catacora, Luís Fernando Vincenti Vargas, Antonia Rodríguez Medrano, Walter Juvenal Delgadillo Terceros MINISTRO DE OO. PP, SERVICIOS Y VIVIENDA E INTERINO DE PLANIFICACION DEL DESARROLLO, José Antonio Pimentel Castillo, Nilda Copa Condori, Carmen Trujillo Cárdenas, Nila Heredia Miranda, María Esther Udaeta Velásquez, Roberto Iván Aguilar Gómez, Nemecia Achacollo Tola, Carlos Romero Bonifaz, Nardy Suxo Iturry, Zulma Yugar Párraga.
