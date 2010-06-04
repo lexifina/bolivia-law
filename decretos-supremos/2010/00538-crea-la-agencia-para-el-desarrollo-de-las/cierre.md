@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado, en los Despachos de la Presidencia; de Planificación del Desarrollo; de Economía y Finanzas Públicas; y de Autonomía, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los tres días del mes de junio del año dos mil diez.
+Fdo. EVO MORALES AYMA, David Choquehuanca Céspedes, Oscar Coca Antezana, Sacha Sergio LLorentty Soliz, Rubén Saavedra Soto, Elizabeth Arismendi Chumacero, Elba Viviana Caro Hinojosa MINISTRA DE PLANIFICACIÓN DEL DESARROLLO E INTERINA DE OO. PP. SERVICIOS Y VIVIENDA, Luís Alberto Arce Catacora, Luís Fernando Vincentti Vargas, Antonia Rodríguez Medrano, José Antonio Pimentel Castillo, Nilda Copa Condori, Carmen Trujillo Cárdenas, Nila Heredia Miranda, María Esther Udaeta Velásquez, Roberto Iván Aguilar Gómez, Nemecia Achacollo Tola, Carlos Romero Bonifaz, Nardy Suxo Iturry, Zulma Yugar Párraga.
