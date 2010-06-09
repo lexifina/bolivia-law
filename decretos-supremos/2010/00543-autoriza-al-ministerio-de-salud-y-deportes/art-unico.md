@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Salud y Deportes, incrementar la subpartida 25220 “Consultores de Línea” en Bs1.360.236.- (UN MILLÓN TRESCIENTOS SESENTA mil DOSCIENTOS TREINTA Y SEIS 00/100 BOLIVIANOS), a través del traspaso intrainstitucional que afecta la subpartida 26990 “Otros” en el mismo monto, con fuente 10 - Tesoro General de la Nación y organismo financiador 111 - Tesoro General de la Nación, para financiar la contratación de consultorías que permitan dar continuidad a la implementación del “Proyecto Misión Solidaria Moto Méndez”.
