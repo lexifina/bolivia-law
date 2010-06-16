@@ -1,0 +1,4 @@
+# Artículo transitorio 4
+Artículo transitorio 4°.- (Comisión Interinstitucional e Informe)
+I. En el plazo máximo de quince (15) días a partir de la posesión de las y los Vocales del Tribunal Supremo Electoral, se conformará una Comisión Interinstitucional compuesta por representantes de los Órganos Legislativo, Ejecutivo, Judicial y Electoral y de la Defensoría del Pueblo. La Comisión será presidida por el representante del Órgano Legislativo, quien tendrá a su cargo la convocatoria para su constitución.
+II. En el plazo máximo de noventa (90) días a partir de la conformación de la Comisión Interinstitucional, ésta elevará ante la Asamblea Legislativa Plurinacional un informe técnico documentado acerca de las condiciones institucionales, técnicas, financieras y administrativas para la emisión de un documento único de identidad.

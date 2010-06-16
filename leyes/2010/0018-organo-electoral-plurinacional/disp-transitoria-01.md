@@ -1,0 +1,2 @@
+# Artículo transitorio 1
+Artículo transitorio 1°.- (Implementación del servicio de Registro Cívico) El Tribunal Supremo Electoral adoptará todas las medidas necesarias para la organización e implementación del Servicio de Registro Cívico (SERECÍ), en un plazo máximo de transición de noventa (90) días, a computarse a partir de la fecha de la posesión de las y los Vocales del Tribunal Supremo Electoral.

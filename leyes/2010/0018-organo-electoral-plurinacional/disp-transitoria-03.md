@@ -1,0 +1,2 @@
+# Artículo transitorio 3
+Artículo transitorio 3°.- (Plan de reestructuración) El Órgano Ejecutivo, a través del Ministerio de Gobierno, en un plazo máximo de noventa (90) días, a partir de la promulgación de la presente Ley, elaborará un Plan de Restructuración del Servicio de Identificación Personal, a fin de garantizar, de manera eficiente y transparente el derecho a la identidad legal de todas las bolivianas y bolivianos.
