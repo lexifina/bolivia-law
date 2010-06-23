@@ -1,0 +1,4 @@
+# Artículo final 1
+Artículo final 1°.-
+I. El SENASAG como Autoridad Nacional Competente, en el plazo no mayor a noventa (90) días calendario a través de Resoluciones Administrativas elaborará los siguientes reglamentos: - Reglamento de autorización, aprobación y control de envases y artículos precursores de PET-PCR grado alimentario, de manera previa al envasado de alimentos. - Reglamento de habilitación y Registro de los productores de envases PET-PCR grado alimentario. - Reglamento de autorización de la Rotulación del Envase Final PET-PCR grado alimentario. - Reglamento de infracciones y sanciones, en el marco del presente Decreto Supremo. - Otros reglamentos necesarios para el cumplimiento del presente Decreto Supremo.
+II. Los reglamentos señalados en el Parágrafo precedente serán puestos a consideración del Ministerio de Salud y Deportes y del Ministerio de Medio Ambiente y Agua, y aprobados por el Ministerio de Desarrollo Rural y Tierras.
