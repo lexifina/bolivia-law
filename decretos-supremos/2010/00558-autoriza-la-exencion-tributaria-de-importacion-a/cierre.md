@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado, en el Despacho de la Presidencia, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veintitrés días del mes de junio del año dos mil diez.
+Fdo. EVO MORALES AYMA, David Choquehuanca Céspedes, Oscar Coca Antezana, Sacha Sergio Llorentty Soliz, Rubén Aldo Saavedra Soto, Elba Viviana Caro Hinojosa MINISTRA DE PLANIFICACIÓN DEL DESARROLLO E INTERINA DE HIDROCARBUROS Y ENERGÍA, Luís Alberto Arce Catacora, Antonia Rodríguez Medrano, Walter Juvenal Delgadillo Terceros, José Antonio Pimentel Castillo, Nilda Copa Condori MINISTRA DE JUSTICIA E INTERINA DE DEFENSA LEGAL DEL ESTADO, Carmen Trujillo Cárdenas, Nila Heredia Miranda, María Esther Udaeta Velásquez, Roberto Iván Aguilar Gómez, Nemecia Achacollo Tola, Carlos Romero Bonifaz, Nardy Suxo Iturry, Zulma Yugar Párraga.
