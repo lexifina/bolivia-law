@@ -1,0 +1,2 @@
+# Artículo transitorio 1
+Artículo transitorio 1°.- A momento de publicarse la presente Ley, entrarán en vigencia las disposiciones del Capítulo I, IV y V del Título I, excepto los Artículos 9,10,23 y 25; Capítulo I y Sección I del Capítulo II del Título II, excepto el numeral 3 del Artículo 31 y Artículo 32; Capítulo I, Sección I del Capítulo II del Título III; los Títulos IV y V; y el Capítulo I del Título VI, con excepción de los artículos 176 y 177.

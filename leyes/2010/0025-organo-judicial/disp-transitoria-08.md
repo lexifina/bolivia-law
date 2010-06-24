@@ -1,0 +1,2 @@
+# Artículo transitorio 8
+Artículo transitorio 8°.- Todas las causas pendientes de resolución que se encuentren en la Corte Suprema de Justicia y Tribunal Agrario de la Nación, a momento de la posesión de las nuevas autoridades, serán resueltas por las Magistradas y Magistrados suplentes, hasta su liquidación y sin perjuicio de que ellos asuman la suplencia cuando sean requeridos. A efectos de esta labor, los suplentes ejercerán la titularidad como titulares liquidadores.
