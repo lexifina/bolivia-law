@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado, en los Despachos de Economía y Finanzas Públicas, y de Minería y Metalurgia, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los treinta días del mes de junio del año dos mil diez.
+Fdo. EVO MORALES AYMA, Oscar Coca Antezana MINISTRO DE LA PRESIDENCIA E NTERINO DE RELACIONES EXTERIORES, Sacha Sergio Llorentty Soliz, Rubén Aldo Saavedra Soto, Elizabeth Arismendi Chumacero, Elba Viviana Caro Hinojosa, Luís Alberto Arce Catacora, Luís Fernando Vincenti Vargas, Antonia Rodríguez Medrano, Walter Juvenal Delgadillo Terceros, José Antonio Pimentel Castillo, Nilda Copa Condori, Carmen Trujillo Cárdenas, Nila Heredia Miranda, Maria Esther Udaeta Velásquez Roberto Iván Aguilar Gómez MINISTRO DE EDUCACION E INTERINO DE TRANSPARENCIA INSTITUCIONAL Y LUCHA CONTRA LA CORRUPCION, Nemecia Achacollo Tola, Carlos Romero Bonifaz, Zulma Yugar Párraga.
