@@ -1,0 +1,2 @@
+# Artículo transitorio 6
+Artículo transitorio 6°.- (Representantes para organismos supranacionales) A partir de las elecciones generales de 2015, de manera conjunta a la elección de senadores y diputados de la Asamblea Legislativa Plurinacional, se elegirán por voto popular a los representantes del Estado Plurinacional de Bolivia ante el Parlamento Andino y, cuando se active su funcionamiento, ante el Parlamento Suramericano. Para el efecto las organizaciones políticas postularán candidatos para su elección en circunscripción nacional.

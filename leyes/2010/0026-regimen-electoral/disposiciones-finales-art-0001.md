@@ -1,0 +1,2 @@
+# Disposiciones finales, Artículo 1
+Artículo 1°.- (Derogatorias) Quedan derogadas todas las disposiciones legales contrarias a las establecidas en la presente Ley, en especial las consignadas en la Ley Nº 1983 de Partidos Políticos, de 25 de junio de 1999; la Ley Nº 2771, de Agrupaciones Ciudadanas y Pueblos Indígenas, de 7 de julio de 2004; y la Ley Nº 2028, de Municipalidades, de 28 de octubre de 1999.

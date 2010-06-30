@@ -1,0 +1,2 @@
+# Artículo transitorio 4
+Artículo transitorio 4°.- (Transferencia de activos y pasivos) Se dispone la transferencia de activos y pasivos de la Corte Nacional Electoral al Órgano Electoral Plurinacional. A tal efecto, la Corte Nacional Electoral desde la vigencia de la presente Ley, deberá asumir todas las acciones de cierre institucional, como ser inventarios, balances, estados financieros y otros, a efectos de que una vez posesionados los vocales del Tribunal Supremo Electoral, puedan iniciarse las actividades institucionales del Órgano Electoral Plurinacional.

@@ -1,0 +1,2 @@
+# Artículo transitorio 7
+Artículo transitorio 7°.- (Vigencia del registro electoral) Para los futuros procesos electorales, referendos y revocatorias de mandato, se mantiene el sistema de registro electoral establecido con anterioridad a la vigencia de esta Ley hasta que se implemente por el Tribunal Supremo Electoral el Servicio de Registro Cívico (SERECÍ), de acuerdo a lo establecido en la Ley del Órgano Electoral Plurinacional.

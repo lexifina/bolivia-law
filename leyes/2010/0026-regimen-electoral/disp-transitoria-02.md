@@ -1,0 +1,2 @@
+# Artículo transitorio 2
+Artículo transitorio 2°.- (Elección de autoridades jurisdiccionales) al haber sido convocada, para el 5 de diciembre de 2010, la elección de autoridades del Órgano Judicial y del Tribunal Constitucional Plurinacional, con anterioridad a la vigencia de la presente Ley, el Tribunal Supremo Electoral adecuará en lo pertinente, en el Calendario Electoral, las disposiciones, plazos y procedimientos de esta Ley para la administración de este proceso de votación.

@@ -1,0 +1,2 @@
+# Artículo transitorio 3
+Artículo transitorio 3°.- (Registro de bolivianos en el exterior) El Tribunal Supremo Electoral adoptará todas las medidas necesarias para implementar el registro en el Padrón Electoral biométrico de las bolivianas y bolivianos, residentes en el exterior en todos los países en los que Bolivia tenga legaciones diplomáticas o consulares, en un plazo máximo de un año desde la entrada en vigencia de la presente Ley.

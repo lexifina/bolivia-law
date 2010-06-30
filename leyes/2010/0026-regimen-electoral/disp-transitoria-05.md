@@ -1,0 +1,2 @@
+# Artículo transitorio 5
+Artículo transitorio 5°.- (Requisito de hablar dos idiomas oficiales) En la elección de autoridades del Órgano Judicial y del Tribunal Constitucional Plurinacional convocada para el 5 de diciembre de 2010, de manera excepcional no se aplicará el requisito de hablar dos idiomas oficiales y este será el último proceso electoral en que dicho precepto constitucional no se aplique para la candidaturas y postulaciones.
