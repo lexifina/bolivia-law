@@ -1,0 +1,2 @@
+# Artículo transitorio 9
+Artículo transitorio 9°.- La Contraloría General del Estado en el término de 90 días, a partir de la instalación del Tribunal Constitucional Plurinacional, realizará una auditoria general sobre el total del patrimonio del Tribunal Constitucional, activos y pasivos, levantando inventarios detallados para que, en base a esa auditoría, dentro de un plazo de otros 90 días, el Tribunal Constitucional efectué el traspaso al Tribunal Constitucional Plurinacional.
