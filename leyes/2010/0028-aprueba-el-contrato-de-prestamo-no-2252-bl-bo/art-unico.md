@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con la atribución 10ª, del artículo 158 de la Constitución Política del Estado, apruébase el Contrato de Préstamo Nº 2252/BL-BO, suscrito entre el Estado Plurinacional de Bolivia y el Banco Interamericano de Desarrollo - BID, el 1 de marzo de 2010, por la suma de hasta $us.20.000.000.- (Veinte Millones 00/100 Dólares Estadounidenses), destinados a financiar el “Programa Multifase de Apoyo al Plan de Erradicación de la Extrema Pobreza”, (PEEP) - Fase I.
