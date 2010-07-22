@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Economía y Finanzas Públicas incrementar la subpartida 25220 “Consultores de Línea” en Bs278.375.- (DOSCIENTOS SETENTA Y OCHO mil TRESCIENTOS SETENTA Y CINCO 00/100 BOLIVIANOS) en el presupuesto del Servicio Nacional de Patrimonio del Estado - SENAPE, a través de traspaso intrainstitucional, con fuente 10 “Tesoro General de la Nación”, para financiar consultorías de línea para cumplir los objetivos institucionales en la presente gestión.

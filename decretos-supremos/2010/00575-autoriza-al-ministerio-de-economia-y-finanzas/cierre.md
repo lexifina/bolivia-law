@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado, en el Despacho de Economía y Finanzas Públicas, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veintiún días del mes de julio del año dos mil diez.
+Fdo. EVO MORALES AYMA, David Choquehuanca Céspedes, Oscar Coca Antezana, Sacha Sergio Llorentty Soliz, Rubén Aldo Saavedra Soto, Elizabeth Arismendi Chumacero, Elba Viviana Caro Hinojosa MINISTRA DE PLANIFICACION DEL DESARROLLO E INTERINA DE ECONOMÍA Y FINANZAS PÚBLICAS, Luís Fernando Vincenti Vargas, Walter Juvenal Delgadillo Terceros MINISTRO DE OO. PP., SERVICIOS Y VIVIENDA E INTERINO DE DESARROLLO PRODUCTIVO Y ECONOMÍA PLURAL, José Antonio Pimentel Castillo, Nilda Copa Condori, Carmen Trujillo Cárdenas, Nila Heredia Miranda, Maria Esther Udaeta Velásquez, Roberto Iván Aguilar Gómez, Nemecia Achacollo Tola, Carlos Romero Bonifaz, Nardy Suxo Iturry, Zulma Yugar Párraga.
