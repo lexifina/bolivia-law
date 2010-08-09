@@ -1,0 +1,9 @@
+# Artículo adicional 2
+Artículo adicional 2°.- Se modifica el Artículo 118 del Reglamento a la Ley General de Aduanas, aprobado por Decreto Supremo Nº 25870, de 11 de agosto de 2000, con el siguiente texto:
+“ARTÍCULO 118.- (AUTORIZACIONES PREVIAS).
+I. Sin perjuicio de lo específicamente señalado en otras normas legales, la importación de mercancías sujetas a Autorización Previa consignadas en la Nómina de Mercancías sujetas a Autorización Previa y/o Certificación, deberán ser emitidas por autoridad competente dentro de los diez (10) días hábiles, a partir de la fecha de recepción de la solicitud.
+II. Las Autorizaciones Previas deberán ser obtenidas antes del embarque de la mercancía en el país de origen o procedencia.
+III. La Autorización Previa, deberá estar vigente al momento del ingreso de la mercancía a territorio nacional, la misma que será presentada ante la Aduana de ingreso por el transportista, adjunto al Manifiesto Internacional de Carga.
+IV. Para el despacho aduanero se constituye en documento soporte la Autorización Previa emitida por la entidad competente nacional y además cuando corresponda la Autorización emitida en el país de origen o de procedencia, la misma que debe ser refrendada por la entidad competente.
+V. El ingreso de las mercancías que incumplan con la presentación de la Autorización Previa, dará lugar al comiso y otras sanciones legales que correspondan de acuerdo a normativa vigente. El destino o destrucción de las mercancías objeto de comiso por parte de la Administración Aduanera se determinará mediante resolución expresa de la entidad o autoridad competente.
+VI. En caso de mercancías sujetas a remate, la Autoridad Competente responsable de la emisión de la Autorización Previa deberá emitir la misma en un plazo de tiempo que no perjudique el proceso de remate, adjudicación, consumo o utilización de la mercancía; caso contrario será responsable por los daños emergentes de no haberse podido disponer de la misma.”

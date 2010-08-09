@@ -1,0 +1,4 @@
+# Artículo adicional 4
+Artículo adicional 4°.-
+I. Se sustituye el término “Permiso” del Decreto Supremo Nº 26590, de 17 de abril de 2002 por “certificación”.
+II. Se dispone que el Instituto Boliviano de Metrología - IBMETRO, asuma todas las competencias referidas a la emisión de certificaciones para mercancías que contengan diclorodifluorometano (CFC 12), en refrigeradores, congeladores y demás materiales, máquinas y aparatos para la producción de frío; recipientes para gas comprimidos para GNV y GLP de fundición de hierro o acero; instrumentos de medición, equipos y partes para la conversión del sistema de carburación; admisión para el funcionamiento con gas natural; y aparatos mecánicos para proyectar, dispersar o pulverizar materias líquidas o en polvo, extintores inclusive cargados. Disposiciones transitorias
