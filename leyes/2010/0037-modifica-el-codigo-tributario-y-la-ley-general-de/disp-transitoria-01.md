@@ -1,0 +1,2 @@
+# Artículo transitorio único
+Artículo transitorio Único.- En tanto se considere necesario, el Órgano Ejecutivo dispondrá la participación de las Fuerzas Armadas, en el control aduanero en un espacio territorial expresamente determinado, con facultades de secuestro y comiso de los instrumentos y bienes provenientes del contrabando, debiendo entregarlos de inmediato al Ministerio Público o a la Administración Aduanera para su trámite y disposición conforme a la presente Ley.
