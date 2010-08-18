@@ -1,0 +1,2 @@
+# Artículo adicional 1
+Artículo adicional 1°.- En un plazo no mayor a los treinta (30) días, el Ministerio de Desarrollo Rural y Tierras, mediante Resolución Ministerial, reglamentará el funcionamiento y aprobará el plan de implementación y cronograma de desembolsos del “Programa Nacional de Fomento y Desarrollo Pecuario de Carne y Leche” y otros emprendimientos de desarrollo en el marco del presente Decreto Supremo.
