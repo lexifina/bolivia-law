@@ -1,0 +1,15 @@
+# Encabezado
+Decreto Supremo Nº 0602
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que los numerales 1 y 8 del Artículo 172 de la Constitución Política del Estado, señalan como atribuciones del Presidente del Estado, cumplir y hacer cumplir la Constitución y las leyes, y dictar Decretos Supremos y Resoluciones.
+- Que la Tercera Parte de la Constitución Política del Estado determina la Estructura y Organización Territorial del Estado señalando, entre otros, las características y constitución de la Autonomía Departamental, Regional, Municipal e Indígena Originaria Campesina.
+- Que la Ley Nº 2904, de 18 de noviembre de 2004, declara de prioridad nacional el desarrollo integral de los Ayllus Pacificados, que comprende a: los Ayllus Layme, Puraka y Jukumani del Municipio de Uncía, Provincia Bustillo, Distrito Indígena Q’ampaya del Ayllu Pocoata del Municipio de Pocoata, de la Provincia Chayanta del Departamento de Potosí; Qaqachaka, Norte Condo y K’ulta, del Municipio de Challapata y Ayllus de Challapata, de la Provincia Avaroa del Departamento de Oruro, constituidos en Distritos Indígenas de los Ayllus en Paz.
+- Que el Decreto Supremo Nº 28093, de 22 de abril de 2005, que reglamenta la Ley Nº 2904, modificado por el Decreto Supremo Nº 28976, de 20 de diciembre de 2006, establece el objetivo general y los componentes del Plan Integral de Desarrollo de los Ayllus en Paz, la estructura institucional del Consejo de Desarrollo de los Ayllus en Paz y de la Secretaria Técnica, y el Régimen Económico Financiero.
+- Que el Artículo 1 de la Ley Nº 4039, de 17 de junio de 2009, crea la Cuarta Sección Municipal Indígena de Chuquihuta Ayllu Jucumani de la Provincia Rafael Bustillo del Departamento de Potosí.
+- Que el Artículo 13 de la Ley Nº 31, de 19 de julio de 2010, Marco de Autonomías y Descentralización “Andrés Ibañez”, establece que la entidad territorial a cargo de cada unidad territorial será según corresponda: el gobierno autónomo departamental en el caso de los departamentos; el gobierno autónomo municipal en el caso de municipios; el gobierno autónomo regional, en el caso de regiones que hayan accedido a la autonomía regional y el gobierno autónomo indígena originario campesino en el caso de los territorios indígena originario campesinos, municipios y regiones que hayan accedido a la autonomía indígena originario campesina.
+- Que el Decreto Supremo Nº 29894, de 7 de febrero de 2009, establece la estructura organizativa del Órgano Ejecutivo del Estado Plurinacional, así como las atribuciones de la Presidenta o Presidente, Vicepresidenta o Vicepresidente y de las Ministras y Ministros.
+- Que ante la organización territorial del Estado Plurinacional, la nueva estructura del Órgano Ejecutivo y la creación de la Cuarta Sección Municipal Indígena de Chuquihuta Ayllu Jucumani de la Provincia Rafael Bustillo del Departamento de Potosí, existe la necesidad de modificar el Decreto Supremo Nº 28093.
+EN CONSEJO DE MINISTROS,
+DECRETA:
