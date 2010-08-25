@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza a la Ministra de Planificación del Desarrollo a suscribir con The Export Import Bank of Korea - EXIMBANK-K, en nombre y representación del Estado Plurinacional de Bolivia, el Convenio de Préstamo por un monto de hasta $us41.061.000.- (CUARENTA Y UN MILLONES SESENTA Y UN mil 00/100 DÓLARES ESTADOUNIDENSES) destinados a apoyar el financiamiento del Proyecto “Construcción del Puente Banegas”.
+II. Suscrito el Convenio de Préstamo, deberá ser remitido a consideración del Órgano Legislativo, en cumplimiento a lo dispuesto por el numeral 8 del Parágrafo I del Artículo 158 de la Constitución Política del Estado.
+III. Se autoriza al Ministerio de Economía y Finanzas Públicas la suscripción del Convenio Subsidiario con la Administradora Boliviana de Carreteras - ABC, para la transferencia de recursos externos y ejecución del Convenio de Préstamo, a solicitud del Ministerio de Planificación del Desarrollo a través del Viceministerio de Inversión Pública y Financiamiento Externo.
