@@ -1,0 +1,10 @@
+# Encabezado
+PRESIDENTE EN EJERCICIO DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el numeral 8 del Artículo 172 de la Constitución Política del Estado, establece que es atribución de la Presidenta o del Presidente del Estado, además de las que establece la Constitución y la ley, entre otras, la de dictar Decretos Supremos.
+- Que el inciso b) del Artículo 11 del Presupuesto General del Estado - Gestión 2010, aprobado por expresa disposición del numeral 11 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, establece que el Ministerio de Economía y Finanzas Públicas, a través del Viceministerio del Tesoro y Crédito Público, inmovilizará recursos de las Cuentas Fiscales y suspenderá desembolsos a las entidades del Sector Público, en caso de incumplimiento en la presentación de información requerida por el mismo.
+- Que la Ley Nº 4125, de 26 de noviembre de 2009, tiene por objeto destinar de manera extraordinaria y por única vez, sujetos a reembolso, recursos del Impuesto Directo a los Hidrocarburos - IDH asignado a las Universidades Públicas, para el pago de beneficios sociales al personal docente y administrativo de las mismas, que de manera voluntaria se desvinculen laboralmente para acogerse al régimen de jubilación, en aplicación al límite máximo de remuneración contemplado en el Parágrafo IX, del Artículo 15 del Presupuesto General de la Nación - Gestión 2009, así como para cubrir deudas de las Universidades Públicas contraídas con el Seguro Social Universitario - SSU.
+- Que en el marco de la disposición legal precedente, las Universidades que solicitaron su aplicación en plazo previsto por Ley fueron: La Universidad Mayor de San Simón, Universidad Técnica de Oruro, Universidad Autónoma Gabriel René Moreno y Universidad Autónoma Juan Misael Saracho.
+- Que la Ley Nº 4125, requiere para su aplicabilidad un marco procedimental adecuado que permita al Ministerio de Economía y Finanzas Públicas, efectuar las labores de seguimiento y control de la utilización de recursos, aplicación de sanciones sobre la utilización distinta de los mismos.
+EN CONSEJO DE MINISTROS,
+DECRETA:
