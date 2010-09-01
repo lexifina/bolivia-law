@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza la exención del pago total de los tributos de importación a la donación de diez (10) paquetes que contienen equipos de bioseguridad, con parte de recepción Nº 711 2010 203009, donados por el Gobierno de Canadá a favor del Laboratorio de Investigación y Diagnóstico Veterinario - LIDIVET, dependiente del Servicio Nacional de Sanidad Agropecuaria e Inociudad Alimentaria - SENASAG, para el control, prevención y erradicación de enfermedades, y plagas de animales y vegetales.
