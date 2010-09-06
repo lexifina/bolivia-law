@@ -1,0 +1,2 @@
+# Artículo adicional 1
+Artículo adicional 1°.- Se autoriza al Ministerio de Economía y Finanzas Públicas a realizar los traspasos de los saldos presupuestarios no ejecutados por las Empresas Públicas Productivas señaladas en el Parágrafo II del Artículo 2 del presente Decreto Supremo, en la Gestión 2010 al SEDEM, de acuerdo a información proporcionada por cada empresa y registrada en el Sistema Integrado de Gestión y Modernización Administrativa - SIGMA.

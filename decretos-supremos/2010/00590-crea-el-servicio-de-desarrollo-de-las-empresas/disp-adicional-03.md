@@ -1,0 +1,2 @@
+# Artículo adicional 3
+Artículo adicional 3°.- El SEDEM se hará cargo de la administración y mantenimiento de los bienes muebles e inmuebles de las Empresas Públicas Productivas señaladas en el Parágrafo II del Artículo 2 del presente Decreto Supremo. La transferencia definitiva de los referidos bienes deberá ser consolidada en base a los resultados de las auditorías especiales a realizarse en cada caso y en el marco de la norma correspondiente.

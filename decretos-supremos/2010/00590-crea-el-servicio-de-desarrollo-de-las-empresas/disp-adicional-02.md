@@ -1,0 +1,5 @@
+# Artículo adicional 2
+Artículo adicional 2°.-
+I. El SEDEM, asume competencia sobre todos los procesos de contratación de bienes y servicios iniciados por las Empresas Públicas Productivas señaladas en el Parágrafo II del Artículo 2 del presente Decreto Supremo, que no hayan culminado a la fecha de vigencia del presente Decreto Supremo, facultándosele a continuar, cancelar, anular o suspender dichos procesos, de conformidad a disposiciones legales vigentes, precautelando los intereses económicos del Estado.
+II. Las contrataciones de bienes y servicios, los activos y pasivos, así como los convenios efectuados por las Empresas Públicas Productivas señaladas en el Parágrafo II del Artículo 2 del presente Decreto Supremo, son asumidos por el SEDEM.
+III. Los trámites emergentes de solicitudes, denuncias, reclamaciones, investigaciones, fiscalización, control, sanciones, recursos y otros iniciados ante las Empresas Públicas Productivas señaladas en el Parágrafo II del Artículo 2 del presente Decreto Supremo, a su vigencia serán tramitados y resueltos por el SEDEM, según corresponda.

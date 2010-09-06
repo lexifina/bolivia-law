@@ -1,0 +1,2 @@
+# Artículo adicional 6
+Artículo adicional 6°.- Se suspenden los plazos ordinarios y extraordinarios en los procedimientos administrativos de competencia de las Empresas Públicas Productivas señalados en el Parágrafo II del Artículo 2 del presente Decreto Supremo, así como los plazos por solicitudes presentadas ante éstas y en otros trámites, plazos que serán reiniciados una vez que el SEDEM notifique al interesado con la radicatoria del proceso o con la recepción de la solicitud o trámite.
