@@ -1,0 +1,14 @@
+# Encabezado
+Decreto Supremo Nº 0638
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que los Parágrafos II y III del Artículo 330 de la Constitución Política del Estado señalan que el Estado a través de su política financiera, priorizará la demanda de servicios financieros de los sectores de la micro y pequeña empresa, artesanía, comercio, servicios, organizaciones comunitarias y cooperativas de producción y fomentará la creación de entidades financieras no bancarias con fines de inversión socialmente productiva.
+- Que el Parágrafo I del Artículo 47 del Texto Constitucional establece que toda persona tiene derecho a dedicarse al comercio, industria o cualquier actividad económica lícita, en condiciones que no perjudiquen al bien colectivo.
+- Que el Gobierno tiene definida como política el desarrollo de todas las regiones del país, basado en la soberanía nacional y la industrialización de los recursos naturales para su exportación y uso interno, mediante la ampliación y diversificación del aparato productivo, cambio que requiere de la intervención del Estado como promotor y protagonista del desarrollo y su participación en los sectores estratégicos.
+- Que el Decreto Supremo Nº 29727, de 1 de octubre de 2008, modifica la denominación de la Secretaría Ejecutiva PL - 480, la cual funcionará a partir de la emisión del mencionado Decreto Supremo bajo la denominación de INSUMOS - BOLIVIA, quedando todos los derechos, obligaciones, convenios y acuerdos vigentes con plena validez jurídica. Asimismo, en el inciso d) del Artículo 10 del citado Decreto Supremo, se establece como función de dicha institución recepcionar y monetizar las donaciones que reciba.
+- Que el Estado Plurinacional de Bolivia ha recibo de la República Bolivariana de Venezuela, una donación consistente en un mil (1.000) motocicletas de las cuales quinientos cincuenta (550) unidades son de 150 cc y 450 unidades de 125Que el numeral 5.7 del inciso b) del Parágrafo I del Artículo 1 del Decreto Supremo Nº 28999, de 1 de enero de 2007, autoriza al Banco de Desarrollo Productivo S. A. M.- BDP S. A. M. a administrar otro tipo de fideicomisos de acuerdo a lo dispuesto en la normativa y documentos constitutivos respectivos.
+- Que el BDP S. A. M. tiene la misión de financiar la ejecución de las prioridades productivas estratégicas establecidas en el Plan Nacional de Desarrollo, otorgando financiamiento prioritariamente a quienes no han tenido acceso en condiciones de fomento a través de entidades financieras reguladas y no reguladas.
+- Que es necesario, monetizar los bienes objeto de la donación de la República Bolivariana de Venezuela a efectos de generar recursos para mecanismos de Apoyo Financiero dirigido a Micro y Pequeños Productores a ser administrados por el BDP S. A. M..
+EN CONSEJO DE MINISTROS,
+DECRETA:
