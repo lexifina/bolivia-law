@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a lo establecido en la atribución 10ª del artículo 158 de la Constitución Política del Estado, apruébase el Convenio de Financiamiento suscrito entre el Estado Plurinacional de Bolivia y Artigiancassa SpA, el 4 de junio de 2010, por un monto de Euros 25.000.000.- (VEINTICINCO MILLONES 00/100 EUROS), destinados a apoyar el financiamiento del Proyecto “Misicuni II”.
