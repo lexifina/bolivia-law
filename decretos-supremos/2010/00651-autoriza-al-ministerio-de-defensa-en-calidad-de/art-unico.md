@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Defensa en calidad de Fideicomitente, modificar el Contrato de Fideicomiso suscrito con el Fiduciario Banco Unión S. A. y la Corporación de las Fuerzas Armadas para el Desarrollo Nacional - COFADENA, a fin de extender el plazo del fideicomiso constituido en el marco del Decreto Supremo Nº 0281, de 2 de septiembre de 2009, por seis (6) meses computables a partir de la vigencia del Contrato Modificatorio de Constitución del Fideicomiso.
