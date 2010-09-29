@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Economía y Finanzas Públicas a realizar un traspaso presupuestario interinstitucional del Tesoro General de la Nación, a favor del Ministerio de Obras Públicas, Servicios y Vivienda, por un monto de hasta Bs11.109.340.- (ONCE MILLONES CIENTO NUEVE mil TRESCIENTOS CUARENTA 00/100 BOLIVIANOS), para la recepción definitiva de las obras de infraestructura deportiva establecidas en el Decreto Supremo Nº 29183, de 5 de julio de 2007.
