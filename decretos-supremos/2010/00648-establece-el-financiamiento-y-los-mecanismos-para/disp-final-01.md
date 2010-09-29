@@ -1,0 +1,2 @@
+# Artículo final único
+Artículo final Único.- El Fideicomiso constituido para la administración y pago del Bono “Juancito Pinto”, por tratarse de la implementación de la Política de Protección Social y Desarrollo Integral Comunitario contemplada en el Plan Nacional de Desarrollo - PND, no estará sujeto a reembolso de los recursos utilizados, sólo se realizará la reversión al TGN de los recursos no utilizados.
