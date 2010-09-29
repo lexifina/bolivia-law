@@ -1,0 +1,14 @@
+# Encabezado
+Decreto Supremo Nº 0654
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el inciso d) del Artículo 10 de la Ley Nº 3058, de 17 de mayo de 2005, de Hidrocarburos, establece el principio de continuidad, que obliga a satisfacer la demanda del mercado interno de manera permanente e ininterrumpida.
+- Que el Artículo 11 de la Ley Nº 3058, constituye los objetivos generales de la Política Nacional de Hidrocarburos, contemplando entre otros, garantizar a corto, mediano y largo plazo la seguridad energética, satisfaciendo adecuadamente la demanda nacional de hidrocarburos y fomentar el aprovechamiento racional de los hidrocarburos, abasteciendo con prioridad las necesidades internas del país.
+- Que el Parágrafo VI del Artículo 17 de la Ley Nº 3058, dispone que la importación de hidrocarburos será realizada por Yacimientos Petrolíferos Fiscales Bolivianos - YPFB, por sí o mediante contratos celebrados con personas individuales o colectivas, públicas o privadas, o asociado con ellas, sujeto a reglamentación.
+- Que el Decreto Supremo Nº 29257, de 5 de septiembre de 2007, establece mecanismos de importación de Hidrocarburos Líquidos por parte de YPFB, facultando a la Aduana Nacional elaborar el reglamento respectivo, además de autorizar al Ministerio de Hacienda, actual Ministerio de Economía y Finanzas Públicas, la emisión de Notas de Crédito Fiscal, con cargo al Presupuesto General de la Nación.
+- Que la Disposición Transitoria Segunda del Decreto Supremo Nº 29257, dispone que todos los trámites que a la fecha de emisión del citado Decreto Supremo se encontraren pendientes de certificación en el Ministerio de Hidrocarburos y Energía, por falta de documentación u observaciones efectuadas, deberán en el plazo máximo de sesenta (60) días, ser regularizados por parte de YPFB.
+- Que el Artículo Único del Decreto Supremo Nº 29697, de 3 de septiembre de 2008, por el que se modifica el Artículo 5 del Decreto Supremo Nº 29257, que a su vez modifica el Artículo 3 del Decreto Supremo Nº 28416, de 21 de octubre de 2005, establece la documentación que YPFB deberá presentar al Ministerio de Hidrocarburos y Energía, después de cada importación de Diesel Oíl concluida ante la Aduana Nacional.
+- Que el proceso de importación de Hidrocarburos Líquidos realizado por YPFB presenta problemas operativos y administrativos, y ante la necesidad de garantizar el abastecimiento continuo e ininterrumpido de hidrocarburos líquidos en el mercado interno, existe la necesidad de que la Empresa Estatal recupere las inversiones realizadas, por lo que corresponde emitir la normativa legal que viabilice la regularización de trámites pendientes ante la Aduana Nacional, con la finalidad de que YPFB cumpla con sus objetivos institucionales.
+EN CONSEJO DE MINISTROS,
+DECRETA:
