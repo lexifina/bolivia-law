@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se aprueban las condiciones del Contrato de Préstamo y se autoriza su suscripción entre la Ministra de Planificación del Desarrollo, en nombre y representación del Estado Plurinacional de Bolivia, y la Corporación Andina de Fomento - CAF, por un monto de hasta $us19.943.174,94.- (DIECINUEVE MILLONES novecientos CUARENTA Y TRES mil CIENTO SETENTA Y CUATRO 94/100 DÓLARES ESTADOUNIDENSES), destinados a financiar el “Programa de Prevención y Rehabilitación de Carreteras Fase II - Convenio Contingente para la Atención de Desastres”.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas la suscripción del Convenio Subsidiario con la Administradora Boliviana de Carreteras - ABC, para la transferencia de recursos externos y ejecución del Convenio Financiero, a solicitud del Ministerio de Planificación del Desarrollo a través del Viceministerio de Inversión Pública y Financiamiento Externo.
