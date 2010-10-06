@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado, en los Despachos de la Presidencia, de Gobierno, de Economía y Finanzas Públicas, y de Educación, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los seis días del mes de octubre del año dos mil diez.
+Fdo. EVO MORALES AYMA, David Choquehuanca Céspedes, Oscar Coca Antezana, Sacha Sergio Llorentty Soliz, Rubén Aldo Saavedra Soto, Elizabeth Arismendi Chumacero MINISTRA DE DEFENSA LEGAL DEL ESTADO E INTERINA DE AUTONOMIA, Elba Viviana Caro Hinojosa, Luis Alberto Arce Catacora, Luís Fernando Vincenti Vargas, Antonia Rodríguez Medrano, Walter Juvenal Delgadillo Terceros, José Antonio Pimentel Castillo, Nilda Copa Condori MINISTRA DE JUSTICIA E INTERINA DE TRABAJO, EMPLEO Y PREVISION SOCIAL, Nila Heredia Miranda, María Esther Udaeta Velásquez, Roberto Iván Aguilar Gómez, Nemesia Achacollo Tola, Nardy Suxo Iturry, Zulma Yugar Párraga.
