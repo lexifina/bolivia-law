@@ -1,0 +1,3 @@
+# Artículo 281 quater
+Artículo 281quater°.- (Pornografía y espectáculos obscenos con niños, niñas o adolescentes) El que por si o por tercera persona, por cualquier medio, promueva, produzca, exhiba, comercialice o distribuya material pornográfico, o promocione espectáculos obscenos en los que se involucren niños, niñas o adolescentes será sancionado con pena privativa de libertad de tres (3) a seis (6) años. La pena se agravará en un cuarto cuando el autor o partícipe sea el padre, madre, tutor o quien tenga bajo su ciudado, vigilancia o autoridad al niño, niña o adolescente.
+(Incorporado por el Artículo 1 de la Ley Nº 3325 , de 18 de enero de 2006, Trata y Trafico de Personas y otros Delitos Relacionados)

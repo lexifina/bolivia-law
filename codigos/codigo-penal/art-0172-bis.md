@@ -1,0 +1,3 @@
+# Artículo 172 bis
+Artículo 172bis°.- (Receptación proveniente de delitos de corrupción) El que después de haberse cometido un delito de corrupción ayudare a su autor a asegurar el beneficio o resultado del mismo o recibiere, ocultare, vendiere o comprare a sabiendas las ganancias resultantes del delito, será sancionado con privación de libertad de tres (3) a ocho (8) años y el decomiso de los bienes obtenidos ilícitamente.
+(Modificado por el Artículo 34 de la Ley Nº 04 , de 31 de marzo de 2010, de Lucha Contra la Corrupción, Enriquecimiento Ilícito e Investigación de Fortunas “Marcelo Quiroga Santa Cruz”)

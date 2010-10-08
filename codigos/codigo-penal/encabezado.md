@@ -1,0 +1,8 @@
+# Encabezado
+TEXTO ORDENADO DEL CÓDIGO PENAL
+CÓDIGO PENAL Ley Nº 1768 DE 10 DE MARZO DE 1997 Decreto Ley Nº 10426 de 23 de agosto de 1972 elevado a rango de Ley y modificado por la Ley Nº 1768
+Contiene las modificaciones e incorporaciones de las siguientes Leyes y Sentencia Constitucional: Ley Nº 1674 , de 15 de diciembre de 1995. Ley Nº 1768 , de 10 de marzo de 1997. Ley Nº 1778 , de 18 de marzo de 1997.
+Código de Procedimiento Penal, aprobado por Ley Nº 1970 , de 25 de marzo de 1999. Ley Nº 2033 , de 29 de octubre de 1999, de Protección a las Víctimas de Delitos Contra la Libertad Sexual. Ley Nº 2298 , de 20 de diciembre de 2001, de Ejecución Penal y Supervisión.
+Código Tributario Boliviano, aprobado por Ley Nº 2492 , de 2 de agosto de 2003. Ley Nº 2494 , de 4 de agosto de 2003, de Sistema Nacional de Seguridad Ciudadana. Ley Nº 2625 , de 22 de diciembre de 2003. Ley Nº 3325 , de 18 de enero de 2006, de Trata y Tráfico de Personas y Otros Delitos Relacionados. Ley Nº 3326 , de 18 de enero de 2006. Ley Nº 3729 , de 8 de agosto de 2007, para la Prevención del VIH - SIDA, Protección de los Derechos Humanos y Asistencia Integral Multidisciplinaria para las Personas que Viven con el VIH - SIDA. Ley Nº 004 , de 31 de marzo de 2010, de Lucha Contra la Corrupción, Enriquecimiento Ilícito e Investigación de Fortunas “Marcelo Quiroga Santa Cruz”. Ley Nº 007 , de 18 de mayo de 2010, de Modificaciones al Sistema Normativo Penal. Ley Nº 045 , de 8 de octubre de 2010, Contra el Racismo y toda forma de Discriminación.
+Sentencia Constitucional Nº 0034/2006, de 10 de mayo de 2006.
+Código penal texto ordenado

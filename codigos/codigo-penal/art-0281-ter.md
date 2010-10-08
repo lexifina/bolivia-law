@@ -1,0 +1,3 @@
+# Artículo 281 ter
+Artículo 281ter°.- (Tráfico de migrantes) El que en beneficio propio o de tercero por cualquier medio induzca, promueva, favorezca, financie o facilite la entrada o salida del país, de personas en forma ilegal o en incumplimiento de las disposiciones legales de migración, será sancionado, con privación de libertad de cuatro (4) a ocho (8) años. Si a causa de acciones u omisiones dolosas se produjere la muerte de la víctima se impondrá la pena del delito de asesinato. Si la muerte fuese producida por acciones u omisiones culposas, la pena se agravará en una mitad.
+(Incorporado por el Artículo 1 de la Ley Nº 3325 , de 18 de enero de 2006, Trata y Trafico de Personas y otros Delitos Relacionados)
