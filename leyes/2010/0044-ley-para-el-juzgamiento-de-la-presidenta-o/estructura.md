@@ -1,0 +1,11 @@
+# Estructura
+Título Primero: Marco constitucional y bases generales  [Artículo 1]
+  Capítulo Único: Bases para el juzgamiento de la Presidenta o Presidente y/o de la Vicepresidenta o Vicepresidente, de altas autoridades del Tribunal Supremo de Justicia, Tribunal Agroambiental, Consejo de la Magistratura, Tribunal Constitucional Plurinacional y del Ministerio Público  [Artículo 1]
+Título Segundo: Del juzgamiento de la Presidenta o Presidente y/o de la Vicepresidenta o Vicepresidente  [Artículo 12]
+  Capítulo Único  [Artículo 12]
+Título Tercero: Juzgamiento de los miembros del Tribunal Supremo de Justicia, Tribunal Constitucional Plurinacional, Tribunal Agroambiental y Consejo de la Magistratura y del Ministerio Público  [Artículo 22]
+  Capítulo I: Disposiciones generales  [Artículo 22]
+  Capítulo II: Responsabilidad de los miembros del Tribunal Supremo de Justicia, Tribunal Constitucional Plurinacional, Tribunal Agroambiental, del Consejo de la Magistratura y la Fiscal o el Fiscal General del Estado  [Artículo 26]
+    Sección I: Etapa preparatoria  [Artículo 26]
+    Sección II: Procedimiento del juicio  [Artículo 41]
+    Sección III: De los recursos  [Artículo 47]
