@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a lo establecido en la atribución 10ª del artículo 158 de la Constitución Política del Estado, apruébase el Contrato de Préstamo Nº 1332P suscrito entre el Estado Plurinacional de Bolivia y The Opec Fund for International Development - OFID, el 1º de junio de 2010, por un monto de $us.10.000.000.- (DIEZ MILLONES 00/100 DÓLARES ESTADOUNIDENSES), destinados a apoyar el financiamiento del Programa de Erradicación de la Extrema Pobreza “Plan Vida”.
