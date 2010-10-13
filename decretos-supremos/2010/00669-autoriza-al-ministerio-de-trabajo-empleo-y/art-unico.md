@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministerio de Trabajo, Empleo y Previsión Social, a financiar el pago de servicios de capacitación, pasantía e inserción laboral a las Instituciones de Capacitación - ICAPs, así como la entrega de incentivos a las y los jóvenes beneficiarios del Programa “Mi Primer Empleo Digno”, con los recursos provenientes de la donación de la Agencia Española de Cooperación Internacional para el Desarrollo - AECID, por un monto de hasta Bs4.699.731,60 (CUATRO MILLONES SEISCIENTOS NOVENTA Y NUEVE mil novecientos TREINTA Y UNO 60/100 BOLIVIANOS).
+II. La transferencia para incentivos, pasantía e inserción laboral, a las y los beneficiarios del Programa “Mi Primer Empleo Digno”, será imputada en el grupo de gastos 71000 “Transferencias Corrientes al Sector Privado”, del presupuesto del Ministerio de Trabajo, Empleo y Previsión Social.
