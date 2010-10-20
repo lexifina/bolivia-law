@@ -1,0 +1,7 @@
+# Artículo único
+Artículo Único.- Se modifica el Artículo 2 del Decreto Supremo Nº 29130, de 13 de mayo de 2007, modificado por Decreto Supremo Nº 29226, de 9 de agosto de 2007, con el siguiente texto:
+“ARTÍCULO 2.- (RESERVA Y ADJUDICACIÓN DE ÁREAS DE INTERÉS HIDROCARBURÍFERAS A FAVOR DE YPFB).
+I. De conformidad a lo establecido en los Artículos 34 y 35 de la Ley Nº 3058 , de 17 de mayo de 2005, de Hidrocarburos, se reservan cincuenta y seis (56) áreas de interés hidrocarburífero a favor de Yacimientos Petrolíferos Fiscales Bolivianos - YPFB, en calidad de Áreas Reservadas, que se encuentran en Zonas Tradicionales y Zonas No Tradicionales, y están definidas por sus vértices en coordenadas de la Proyección Universal y Transversal de Mercator (UTM, PSAD-56), detalladas en el Anexo del presente Decreto Supremo.
+Las áreas reservadas a favor de YPFB, se otorgan, conceden y adjudican a la indicada empresa estatal a objeto de su exploración y explotación por si, y en asociación mediante contratos de servicio.
+II. En las Áreas Reservadas a favor de YPFB, que se encuentran en Áreas Protegidas, se deberá garantizar el cumplimiento de los Artículos 32,132 y 133 de la Ley Nº 3058 , debiendo emplear tecnologías adecuadas que permitan mitigar los impactos socio-ambientales y culturales.
+III. Las actividades hidrocarburíferas a realizarse en estas áreas reservadas para YPFB deberán respetar el ordenamiento jurídico vigente.”
