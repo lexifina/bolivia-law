@@ -1,0 +1,6 @@
+# Artículo transitorio 2
+Artículo transitorio 2°.-
+I. En el plazo máximo de noventa (90) días calendario a partir de la publicación del presente Decreto Supremo, YPFB deberá transferir los recursos del FRCGNV y del FRVGNV a la cuenta fiscal de la EEC-GNV a través del Ministerio de Hidrocarburos y Energía, una vez deducidos los compromisos de pago adquiridos hasta la fecha de transferencia con los proveedores de equipos y cilindros de GNV, Talleres de Conversión y Talleres de Recalificación.
+II. YPFB en un plazo máximo de sesenta (60) días calendario, computables a partir de la publicación del presente Decreto Supremo, procederá al remate de chatarra de los equipos de GLP, cilindros rechazados y equipos inutilizados, existentes.
+III. Los saldos netos de los recursos mencionados en el Parágrafo I de la presente disposición, deberán ser conciliados con la EEC-GNV incluyendo los recursos obtenidos por el remate de chatarra, con documentación de respaldo.
+IV. En un plazo máximo de noventa (90) días calendario computables a partir de la publicación del presente Decreto Supremo, YPFB transferirá a la EEC-GNV a través del Ministerio de Hidrocarburos y Energía, bajo inventario, los equipos de conversión, cilindros de GNV y la chatarra para remate.
