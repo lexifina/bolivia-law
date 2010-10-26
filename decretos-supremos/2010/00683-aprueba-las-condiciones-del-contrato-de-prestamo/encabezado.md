@@ -1,0 +1,16 @@
+# Encabezado
+Decreto Supremo Nº 0683
+ÁLVARO MARCELO GARCÍA LINERA
+PRESIDENTE EN EJERCICIO DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el numeral 2 del Artículo 9 de la Constitución Política del Estado dispone que constituye fin y función esencial del Estado el garantizar el bienestar, el desarrollo, la seguridad y la protección e igual dignidad de las personas, las naciones, los pueblos y las comunidades.
+- Que la Ley Nº 13, de 24 de mayo de 2010, aprueba el Convenio de Financiamiento Contingente para la Atención Integral de Emergencias Ocasionadas por Fenómenos Naturales Catastróficos, suscrito entre el Estado Plurinacional de Bolivia y la Corporación Andina de Fomento - CAF, en fecha 7 de abril de 2010, por un monto de hasta $us75.000.000.- (SETENTA Y CINCO MILLONES 00/100 DÓLARES ESTADOUNIDENSES), destinados a financiar la atención integral de emergencias ocasionadas por fenómenos naturales catastróficos en territorio Boliviano.
+- Que el Artículo 2 de la mencionada Ley dispone que el Convenio de Financiamiento Contingente será ejecutado a través de uno o varios Contratos de Préstamo a ser suscritos entre el Ministerio de Planificación del Desarrollo en representación del Estado Plurinacional de Bolivia y la CAF, previa declaratoria de emergencia y aprobación de las condiciones de los contratos por el Órgano Ejecutivo, a través de Decreto Supremo.
+- Que el Capítulo IV “Bolivia Productiva” del Plan Nacional de Desarrollo - PND aprobado por Decreto Supremo Nº 29272, de 12 de septiembre de 2007, tiene como propuesta de cambio la inclusión de la gestión de riesgos en los procesos de planificación e inversión sectorial y subnacional, para reducir la vulnerabilidad de las comunidades rurales y urbanas mejorando su capacidad de adaptación a los posibles impactos emergentes de los cambios ambientales.
+- Que el Decreto Supremo Nº 0417, de 29 de enero de 2010, declara Situación de Emergencia de carácter Nacional en todo el territorio del Estado Plurinacional de Bolivia, debido a los efectos adversos de inundaciones, riadas, granizadas, deslizamientos y desbordes de ríos que se vienen suscitando en el país, ocasionados por variaciones climáticas del Fenómeno del Niño.
+- Que el Artículo 6 del citado Decreto Supremo dispone que el Ministerio de Planificación del Desarrollo, en el marco de sus atribuciones, gestionará recursos económicos ante la cooperación internacional destinados a la atención de la emergencia declarada.
+- Que el Estado Plurinacional de Bolivia a través del “Programa de Prevención y Rehabilitación de Carreteras Fase II - Convenio Contingente para la Atención de Desastres”, tiene como objetivo la atención integral de prevención y rehabilitación de las carreteras que hayan sido afectadas por fenómenos naturales.
+- Que en este marco se ha gestionado ante la CAF, se suscriba un Contrato de Préstamo por un monto de hasta $us604.534,01 (SEISCIENTOS CUATRO mil QUINIENTOS TREINTA Y CUATRO 01/100 DÓLARES ESTADOUNIDENSES), destinados a financiar el Proyecto “Construcción de Defensivos sobre el Río Chapare - Convenio Contingente para la Atención de Desastres”.
+- Que es preciso aprobar las condiciones del Contrato de Préstamo y autorizar su suscripción con la CAF, a objeto de materializar el financiamiento.
+EN CONSEJO DE MINISTROS,
+DECRETA:

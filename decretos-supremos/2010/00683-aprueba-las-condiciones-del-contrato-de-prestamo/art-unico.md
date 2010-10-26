@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se aprueban las condiciones del Contrato de Préstamo y se autoriza su suscripción entre la Ministra de Planificación del Desarrollo, en nombre y representación del Estado Plurinacional de Bolivia, y la Corporación Andina de Fomento - CAF, por un monto de hasta $us604.534,01 (SEISCIENTOS CUATRO mil QUINIENTOS TREINTA Y CUATRO 01/100 DÓLARES ESTADOUNIDENSES), destinados a financiar el Proyecto “Construcción de Defensivos sobre el Río Chapare - Convenio Contingente para la Atención de Desastres”.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas la suscripción del Convenio Subsidiario con el Ministerio de Medio Ambiente y Agua, para la transferencia de recursos externos y ejecución del Convenio Financiero, a solicitud del Ministerio de Planificación del Desarrollo a través del Viceministerio de Inversión Pública y Financiamiento Externo.
