@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado, en sus respectivos Despachos, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veintiséis días del mes de octubre del año dos mil diez.
+Fdo. ÁLVARO MARCELO GARCÍA LINERA, David Choquehuanca Céspedes, Oscar Coca Antezana, Sacha Sergio Llorentty Soliz, Rubén Aldo Saavedra Soto, Elizabeth Arismendi Chumacero, Elba Viviana Caro Hinojosa, Luís Fernando Vincenti Vargas, Walter Juvenal Delgadillo Terceros, José Antonio Pimentel Castillo MINISTRO DE MINERIA Y METALURGIA E INTERINO DE ECONOMIA Y FIN. PÚBLICAS, Nilda Copa Condori, Carmen Trujillo Cárdenas, Nila Heredia Miranda, Maria Esther Udaeta Velásquez, Roberto Iván Aguilar Gómez, Nemesia Achacollo Tola MINISTRA DE DES. RURAL Y TIERRAS E INTERINA DE DES. PRODUC. Y ECONOMIA PLURAL, Carlos Romero Bonifaz, Nardy Suxo Iturry, Zulma Yugar Párraga.
