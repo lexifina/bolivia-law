@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se transfiere al Instituto Nacional de Reforma Agraria - INRA, la ejecución de los recursos del Contrato de Crédito NDF-367, en el marco de lo establecido en la Enmienda Nº 2 a dicho Contrato, suscrita en fecha 13 de abril de 2010.
+II. Se autoriza al Ministerio de Planificación del Desarrollo y al Ministerio de Economía y Finanzas Públicas, a suscribir la enmienda al Convenio Subsidiario de 20 de marzo de 2003, enmendado el 16 de enero de 2006, en el marco de la Enmienda Nº 2 al Contrato de Crédito NDF-367 de 13 de abril de 2010, en la que se establece como única entidad ejecutora de los recursos del Contrato de Crédito NDF-367 al INRA, a solicitud del Viceministerio de Inversión Pública y Financiamiento Externo. Disposiciones abrogatorias y derogatorias Se abrogan y derogan todas las disposiciones contrarias al presente Decreto Supremo.
