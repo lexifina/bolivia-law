@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con la atribución 14ª del Articulo 158 de la Constitución Política del Estado, se ratifica el “Acuerdo entre el Reino de España y el Estado Plurinacional de Bolivia, sobre la participación en las Elecciones Municipales de los nacionales de cada país residentes en el territorio del otro”, suscrito mediante Notas Reversales en Madrid, el 15 de septiembre de 2009.
