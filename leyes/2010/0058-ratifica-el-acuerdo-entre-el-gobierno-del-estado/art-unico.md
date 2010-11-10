@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 158, parágrafo I, atribución 14 de la Constitución Política del Estado, se ratifica el “Acuerdo entre el Gobierno del Estado Plurinacional de Bolivia y el Gobierno de la República Árabe de Egipto sobre Supresión de Visas para Titulares de Pasaportes Diplomáticos, Oficiales o Especiales y de Servicio”, firmado en la ciudad de La Paz, a los 6 dias del mes de noviembre del año 2009.
