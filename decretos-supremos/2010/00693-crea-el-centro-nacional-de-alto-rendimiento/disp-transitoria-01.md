@@ -1,0 +1,2 @@
+# Artículo transitorio 1
+Artículo transitorio 1°.- El Ministerio de Salud y Deportes, financiará los gastos de funcionamiento del CENARD, por el período de noventa (90) días a partir de la publicación del presente Decreto Supremo. En este período el Director General Ejecutivo del CENARD, realizará las gestiones administrativas y legales que efectivicen lo establecido en la Ley Nº 2770 y los aportes comprometidos por el Gobierno Autónomo Departamental de Chuquisaca y por el Gobierno Autónomo Municipal de Sucre.
