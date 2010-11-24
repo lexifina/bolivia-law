@@ -1,0 +1,2 @@
+# Artículo transitorio 2
+Artículo transitorio 2°.- En el plazo máximo de sesenta (60) días a partir de la publicación del presente Decreto Supremo, la Aduana Nacional deberá disponer, mediante remate, las mercancías que se encuentren en abandono o con comiso definitivo, así como proceder a la destrucción de mercancías vencidas u otras sujetas a igual tratamiento, almacenadas en depósitos aduaneros.
