@@ -1,0 +1,2 @@
+# Artículo transitorio único
+Artículo transitorio Único.- Dentro del plazo de ciento veinte (120) días siguientes a la fecha de inicio de funciones de la Autoridad de Fiscalización y Control Social del Juego, los sujetos que desarrollan actividades de juego de lotería, azar y sorteo, adecuarán sus operaciones a las disposiciones de la presente Ley y su reglamento. Dentro de este plazo las empresas operadoras que se encuentren desarrollando estas actividades estarán sujetas al control de la Lotería Nacional de Beneficencia y Salubridad - LONABOL.
