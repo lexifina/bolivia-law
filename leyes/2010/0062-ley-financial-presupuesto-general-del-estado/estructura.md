@@ -1,0 +1,11 @@
+# Estructura
+Título I: Disposiciones Generales  [Artículo 1]
+  Capítulo ÚNICO: Generalidades  [Artículo 1]
+Título II: Disposiciones Específicas  [Artículo 4]
+  Capítulo I: Presupuesto General del Estado  [Artículo 4]
+  Capítulo II: Registro de recursos, transferencias e inversiones en el sector Productivo y Social  [Artículo 5]
+  Capítulo III: Disciplina fiscal  [Artículo 21]
+  Capítulo IV: Política salarial  [Artículo 25]
+  Capítulo V: Otras disposiciones  [Artículo 31]
+  Disposiciones finales  [fin]
+Anexo 1: Gastos extraordinarios no reembolsables  [fin]
