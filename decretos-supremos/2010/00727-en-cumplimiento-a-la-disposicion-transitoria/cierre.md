@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado, en los Despachos de Autonomía y de Desarrollo Rural y Tierras, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en la ciudad de La Paz, a los seis días de mes de diciembre del año dos mil diez.
+Fdo. ÁLVARO MARCELO GARCÍA LINERA, David Choquehuanca Céspedes, Oscar Coca Antezana, Sacha Sergio Llorentty Soliz, Rubén Aldo Saavedra Soto, Elizabeth Arismendi Chumacero, Elba Viviana Caro Hinojosa, Luís Fernando Vincenti Vargas MINISTRO DE HIDROCARBUROS Y ENERGÍA E INTERINO DE DESARROLLO RURAL Y TIERRAS, Antonia Rodríguez Medrano, Walter Juvenal Delgadillo Terceros, José Antonio Pimentel Castillo MINISTRO DE MINERIA Y METALURGIA E INTERINO DE ECONOMÍA Y FINANZAS PÚBLICAS, Nilda Copa Condori, Carmen Trujillo Cárdenas, Nila Heredia Miranda, María Esther Udaeta Velásquez, Roberto Iván Aguilar Gómez, Carlos Romero Bonifaz, Nardy Suxo Iturry, Zulma Yugar Párraga.
