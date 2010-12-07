@@ -1,0 +1,2 @@
+# Artículo transitorio 3
+Artículo transitorio 3°.- Puesto en vigencia los Decretos Supremos Reglamentarios de la presente Ley, se transferirá a la Procuraduría General del Estado todos los activos fijos, bienes muebles e inmuebles, así como el presupuesto asignado por el Tesoro General de la Nación al Ministerio de Defensa Legal del Estado, subrogándose todas las competencias y atribuciones otorgadas al mencionado Ministerio.
