@@ -1,0 +1,2 @@
+# Artículo transitorio 2
+Artículo transitorio 2°.- Las esposas (os), e hijos de los portadores de pasaportes diplomáticos que a la fecha de publicación del presente Decreto Supremo, cuenten con pasaportes diplomáticos, podrán continuar como titulares de esos documentos hasta la fecha de cese de funciones de los funcionarios de estado titulares de pasaportes diplomáticos, pudiendo el Ministerio de Relaciones Exteriores autorizar las emisiones por caducidad y las revalidaciones correspondientes.
