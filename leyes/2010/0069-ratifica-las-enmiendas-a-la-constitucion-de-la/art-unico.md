@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el artículo 158, parágrafo I, atribución 14ª de la Constitución Política del Estado, se ratifica las “Enmiendas a la Constitución de la Organización Internacional para las Migraciones”, adoptadas por el Consejode la Organización Internacional para las Migraciones, mediante la aprobación de la Resolución Núm.997 (LXXVI) en su 421ª sesión, el 24 de noviembre de mil novecientos noventa y ocho años.
