@@ -1,0 +1,2 @@
+# Artículo adicional único
+Artículo adicional Único.- Las Máximas Autoridades Ejecutivas de los Ministerios de Estado del Órgano Ejecutivo, deben establecer internamente los plazos límite para la emisión y remisión de los Estados Finales e informe de confiabilidad a su Unidad de Auditoría Interna por las entidades desconcentradas que se encuentran bajo su dependencia, a fin de cumplir con el plazo del 28 de febrero de 2011.
