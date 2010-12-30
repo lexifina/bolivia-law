@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a lo establecido en la atribución 10ª, parágrafo I del artículo 158 de la Constitución Política del Estado, apruébase el Contrato de Préstamo, suscrito entre el Estado Plurinacional de Bolivia y la Corporación Andina de Fomento el 26 de julio de 2010, por la suma de hasta $us.12.170.000.- (DOCE MILLONES CIENTO SETENTA mil 00/100 DÓLARES ESTADOUNIDENSES), destinados a financiar el Proyecto “Nuevo Mercado Mayorista de Santa Cruz”.
