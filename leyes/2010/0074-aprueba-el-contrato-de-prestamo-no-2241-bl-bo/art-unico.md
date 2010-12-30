@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a lo establecido en la atribución 10ª, parágrafo I del artículo 158 de la Constitución Política del Estado, apruébase el Contrato de Préstamo Nº 2241/BL-BO, suscrito entre el Estado Plurinacional de Bolivia y el Banco Interamericano de Desarrollo el 6 de noviembre de 2010, por la suma de hasta $us.5.000, 000.- (CINCO MILLONES 00/100 DOLARES AMERICANOS ESTADOUNIDENSES), destinados a apoyar el financiamiento del “Proyecto de Manejo Ambiental de la Cuenca del Misicuni”.
