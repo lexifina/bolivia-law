@@ -1,0 +1,4 @@
+# Cierre
+Las señoras Ministras de Estado en los Despachos de Justicia y de Culturas, quedan encargadas de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los cinco días del mes de enero del año dos mil once.
+FDO. EVO MORALES AYMA, David Choquehuanca Céspedes, Óscar Coca Antezana, Sacha Sergio Llorentty Soliz MINISTRO DE GOBIERNO E INTERINO DE TRANSP. Y LUCHA CONTRA LA CORRUPCIÓN, Rubén Aldo Saavedra Soto, Elizabeth Arismendi Chumacero, Elba Viviana Caro Hinojosa, Luis Fernando Vincenti Vargas, Antonia Rodríguez Medrano MINISTRA DE DES. PRODUC. Y ECONOMÍA PLURAL E INTERINA DE ENCONOMÍA Y FINANZAS PÚBLICAS, Walter Juvenal Delgadillo Terceros, José Antonio Pimentel Castillo, Nilda Copa Condori, Carmen Trujillo Cárdenas, Nila Heredia Miranda, María Esther Udaeta Velásquez, Roberto Iván Aguilar Gómez, Nemesia Achacollo Tola, Carlos Romero Bonifaz, Zulma Yúgar Párraga.

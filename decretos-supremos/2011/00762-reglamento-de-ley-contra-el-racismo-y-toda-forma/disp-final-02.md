@@ -1,0 +1,2 @@
+# Artículo final 2
+Artículo final 2°.- Todas las instituciones públicas y privadas, en el plazo de cuarenta y cinco (45) días calendario a partir de la publicación del presente Decreto Supremo, deberán incorporar en sus Reglamentos Internos, de Personal o Disciplinarios, los Principios Generales de la Ley Nº 045 y las faltas que constituyan actos de racismo y discriminación señalados en el Parágrafo I del Artículo 13 y el Parágrafo I del Artículo 14 de la misma norma, como causal de proceso interno y su sanción correspondiente.
