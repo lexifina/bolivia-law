@@ -1,0 +1,2 @@
+# Artículo adicional único
+Artículo adicional Único.- Se autoriza al Ministerio de Economía y Finanzas Públicas, la suscripción de un Convenio Subsidiario con el Fondo Nacional de Inversión Productiva y Social - FPS, para la transferencia de recursos externos y ejecución del Contrato de Préstamo Nº 2252/BL-BO, modificado por el Contrato Modificatorio Nº 1, a solicitud del Ministerio de Planificación del Desarrollo, a través del Viceministerio de Inversión Pública y Financiamiento Externo.
