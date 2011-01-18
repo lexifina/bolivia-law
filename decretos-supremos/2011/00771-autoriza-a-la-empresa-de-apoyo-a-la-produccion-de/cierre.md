@@ -1,0 +1,4 @@
+# Cierre
+La señora Ministra de Estado en el Despacho de Desarrollo Productivo y Economía Plural, queda encargada de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los diecisiete días del mes de enero del año dos mil once.
+Fdo. EVO MORALES AYMA, Oscar Coca Antezana MINISTRO DE LA PRESIDENCIA E INTERINO DE RELACIONES EXTERIORES, Sacha Sergio Llorentty Soliz, Rubén Aldo Saavedra Soto, Elizabeth Arismendi Chumacero, Elba Viviana Caro Hinojosa, Luís Alberto Arce Catacora, Luís Fernando Vincenti Vargas, Antonia Rodríguez Medrano, Walter Juvenal Delgadillo Terceros, José Antonio Pimentel Castillo, Nilda Copa Condori, Carmen Trujillo Cárdenas, Nila Heredia Miranda, María Esther Udaeta Velásquez, Roberto Iván Aguilar Gómez, Nemesia Achacollo Tola, Carlos Romero Bonifaz, Nardy Suxo Iturry, Zulma Yugar Párraga.
