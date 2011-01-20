@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza a la Ministra de Planificación del Desarrollo, a suscribir con el Gobierno de la República Federativa del Brasil a través del Banco Nacional de Desarrollo Económico y Social - BNDES, un Contrato de Préstamo por un monto de hasta $us332.000.000, 00 (TRESCIENTOS TREINTA Y DOS MILLONES 00/100 DÓLARES ESTADOUNIDENSES), destinados a financiar el “Proyecto Carretero Villa Tunari - San Ignacio de Moxos”.
+II. Una vez suscrito el Contrato de Préstamo deberá ser remitido a consideración del Órgano Legislativo, en cumplimiento a lo dispuesto en la Constitución Política del Estado.
+III. Se autoriza al Ministerio de Economía y Finanzas Públicas, la suscripción del respectivo Convenio Subsidiario para la transferencia de recursos externos y ejecución del Contrato de Préstamo a la Administradora Boliviana de Carreteras - ABC, en su condición de Organismo Ejecutor - Interviniente Importador, a solicitud del Ministerio de Planificación del Desarrollo, a través del Viceministerio de Inversión Pública y Financiamiento Externo.
