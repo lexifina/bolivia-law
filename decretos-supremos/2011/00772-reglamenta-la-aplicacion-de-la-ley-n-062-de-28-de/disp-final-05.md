@@ -1,0 +1,2 @@
+# Artículo final 5
+Artículo final 5°.- Se autoriza al Ministerio de Economía y Finanzas Públicas, incorporar en el Sistema Integrado de Gestión y Modernización Administrativa - SIGMA, las modificaciones presupuestarias para la aplicación del Aporte Patronal Solidario y Aporte Minero Solidario, establecidos en la Ley Nº 065, de 10 de diciembre de 2010, de Pensiones, de las entidades del sector público, para lo cual el Ministerio de Economía y Finanzas Públicas emitirá el instructivo correspondiente.
