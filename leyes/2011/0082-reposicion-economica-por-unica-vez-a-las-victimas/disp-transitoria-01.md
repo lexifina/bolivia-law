@@ -1,0 +1,2 @@
+# Artículo transitorio único
+Artículo transitorio Único.- El Ministerio de Economía y Finanzas Públicas, a través de la Autoridad de Fiscalización y Control Social de Pensiones, y en aplicación del Artículo 25, Numeral 4 de la Ley del Órgano Electoral, podrá suscribir un convenio interinstitucional con el Tribunal Supremo Electoral a objeto de contar con información biométrica actualizada y depurada de los beneficiarios de la Renta Dignidad.
