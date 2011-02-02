@@ -1,0 +1,6 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza a la Ministra de Planificación del Desarrollo a suscribir con la Corporación Andina de Fomento - CAF, en nombre y representación del Estado Plurinacional de Bolivia, un Contrato de Préstamo por un monto de hasta $us27.282.645.- (VEINTISIETE MILLONES DOSCIENTOS OCHENTA Y DOS mil SEISCIENTOS CUARENTA Y CINCO 00/100 DÓLARES ESTADOUNIDENSES), destinados a financiar parcialmente el “Programa Vial La Y de Integración, Fase II”.
+II. Suscrito el Contrato de Préstamo, deberá ser remitido a consideración de la Asamblea Legislativa Plurinacional, en cumplimiento al numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado.
+III. Se autoriza al Ministerio de Economía y Finanzas Públicas la suscripción del Convenio Subsidiario con la Administradora Boliviana de Carreteras -ABC, para la transferencia de recursos externos y ejecución del Contrato de Préstamo, a solicitud del Ministerio de Planificación del Desarrollo a través del Viceministerio de Inversión Pública y Financiamiento Externo.
+IV. Las Gobernaciones Autónomas Departamentales de Cochabamba y Santa Cruz, proporcionarán el financiamiento de contrapartida para el “Programa Vial La Y de Integración, Fase II”, en el porcentaje que los corresponda.
