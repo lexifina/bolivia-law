@@ -1,0 +1,2 @@
+# Artículo final 3
+Artículo final 3°.- Se amplía el plazo establecido en la Disposición Transitoria Segunda del Decreto Supremo Nº 0708, de 24 de noviembre de 2010, debiendo la Aduana Nacional disponer de las mercancías que se encuentren con comiso definitivo, así como proceder a la destrucción de mercancías vencidas u otras sujetas a igual tratamiento, almacenadas en depósitos aduaneros, hasta el 31 de diciembre de 2011.
