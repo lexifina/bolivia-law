@@ -1,0 +1,6 @@
+# Artículo transitorio único
+Artículo transitorio Único.-
+I. La AJ iniciará sus funciones en el plazo de noventa (90) días a partir de la publicación de la Ley Nº 060.
+II. Las empresas que desarrollen actividades de juegos de lotería, azar y sorteo, presentarán su solicitud de licencia dentro del plazo de cien (100) días calendario a partir del inicio de funciones de la AJ, de acuerdo a lo señalado en el Parágrafo precedente, cumpliendo los requisitos y condiciones establecidas en la Ley Nº 060, el Reglamento aprobado por el presente Decreto Supremo y los reglamentos que apruebe la AJ.
+III. La AJ dentro del plazo de veinte (20) días calendario a partir de la presentación de la solicitud de licencia que efectúen las empresas, deberá emitir la Resolución Administrativa que autorice la licencia o rechace la misma.
+IV. Los plazos señalados en los Parágrafos precedentes deberán permitir la adecuación de las empresas que desarrollen actividades de juegos de lotería, azar y sorteo dentro del plazo de ciento veinte (120) días calendario establecido en la Disposición Transitoria Única de la Ley Nº 060. Cumplido este plazo las empresas que no se adecuen o cuyas solicitudes sean rechazadas no podrán operar.
