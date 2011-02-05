@@ -1,0 +1,2 @@
+# Artículo transitorio 5
+Artículo transitorio 5°.- El Ministerio de Relaciones Exteriores continuará con la tramitación de casos y procesos ante instancias y tribunales internacionales en tanto sean gradualmente transferidos a la Procuraduría General del Estado, quedando a este efecto subsistente la atribución establecida para dicho Ministerio en el inciso w) del Artículo 17 del Decreto Supremo Nº 29894, de 7 de febrero de 2009, Organización del Órgano Ejecutivo.
