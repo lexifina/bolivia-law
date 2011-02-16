@@ -1,0 +1,4 @@
+# Cierre
+La Señora Ministra de Estado en el Despacho de Desarrollo Rural y Tierras, queda encargada de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los dieciséis días del mes de febrero del año dos mil once.
+Fdo. EVO MORALES AYMA, David Choquehuanca Céspedes, Oscar Coca Antezana, Sacha Sergio Llorentty Soliz, Rubén Aldo Saavedra Soto, Elba Viviana Caro Hinojosa, Luís Alberto Arce Catacora, José Luís Gutiérrez Pérez, Ana Teresa Morales Olivera, Walter Juvenal Delgadillo Terceros, José Antonio Pimentel Castillo, Félix Rojas Gutiérrez, Nila Heredia Miranda, Julieta Mabel Monje Villa, Roberto Iván Aguilar Gómez, Nemesia Achacollo Tola, Carlos Romero Bonifaz, Nardy Suxo Iturry MINISTRA DE TRANSP. Y LUCHA CONTRA LA CORRUPCIÓN E INTERINA DE JUSTICIA, Elizabeth Cristina Salguero Carrillo, Iván Jorge Canelas Alurralde.
