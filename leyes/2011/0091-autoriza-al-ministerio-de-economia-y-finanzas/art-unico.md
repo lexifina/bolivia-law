@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación, realizar el traspaso presupuestario interinstitucional de forma anual al Ministerio de Salud y Deportes para cubrir el costo de las prestaciones de servicios de salud de las personas determinadas en las sentencias sobre fondo, reparaciones y costas de la Corte Interamericana de Derechos Humanos del 27 de noviembre de 2008 y del 1 de septiembre de 2010, en el caso Ticona Estrada y Otros Vs. Bolivia; y el caso Ibsen Cárdenas e Ibsen Peña Vs. Bolivia.
+II. El Ministerio de Salud y Deportes, tiene la responsabilidad de reglamentar, regular, coordinar, supervisar y controlar la aplicación de la presente Ley en todos los niveles establecidos, en coordinación con el Ministerio de Economía y Finanzas Públicas, en lo que corresponda de acuerdo a las competencias y atribuciones de ambos Ministerios.
