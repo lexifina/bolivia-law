@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza a la Ministra de Planificación del Desarrollo, a suscribir con el Fondo Internacional de Desarrollo Agrícola - FIDA, en nombre y representación del Estado Plurinacional de Bolivia, el Convenio de Financiamiento por un monto de hasta DEG5.050.000.- (CINCO MILLONES CINCUENTA mil 00/100 DERECHOS ESPECIALES DE GIRO), destinados a financiar el Proyecto “Plan VIDA-PEEP Programa de Erradicación de la Extrema Pobreza”.
+II. Suscrito el Convenio de Financiamiento, deberá ser remitido a consideración de la Asamblea Legislativa Plurinacional, en cumplimiento al numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado.
+III. Se autoriza al Ministerio de Economía y Finanzas Públicas la suscripción de la respectiva Resolución Bi-Ministerial con el Ministerio de Planificación del Desarrollo en su calidad de Organismo Responsable del Proyecto, para la transferencia de recursos externos y ejecución del Convenio de Financiamiento; a solicitud del Ministerio de Planificación del Desarrollo, a través del Viceministerio de Inversión Pública y Financiamiento Externo.
