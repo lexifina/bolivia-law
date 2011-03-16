@@ -1,0 +1,2 @@
+# Artículo transitorio 8
+Artículo transitorio 8°.- Durante el período transitorio y hasta el inicio de actividades de la Gestora Pública de la Seguridad Social, el Servicio Nacional del Sistema de Reparto - SENASIR deberá remitir las altas, bajas y modificaciones de los Certificados de Compensación de Cotizaciones, en forma directa y por separado a Futuro de Bolivia S. A. AFP y BBVA Previsión AFP S. A., así como la remisión en medio magnético de dicha información a la APS.
