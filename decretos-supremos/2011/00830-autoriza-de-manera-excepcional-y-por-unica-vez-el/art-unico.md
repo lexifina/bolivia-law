@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza de manera excepcional y por única vez el ingreso temporal a territorio aduanero boliviano, para su posterior reexportación, de trece (13) vehículos automotores LAND ROVER, que utilizan diesel oil como combustible y cuya cilindrada es inferior a cuatro mil centímetros cúbicos (4.000 c. c), así como su equipo adjunto, para la realización del evento cultural y deportivo LAND ROVER EXPERIENCE TOUR 2011, excluyéndose dicho ingreso del alcance del inciso g) del Parágrafo I del Artículo 9 del Anexo del Decreto Supremo Nº 28963, de 6 de diciembre de 2006, incorporado por el Parágrafo I del Artículo 3 del Decreto Supremo Nº 29836, de 3 de diciembre de 2008.
+II. El ingreso temporal y transitorio de los vehículos, así como de su equipo adjunto, será por un plazo máximo no renovable de un (1) año; estos vehículos no podrán solicitar el cambio de régimen a importación para el consumo.
+III. El diesel oíl a ser utilizado por estos vehículos, será suministrado a precios internacionales de acuerdo a normativa vigente.
