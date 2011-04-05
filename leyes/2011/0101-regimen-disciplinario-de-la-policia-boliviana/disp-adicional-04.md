@@ -1,0 +1,2 @@
+# Artículo adicional 4
+Artículo adicional 4°.- (Cómputo de inasistencia) A fines de contabilizar los días de inasistencia se tendrá en cuenta el tipo de servicio que presta la unidad o repartición policial; debiendo computarse únicamente los días hábiles en aquellas que brindan servicios en horario de oficina y todos los días en las unidades o reparticiones policiales cuyo servicio es de vienticuatro horas.

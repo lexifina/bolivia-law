@@ -1,0 +1,2 @@
+# Artículo transitorio 3
+Artículo transitorio 3°.- (Asignación presupuestaria) Los Tribunales y Autoridades competentes, para el ejercicio de sus funciones contarán con un presupuesto especial asignado anualmente por el Comando General de la Policía Boliviana, exceptuando la Oficina de Control Interno y la Dirección Nacional de Investigaciones Especiales dependiente del Ministerio de Gobierno que funcionará con su propio presupuesto.

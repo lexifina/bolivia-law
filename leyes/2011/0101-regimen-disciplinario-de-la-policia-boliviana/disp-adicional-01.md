@@ -1,0 +1,2 @@
+# Artículo adicional 1
+Artículo adicional 1°.- (Suspensión indefinida) El Comando General o el Comando Departamental de la Policía Boliviana, mediante Resolución Administrativa, dispondrá la Suspensión Indefinida de la institución sin goce de haberes, cuando la servidora o servidor público policial tenga la calidad jurídica de imputada o imputado, acusada o acusado por el Ministerio Público y se encuentre con medida cautelar de detención preventiva o domiciliaria, que el impida cumplir funciones.
