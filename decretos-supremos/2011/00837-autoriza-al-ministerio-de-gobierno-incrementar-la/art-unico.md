@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Gobierno, incrementar la subpartida 46110 “Consultoría por Producto para Construcciones de Bienes Públicos de Dominio Privado” en Bs290.000.- (DOSCIENTOS NOVENTA mil 00/100 BOLIVIANOS), a través del traspaso intrainstitucional que afecta la partida 31140 “Alimentación Hospitalaria, Penitenciaria, Aeronaves y Otras Específicas”, en el mismo monto, con la finalidad de financiar la elaboración del proyecto a diseño final del Complejo Penitenciario Modelo de Chonchocoro.
