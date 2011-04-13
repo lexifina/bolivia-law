@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza a la Ministra de Planificación del Desarrollo a suscribir con el Fondo Financiero para el Desarrollo de la Cuenca del Plata - FONPLATA, en nombre y representación del Estado Plurinacional de Bolivia, el Contrato de Préstamo por un monto de hasta $us63.450.000.- (SESENTA Y TRES MILLONES CUATROCIENTOS CINCUENTA mil 00/100 DÓLARES ESTADOUNIDENSES), destinados a financiar la ejecución del “Proyecto de construcción carretera: Río Uruguaito - Santa Rosa de la Roca - San Ignacio de Velasco”.
+II. Suscrito el Contrato de Préstamo, deberá ser remitido a consideración de la Asamblea Legislativa Plurinacional, en cumplimiento a lo dispuesto por la Constitución Política del Estado.
+III. Se autoriza al Ministerio de Economía y Finanzas Públicas la suscripción del Convenio Subsidiario con la Administradora Boliviana de Carreteras - ABC, para la transferencia de recursos externos y ejecución del Contrato de Préstamo, a solicitud del Ministerio de Planificación del Desarrollo a través del Viceministerio de Inversión Pública y Financiamiento Externo.
