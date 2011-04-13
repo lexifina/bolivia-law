@@ -1,0 +1,6 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza a la Ministra de Planificación del Desarrollo, a suscribir con la Corporación Andina de Fomento - CAF, en nombre y representación del Estado Plurinacional de Bolivia, el Contrato de Préstamo por un monto de hasta $us104.300.000.- (CIENTO CUATRO MILLONES TRESCIENTOS mil 00/100 DÓLARES ESTADOUNIDENSES), destinados a financiar el “Proyecto Carretera Uyuni - Huancarani - Cruce Condo K”.
+II. Una vez suscrito el Contrato de Préstamo deberá ser remitido a consideración de la Asamblea Legislativa Plurinacional, en cumplimiento a lo dispuesto en la Constitución Política del Estado.
+III. Se autoriza al Ministerio de Economía y Finanzas Públicas la suscripción del respectivo Convenio Subsidiario para la transferencia de recursos externos y ejecución del Contrato de Préstamo con la Administradora Boliviana de Carreteras - ABC, en su condición de Organismo Ejecutor, a solicitud del Ministerio de Planificación del Desarrollo, a través del Viceministerio de Inversión Pública y Financiamiento Externo.
+IV. Para la asignación de recursos de este crédito, los mismos deberán incorporar una contraparte de los Gobiernos Departamentales. En estos casos se autoriza al Ministerio de Economía y Finanzas Públicas incluir en los convenios subsidiarios correspondientes el débito automático de esta contrapartida.
