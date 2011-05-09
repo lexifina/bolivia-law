@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a lo establecido en la atribución 10ª parágrafo I del Artículo 158 de la Constitución Política del Estado, apruébase el Contrato de Préstamo No.2460/BL-BO, suscrito entre el Estado Plurinacional de Bolivia y el Banco Interamericano de Desarrollo - BID el 19 de enero de 2011, por la suma de hasta $us.60.000.000.- (Sesenta Millones 00/100 Dólares Estadounidenses), destinados a financiar el “Programa de Electrificación Rural”.
