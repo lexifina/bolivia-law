@@ -1,0 +1,2 @@
+# Artículo adicional 4
+Artículo adicional 4°.- Se autoriza al Ministerio de Economía y Finanzas Públicas, otorgar una subvención extraordinaria en la presente gestión, a la Universidad Pública de El Alto por Bs50.000.000.- (Cincuenta Millones 00/100 Bolivianos), con recursos del Tesoro General de la Nación; para lo cual, se exceptúa la aplicación del Artículo 8 de la Ley Nº 062 de 28 de noviembre de 2010, del Presupuesto General del Estado gestión 2011.

@@ -1,0 +1,4 @@
+# Artículo adicional 6
+Artículo adicional 6°.-
+I. Se autoriza al Ministerio de Economía y Finanzas Públicas a través del Tesoro General de la Nación, emitir y otorgar Bonos del Tesoro No Negociables a favor del Banco Central de Bolivia para garantizar créditos extraordinarios otorgados por dicha entidad a favor de las Empresas Públicas Nacionales Estratégicas previstas en la Ley Nº 062, a solicitud escrita del Ministerio cabeza de sector y en forma conjunta con el Banco Central de Bolivia.
+II. Para tal efecto, se autoriza al Ministerio de Economía y Finanzas Publicas realizar las modificaciones que correspondan, para la inscripción presupuestaria de acuerdo al plan de pagos pactado en los contratos suscritos entre las Empresas Públicas Nacionales Estratégicas y el Banco Central de Bolivia. Disposiciones abrogatorias y derogatorias
