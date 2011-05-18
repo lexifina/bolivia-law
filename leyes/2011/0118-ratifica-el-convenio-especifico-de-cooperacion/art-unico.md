@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 158 parágrafo I, atribución 14ª de la Constitución Política del Estado, se ratifica el “Convenio Específico de Cooperación entre el Gobierno del Estado Plurinacional de Bolivia y el Gobierno de la República Bolivariana de Venezuela sobre Reconocimiento Mutuo de Certificados de Calidad para el Sector Textil y su Confección”, suscrito en la ciudad de Cochabamba el 17 de octubre de 2009.
