@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministerio de Economía y Finanzas Públicas, transferir recursos a favor de INSUMOS-BOLIVIA, por Bs8.724.217.- (OCHO MILLONES novecientos vienticuatro mil DOSCIENTOS diecisiete 00/100 BOLIVIANOS), con cargo a los recursos para la Reconstrucción, Seguridad Alimentaria y Apoyo Productivo, en el marco de lo dispuesto en el Artículo 6 de la Ley Nº 050, de 9 de octubre de 2010, vigente por disposición del Artículo 41 de la Ley Nº 062, de 28 de noviembre de 2010, del Presupuesto General del Estado - Gestión 2011.
+II. Los recursos establecidos en el Parágrafo precedente, son adicionales a los dispuestos por los Decretos Supremos Nº 0677, de 20 de octubre de 2010 y Nº 0787, de 4 de febrero de 2011, debiendo ejecutarse estos recursos conforme a lo dispuesto por la normativa señalada.
