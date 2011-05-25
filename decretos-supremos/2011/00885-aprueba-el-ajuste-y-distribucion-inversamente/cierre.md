@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro del Estado en el Despacho de Economía y Finanzas Públicas, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veinticinco días del mes de mayo del año dos mil once.
+Fdo. EVO MORALES AYMA, Oscar Coca Antezana MINISTRO DE LA PRESIDENCIA E INTERINO DE RELACIONES EXTERIORES, Sacha Sergio Llorentty Soliz, María Cecilia Chacón Rendón, Elba Viviana Caro Hinojosa, Luís Alberto Arce Catacora, José Luís Gutiérrez Pérez, Ana Teresa Morales Olivera, Walter Juvenal Delgadillo Terceros, José Antonio Pimentel Castillo, Nilda Copa Condori, Félix Rojas Gutiérrez, Nila Heredia Miranda, Julieta Mabel Monje Villa, Nemesia Achacollo Tola, Carlos Romero Bonifaz, Nardy Suxo Iturry, Elizabeth Cristina Salguero Carrillo MINISTRA DE CULTURAS E INTERINA DE EDUCACION, Iván Jorge Canelas Alurralde.
