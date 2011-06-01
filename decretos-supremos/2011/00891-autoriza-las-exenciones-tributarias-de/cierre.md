@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de la Presidencia; de Economía y Finanzas Públicas; de Medio Ambiente y Agua; y de Hidrocarburos y Energía, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, al primer día del mes de junio del año dos mil once.
+Fdo. EVO MORALES AYMA, David Choquehuanca Céspedes, Oscar Coca Antezana, Sacha Sergio Llorentty Soliz, María Cecilia Chacón Rendón, Elba Viviana Caro Hinojosa, Luís Alberto Arce Catacora, José Luís Gutiérrez Pérez, Ana Teresa Morales Olivera, Walter Juvenal Delgadillo Terceros, José Antonio Pimentel Castillo, Nilda Copa Condori, Félix Rojas Gutiérrez, Nila Heredia Miranda, Julieta Mabel Monje Villa, Roberto Iván Aguilar Gómez MINISTRO DE EDUCACIÓN E INTERINO DE CULTURAS, Nemesia Achacollo Tola, Carlos Romero Bonifaz, Nardy Suxo Iturry, Iván Jorge Canelas Alurralde.
