@@ -1,0 +1,4 @@
+# Cierre
+La señora Ministra de Estado, en el Despacho de Planificación del Desarrollo, queda encargada de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los dos días del mes de junio del año dos mil once.
+Fdo. EVO MORALES AYMA, David Choquehuanca Céspedes, Oscar Coca Antezana, Sacha Sergio Llorentty Soliz, María Cecilia Chacón Rendón, Elba Viviana Caro Hinojosa, Luis Alberto Arce Catacora, José Luis Gutiérrez Pérez, Ana Teresa Morales Olivera, Walter Juvenal Delgadillo Terceros, José Antonio Pimentel Castillo, Nilda Copa Condori, Daniel Santalla Torrez, Nila Heredia Miranda, Julieta Mabel Monje Villa, Roberto Iván Aguilar Gómez MINISTRO DE EDUCACIÓN E INTERINO DE CULTURAS, Nemesia Achacollo Tola, Carlos Romero Bonifaz, Nardy Suxo Iturry, Iván Jorge Canelas Alurralde.
