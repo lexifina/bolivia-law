@@ -1,0 +1,2 @@
+# Artículo transitorio único
+Artículo transitorio Único.- A solicitud del Subgobernador, Ejecutivo Seccional o Ejecutivo Regional, los tramites en proceso de otorgación de Licencia Ambiental de Actividades, Obras o Proyectos con categoría III y IV que se encuentren en el Ministerio de Medio Ambiente y Agua, deben ser remitidos a las gobernaciones correspondientes, con el objeto de proceder al cumplimiento de lo dispuesto en el presente Decreto Supremo.
