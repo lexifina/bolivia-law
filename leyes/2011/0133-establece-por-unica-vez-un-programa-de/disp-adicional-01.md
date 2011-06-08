@@ -1,0 +1,2 @@
+# Artículo adicional 1
+Artículo adicional 1°.- Las o los propietarios o poseedores de vehículos automotores y mercancías que se acojan al Programa establecido en esta Ley, podrán solicitar a la Administración Aduanera un plan de pagos, mediante cuotas iguales y consecutivas por un plazo de hasta un año, con la garantía del mismo bien objeto de saneamiento y una tasa de interés del seis por ciento (6%) anual.

@@ -1,0 +1,2 @@
+# Artículo adicional 8
+Artículo adicional 8°.- Para el cumplimiento del programa de saneamiento legal establecido en la presente Ley, el Tesoro General de la Nación podrá asignar recursos, de acuerdo a disponibilidad financiera, a la Aduana Nacional para la Ejecución del Programa y al Registro Único para la Administración Tributaria Municipal - RUAT, para la adquisición extraordinaria de placas de circulación de vehículos automotores.

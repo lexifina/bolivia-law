@@ -1,0 +1,2 @@
+# Artículo adicional 2
+Artículo adicional 2°.- Para el saneamiento bajo el Programa establecido en la presente Ley, de los vehículos alcanzados por el Impuesto a los Consumos Específicos (ICE) se aplicará una alícuota del diez por ciento (10%) de este impuesto; en el caso de motocicletas, la alícuota aplicable del ICE será del cinco por ciento (5%); en el caso de vehículos a gas natural vehicular (GNV) la alícuota aplicable del ICE será de cero por ciento (0%).
