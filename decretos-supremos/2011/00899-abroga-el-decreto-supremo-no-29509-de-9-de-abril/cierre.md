@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Hidrocarburos y Energía, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los ocho días del mes de junio del año dos mil once.
+Fdo. EVO MORALES AYMA, Oscar Coca Antezana MINISTRO DE LA PRESIDENCIA E INTERINO DE RELACIONES EXTERIORES Y DE TRANSPARENCIA INST. Y LUCHA CONTRA LA CORRUPCIÓN, Sacha Sergio Llorentty Soliz, María Cecilia Chacón Rendón, Elba Viviana Caro Hinojosa, Luís Alberto Arce Catacora, José Luís Gutiérrez Pérez, Ana Teresa Morales Olivera, Walter Juvenal Delgadillo Terceros, José Antonio Pimentel Castillo, Nilda Copa Condori, Daniel Santalla Torrez, Nila Heredia Miranda, Julieta Mabel Monje Villa, Roberto Iván Aguilar Gómez, Nemesia Achacollo Tola MINISTRA DE DESARROLLO RURAL Y TIERRAS E INTERINA DE AUTONOMÍAS, Elizabeth Cristina Salguero Carrillo, Iván Jorge Canelas Alurralde.
