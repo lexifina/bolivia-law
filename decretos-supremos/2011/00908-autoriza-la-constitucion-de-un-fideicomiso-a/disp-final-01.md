@@ -1,0 +1,4 @@
+# Artículo final único
+Artículo final Único.-
+I. En el marco de lo dispuesto por el Parágrafo V del Artículo 2 del Decreto Supremo Nº 0601, de 18 de agosto de 2010, el Ministerio de Desarrollo Rural y Tierras, como parte de las gestiones pertinentes para la recuperación de la cartera colocada por el Fideicomiso del Programa de Repoblamiento Ganadero Bovino - PGRB, constituido mediante Decreto Supremo Nº 29231, de 17 de agosto de 2007, incorporará dicha cartera al Patrimonio Autónomo del Fideicomiso para Poblamiento y Repoblamiento Ganadero para su recuperación y posterior utilización de acuerdo al mandato establecido en el Contrato de Fideicomiso y sus Reglamentos.
+II. Las condiciones de recuperación de esta cartera, incluyen la posibilidad de efectuar operaciones de reprogramación de deuda en el marco de lo establecido en el Contrato de Fideicomiso y sus Reglamentos.
