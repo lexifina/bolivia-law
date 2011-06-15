@@ -1,0 +1,11 @@
+# Estructura
+Título I: Disposiciones generales  [Artículo 1]
+  Capítulo I: objeto, alcance y definiciones  [Artículo 1]
+  Capítulo II: condiciones generales en la aplicaciÓn de las sanciones  [Artículo 3]
+Título II: infracciones y sanciones  [Artículo 9]
+  Capítulo I: infracciones administrativas  [Artículo 9]
+  Capítulo II: sanciones administrativas para las entidades financieras  [Artículo 10]
+  Capítulo III: sanciones administrativas para entidades del mercado de valores  [Artículo 15]
+  Capítulo IV: sanciones administrativas para entidades del mercado de seguros  [Artículo 16]
+Título III: proceso administrativo  [Artículo 22]
+  Capítulo ÚNICO: proceso administrativo sancionatorio  [Artículo 22]
