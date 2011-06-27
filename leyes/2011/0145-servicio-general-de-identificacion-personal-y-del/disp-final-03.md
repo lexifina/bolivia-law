@@ -1,0 +1,2 @@
+# Artículo final 3
+Artículo final 3°.- Autorizar al Órgano Electoral del Estado Plurinacional, la entrega en calidad de comodato al Servicio General de Identificación Personal - SEGIP y al Servicio General de Licencias para Conducir - SEGELIC, los equipos informáticos de registro biométrico, por el lapso de ocho (8) años, que no estuvieran siendo utilizados por el Órgano referido, y por consiguiente no afecten las operaciones técnico administrativas y de registro del mismo.

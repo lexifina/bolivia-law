@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se derogan los incisos n) y o) del Artículo 7, el Artículo 27 y los incisos h) y g) del Artículo 117 de la Ley Nº 734 de 8 de abril de 1985, Ley Orgánica de la Policía Nacional y los artículos 109, 110, 111, 112, 113, 114, 116, 117 y 119 del Código de Tránsito y el inc. e) del Artículo 25 del Decreto Supremo Nº 24423. Quedan derogadas y abrogadas todas las disposiciones contrarias a la presente Ley.

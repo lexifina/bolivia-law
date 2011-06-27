@@ -1,0 +1,10 @@
+# Estructura
+Título I: Capítulo primero disposición general  [Artículo 1]
+  Capítulo Segundo: Servicio general de identificación personal - SEGIP  [Artículo 2]
+  Capítulo Tercero: Cédula de identidad  [Artículo 17]
+Título II  [Artículo 21]
+  Capítulo Primero: Servicio General de Licencias para Conducir - SEGELIC  [Artículo 21]
+Título III: Disposiciones adicionales  [Artículo adicional 1]
+  Disposiciones transitorias  [Artículo transitorio 1]
+  Disposiciones finales  [Artículo final 1]
+  Disposiciones derogatorias y abrogatorias  [Artículo único]

@@ -1,0 +1,2 @@
+# Artículo final 1
+Artículo final 1°.- Los funcionarios de la Policía Boliviana serán sujetos de responsabilidad ejecutiva, administrativa, civil y penal que corresponda de acuerdo a la normativa legal vigente, en caso de obstaculizar, ocultar, impedir, sustraer, dañar, alterar o destruir los archivos, valores fiscales, información y documentación relativa a la otorgación de cédulas de identidad y de licencias para conducir vehículos.
