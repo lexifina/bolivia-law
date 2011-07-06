@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de Planificación del Desarrollo, y de Economía y Finanzas Públicas, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los seis días del mes de julio del año dos mil once.
+Fdo. EVO MORALES AYMA, Carlos Gustavo Romero Bonifaz, Sacha Sergio Llorentty Soliz MINISTRO DE GOBIERNO E INTERINO DE RELACIONES EXTERIORES, María Cecilia Chacón Rendón, Elba Viviana Caro Hinojosa, Luís Alberto Arce Catacora, José Luís Gutiérrez Pérez, Ana Teresa Morales Olivera, Walter Juvenal Delgadillo Terceros, José Antonio Pimentel Castillo, Nilda Copa Condori, Daniel Santalla Torrez, Nila Heredia Miranda, Julieta Mabel Monje Villa, Roberto Iván Aguilar Gómez, Nemesia Achacollo Tola, Claudia Stacy Peña Claros, Nardy Suxo Iturry, Elizabeth Cristina Salguero Carrillo, Iván Jorge Canelas Alurralde.
