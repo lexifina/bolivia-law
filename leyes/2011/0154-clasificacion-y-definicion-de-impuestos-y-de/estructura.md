@@ -1,0 +1,13 @@
+# Estructura
+Título I: Clasificación y definición de impuestos de dominio nacional, departamental y municipal  [Artículo 1]
+  Capítulo Primero: Disposiciones generales  [Artículo 1]
+  Capítulo Segundo: Clasificación de impuestos  [Artículo 5]
+    Sección I: Impuestos de dominio nacional  [Artículo 6]
+    Sección II: Impuestos de dominio departamental  [Artículo 7]
+    Sección III: Impuestos de dominio municipal  [Artículo 8]
+Título II: Regulación para la creación y/o modificación de impuestos de dominio exclusivo de los gobiernos autónomos  [Artículo 9]
+  Capítulo Primero: Objeto y principios aplicables  [Artículo 9]
+  Capítulo Segundo: Condiciones y limitantes  [Artículo 11]
+  Capítulo Tercero: Procedimiento para la creación de impuestos  [Artículo 18]
+  Capítulo Cuarto: Sistema nacional de información tributaria  [Artículo 25]
+    Disposiciones transitorias  [Artículo transitorio 1]

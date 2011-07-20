@@ -1,0 +1,2 @@
+# Artículo transitorio 3
+Artículo transitorio 3°.- Se mantiene la vigencia del Impuesto a la Propiedad de Bienes Inmuebles (IPBI), Impuesto a la Propiedad de Vehículos Automotores (IPVA), el Impuesto Municipal a las Transferencias (IMT) y el Impuesto al Consumo Específico (ICE) para efectos de gravar la chicha de maíz, establecidos por ley vigente, hasta que los gobiernos autónomos municipales establezcan sus propios impuestos a la propiedad y transferencia de bienes inmuebles y vehículos automotores, y al consumo específico de la chicha de maíz, con arreglo a esta Ley.
