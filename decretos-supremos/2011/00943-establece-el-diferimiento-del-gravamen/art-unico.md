@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se establece el diferimiento del Gravamen Arancelario - GA por un plazo de cinco (5) años a las mercancías identificadas en las subpartidas arancelarias que, en Anexo adjunto, forma parte del presente Decreto Supremo, en cumplimiento al Parágrafo I de la Disposición Transitoria Tercera de la Ley Nº 144, de 26 de junio de 2011, Ley de la Revolución Productiva Comunitaria Agropecuaria.
