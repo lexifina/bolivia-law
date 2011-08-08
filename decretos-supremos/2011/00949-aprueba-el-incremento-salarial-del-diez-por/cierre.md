@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Minería y Metalurgia, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en la ciudad de Sucre, a los cinco días del mes de agosto del año dos mil once.
+Fdo. EVO MORALES AYMA, David Choquehuanca Céspedes, Carlos Gustavo Romero Bonifaz, Sacha Sergio Llorentty Soliz, María Cecilia Chacón Rendón, Elba Viviana Caro Hinojosa, José Luís Gutiérrez Pérez, Ana Teresa Morales Olivera MINISTRA DE DES. PRODUCTIVO Y ECONOMIA PLURAL E INTERINA DE ECONOMIA Y FZAS. PUBLICAS, Walter Juvenal Delgadillo Terceros, José Antonio Pimentel Castillo, Nilda Copa Condori, Daniel Santalla Torrez, Nila Heredia Miranda, Julieta Mabel Monje Villa, Roberto Iván Aguilar Gómez, Nemesia Achacollo Tola, Claudia Stacy Peña Claros, Nardy Suxo Iturry, Elizabeth Cristina Salguero Carrillo, Iván Jorge Canelas Alurralde.
