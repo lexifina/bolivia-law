@@ -1,0 +1,2 @@
+# Artículo final 3
+Artículo final 3°.- Se aprueba la enajenación a título de permuta, según el valor establecido en la estructura de costos, de las Manzanas 25, 26, 47, 48, 49, 50 y 51 de la Urbanización “El Balsal” de propiedad de la Unidad de Titulación del Fondo Nacional de Vivienda Social (ex FONVIS en Liquidación), con terrenos del Gobierno Autónomo Municipal de Guayaramerín en la Provincia Vaca Diez del Departamento del Beni, previo acuerdo suscrito con dicho ente municipal.
