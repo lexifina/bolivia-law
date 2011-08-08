@@ -1,0 +1,2 @@
+# Artículo transitorio 9
+Artículo transitorio 9°.- La Autoridad de Fiscalización y Control Social de Telecomunicaciones y Transportes – ATT se denominará en adelante Autoridad de Regulación y Fiscalización de Telecomunicaciones y Transportes – ATT y asumirá las atribuciones, competencias, derechos y obligaciones en materia de telecomunicaciones y tecnologías de la información y comunicación, transportes y del servicio postal, bajo tuición del Ministerio de Obras Públicas, Servicios y Vivienda.

@@ -1,0 +1,2 @@
+# Artículo transitorio 10
+Artículo transitorio 10°.- De forma transitoria hasta que se apruebe el reglamento a la presente Ley, los operadores del servicio local de telefonía fija, quedan autorizados a cobrar optativamente a sus usuarias y usuarios, el valor equivalente a su unidad de medida, un pulso o un minuto, de una llamada local para las llamadas que se originen hacia las redes de servicio móvil, larga distancia y de cobro revertido.
