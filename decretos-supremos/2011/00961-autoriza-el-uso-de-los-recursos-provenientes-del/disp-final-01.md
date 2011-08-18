@@ -1,0 +1,2 @@
+# Artículo final 1
+Artículo final 1°.- En caso de que los recursos presupuestarios del IDH disminuyan por efecto del precio internacional de los hidrocarburos, las becas, infraestructura y equipamiento en favor de los estudiantes de la comunidad universitaria deben ser asumidas en su integridad por cada Universidad Pública, sin comprometer recursos adicionales del Tesoro General de la Nación - TGN.
