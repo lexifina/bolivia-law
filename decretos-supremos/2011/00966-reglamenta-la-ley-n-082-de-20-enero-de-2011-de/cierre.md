@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Economía y Finanzas Públicas, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los vienticuatro días del mes de agosto del año dos mil once.
+Fdo. EVO MORALES AYMA, Carlos Romero Bonifaz MINISTRO DE LA PRESIDENCIA E INTERINO DE RELACIONES EXTERIORES, Sacha Sergio Llorentty Soliz MINISTRO DE GOBIERNO E INTERINO DE TRANSPARENCIA INST. Y LUCHA CONTRA LA CORRUPCIÓN, María Cecilia Chacón Rendón, Elba Viviana Caro Hinojosa, Luís Alberto Arce Catacora, José Luís Gutiérrez Pérez, Ana Teresa Morales Olivera, Walter Juvenal Delgadillo Terceros, José Antonio Pimentel Castillo, Nilda Copa Condori, Daniel Santalla Torrez, Nila Heredia Miranda, Julieta Mabel Monje Villa, Roberto Iván Aguilar Gómez, Nemesia Achacollo Tola, Claudia Stacy Peña Claros, Elizabeth Cristina Salguero Carrillo, Iván Jorge Canelas Alurralde.
