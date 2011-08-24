@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Articulo 158, parágrafo I, atribución 14ª de la Constitución Política del Estado, se ratifica el “Acuerdo de Comercio entre los Pueblos y Complementariedad Económica y Productiva, entre el Gobierno de la Republica Bolivariana de Venezuela y el Estado Plurinacional de Bolivia”, suscrito en la ciudad de Cochabamba, en fecha 31 de marzo de 2011.
