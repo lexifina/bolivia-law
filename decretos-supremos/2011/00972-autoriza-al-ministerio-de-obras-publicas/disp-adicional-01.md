@@ -1,0 +1,2 @@
+# Artículo adicional 1
+Artículo adicional 1°.- El Gobierno Autónomo Departamental de Cochabamba y el Gobierno Autónomo Municipal de Quillacollo, en el marco de sus competencias, son responsables de llevar adelante las acciones técnico - administrativas y legales necesarias para asegurar la disponibilidad de los predios destinados a la construcción del Polideportivo Olímpico de la ciudad de Quillacollo.
