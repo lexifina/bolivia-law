@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Hidrocarburos y Energía, queda encargado de la ejecución y cumplimiento del Presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los siete días del mes de septiembre del año dos mil once.
+Fdo. EVO MORALES AYMA, David Choquehuanca Céspedes, Carlos Romero Bonifaz, Sacha Sergio Llorentty Soliz, María Cecilia Chacón Rendón, Elba Viviana Caro Hinojosa, Luís Alberto Arce Catacora, José Luís Gutiérrez Pérez, Ana Teresa Morales Olivera, Walter Juvenal Delgadillo Terceros, José Antonio Pimentel Castillo, Nilda Copa Condori, Daniel Santalla Torrez, Nila Heredia Miranda, Julieta Mabel Monje Villa, Roberto Iván Aguilar Gómez, Nemesia Achacollo Tola, Claudia Stacy Peña Claros, Nardy Suxo Iturry, Elizabeth Cristina Salguero Carrillo, Iván Jorge Canelas Alurralde.
