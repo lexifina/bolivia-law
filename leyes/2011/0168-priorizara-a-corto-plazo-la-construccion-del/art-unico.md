@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El Órgano del Nivel central del Estado, a través de acuerdos intergubernativos con los Gobiernos Autónomos competentes priorizará a corto plazo la construcción del camino carretero tramo Cazón, Collpa Uno, Crucero Grande del Municipio de Santiago de Cotagaita del Departamento de Potosí y Achuma del Municipio de Camataqui (Villa Abecia) del Departamento de Chuquisaca, respectivamente.
