@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Viceministerio de Inversión Pública y Financiamiento Externo dependiente del Ministerio de Planificación del Desarrollo, la elaboración de Convenios Subsidiarios de Donación que establezcan las obligaciones y condiciones bajo las cuales se transfieren los recursos de donación.
+II. Se encomienda al Viceministerio de Inversión Pública y Financiamiento Externo dependiente del Ministerio de Planificación del Desarrollo, la gestión de la suscripción de los Convenios Subsidiarios de Donación, ante el Ministerio de Planificación del Desarrollo y las entidades ejecutoras de los proyectos y programas.
+III. El Viceministerio de Inversión Pública y Financiamiento Externo dependiente del Ministerio de Planificación del Desarrollo, remitirá una copia del Convenio Subsidiario de Donación al Ministerio de Economía y Finanzas Públicas, acompañado de una copia del Convenio Específico de Financiamiento que lo originó, a fin de dar cumplimiento al inciso n) del Artículo 56 del Decreto Supremo N° 29894, de 7 de febrero de 2009, Organización del Órgano Ejecutivo. Disposiciones adicionales

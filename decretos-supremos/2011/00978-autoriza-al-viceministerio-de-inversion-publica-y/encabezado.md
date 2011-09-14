@@ -1,0 +1,13 @@
+# Encabezado
+DECRETO SUPREMO N° 0978
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Artículo 5 del Decreto Supremo N° 26516, de 21 de febrero de 2002, establece que el Ministerio de Hacienda, actual Ministerio de Economía y Finanzas Públicas, suscribirá Convenios Subsidiarios con las entidades ejecutoras beneficiarias, estableciendo obligaciones y condiciones bajo las cuales se transfieren los recursos de donación y/o crédito al beneficiario.
+- Que el inciso f) del Artículo 46 del Decreto Supremo N° 29894, de 7 de febrero de 2009, Organización del Órgano Ejecutivo, establece como una de las atribuciones de la Ministra(o) de Planificación del Desarrollo ejercer las facultades del órgano rector de los Sistemas de Planificación Integral Estatal y del Sistema Estatal de Inversión y Financiamiento para el Desarrollo.
+- Que el inciso n) del Artículo 56 del Decreto Supremo N° 29894, establece como una de las atribuciones del Ministerio de Economía y Finanzas Públicas a traves del Viceministerio del Tesoro y Crédito Público, la de administrar, asignar y controlar los ingresos y los recursos fiscales para programar la ejecución del Presupuesto General del Estado.
+- Que el Decreto Supremo N° 29308, de 10 de octubre de 2007, tiene por objeto establecer las normas y procedimientos que deben observar el órgano rector de los Sistemas de Inversión Pública y Financiamiento, y toda entidad ejecutora o beneficiaria de recursos externos de donación provenientes de organismos financieros multilaterales, agencias de cooperación, gobiernos y organizaciones no gubernamentales - ONG’s, en los procesos de gestión, negociación, contratación, registro, ejecución y control de las donaciones.
+- Que el Artículo 3 del Decreto Supremo N° 29308, define al Convenio Subsidiario como el instrumento legal por el cual se regula la transferencia de la donación o aporte a la entidad ejecutora. Asimismo, el Parágrafo III del Artículo 6 de la citada norma, dispone que los Convenios Subsidiarios serán suscritos por el Ministerio de Planificación del Desarrollo, el Ministerio de Hacienda, actual Ministerio de Economía y Finanzas Públicas y la Máxima Autoridad Ejecutiva de la entidad ejecutora.
+- Que en el marco de la Cooperación Internacional el Estado Plurinacional de Bolivia recibe periódicamente contribuciones no reembolsables de gobiernos, agencias de cooperación y organismos financieros multilaterales, siendo necesario otorgar el instrumento jurídico correspondiente para autorizar al Viceministerio de Inversión Pública y Financiamiento Externo dependiente del Ministerio de Planificación del Desarrollo la elaboración de Convenios Subsidiarios de Donación.
+EN CONSEJO DE MINISTROS,
+DECRETA:
