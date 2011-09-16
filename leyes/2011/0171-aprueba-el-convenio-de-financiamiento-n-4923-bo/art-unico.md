@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en la atribución 10ª, parágrafo I del Artículo 158 de la Constitución Política del Estado, apruébase el Convenio de Financiamiento N° 4923 - BO suscrito entre el Estado Plurinacional de Bolivia y la Asociación Internacional de Fomento - AIF del Banco Mundial en fecha 17 de mayo de 2011, por la suma de DEGs69.650.000 (SESENTA Y NUEVE MILLONES SEISCIENTOS CINCUENTA mil 00/100 DERECHOS ESPECIALES DE GIRO), equivalentes a $us109.500.000 (CIENTO NUEVE MILLONES QUINIENTOS mil 00/100 DÓLARES ESTADOUNIDENSES), destinados a apoyar el financiamiento del Proyecto Carreteras Nacionales e Infraestructura Aeroportuaria.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas a través del Tesoro General de la Nación, asumir el repago de las obligaciones que sean contraídas en la ejecución del Convenio de Financiamiento aprobado por la presente Ley.
