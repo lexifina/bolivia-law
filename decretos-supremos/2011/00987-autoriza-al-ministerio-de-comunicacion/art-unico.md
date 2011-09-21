@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Comunicación incrementar la subpartida 25230 “Auditorías Externas” en Bs200.000.- (DOSCIENTOS mil 00/100 BOLIVIANOS), financiados con fuente 11 “TGN - Otros Ingresos” a través de un traspaso intrainstitucional afectando la subpartida 26990 “Otros”, para la realización de la auditoria externa a los registros contables y financieros correspondientes a la “Implementación y Consolidación del Sistema Nacional de Radios en los Pueblos Originarios de Bolivia”.
