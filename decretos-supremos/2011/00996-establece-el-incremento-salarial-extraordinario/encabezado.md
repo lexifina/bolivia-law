@@ -1,0 +1,13 @@
+# Encabezado
+DECRETO SUPREMO N° 0996
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Parágrafo II del Artículo 49 de la Constitución Política del Estado, dispone que la Ley regulará las relaciones laborales relativas a contratos y convenios colectivos; salarios mínimos generales, sectoriales e incrementos salariales; reincorporación; descansos remunerados y feriados; cómputo de antigüedad, jornada laboral, horas extra, recargo nocturno, dominicales, bonos y otros derechos sociales.
+- Que el Artículo 26 de la Ley N° 062, de 28 de noviembre de 2010, del Presupuesto General del Estado - Gestión 2011, establece que el incremento salarial que disponga el Órgano Ejecutivo, sumado al sueldo básico de los servidores públicos, no debe ser igual ni superior a la remuneración básica mensual percibida por el Presidente del Estado Plurinacional, debiéndose establecer acciones administrativas y normativas necesarias que permitan cumplir lo mencionado.
+- Que el Artículo 30 de la Ley N° 2042, de 21 de diciembre de 1999, de Administración Presupuestaria, dispone que una vez aprobado por Decreto Supremo el incremento salarial para el Sector Público, se autoriza al Ministerio de Hacienda, actual Ministerio de Economía y Finanzas Públicas, realizar las modificaciones presupuestarias de traspasos de todos los grupos de gasto al grupo 10000 “Servicios Personales”, incorporar en el presupuesto y realizar su ejecución presupuestaria, sin contravenir el Artículo 6 de la referida Ley.
+- Que el Decreto Supremo Nº 0809, de 2 de marzo de 2011, establece el Incremento Salarial para la gestión 2011, a favor de los Profesionales y Trabajadores en Salud; y Personal Docente y Administrativo del Magisterio Fiscal, entre otros sectores.
+- Que en el marco del convenio Central Obrera Boliviana y Gobierno de fecha 16 y 17 de abril de la gestión en curso, se decidió otorgar un incremento del uno por ciento (1%) adicional al diez por ciento (10%) aprobado por el Decreto Supremo Nº 0809, con retroactividad al 1 de enero de la presente gestión, a favor de los Profesionales y Trabajadores en Salud y Personal Docente y Administrativo del Magisterio Fiscal, con recursos del Tesoro General de la Nación - TGN.
+- Que es prioridad la atención de la salud y educación, para lo cual es necesario preservar y mejorar los ingresos de los trabajadores del sector salud y del magisterio fiscal, a través de un incremento salarial conforme al convenio suscrito, dentro de las condiciones de austeridad y posibilidades de financiamiento del TGN.
+EN CONSEJO DE MINISTROS,
+DECRETA:
