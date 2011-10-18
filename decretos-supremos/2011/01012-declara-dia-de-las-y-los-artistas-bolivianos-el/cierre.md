@@ -1,0 +1,4 @@
+# Cierre
+La señora Ministra de Estado en el Despacho de Culturas, queda encargada de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en la ciudad de La Paz, a los dieciocho días del mes de octubre del año dos mil once.
+Fdo. EVO MORALES AYMA, David Choquehuanca Céspedes, Carlos Romero Bonifaz, Wilfredo Franz David Chávez Serrano, Rubén Aldo Saavedra Soto, Elba Viviana Caro Hinojosa, Luís Alberto Arce Catacora, José Luís Gutiérrez Pérez, Ana Teresa Morales Olivera, Walter Juvenal Delgadillo Terceros, José Antonio Pimentel Castillo, Nilda Copa Condori, Daniel Santalla Torrez, Nila Heredia Miranda, Julieta Mabel Monje Villa, Roberto Iván Aguilar Gómez MINISTRO DE EDUCACIÓN E INTERINO DE CULTURAS, Nemesia Achacollo Tola, Claudia Stacy Peña Claros, Nardy Suxo Iturry, Iván Jorge Canelas Alurralde.
