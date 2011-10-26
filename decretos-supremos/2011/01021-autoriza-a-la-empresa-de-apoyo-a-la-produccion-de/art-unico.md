@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Empresa de Apoyo a la Producción de Alimentos - EMAPA incrementar la subpartida 25230 “Auditorías Externas” en Bs400.000.- (CUATROCIENTOS mil 00/100 BOLIVIANOS), financiados con fuente 20 “Recursos Específicos” a través de un traspaso intrainstitucional afectando la subpartida 34110 “Combustibles, Lubricantes y Derivados para Consumo”, para la realización de la Auditoría Externa a los Estados Financieros de la gestión 2010.
