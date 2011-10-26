@@ -1,0 +1,4 @@
+# Artículo final 2
+Artículo final 2°.- A los efectos del inciso b) del Parágrafo II del Artículo 72 del Decreto Supremo Nº 0181, de 28 de junio de 2009, Normas Básicas del Sistema de Administración de Bienes y Servicios, y por el plazo de tres (3) años computables desde la publicación del presente Decreto Supremo, se establece que:
+1. La experiencia de la EBC podrá evaluarse en base a la experiencia de los profesionales propuestos;
+2. Las garantías que suscriba la EBC por anticipos que reciba para la ejecución de obras y otros avales de carácter financiero requeridos para el cumplimiento de condiciones de contratación, contarán con el respaldo del TGN hasta un porcentaje equivalente al treinta por ciento (30%) del valor de la obra contratada. El Ministerio de Obras Públicas, Servicios y Vivienda comunicará al Ministerio de Economía y Finanzas Públicas los montos correspondientes para su respectiva previsión.
