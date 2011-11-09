@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Desarrollo Rural y Tierras incrementar la subpartida 25230 “Auditorías Externas” en Bs28.741.- (VEINTIOCHO mil novecientos CUARENTA Y UN 00/100 BOLIVIANOS) mediante un traspaso presupuestario interinstitucional del Tesoro General de la Nación - TGN a favor del Proyecto “Apoyo a la Producción de Forraje en los Departamentos de La Paz, Oruro y Beni”, para la realización de una Auditoría Externa.
