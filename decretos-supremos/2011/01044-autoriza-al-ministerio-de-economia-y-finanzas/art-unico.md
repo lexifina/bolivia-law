@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministerio de Economía y Finanzas Públicas a realizar aportes adicionales al capital de la Empresa Nacional de Electricidad - ENDE por el monto de Bs130’655.000.- (CIENTO TREINTA MILLONES SEISCIENTOS CINCUENTA Y CINCO mil 00/100 BOLIVIANOS), con recursos provenientes del Tesoro General de la Nación - TGN.
+II. Del monto indicado en el Parágrafo anterior, se autoriza al Ministerio de Economía y Finanzas Públicas incorporar Bs37’280.601.- (TREINTA Y siete MILLONES DOSCIENTOS OCHENTA mil SEISCIENTOS ÚN 00/100 BOLIVIANOS) al presupuesto de gastos de funcionamiento de la gestión 2011 de ENDE, como reposición del presupuesto que fue utilizado por ENDE para el pago de la compensación por las acciones nacionalizadas en la Empresa CORANI S. A.
+III. Del monto repuesto al presupuesto de gastos de funcionamiento de la gestión 2011 de ENDE señalado en el Parágrafo anterior, Bs15’291.451.- (QUINCE MILLONES DOSCIENTOS NOVENTA Y UN mil CUATROCIENTOS CINCUENTA Y ÚN 00/100 BOLIVIANOS) se destinan a incrementar la partida 25210 “Consultorías por Producto”.
