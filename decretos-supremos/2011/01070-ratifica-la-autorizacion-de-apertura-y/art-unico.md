@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- Se ratifica la autorización de apertura y funcionamiento legal de la UNIVERSIDAD TECNOLÓGICA PRIVADA DE SANTA CRUZ S. A., con sede en la ciudad de Santa Cruz, conforme a la Resolución Secretarial Nº 350, de 13 de abril de 1995, emitida por la entonces Secretaria Nacional de Educación del Ministerio de Desarrollo Humano y Resolución Ministerial N° 602/04, de 29 de noviembre de 2004, emitida por el Ministerio de Educación.
+I. La UNIVERSIDAD TECNOLÓGICA PRIVADA DE SANTA CRUZ S. A., deberá sujetarse a lo establecido en la Ley Nº 070, de 20 de diciembre de 2010, de la Educación “Avelino Siñani - Elizardo Pérez” y demás normativa vigente.
