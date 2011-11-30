@@ -1,0 +1,2 @@
+# Artículo transitorio único
+Artículo transitorio Único.- La adecuación del Contrato de Fideicomiso y del Reglamento del Fideicomiso al presente Decreto Supremo, será realizada por los Ministerios de Economía y Finanzas Públicas y de Desarrollo Productivo y Economía Plural en coordinación con el Banco de Desarrollo Productivo S. A. M.- BDP S. A. M., Banco de Segundo Piso, en su condición de Fiduciario del Fideicomiso, en un plazo de quince (15) días calendario computable a partir de la fecha de su publicación.
