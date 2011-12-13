@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se establece el incremento salarial extraordinario del uno por ciento (1%), adicional al diez por ciento (10%) aprobado por el Decreto Supremo Nº 0809, de 2 de marzo de 2011, con retroactividad al 1 de enero de la presente gestión, a favor de los Profesionales y Trabajadores de las Cajas de Salud y Entidades de la Seguridad Social del Sector Salud, comprendidas en el Presupuesto General del Estado - Gestión 2011, cuyas remuneraciones se financien con recursos específicos, sujeto a disponibilidad y previo estudio de sostenibilidad presentado por las entidades beneficiarias.
+II. El incremento salarial 2011, para los sectores mencionados en el Parágrafo I del presente Decreto Supremo, debe aplicarse a las remuneraciones básicas aprobadas en la Gestión 2010.
