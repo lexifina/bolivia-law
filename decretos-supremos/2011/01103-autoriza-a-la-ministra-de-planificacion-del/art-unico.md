@@ -1,0 +1,6 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza a la Ministra de Planificación del Desarrollo, a suscribir con The Export Import Bank of China - EXIMBANK, en nombre y representación del Estado Plurinacional de Bolivia, el Convenio de Préstamo por un monto de Yuanes 716’427.053,03 (SETECIENTOS DIECISÉIS MILLONES CUATROCIENTOS VEINTISIETE mil CINCUENTA Y TRES 03/100 YUANES), equivalentes a $us108’729.121,28 (CIENTO OCHO MILLONES novecientos veinte y nueve mil CIENTO VEINTIÚN 28/100 DÓLARES ESTADOUNIDENSES), destinados a financiar el Proyecto de Adquisición de seis (6) Helicópteros Harbin H-425.
+II. Suscrito el Convenio de Préstamo, deberá ser remitido a consideración y aprobación de la Asamblea Legislativa Plurinacional, en cumplimiento al numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado.
+III. Se autoriza al Ministerio de Economía y Finanzas Públicas, la suscripción del respectivo Convenio Subsidiario con el Ministerio de Defensa en su calidad de Entidad Ejecutora, para la transferencia de recursos externos y ejecución del Convenio de Préstamo, a solicitud del Ministerio de Planificación del Desarrollo, a través del Viceministerio de Inversión Pública y Financiamiento Externo.
+IV. Se autoriza al Tesoro General de la Nación - TGN, a efectuar el repago de la deuda del Convenio de Préstamo.
