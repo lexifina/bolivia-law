@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con lo previsto en el artículo 158, parágrafo I, atribución 14ª de la Constitución Política del Estado Plurinacional, se ratifica el “Memorando de Entendimiento sobre el Plan de Trabajo de Factibilidad de un Proyecto Productivo Conjunto en el Sector Cemento en el Marco de la Gran Nacional de Manufactura, Ciencia y Tecnología entre el Gobierno de la República Bolivariana de Venezuela y el Gobierno del Estado Plurinacional de Bolivia”, suscrito en la ciudad de Cochabamba, el 31 de marzo de 2011.
