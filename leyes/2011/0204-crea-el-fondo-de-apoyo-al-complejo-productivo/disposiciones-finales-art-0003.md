@@ -1,0 +1,2 @@
+# Disposiciones finales, Artículo 3
+Artículo 3°.- El Ministerio de Desarrollo Productivo y Economía Plural y el Ministerio de Desarrollo Rural y Tierras, aprobarán anualmente durante el mes de mayo, una banda de precios a pagarse al productor de leche cruda y una banda de precios al consumidor final de productos lácteos seleccionados. Semestralmente se revisará la banda de precios al consumidor final.
