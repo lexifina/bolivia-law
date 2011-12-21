@@ -1,0 +1,2 @@
+# Artículo transitorio 1
+Artículo transitorio 1°.- El Ministerio de Salud y Deportes, en un plazo no mayor a ciento ochenta (180) días calendario a partir de la publicación del presente Decreto Supremo, deberá actualizar los manuales y protocolos correspondientes para la adecuada práctica de la procuración, ablación, preservación, almacenamiento, transporte y trasplante de órganos, células y tejidos humanos.

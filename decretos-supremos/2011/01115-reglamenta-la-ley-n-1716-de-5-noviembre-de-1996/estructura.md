@@ -1,0 +1,13 @@
+# Estructura
+Capítulo I: Disposiciones generales  [Artículo 1]
+Capítulo II: Definiciones  [Artículo 6]
+Capítulo III: Donaciones  [Artículo 7]
+  Sección I: Donantes vivos  [Artículo 7]
+  Sección II: Donantes cadavéricos  [Artículo 10]
+  Sección III: Órganos, células y tejidos a ser donados  [Artículo 19]
+Capítulo IV: Receptores de trasplante de órganos, tejidos y células  [Artículo 20]
+Capítulo V: Comisiones y coordinadores de trasplantes  [Artículo 23]
+Capítulo VI: Convenios internacionales  [Artículo 29]
+Capítulo VII: Costos  [Artículo 30]
+Capítulo VIII: Supervisión, inspecciÓn y fiscalizaciÓn  [Artículo 31]
+  Disposiciones abrogatorias y derogatorias  [Artículo abrogatorio único]
