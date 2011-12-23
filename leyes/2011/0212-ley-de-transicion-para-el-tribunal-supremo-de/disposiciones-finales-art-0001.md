@@ -1,0 +1,2 @@
+# disposiciones finales, Artículo 1
+Artículo 1°.- (Auditorías) El Tribunal Supremo de Justicia a través de la Dirección Administrativa y Financiera, previa solicitud y autorización de la Contraloría General del Estado, contratará los servicios de una firma de auditoría externa, para la realización de auditorías especiales y de cierre institucional. En el caso de establecerse responsabilidades, las máximas autoridades deberán iniciar los procesos correspondientes.
