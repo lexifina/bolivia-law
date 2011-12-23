@@ -1,0 +1,2 @@
+# Anexo 2, Artículo 1
+Artículo 1°.- De forma transitoria y hasta la designación de Directores de la Gestora Pública de la Seguridad Social de Largo Plazo según lo establecido en Ley Nº 065 de 10 de diciembre de 2010, las atribuciones del Directorio de la Gestora Pública de la Seguridad Social de Largo Plazo serán asumidas por el Ministerio de Economía y Finanzas Públicas (MEFP), quien tendrá también las atribuciones de constitución de la Gestora Pública de la Seguridad Social de Largo Plazo definidas en reglamento.

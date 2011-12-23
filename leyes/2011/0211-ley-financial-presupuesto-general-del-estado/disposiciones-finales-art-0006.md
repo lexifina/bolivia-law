@@ -1,0 +1,2 @@
+# Disposiciones finales, Artículo 6
+Artículo 6°.- Se autoriza al Ministerio de Relaciones Exteriores cubrir el costo de pasajes y viáticos de representantes de Organizaciones Sociales de Bolivia debidamente acreditados, sólo y exclusivamente en los casos en que los eventos oficiales sean en materia de Diplomacia de los Pueblos, mismo que deberá ser reglamentado mediante Resolución Bi - Ministerial, emitida por los Ministerios de Relaciones Exteriores, y de Economía y Finanzas Públicas.

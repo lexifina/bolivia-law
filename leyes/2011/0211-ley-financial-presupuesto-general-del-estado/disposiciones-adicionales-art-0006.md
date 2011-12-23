@@ -1,0 +1,4 @@
+# Disposiciones adicionales, Artículo 6
+Artículo 6°.- Se complementa el Artículo 2 de la Ley Nº 3741 de 14 de septiembre de 2007, según la siguiente redacción:
+“I. Los mecanismos de funcionamiento, gestión social y evaluación del Programa Solidario Comunal Departamental - PROSOL, serán establecidos en un Reglamento Operativo, que será aprobado mediante Ley Departamental, a propuesta del Órgano Ejecutivo del Gobierno Autónomo Departamental, consensuado con la Federación Sindical Única de Comunidades Campesinas de Tarija, sus nueve centrales, la Federación Única de Trabajadores Campesinos de la Región Autónoma Gran Chaco, la Federación de Campesinos de Bermejo y las organizaciones matrices de los pueblos indígenas.
+II. Si en el transcurso de cinco (5) días hábiles la Asamblea Departamental no aprobase el referido reglamento, el mismo se dará por aprobado debiendo el Órgano Ejecutivo Departamental, mediante norma legal expresa, establecer su vigencia.”

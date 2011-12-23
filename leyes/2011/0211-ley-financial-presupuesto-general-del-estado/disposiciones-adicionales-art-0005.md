@@ -1,0 +1,4 @@
+# Disposiciones adicionales, Artículo 5
+Artículo 5°.- Se incorpora como Capítulo VI del Título III de la Ley Nº 843 (Texto Ordenado vigente), el siguiente Artículo:
+“CAPITULO VI - ALICUOTA ADICIONAL A LAS UTILIDADES DE LA ACTIVIDAD DE INTERMEDIACIÓN FINANCIERA
+Artículo 51º ter. Las utilidades de entidades financieras bancarias y no bancarias reguladas por la Autoridad de Supervisión del Sistema Financiero, exceptuando los bancos de segundo piso, que excedan el 13% (trece por ciento) del coeficiente de rentabilidad respecto del patrimonio neto, a partir de la gestión 2012, estarán gravadas con una alícuota adicional del Impuesto sobre las Utilidades de las Empresas, del 12.5% (doce punto cinco por ciento), la cual no será computable como un pago a cuenta del Impuesto a las Transacciones. El procedimiento de aplicación de la presente disposición se reglamentará mediante Decreto Supremo.”

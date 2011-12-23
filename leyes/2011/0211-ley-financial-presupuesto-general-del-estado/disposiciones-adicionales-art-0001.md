@@ -1,0 +1,2 @@
+# Disposiciones adicionales, Artículo 1
+Artículo 1°.- Se incorpora como segundo párrafo del Artículo 29 de la Ley Nº 060, de 25 de noviembre de 2010, de Juegos de Lotería y de Azar, el siguiente texto: “La Autoridad de Fiscalización y Control Social del Juego, en cualquier estado del proceso sancionador, podrá adoptar las siguientes medidas preventivas: clausura, intervención o comiso preventivo”.

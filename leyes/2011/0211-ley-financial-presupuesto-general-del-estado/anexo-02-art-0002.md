@@ -1,0 +1,2 @@
+# Anexo 2, Artículo 2
+Artículo 2°.- Se autoriza al Órgano Ejecutivo a través del Ministerio de Economía y Finanzas Públicas (MEFP), realizar modificaciones en el presupuesto de funcionamiento de la Universidad Mayor de San Andrés (UMSA) y de la Universidad Pública de El Alto (UPEA), incluye Servicios Personales; con fuente de financiamiento 41 “Transferencias TGN” y organismo financiador 113 “Tesoro General de la Nación - Participación Popular”, emergentes de la distribución de los recursos de Coparticipación Tributaria.

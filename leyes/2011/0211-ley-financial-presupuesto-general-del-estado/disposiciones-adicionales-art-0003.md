@@ -1,0 +1,7 @@
+# Disposiciones adicionales, Artículo 3
+Artículo 3°.- Se modifica el Artículo 192 bis de la Ley Nº 2492 de 2 de agosto de 2003, Código Tributario Boliviano, con el siguiente texto:
+“I. Las mercancías comisadas por ilícito de contrabando serán monetizadas por la administración aduanera, mediante remate o adjudicación a instituciones públicas, dentro del plazo de diez (10) días posteriores a la emisión del acta de intervención. En caso de delito de contrabando, el remate o adjudicación se realizará con comunicación escrita al Fiscal y al Juez Instructor.
+La monetización mediante adjudicación a instituciones públicas, se realizará sobre el valor que se establezca mediante reglamentación.
+La adjudicación a instituciones públicas podrá realizarse a título gratuito cuando las mercancías comisadas cuenten con sentencia ejecutoriada o resolución firme.
+II. Las mercancías que cuenten con sentencia ejecutoriada o resolución firme y que no hayan podido ser dispuestas mediante remate o adjudicación a instituciones públicas, podrán ser destruidas previa evaluación de la administración aduanera, a objeto de no generar mayores gastos al Estado.
+III. Las mercancías que no sean aptas para el consumo serán destruidas inmediatamente por la administración aduanera en presencia de notario de fe pública. En caso de delito de contrabando, la destrucción se realizará con comunicación escrita al Fiscal o Juez Instructor, no siendo necesaria su presencia durante el acto.”
