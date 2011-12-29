@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Relaciones Exteriores, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veinte y nueve días del mes de diciembre del año dos mil once.
+Fdo. EVO MORALES AYMA, David Choquehuanca Céspedes, Carlos Romero Bonifaz, Wilfredo Franz David Chávez Serrano, Rubén Aldo Saavedra Soto, Elba Viviana Caro Hinojosa, Luís Alberto Arce Catacora, José Luís Gutiérrez Pérez, Ana Teresa Morales Olivera, Walter Juvenal Delgadillo Terceros, José Antonio Pimentel Castillo, Nilda Copa Condori, Daniel Santalla Torrez, Nila Heredia Miranda, Julieta Mabel Monje Villa, Roberto Iván Aguilar Gómez, Nemesia Achacollo Tola, Claudia Stacy Peña Claros, Roberto Iván Aguilar Gómez MINISTRO DE EDUCACIÓN E INTERINO DE TRANSPARENCIA INSTITUCIONAL Y LUCHA CONTRA LA CORRUPCIÓN, Elizabeth Cristina Salguero Carrillo, Iván Jorge Canelas Alurralde.
