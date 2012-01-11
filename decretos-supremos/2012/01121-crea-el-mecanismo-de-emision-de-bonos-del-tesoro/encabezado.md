@@ -1,0 +1,15 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el numeral 4 del Artículo 316 de la Constitución Política del Estado, dispone como una de las funciones del Estado el de participar directamente en la economía mediante el incentivo y la producción de bienes y servicios económicos y sociales para promover la equidad económica y social, e impulsar el desarrollo.
+- Que el Decreto Supremo Nº 25513, de 17 de septiembre de 1999, autoriza al Tesoro General de la Nación - TGN, dependiente del Ministerio de Hacienda actual Ministerio de Economía y Finanzas Públicas, emitir Bonos del Tesoro en moneda nacional para cubrir necesidades de financiamiento, y que podrán ser colocados en el mercado financiero, en forma directa y/o a través de los mecanismos de subasta pública.
+- Que el inciso h) del Artículo 56 del Decreto Supremo Nº 29894, de 7 de febrero de 2009, Organización del Órgano Ejecutivo, establece dentro de las atribuciones del Viceministerio del Tesoro y Crédito Público la de efectuar operaciones con títulos valores del Tesoro General de la Nación, por lo que la emisión, colocación y administración de títulos de deuda pública de venta directa es realizada por la instancia que determine el Ministerio de Economía y Finanzas Públicas.
+- Que el Parágrafo II del Artículo 72 del Decreto Supremo Nº 0181, de 28 junio de 2009, Normas Básicas del Sistema de Administración de Bienes y Servicios, establece que las Entidades Públicas podrán efectuar la contratación directa de bienes y servicios provistos por Empresas Públicas, Empresas Públicas Nacionales Estratégicas o Empresas con Participación Estatal Mayoritaria.
+- Que es propósito del Gobierno Nacional establecer una adecuada política de administración financiera y endeudamiento a corto, mediano y largo plazo en el sector público, con el objetivo de alcanzar niveles de eficiencia en el manejo de ingresos y gastos del Estado.
+- Que el TGN requiere recursos para cumplir su programación financiera, según límites de endeudamiento establecidos en el Presupuesto General del Estado, para cada gestión fiscal, aprobado por la Asamblea Legislativa Plurinacional.
+- Que el TGN ha desarrollado un mecanismo de emisión de Bonos del Tesoro de venta directa a personas naturales, denominado Tesoro Directo, que busca dinamizar e innovar el servicio de captaciones mediante la venta de valores públicos al detalle.
+- Que el Tesoro Directo será un mecanismo de distribución de los ingresos nacionales que acercará a los pequeños inversores a los instrumentos emitidos por el TGN, buscando democratizar las ventajas que estos instrumentos tienen en relación a los que ofrece el mercado en términos de rendimiento, plazo y riesgo.
+- Que es necesario emitir un instrumento que otorgue el respaldo normativo a la emisión de los Bonos del Tesoro a través del mecanismo Tesoro Directo, para un adecuado y mayor dinamismo en el funcionamiento del endeudamiento público.
+EN CONSEJO DE MINISTROS,
+DECRETA:
