@@ -1,0 +1,2 @@
+# Artículo final único
+Artículo final Único.- Para el cumplimiento del presente Decreto Supremo, el Ministerio de Hidrocarburos y Energía, como cabeza de los Sectores de Hidrocarburos y Energía, mediante Resolución Ministerial reglamentará los principios, términos y condiciones generales en que la Agencia Nacional de Hidrocarburos - ANH, como ente regulador, otorgará las autorizaciones excepcionales a través de Resoluciones Administrativas motivadas.

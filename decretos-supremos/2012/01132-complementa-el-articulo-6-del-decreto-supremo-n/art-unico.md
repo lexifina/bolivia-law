@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- Se complementa el Artículo 6 del Decreto Supremo Nº 29018, de 31 de enero de 2007, Reglamento de Transporte de Hidrocarburos por Ductos, incorporando la siguiente definición:
+“Autorización Excepcional.- Es la autorización que el Ente Regulador otorga a empresas generadoras de electricidad para la operación de Líneas Laterales, Líneas Ramales y Líneas de Acometida Especial en el marco de los principios, términos y condiciones generales definidas por el Ministerio de Hidrocarburos y Energía. Dicha autorización no otorga a las empresas generadoras de electricidad la calidad de licenciatario.”
