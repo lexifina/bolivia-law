@@ -1,0 +1,5 @@
+# Artículo final 2
+Artículo final 2°.-
+I. La apertura, cierre y movimientos en las cuentas donde el TGN figure como titular, deberá ser autorizado de forma expresa por el Ministerio de Economía y Finanzas Públicas a través del Viceministerio del Tesoro y Crédito Público.
+II. Se autoriza al BCB convertir a partir del 1 de enero de 2012, los saldos adeudados y flujos de pagos del sector público, así como las cuentas relacionadas con el Programa de Alivio HIPC II de Unidades de Fomento de Vivienda - UFV a moneda nacional (Bolivianos) al tipo de cambio del 1 de enero de 2012, conforme acta de conciliación financiera; mismas que son diferentes a la cuenta “Alivio Más Allá del HIPC II”.
+III. El BCB deberá mantener la cuenta “Alivio Más Allá del HIPC II” en Bolivianos con Mantenimiento de Valor respecto a la UFV, con el saldo al 31 de diciembre de 2011, mismo que será acumulable producto del pago de obligaciones por concepto de la deuda pública externa condonada. Todos los costos de indexación a la inflación correspondiente a la mencionada cuenta serán asumidos por el BCB a partir del 1 de enero de 2012.
