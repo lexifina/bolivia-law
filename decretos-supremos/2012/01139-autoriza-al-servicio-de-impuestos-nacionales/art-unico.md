@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Servicio de Impuestos Nacionales incrementar la subpartida 46110 “Consultoría por Producto para Construcciones de Bienes Públicos de Dominio Privado” en Bs396.000.- (TRESCIENTOS NOVENTA Y SEIS mil 00/100 BOLIVIANOS) a través de un traspaso intrainstitucional afectando la partida 99100 “Provisiones para Gastos de Capital” en el mismo monto, con fuente de financiamiento 20 “Recursos Específicos”, para la elaboración del Proyecto “Diseño Final del Edificio Nacional del SIN”.
