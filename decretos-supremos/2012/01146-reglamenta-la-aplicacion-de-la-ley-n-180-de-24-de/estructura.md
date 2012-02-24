@@ -1,0 +1,12 @@
+# Estructura
+Título I: Disposiciones generales  [Artículo 1]
+  Capítulo I: Objeto y condición  [Artículo 1]
+  Capítulo II: Intangibilidad en el TIPNIS  [Artículo 3]
+  Capítulo III: Gestión territorial indígena del territorio y gestión compartida del área protegida  [Artículo 5]
+Título II: Mecanismos de protección, conservación y restauración  [Artículo 7]
+  Capítulo I: Protección  [Artículo 7]
+  Capítulo II: Patrimonio natural y cultural del TIPNIS  [Artículo 9]
+  Capítulo III: Restauración y recuperación del patrimonio natural y cultural  [Artículo 10]
+Título III: Control territorial del TIPNIS  [Artículo 11]
+  Capítulo I: Asentamientos y ocupaciones ilegales  [Artículo 11]
+  Disposiciones abrogatorias y derogatorias  [fin]
