@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con lo previsto en el Artículo 158 parágrafo I, atribución 14ª de la Constitución Política del Estado, se ratifica el “Convenio Marco de Relaciones Bilaterales de Mutuo Respeto y Colaboración entre el Gobierno del Estado Plurinacional de Bolivia y el Gobierno de los Estados Unidos de América”, suscrito en la ciudad de Washington, el 07 de noviembre de 2011.
