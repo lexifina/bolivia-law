@@ -1,0 +1,11 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el numeral 6 del Parágrafo I del Artículo 298 de la Constitución Política del Estado, dispone como una competencia privativa del nivel central del Estado, la seguridad del Estado, Defensa, Fuerzas Armadas y Policía Boliviana.
+- Que el Artículo 5 de la Ley Nº 2042, de 21 de diciembre de 1999, de Administración Presupuestaria, señala que las entidades públicas no podrán comprometer ni ejecutar gasto alguno con cargo a recursos no declarados en sus presupuestos aprobados.
+- Que el Artículo 30 de la Ley Nº 062, de 28 de noviembre de 2010, del Presupuesto General del Estado - Gestión 2011, vigente por el inciso c) de la Disposición Final Tercera de la Ley Nº 211, de 23 de diciembre de 2011, del Presupuesto General del Estado - Gestión 2012, establece que en los casos que no correspondan a contraparte nacional, la inscripción y/o incremento de presupuesto en las partidas 25200 “Estudios, Investigaciones, Auditorías Externas y Revalorizaciones”, 25800 “Estudios e Investigaciones para Proyectos de Inversión No Capitalizables” y Subgrupo 46000 “Estudios y Proyectos para Inversión”, deberá aprobarse mediante Decreto Supremo específico.
+- Que el Artículo 24 del Decreto Supremo Nº 1134, de 8 de febrero de 2012, que reglamenta la aplicación de la Ley Nº 211, señala que la definición de las remuneraciones de los consultores de línea, debe estar establecida en función a la escala salarial; para lo cual, las Unidades Administrativas de cada entidad, elaborarán el cuadro de equivalencia de funciones que será avalado por la Unidad Jurídica y autorizado por la Máxima Autoridad Ejecutiva - MAE de la entidad.
+- Que el Ministerio de Gobierno requiere contratar consultores para fortalecer la administración institucional orientada al cumplimiento de sus funciones, relativas a garantizar la seguridad pública conformando un equipo técnico multidisciplinario enfocado en la obtención y análisis de datos e información interna hacia la sociedad civil, mejorando sus sistemas de acción preventiva, alerta temprana de conflictos y gestión de los mismos, promoviendo la concertación e implementación de políticas públicas efectivas, para lo cual es necesario aprobar la norma correspondiente.
+EN CONSEJO DE MINISTROS,
+DECRETA:
