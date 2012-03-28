@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza incrementar la subpartida 25220 “Consultores de Línea” en Bs3’723.700.- (TRES MILLONES novecientos VEINTITRÉS mil novecientos 00/100 BOLIVIANOS) en el presupuesto del Tribunal Constitucional Plurinacional, financiados con fuente 41 - 111 “Transferencias TGN”, a través de un Traspaso Presupuestario Intrainstitucional, afectando la subpartida 26990 “Otros” para la contratación de consultorías individuales de línea.
