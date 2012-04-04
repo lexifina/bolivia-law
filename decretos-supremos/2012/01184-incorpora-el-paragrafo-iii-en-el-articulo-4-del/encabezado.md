@@ -1,0 +1,11 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Artículo 232 de la Constitución Política del Estado, establece que la Administración Pública se rige por los principios de legitimidad, legalidad, imparcialidad, publicidad, compromiso e interés social, ética, transparencia, igualdad, competencia, eficiencia, calidad, calidez, honestidad, responsabilidad y resultados.
+- Que el inciso c) del Artículo 1 de la Ley Nº 1178, de 20 de julio de 1990, de Administración y Control Gubernamentales, dispone que todo servidor público, sin distinción de jerarquía, asuma plena responsabilidad por sus actos rindiendo cuenta no sólo de los objetivos a que se destinaron los recursos públicos que el fueron confiados, sino también de la forma y resultado de su aplicación.
+- Que el Parágrafo IV del Artículo 26 de la Ley Nº 211, de 23 de diciembre de 2011, del Presupuesto General del Estado - Gestión 2012, autoriza al Ministerio de Economía y Finanzas Públicas, debitar cuatrimestralmente de las cuentas fiscales de las entidades públicas, los recursos no comprometidos, ni devengados con fuente y organismo (10-111) y (41-111) Tesoro General de la Nación. Estos recursos serán reasignados presupuestaria y financieramente al Programa “Bolivia Cambia”.
+- Que el Artículo 4 del Decreto Supremo Nº 0913, de 15 de junio del 2011, autoriza al Ministerio de Economía y Finanzas Públicas, asignar y transferir presupuestaria y financieramente recursos a las entidades públicas beneficiarias, a solicitud de la UPRE.
+- Que para el cumplimiento de la misión institucional asignada a la UPRE, se requiere autorizar la ejecución directa de programas, proyectos y otras actividades para posterior entrega en especie a los beneficiarios finales.
+EN CONSEJO DE MINISTROS,
+DECRETA:
