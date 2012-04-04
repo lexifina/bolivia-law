@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Culturas incrementar la subpartida 25220 “Consultores de Línea” en Bs310.950.- (TRESCIENTOS DIEZ mil novecientos CINCUENTA 00/100 BOLIVIANOS) financiados a través de un traspaso intrainstitucional con recursos provenientes de la fuente 41 “Transferencias TGN” y Organismo Financiador 119 “TGN - Impuesto Directo a los Hidrocarburos”, afectando la subpartida 26990 “Otros”, para el cumplimiento de las actividades y administración de recursos del “Fondo de Fomento a la Educación Cívico Patriótica”.
