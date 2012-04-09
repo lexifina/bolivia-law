@@ -1,0 +1,2 @@
+# Artículo transitorio único
+Artículo transitorio Único.- Los Ministerios de Estado, deben presentar la readecuación de sus escalas salariales del personal permanente, eventual y consultores de línea de gasto corriente, al Ministerio de Economía y Finanzas Públicas para su evaluación y aprobación mediante Resolución expresa, en un plazo de treinta (30) días calendario a partir de la publicación del presente Decreto Supremo.
