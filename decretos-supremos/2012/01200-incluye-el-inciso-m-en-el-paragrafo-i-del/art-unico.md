@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- Se incluye el inciso m) en el Parágrafo I del Artículo 72 del Decreto Supremo Nº 0181, de 28 de junio de 2009, Normas Básicas del Sistema de Administración de Bienes y Servicios - NB-SABS, modificado por el Decreto Supremo Nº 0956, de 10 de agosto de 2011, con el siguiente texto:
+“m) Bienes y servicios generales, a cargo de la Vicepresidencia del Estado Plurinacional de Bolivia, Ministerio de Relaciones Exteriores y Ministerio de la Presidencia, destinados a la atención de representantes de gobiernos extranjeros, misiones diplomáticas, organismos internacionales e invitados especiales que visiten el país en misión oficial y otros eventos que consideren conveniente efectuar las citadas entidades.”
