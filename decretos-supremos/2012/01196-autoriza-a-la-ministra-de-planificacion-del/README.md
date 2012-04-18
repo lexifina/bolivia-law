@@ -1,0 +1,15 @@
+# Decreto Supremo Nº 1196, 18 de abril de 2012
+
+Promulgación: 2012-04-18; Gaceta Oficial, edición 365NEC, 2012-04-18. En vigor (fecha del registro): 2012-04-18 (gaceta-publication).
+
+Autoriza a la Ministra de Planificación del Desarrollo, a suscribir con la Corporación Andina de Fomento – CAF, en nombre y representación del Estado Plurinacional de Bolivia, el Contrato de Préstamo por un monto de hasta $us13’150.992, destinados a financiar el “Proyecto Construcción del Túnel de Incahuasi”.
+
+Texto tal como fue promulgado, de LexiVox: https://www.lexivox.org/norms/BO-DS-N1196.html
+
+Gaceta / origen según LexiVox: http://www.gacetaoficialdebolivia.gob.bo/normas/verGratis/139834
+
+| Archivo | Disposición |
+| --- | --- |
+| [encabezado.md](encabezado.md) | Encabezado |
+| [art-unico.md](art-unico.md) | Artículo único |
+| [cierre.md](cierre.md) | Cierre |
