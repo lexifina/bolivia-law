@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Adicionalmente al feriado del 1 de Mayo, por el “Día del Trabajo”, a partir de la presente gestión se declara feriado con suspensión de actividades públicas y privadas en todo el territorio del Estado Plurinacional de Bolivia: El día lunes inmediato anterior al 1 de mayo, en caso de que esta fecha sea en día martes. El día viernes inmediato posterior al 1 de mayo, en caso de que esta fecha sea en día jueves.
