@@ -1,0 +1,6 @@
+# Artículo único
+Artículo Único.-
+I. Se otorgará una Licencia por Paternidad de tres (3) días laborales, a partir del alumbramiento de la cónyuge o conviviente del trabajador del sector privado, con el goce del cien por ciento (100%) de su total ganado. Para ser beneficiado con la Licencia por Paternidad, el trabajador deberá presentar a la empleadora o empleador el Certificado que acredite el alumbramiento, emitido por el Ente Gestor de Salud correspondiente.
+II. Se modifica el inciso d) del Artículo 20 del Reglamento de Desarrollo Parcial a la Ley 2027 del Estatuto del Funcionario Público aprobado por Decreto Supremo Nº 25749, de 20 de abril de 2000, con el siguiente texto:
+“d) Por nacimiento de hijos, gozará de tres (3) días hábiles de Licencia por Paternidad con la obligación de presentar el certificado correspondiente”
+III. Para los trabajadores, empleados y funcionarios del sector público que no se encuentren comprendidos en la Ley Nº 2027, de 27 de octubre de 1999, Estatuto del Funcionario Público, se aplicará lo señalado en el Parágrafo I del presente Decreto Supremo. Disposiciones abrogatorias y derogatorias Se abrogan y derogan todas las disposiciones contrarias al presente Decreto Supremo.
