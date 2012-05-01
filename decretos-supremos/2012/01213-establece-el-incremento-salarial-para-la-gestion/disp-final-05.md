@@ -1,0 +1,2 @@
+# Artículo final 5
+Artículo final 5°.- Se amplía el alcance del Artículo 4 del Decreto Supremo Nº 1186, de 9 de abril de 2012, autorizando el Incremento Salarial del siete por ciento (7%) a favor de entidades autárquicas, cuya aplicación debe ser inversamente proporcional, según su disponibilidad financiera, con vigencia a partir de abril de 2012, y previa evaluación del Ministerio de Economía y Finanzas Públicas; se exceptúa a las Empresas Públicas y Empresas Públicas Nacionales Estratégicas.
