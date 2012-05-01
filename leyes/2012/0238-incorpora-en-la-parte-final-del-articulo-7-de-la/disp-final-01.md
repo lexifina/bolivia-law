@@ -1,0 +1,2 @@
+# Artículo final único
+Artículo final Único.- Se autoriza al Ministerio de Economía y Finanzas Públicas asignar a la Unidad de Apoyo a la Gestión Social del Ministerio de la Presidencia, el presupuesto establecido en el Artículo 16 de la Ley Nº 2640, modificado por la presente Disposición Legal, en base al monto total establecido en el Decreto Supremo que se emita con la lista oficial definitiva de beneficiarios que recibirán el pago según el salario mínimo nacional de la gestión 2011. Se abrogan y derogan todas las disposiciones, contrarias a la presente Ley.
