@@ -1,0 +1,17 @@
+# Encabezado
+DECRETO SUPREMO N° 1222
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Parágrafo I del Artículo 20 de la Constitución Política del Estado, establece que toda persona tiene derecho al acceso universal y equitativo a los servicios básicos de agua potable, alcantarillado, electricidad, gas domiciliario, postal y telecomunicaciones.
+- Que el Parágrafo II del Artículo 20 del Texto Constitucional, determina que es responsabilidad del Estado, en todos sus niveles de gobierno, la provisión de los servicios básicos a través de entidades públicas, mixtas, cooperativas o comunitarias.
+- Que el numeral 3 del Artículo 316 de la Constitución Política del Estado, señala que la función del Estado en la economía consiste en ejercer la dirección y el control de los sectores estratégicos de la economía.
+- Que el Parágrafo III del Artículo 318 del Texto Constitucional, establece que el Estado fortalecerá la infraestructura productiva, manufactura e industrial y los servicios básicos para el sector productivo.
+- Que el Parágrafo II del Artículo 348 de la Constitución Política del Estado, dispone que los recursos naturales son de carácter estratégico y de interés público para el desarrollo del país.
+- Que el Artículo 349 de la Constitución Política del Estado, establece que los recursos naturales son de propiedad y dominio directo, indivisible e imprescriptible del pueblo boliviano y corresponderá al Estado su administración en función del interés colectivo.
+- Que el parágrafo III del artículo 369 de la Constitución Política del Estado, establece que será responsabilidad del Estado la dirección de la política minera y metalúrgica, así como el fomento, promoción y control de la actividad minera.
+- Que el Parágrafo II del Artículo 378 de la Constitución Política del Estado, establece que es facultad privativa del Estado el desarrollo de la cadena productiva energética en las etapas de generación, transporte y distribución, a través de empresas públicas, mixtas, instituciones sin fines de lucro, cooperativas, empresas privadas, y empresas comunitarias y sociales, con participación y control social. La cadena productiva energética no podrá estar sujeta exclusivamente a intereses privados ni podrá concesionarse. La participación privada será regulada por ley.
+- Que el Parágrafo I del Artículo 3 del Decreto Supremo N° 29644 de 16 de julio de 2008, establece que ENDE, en representación del Estado Boliviano, tiene como objetivo principal y rol estratégico, la participación en toda la cadena productiva de la industria eléctrica, así como en actividades de importación y exportación de electricidad en forma sostenible, con criterios de promoción del desarrollo social y económico del País, basado en la equidad y la justicia social, primacía del interés nacional, eficiencia económica y administrativa, priorizando el uso de recursos naturales renovables y energías alternativas.
+- Que para satisfacer la demanda de la Empresa Minera Huanuni, con adecuado nivel de calidad y garantizar la expansión de las actividades mineras en beneficio del país, es necesario establecer las medidas que permitan la puesta en operación comercial de la instalación de Transmisión Cataricagua-Lucianita para el suministro de energía a la Empresa Minera Huanuni, como parte del Sistema Troncal de Interconexión, precautelando la seguridad y confiabilidad del mismo.
+EN CONSEJO DE MINISTROS,
+DECRETA:
