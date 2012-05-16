@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Agencia Boliviana Espacial - ABE incrementar la subpartida 25230 “Auditorías Externas” en Bs. 18.000.- (DIECIOCHO mil 00/100 BOLIVIANOS), financiada con Fuente41 “Transferencias TGN”, a través de un traspaso presupuestario intrainstitucional afectando la partida 25300 “Comisiones y Gastos Bancarios”, para la contratación de una empresa especializada que realice la auditoria externa a los Estados Financieros de la gestión 2011 de la ABE.
