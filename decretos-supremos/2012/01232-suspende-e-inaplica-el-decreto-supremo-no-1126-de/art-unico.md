@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. El presente Decreto Supremo tiene por objeto suspender e inaplicar el Decreto Supremo Nº 1126, de 24 de enero de 2012, en tanto se realice la Cumbre Nacional de la Revolución de Salud, en la que se analizará, discutirá y consensuará un nuevo Sistema Nacional de Salud entre todos los actores.
+II. El gobierno del Estado Plurinacional en coordinación con la Central Obrera Boliviana y el Sistema de la Universidad Pública Boliviana, convocarán a la ciudadanía en general, gobernaciones, municipios, organizaciones sociales, sindicales, laborales, vecinales, organizaciones internacionales y a la representación de los profesionales en salud, a la Cumbre Nacional de la Revolución de Salud, Publica, Universal y Gratuita en el marco de la Constitución Política del Estado.
+III. En sujeción al Parágrafo I del presente Artículo, las disposiciones normativas referidas a la jornada laboral de seis (6) horas en el Sistema Nacional de Salud del Estado Plurinacional de Bolivia: Público y la Seguridad Social de Corto Plazo, mantienen su vigencia y aplicación.
