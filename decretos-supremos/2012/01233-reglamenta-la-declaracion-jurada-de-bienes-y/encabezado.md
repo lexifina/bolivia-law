@@ -1,0 +1,13 @@
+# Encabezado
+DECRETO SUPREMO N° 1233
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el numeral 3 del Artículo 235 de la Constitución Política del Estado, establece como obligación de las servidoras y los servidores públicos prestar declaración jurada de bienes y rentas antes, durante y después del ejercicio del cargo.
+- Que el numeral 4 del Artículo III de la Convención Interamericana contra la Corrupción, suscrita por el Estado Boliviano en Caracas - Venezuela, el 29 de marzo de 1996, y ratificada por Ley N° 1743, de 15 de enero de 1997, establece entre las medidas preventivas que los Estados parte adoptarán, la implantación de sistemas para la declaración de los ingresos, activos y pasivos, por parte de las personas que desempeñan funciones públicas en los cargos que establezca la Ley y para la publicación de tales declaraciones cuando corresponda.
+- Que el Artículo 23 de la Ley N° 004, de 31 de marzo de 2010, de Lucha Contra la Corrupción, Enriquecimiento Ilícito e Investigación de Fortunas “Marcelo Quiroga Santa Cruz”, señala que el Sistema Integrado de Información Anticorrupción y de Recuperación de Bienes del Estado - SIIARBE, a cargo del Ministerio de Transparencia Institucional y Lucha Contra la Corrupción, tendrá dentro de sus atribuciones la verificación de oficio de las declaraciones juradas de bienes y rentas de aquellos servidores públicos clasificados de acuerdo a indicadores, parámetros y criterios definidos por las entidades relacionadas con la lucha contra la corrupción.
+- Que el Título V de la Ley N° 2027, de 27 de octubre de 1999, Estatuto del Funcionario Público, establece el régimen de la Declaración de Bienes y Rentas y la obligatoriedad de todo servidor público de presentarla.
+- Que el Artículo 55 de la señalada Ley, dispone que la Contraloría General de la República, actual Contraloría General del Estado, como Órgano Rector del Sistema de Control Gubernamental, ejercerá la atribución de dirigir y controlar un Sistema de Declaración de Bienes y Rentas para todo el sector público. La Contraloría General del Estado propondrá al Poder Ejecutivo, para su vigencia mediante Decreto Supremo, la reglamentación relativa al Sistema de Declaración de Bienes y Rentas y a las atribuciones que, conforme a la delegación conferida mediante el Estatuto, el corresponda ejercer.
+- Que es necesario actualizar y complementar la normativa relativa a la Declaración Jurada de Bienes y Rentas a fin de contextualizarla en la actual Constitución Política del Estado y la normativa vigente.
+EN CONSEJO DE MINISTROS,
+DECRETA:
