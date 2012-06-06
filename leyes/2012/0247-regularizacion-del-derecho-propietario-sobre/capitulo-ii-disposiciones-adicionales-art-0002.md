@@ -1,0 +1,2 @@
+# Capítulo II: Disposiciones adicionales, Artículo 2
+Artículo 2°.- En aquellos municipios con conflicto de límites, el Gobierno Autónomo Municipal podrá delimitar solo aquellas áreas libres de conflicto a fin de no perjudicar el proceso de regularización de los poseedores beneficiarios de estas áreas, para este efecto deben excluir las áreas de sobre posición territorial. Una vez solucionado el conflicto de límites jurisdiccionales los Gobiernos Autónomos Municipales podrán ampliar su radio urbano o área urbana incluyendo estas áreas.

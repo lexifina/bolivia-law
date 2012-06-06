@@ -1,0 +1,2 @@
+# Disposiciones transitorias, Artículo 3
+Artículo 3°.- El Órgano Judicial, a través del Consejo de la Magistratura, dispondrá de Juzgados Públicos en Materia Civil y Comercial que garantice en cada Distrito Judicial la oportuna y preferente tramitación de las causas derivadas de la regularización prevista en la presente Ley. A este fin el Ministerio de Economía y Finanzas Públicas, otorgará al Órgano Judicial los recursos económicos de acuerdo a disponibilidad presupuestaria.

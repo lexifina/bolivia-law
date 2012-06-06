@@ -1,0 +1,2 @@
+# Disposiciones transitorias, Artículo 7
+Artículo 7°.- En tanto los Juzgados Públicos en Materia Civil y Comercial sean implementados las acciones de regularización del derecho de propiedad sobre un bien inmueble urbano destinado a vivienda, en el marco de la presente Ley, serán conocidos y resueltos por los Jueces de Instrucción en Materia Civil conforme a la disposición transitoria segunda de la Ley Nº 025 del 24 de junio de 2010 ley del Órgano Judicial.
