@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de Economía y Finanzas Públicas; y de Hidrocarburos y Energía, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los seis días del mes de junio del año dos mil doce.
+Fdo. EVO MORALES AYMA, David Choquehuanca Céspedes, Juan Ramón Quintana Taborga, Rubén Aldo Saavedra Soto MINISTRO DE DEFENSA E INTERINO DE GOBIERNO, Luis Alberto Arce Catacora, Juan José Hernando Sosa Soruco, Ana Teresa Morales Olivera, Arturo Vladimir Sánchez Escobar, Mario Virreira Iporre, Daniel Santalla Torrez MINISTRO DE TRABAJO, EMPLEO Y P. S. E INTERINO DE PLANIFICACIÓN DEL DESARROLLO, Juan Carlos Calvimontes Camargo, Felipe Quispe Quenta, Nemesia Achacollo Tola, Claudia Stacy Peña Claros, Nardy Suxo Iturry, Pablo Cesar Groux Canedo MINISTRO DE CULTURAS E INTERINO DE EDUCACIÓN, Amanda Dávila Torres MINISTRA DE COMUNICACIÓN E INTERINA DE JUSTICIA.
