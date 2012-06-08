@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 158, parágrafo I, atribución 14ª de la Constitución Política del Estado, se ratifica el “Acuerdo Marco de Cooperación entre el Gobierno de La República Bolivariana de Venezuela y el Gobierno del Estado Plurinacional de Bolivia para la Constitución de la Grannacional de Producción de Alimentos”, suscrito en la ciudad de Cochabamba el 31 de marzo de 2011.
