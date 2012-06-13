@@ -1,0 +1,16 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Artículo 244 de la Constitución Política del Estado, establece que las Fuerzas Armadas tienen por misión fundamental defender y conservar la independencia, seguridad y estabilidad del Estado, su honor y la soberanía del país; asegurar el imperio de la Constitución, garantizar la estabilidad del Gobierno legalmente constituido, y participar en el desarrollo integral del país.
+- Que el numeral 12 del Parágrafo I del Artículo 298 del Texto Constitucional, determina como competencia privativa del nivel central del Estado, la creación, control y administración de las empresas públicas estratégicas del nivel central del Estado.
+- Que los incisos c) y j) del Artículo 6 de la Ley Nº 1405, de 30 de diciembre de 1992, señalan que las Fuerzas Armadas contribuyen en la formulación y consecución de los objetivos nacionales y participan activamente en el desarrollo e integración física y espiritual de la nación.
+- Que el Artículo 13 de la precitada Ley, dispone que las Fuerzas Armadas participan activamente en el desarrollo nacional mediante la capacitación de los recursos humanos para la realización de obras de infraestructura social, productiva y otras.
+- Que el inciso c) del Artículo 57 de la Ley Nº 1405, determina que el Ejército como parte integrante de las Fuerzas Armadas tiene entre una de sus misiones participar en la vertebración del territorio nacional mediante la construcción y apertura de caminos, carreteras y otras vías.
+- Que el inciso i) del numeral 2.6.3 del Capítulo II “Bolivia Digna” del Plan Nacional de Desarrollo - PND, aprobado por Decreto Supremo Nº 29272, de 12 de septiembre de 2007, establece la existencia de batallones de ingeniería y centros de mantenimiento para la construcción de caminos y obras productivas a nivel nacional, departamental y municipal.
+- Que el Parágrafo II del Artículo 83 del Decreto Supremo Nº 0181, de 28 de junio de 2009, Normas Básicas del Sistema de Administración de Bienes y Servicios, dispone que el carácter de Empresa Pública Nacional Estratégica - EPNE, se determina en base a la generación de excedentes económicos y se establece mediante Decreto Supremo, de acuerdo al PND.
+- Que en uso de las atribuciones del Comando General del Ejército y en aplicación del Decreto Supremo Nº 4743, de 26 de septiembre de 1957, mediante Orden del Día del Comando del Ejército Nº 2/61, de 10 de abril de 1961, se establece la reorganización del Comando de Ingeniería, instancia que hasta la fecha ha tenido a su cargo la ejecución de obras de infraestructura de interés nacional.
+- Que el Parágrafo I del Artículo 50 del Decreto Supremo Nº 28631, de 8 de marzo de 2006, señala que el Comando de Ingeniería del Ejército en su calidad de Institución Pública Descentralizada, está bajo tuición del Ministerio de Defensa Nacional actual Ministerio de Defensa.
+- Que para poder dar cumplimiento a las políticas y estrategias nacionales, se hace necesaria una adecuación de las instancias operativas del Ejército que participan en la ejecución de obras de infraestructura para el desarrollo integral del país; habiéndose determinado la creación de una Empresa del Ejército, para lo cual se requiere la emisión de una norma expresa.
+EN CONSEJO DE MINISTROS,
+DECRETA:
