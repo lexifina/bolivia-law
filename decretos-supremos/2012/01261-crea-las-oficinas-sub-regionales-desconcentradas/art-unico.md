@@ -1,0 +1,6 @@
+# Artículo único
+Artículo Único.-
+I. Se crean las oficinas sub regionales desconcentradas de la Oficina Técnica Nacional de los Ríos Pilcomayo y Bermejo, en los municipios de Yacuiba y Villamontes, respectivamente, de la Provincia Gran Chaco del Departamento Tarija.
+II. Las funciones de las oficinas sub regionales mencionadas, son las de ejecutar y operar la ejecución de políticas, estrategias, programas, proyectos de aprovechamiento de los recursos hídricos de la Cuenca del Río Pilcomayo, piscícola, de desarrollo productivo y las tareas encomendadas por delegación de la Oficina Técnica Nacional de los Ríos Pilcomayo y Bermejo, en el marco del Artículo 3 del Decreto Supremo Nº 24544, de 31 de marzo de 1997.
+III. Se autoriza al Ministerio de Medio Ambiente y Agua, suscribir Acuerdos y Convenios Intergubernativos para el funcionamiento de las oficinas sub regionales señaladas en el Parágrafo anterior.
+IV. La Oficina Técnica Nacional de los Ríos Pilcomayo y Bermejo, deberá promover espacios de participación de los pueblos indígenas y otros actores sociales involucrados en la cuenca de los ríos Pilcomayo y Bermejo, en las actividades relacionadas con la planificación, seguimiento y evaluación.
