@@ -1,0 +1,7 @@
+# Cierre
+Remítase al Órgano Ejecutivo, para fines constitucionales.
+Es dado en la Sala de Sesiones de la Asamblea Legislativa Plurinacional, a los veinte y nueve días del mes de mayo del año dos mil doce.
+Fdo. Andrés Agustin Villca Daza, Richard Cordel Ramirez, Mary Medina Zabaleta, David Sánchez Heredia, Luis Alfaro Arias, Angel David Cortéz.
+Por tanto, la promulgo para que se tenga y cumpla como Ley del Estado Plurinacional de Bolivia.
+Palacio de Gobierno de la ciudad de La Paz, a los quince días del mes de junio del año dos mil doce.
+Fdo. EVO MORALES AYMA, Juan Ramón Quintana Taborga, Claudia Stacy Peña Claros, Pablo Cesar Groux Canedo.
