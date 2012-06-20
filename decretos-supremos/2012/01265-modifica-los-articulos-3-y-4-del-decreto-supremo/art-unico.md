@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.- Se modifican los Artículos 3 y 4 del Decreto Supremo N° 22556, de 26 de julio de 1990, con el siguiente texto: “ARTICÚLO 3.- PERCEPCIÓN DEL IMPUESTO.
+I. El Impuesto a las Salidas Aéreas al Exterior - ISAE, estará incluido en el boleto o billete aéreo, detallándose el impuesto de forma separada.
+II. Se designa agentes de percepción del ISAE, a las líneas aéreas que operan en el país y realizan vuelos internacionales desde Bolivia al exterior.
+III. El agente de percepción empozará mensualmente al Fisco el impuesto percibido en la forma, plazos y lugares que reglamentariamente establezca la Administración Tributaria. Artículo 4º CONTROL Y VERIFICACIÓN. Las líneas aéreas son las responsables de controlar el pago del ISAE. Cuando se presenten exenciones, la línea aérea verificará y expresará su conformidad con la leyenda “EXENTO”. Para este efecto, la Administración Tributaria mediante norma administrativa establecerá las condiciones y requisitos para la verificación de la exención.” Disposiciones finales
