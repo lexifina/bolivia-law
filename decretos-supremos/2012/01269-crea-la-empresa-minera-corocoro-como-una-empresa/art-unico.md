@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se crea la Empresa Minera Corocoro como una empresa productiva y dependiente de la Corporación Minera de Bolivia - COMIBOL, con la finalidad que cumpla las actividades mineras de prospección, exploración, explotación, beneficio, fundición, refinación, comercialización e industrialización de minerales de cobre y otros, presidida por un Directorio compuesto por cinco (5) miembros de la siguiente manera: - El Presidente Ejecutivo de COMIBOL o su representante. - Un (1) representante del Ministerio de Medio Ambiente y Agua. - Un (1) representante del Ministerio de Minería y Metalurgia. - Dos (2) representantes de los trabajadores de la Empresa Minera Corocoro.
+II. La organización y administración de la Empresa Minera Corocoro estará sujeta a las normas que rige a la COMIBOL, así como, a las decisiones de su propio Directorio.

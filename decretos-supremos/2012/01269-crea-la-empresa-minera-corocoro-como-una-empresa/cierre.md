@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Minería y Metalurgia, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Municipio de Corocoro del Departamento de La Paz, a los vienticuatro días del mes de junio del año dos mil doce.
+Fdo. EVO MORALES AYMA, Juan Ramón Quintana Taborga MINISTRO DE LA PRESIDENCIA E INTERINO DE RELACIONES EXTERIORES, Carlos Gustavo Romero Bonifaz MINISTRO DE GOBIERNO E INTERINO DE TRANSPARENCIA INST. Y LUCHA CONTRA LA CORRUPCION, Rubén Aldo Saavedra Soto, Elba Viviana Caro Hinojosa, Luís Alberto Arce Catacora, Juan José Hernando Sosa Soruco, Ana Teresa Morales Olivera, Arturo Vladimir Sánchez Escobar, Mario Virreira Iporre, Cecilia Luisa Ayllon Quinteros, Daniel Santalla Torrez, Juan Carlos Calvimontes Camargo, Felipe Quispe Quenta, Roberto Iván Aguilar Gómez MINISTRO DE EDUCACION E INTERINO DE CULTURAS, Nemesia Achacollo Tola, Claudia Stacy Peña Claros, Amanda Dávila Torres.

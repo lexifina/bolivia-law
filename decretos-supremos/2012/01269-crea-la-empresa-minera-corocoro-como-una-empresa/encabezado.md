@@ -1,0 +1,14 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el numeral 12 del Parágrafo I del Artículo 298 de la Constitución Política del Estado, señala que una de las competencias privativas del nivel central del Estado es la creación, control y administración de las empresas públicas estratégicas del nivel central del Estado.
+- Que el Artículo 1 de la Ley Nº 3720, de 31 de julio de 2007, señala que la Corporación Minera de Bolivia - COMIBOL, participará directamente en la cadena productiva con las funciones de: prospección y exploración; explotación; concentración; fundición y refinación; comercialización de minerales y metales; y administración de las áreas fiscales.
+- Que el Artículo Único del Decreto Supremo Nº 29245, de 22 de agosto de 2007, autoriza a la COMIBOL adquirir bajo la modalidad de excepción los equipos y maquinaria necesarios para la implementación del Proyecto Hidrometalúrgico del Centro Minero de Corocoro.
+- Que el Decreto Supremo Nº 29474, de 12 de marzo de 2008, califica a la COMIBOL como Empresa Pública Nacional Estratégica.
+- Que los incisos a) y b) del Artículo 75 del Decreto Supremo Nº 29894, de 7 de febrero de 2009, Organización del Órgano Ejecutivo, establecen como atribuciones de la Ministra(o) de Minería y Metalurgia, formular, ejecutar, evaluar y fiscalizar políticas de desarrollo en materia de prospección, exploración, concentración, fundición, industrialización y comercialización de minerales metálicos y no metálicos, y supervisar su cumplimiento; así como proponer normas, elaborar y aprobar reglamentos e instructivos para el desarrollo del sector minero y metalúrgico y controlar su cumplimiento.
+- Que el Parágrafo IX del Artículo 11 de la Ley Nº 211, de 23 de diciembre de 2011, del Presupuesto General del Estado - Gestión 2012, establece que los servidores del sector público, que perciban remuneración mensual, no podrán gozar de dietas, gastos de representación o cualquier otro beneficio colateral por su participación o representación oficial en Directorios, Consejos, Comités, Comisiones, Fondos, Juntas, u otros bajo cualquier denominación.
+- Que mediante Resolución de Directorio General N° 5024/2012, de 25 de mayo del 2012, el Directorio General de COMIBOL, aprobó la creación de la Empresa Minera Corocoro como una empresa productiva y dependiente de COMIBOL, presidida por un Directorio compuesto por cinco (5) miembros, la organización y administración de la Empresa Minera Corocoro estará sujeta a las normas que rige a la COMIBOL, así como, a las decisiones de su propio Directorio.
+- Que es necesario crear mediante disposición normativa la Empresa Minera Corocoro subsidiaria de la COMIBOL, con un Directorio, a objeto de facilitar sus actividades de operación, así como de otorgarle mecanismos ágiles y oportunos para que cuente con una gestión eficiente.
+EN CONSEJO DE MINISTROS,
+DECRETA:
