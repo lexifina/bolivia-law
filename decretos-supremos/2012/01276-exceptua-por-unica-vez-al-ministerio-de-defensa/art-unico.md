@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se exceptúa por única vez al Ministerio de Defensa de la aplicación de la Disposición Final Primera del Decreto Supremo Nº 1134, de 8 de febrero de 2012, permitiendo que este Ministerio efectué el traspaso presupuestario intrainstitucional por un monto de Bs6.102.404,00 (SEIS MILLONES CIENTO DOS mil CUATROCIENTOS CUATRO 00/100 BOLIVIANOS) afectando la partida 11330 y su incidencia en el subgrupo 13000 con fuente 10 y Organismo Financiador 111 Tesoro General de la Nación, destinado a incrementar la partida 26940.
