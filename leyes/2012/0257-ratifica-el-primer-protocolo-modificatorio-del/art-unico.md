@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 158, parágrafo I, atribución 14ª, de la Constitución Política del Estado, se ratifica el “Primer Protocolo Modificatorio del Acuerdo de Comercio de los Pueblos para la Complementariedad Económica, Productiva entre el Gobierno de la República Bolivariana de Venezuela y el Estado Plurinacional de Bolivia”, suscrito en la ciudad de La Paz, el 19 de diciembre de 2011.
