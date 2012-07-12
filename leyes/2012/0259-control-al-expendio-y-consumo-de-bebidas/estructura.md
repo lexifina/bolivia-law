@@ -1,0 +1,12 @@
+# Estructura
+LEY DE CONTROL AL EXPENDIO Y CONSUMO DE BEBIDAS ALCOHÓLICAS  [Artículo 1]
+Capítulo I: Disposiciones generales  [Artículo 1]
+Capítulo II: Expendio y consumo de bebidas alcohólicas  [Artículo 4]
+Capítulo III: Control de la publicidad de bebidas alcohólicas  [Artículo 8]
+Capítulo IV: Promoción de la salud, prevención al consumo y rehabilitación  [Artículo 10]
+Capítulo V: Medidas de control  [Artículo 12]
+Capítulo VI: Medidas de prohibición  [Artículo 16]
+Capítulo VII: Medidas sancionatorias  [Artículo 25]
+Disposiciones transitorias  [Disposiciones transitorias, Artículo 1]
+Disposiciones abrogatorias y derogatorias  [Disposiciones abrogatorias y derogatorias, Artículo 1]
+Disposiciones finales  [Disposiciones finales, Artículo 1]
