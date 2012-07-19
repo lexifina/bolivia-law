@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Gobierno Autónomo Departamental de La Paz, incrementar la partida de gasto 25200 “Estudios, Investigaciones, Auditorías Externas y Revalorizaciones” en Bs3’105.000.- (TRES MILLONES CIENTO CINCO mil 00/100 BOLIVIANOS), con fuente 41 “Transferencias TGN”, Organismo Financiador 111 “Tesoro General de la Nación”, monto destinado a gasto corriente del Programa “Administración Departamental”, a través de un traspaso presupuestario interinstitucional de la entidad 99 “Tesoro General de la Nación”, de acuerdo al siguiente detalle:
