@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a las entidades en las cuales el Estado tenga mayoría accionaria, efectuar el Incremento Salarial para la gestión 2012, de hasta el ocho por ciento (8%) en forma inversamente proporcional, en función a la negociación y acuerdos que suscriban entre los sectores patronal y laboral, para lo cual, deberán considerar la sostenibilidad financiera de cada entidad. La aplicación de este beneficio, tendrá efecto retroactivo al 1 de enero de 2012.
