@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con lo previsto en el Artículo 158 parágrafo I, atribución 14ª de la Constitución Política del Estado Plurinacional, se ratifica el “Convenio de Cooperación entre el Gobierno de la República Bolivariana de Venezuela y el Gobierno del Estado Plurinacional de Bolivia, en Materia de Prevención del Uso Indebido y la Represión del Tráfico Ilícito de Drogas”, suscrito en la ciudad de Cochabamba, el 31 de marzo de 2011.
