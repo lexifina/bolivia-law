@@ -1,0 +1,2 @@
+# Anexo 1, Artículo 5
+Artículo 5°.- Las entidades territoriales autónomas municipales, en el plazo de noventa (90) días calendario computables a partir de la publicación de la presente Ley, deberán aprobar el Reglamento para la implementación de la Tarjeta de Identificación del Conductor y el Registro de vehículos de transporte público de pasajeros; en el plazo de ciento veinte (120) días calendario implementarán el sistema correspondiente.
