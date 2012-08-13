@@ -1,0 +1,11 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Parágrafo VII del Artículo 48 de la Constitución Política del Estado, establece que el Estado garantizará la incorporación de las jóvenes y los jóvenes en el sistema productivo, de acuerdo con su capacitación y formación.
+- Que el Parágrafo I del Artículo 80 del Texto Constitucional, determina que la educación tendrá como objetivo la formación integral de las personas y el fortalecimiento de la conciencia social crítica en la vida y para la vida. La educación estará orientada a la formación individual y colectiva; al desarrollo de competencias, aptitudes y habilidades físicas e intelectuales que vincule la teoría con la práctica productiva; a la conservación y protección del medio ambiente, la biodiversidad y el territorio para el vivir bien.
+- Que el Artículo 5 de la Ley Nº 070, de 20 de diciembre de 2010, de la Educación “Avelino Siñani - Elizardo Pérez”, dispone como primer objetivo de la educación, el desarrollar la formación integral de las personas y el fortalecimiento de la conciencia social crítica de la vida y en la vida para Vivir Bien, que vincule la teoría con la práctica productiva. La educación estará orientada a la formación individual y colectiva, sin discriminación alguna, desarrollando potencialidades y capacidades físicas, intelectuales, afectivas, culturales, artísticas, deportivas, creativas e innovadoras, con vocación de servicio a la sociedad y al Estado Plurinacional.
+- Que el Artículo 53 de la Ley Nº 070, señala como primer objetivo de la Formación Superior Universitaria, formar profesionales científicos, productivos y críticos que garanticen un desarrollo humano integral, capaces de articular la ciencia y la tecnología universal con los conocimientos y saberes locales que contribuyan al mejoramiento de la producción intelectual, y producción de bienes y servicios, de acuerdo con las necesidades presentes y futuras de la sociedad y la planificación del Estado Plurinacional.
+- Que es necesaria la emisión de una disposición normativa para generar espacios de realización de pasantías, proyectos de grado, trabajos dirigidos y tesis para los estudiantes de universidades públicas autónomas y universidades indígenas, en las entidades públicas.
+EN CONSEJO DE MINISTROS,
+DECRETA:
