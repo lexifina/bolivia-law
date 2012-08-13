@@ -1,0 +1,12 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Parágrafo IV del Artículo 93 de la Constitución Política del Estado, determina que las Universidades Públicas, en el marco de sus estatutos, establecerán programas de desconcentración académica y de interculturalidad, de acuerdo a las necesidades del Estado y de las naciones y pueblos indígena originario campesinos.
+- Que el Artículo 53 de la Ley Nº 3058, de 17 de mayo de 2005, de Hidrocarburos, crea el Impuesto Directo a los Hidrocarburos - IDH, que se aplica a la producción de Hidrocarburos en Boca de Pozo.
+- Que el párrafo segundo del Artículo 57 de la Ley Nº 3058, establece que todos los beneficiarios destinarán los recursos recibidos por IDH, para los sectores de educación, salud y caminos, desarrollo productivo y todo lo que contribuya a la generación de fuentes de trabajo.
+- Que el Artículo 56 de la Ley Nº 070, de 20 de diciembre de 2010, de la Educación “Avelino Siñani - Elizardo Pérez”, dispone que las Universidades Públicas Autónomas se regirán por lo establecido en la Constitución Política del Estado.
+- Que el inciso c) del Parágrafo II del Artículo 8 del Decreto Supremo Nº 28223, de 27 de junio de 2005, modificado por el Artículo 2 del Decreto Supremo Nº 28421, de 21 de octubre de 2005, señala que las Universidades Públicas destinarán recursos del IDH para actividades definidas en los Programas Operativos Anuales - POA consignados en el presupuesto de la gestión, en componentes de infraestructura y equipamiento académico, procesos de evaluación y acreditación, programas de mejoramiento de la calidad y rendimiento académico, investigación científica, tecnología e innovación en el marco de los planes de desarrollo y producción a nivel nacional, departamental y local, y programas de interacción social dirigidos principalmente a poblaciones vulnerables y con altos índices de pobreza.
+- Que es necesario autorizar el uso de los recursos del IDH, a las Universidades Públicas Autónomas, para la Desconcentración Académica, en el marco del programa de interacción social, a fin de fortalecer la calidad, rendimiento académico y formación integral de los estudiantes universitarios, conforme al Convenio Interinstitucional suscrito en fecha 13 de mayo de 2012, entre el Gobierno Nacional y el Sistema Universitario Boliviano.
+EN CONSEJO DE MINISTROS,
+DECRETA:
