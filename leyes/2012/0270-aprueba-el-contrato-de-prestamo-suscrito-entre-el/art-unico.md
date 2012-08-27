@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a lo establecido en la atribución 10ª, parágrafo I del Artículo 158 de la Constitución Política del Estado, apruébase el contrato de Préstamo, suscrito entre el Estado Plurinacional de Bolivia y la Corporación Andina de Fomento - CAF en fecha 1 de junio de 2012, por la suma de hasta $us75.000.000.- (SETENTA Y CINCO MILLONES 00/100 DÓLARES ESTADOUNIDENSES), destinados a financiar el “Proyecto de Construcción de la carretera Chacapuco - Ravelo”.
