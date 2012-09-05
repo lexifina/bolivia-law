@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Salud y Deportes incrementar la subpartida 25220 “Consultores de Línea” en Bs273.200.- (DOSCIENTOS SETENTA Y TRES MIL DOSCIENTOS 00/100 BOLIVIANOS) a través de un traspaso presupuestario interinstitucional del Tesoro General de la Nación – TGN, financiado con fuente 10 “Tesoro General de la Nación” y Organismo Financiador 111 “Tesoro General de la Nación”, destinado a la contratación de consultorías para el Centro Nacional de Alto Rendimiento Deportivo – CENARD.
