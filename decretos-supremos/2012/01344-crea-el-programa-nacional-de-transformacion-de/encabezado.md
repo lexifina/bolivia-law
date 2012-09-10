@@ -1,0 +1,18 @@
+# Encabezado
+Decreto Supremo Nº 1344
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Artículo 348 de la Constitución Política del Estado, determina que los recursos naturales como los hidrocarburos, son de carácter estratégico y de interés público para el desarrollo del país.
+- Que el Parágrafo I del Artículo 359 del Texto Constitucional, establece que el Estado, en nombre y representación del pueblo boliviano, ejerce la propiedad de toda la producción de hidrocarburos del país y es el único facultado para su comercialización.
+- Que el Artículo 10 de la Ley Nº 3058, de 17 de mayo de 2005, de Hidrocarburos, señala entre los principios que rigen a la actividad petrolera a la eficiencia, transparencia, calidad, continuidad que obliga a que el abastecimiento de los hidrocarburos y los servicios de transporte y distribución, aseguren satisfacer la demanda del mercado interno de manera permanente e ininterrumpida.
+- Que el inciso d) del Artículo 11 de la Ley Nº 3058, dispone que se constituyen como objetivos generales de la Política Nacional de Hidrocarburos, garantizar a corto, mediano y largo plazo, la seguridad energética, satisfaciendo adecuadamente la demanda nacional de hidrocarburos.
+- Que el inciso a) del Artículo 13 del Decreto Supremo Nº 29629, de 2 de julio de 2008, Reglamento sobre el Régimen de Precios del Gas Natural Vehicular - GNV, señala que mediante Decreto Supremo se establecerá el funcionamiento del Fondo de Recalificación y Reposición de Cilindros de GNV - FRCGNV como del Fondo de Conversión de Vehículos a GNV - FCVGNV.
+- Que el Artículo 1 del Decreto Supremo Nº 0675, de 20 de octubre de 2010, dispone la creación de la Entidad Ejecutora de Conversión a Gas Natural Vehicular - EEC-GNV, como institución pública desconcentrada dependiente del Ministerio de Hidrocarburos y Energía.
+- Que la Disposición Final Primera del Decreto Supremo Nº 0675, determina que la EEC-GNV a través del Ministerio de Hidrocarburos y Energía, podrá gestionar recursos para elaborar e implementar programas destinados al financiamiento del cambio de motores que funcionan a Diesel Oíl a motores a GNV.
+- Que los objetivos de la Política Nacional de Hidrocarburos dispuestos por la Ley Nº 3058, establece la utilización de los hidrocarburos como factor de desarrollo nacional e integral de forma sostenible y sustentable en todas sus actividades económicas y servicios tanto públicos como privados, y generar recursos económicos para fortalecer un proceso sustentable de desarrollo económico y social.
+- Que entre los objetivos de política de masificación del uso de Gas Natural en el mercado interno, se encuentra la conversión del parque automotor a GNV generando las condiciones necesarias para la adecuación tecnológica correspondiente. Debido entre otros aspectos, a que el precio del Gas Natural usado como combustible vehicular, es más competitivo que el precio de los combustibles líquidos, lo cual beneficia a los consumidores finales.
+- Que la utilización del Gas Natural permite mejorar la calidad de vida de los habitantes por ser un combustible que produce bajas emisiones de gases nocivos a la salud y que no daña el medio ambiente. La conversión del parque automotor a GNV requiere de incentivos y mecanismos que faciliten al usuario su conversión.
+- Que el alto costo por el uso y consumo de combustibles líquidos tales como el diesel oíl y la gasolina especial en los vehículos del Estado, del transporte público y del sector privado, inciden en la subvención otorgada por el Estado.
+EN CONSEJO DE MINISTROS,
+DECRETA:
