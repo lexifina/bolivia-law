@@ -1,0 +1,10 @@
+# Estructura
+Capítulo I: Disposiciones generales  [Artículo 1]
+Capítulo II: Registro de contravenciones al consumo de bebidas alcohÓlicas  [Artículo 3]
+Capítulo III: Procedimiento para el cumplimiento de sanciones a personas naturales  [Artículo 5]
+Capítulo IV: Trabajo comunitario  [Artículo 10]
+Capítulo V: Procedimiento para el cumplimiento de sanciones por conducción en estado de embriaguez  [Artículo 13]
+Capítulo VI: Procedimiento para el cumplimiento de sanciones al consumo de bebidas alcohólicas en compañía de menores de dieciocho (18) años de edad  [Artículo 18]
+Capítulo VII: Procedimiento para el cumplimiento de sanciones por incumplimiento de las prohibiciones publicitarias  [Artículo 20]
+Capítulo VIII: Medidas de prevención  [Artículo 28]
+Disposiciones finales  [Artículo final 1]
