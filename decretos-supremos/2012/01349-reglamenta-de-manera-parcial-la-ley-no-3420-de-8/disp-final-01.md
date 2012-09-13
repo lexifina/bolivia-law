@@ -1,0 +1,2 @@
+# Artículo final 1
+Artículo final 1°.- El Ministerio de Economía y Finanzas Públicas y el Ministerio de Desarrollo Productivo y Economía Plural, elaborarán las nóminas de plantas industriales y bienes de capital, además de materias primas, insumos, accesorios, materiales, herramientas, repuestos, partes y piezas de origen extranjero en un plazo de sesenta (60) días calendario a partir de la publicación del presente Decreto Supremo mediante Resolución Bi-Ministerial, pudiendo ser actualizadas cuando corresponda.
