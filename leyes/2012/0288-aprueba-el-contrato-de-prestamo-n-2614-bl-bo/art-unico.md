@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el Artículo 158, Parágrafo I Atribución 10ª, de la Constitución Política del Estado, se aprueba el Contrato de Préstamo N° 2614/BL-BO, suscrito entre el Estado Plurinacional de Bolivia y el Banco Interamericano de Desarrollo - BID en fecha 09 de noviembre de 2011, por la suma de hasta $us.35.000.000.- (TREINTA Y CINCO MILLONES 00/100 DE DÓLARES ESTADOUNIDENSES), destinados a financiar el “Programa de Fortalecimiento de las Redes Integrales de Salud en el Departamento de Potosí”.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación, asumir el repago de las obligaciones que sean contraídas en la ejecución del Contrato de Préstamo N° 2614/BL-BO aprobado por la presente Ley.
