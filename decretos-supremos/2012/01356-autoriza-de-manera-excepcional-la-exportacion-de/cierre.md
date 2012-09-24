@@ -1,0 +1,4 @@
+# Cierre
+Las señoras Ministras de Estado en los Despachos de Desarrollo Productivo y Economía Plural, y de Desarrollo Rural y Tierras, quedan encargadas de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Departamento de Santa Cruz, a los veintidós días del mes de septiembre del año dos mil doce.
+Fdo. EVO MORALES AYMA, David Choquehuanca Céspedes, Juan Ramón Quintana Taborga, Carlos Gustavo Romero Bonifaz, Rubén Aldo Saavedra Soto, Elba Viviana Caro Hinojosa, Luis Alberto Arce Catacora, Juan José Hernando Sosa Soruco, Ana Teresa Morales Olivera, Arturo Vladimir Sánchez Escobar, Mario Virreira Iporre, Cecilia Luisa Ayllon Quinteros, Daniel Santalla Torrez, Juan Carlos Calvimontes Camargo, José Antonio Zamora Gutiérrez, Roberto Iván Aguilar Gómez, Nemesia Achacollo Tola, Claudia Stacy Peña Claros, Nardy Suxo Iturry, Pablo Cesar Groux Canedo, Amanda Dávila Torres.
