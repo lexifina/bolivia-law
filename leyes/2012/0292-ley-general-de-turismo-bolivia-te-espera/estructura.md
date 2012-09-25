@@ -1,0 +1,11 @@
+# Estructura
+Capítulo I: Disposiciones generales  [Artículo 1]
+Capítulo II: Derechos y obligaciones  [Artículo 7]
+Capítulo III: Políticas generales de turismo  [Artículo 11]
+Capítulo IV: Sistema de registro, categorización y certificación de prestadores de servicios turísticos  [Artículo 18]
+Capítulo V: Sistema de información sobre la oferta turística nacional, la demanda y la calidad de actividades turísticas  [Artículo 22]
+Capítulo VI: Marco institucional  [Artículo 24]
+Capítulo VII: Régimen financiero y fomento para la actividad turística  [Artículo 27]
+Disposiciones transitorias  [Disposiciones transitorias, Artículo 1]
+Disposiciones finales  [Disposiciones finales, Artículo 1]
+Disposición abrogatoria  [Disposiciones finales, Artículo único]
