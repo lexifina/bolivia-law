@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministerio de Obras Públicas, Servicios y Vivienda, la contratación directa de obras, bienes y servicios “llave en mano” para la ejecución del Proyecto de Construcción del Aeropuerto Interdepartamental “El Bañado” de Monteagudo del Departamento de Chuquisaca, debiendo informar al Sistema de Contrataciones Estatales - SICOES y a la Contraloría General del Estado sobre los procesos de contratación y la forma de disposición de los recursos a ser utilizados, en lo que corresponda.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas asignar recursos del Tesoro General de la Nación - TGN de hasta Bs58.000.000.- (CINCUENTA Y OCHO MILLONES 00/100 BOLIVIANOS), a favor del Ministerio de Obras Públicas, Servicios y Vivienda, para la ejecución del Aeropuerto “El Bañado” de Monteagudo. Disposiciones adicionales

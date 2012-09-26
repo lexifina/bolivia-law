@@ -1,0 +1,2 @@
+# Artículo adicional único
+Artículo adicional Único.- El Ministerio de Obras Públicas, Servicios y Vivienda, suscribirá un acuerdo intergubernativo con el Gobierno Autónomo Departamental de Chuquisaca y el Gobierno Autónomo Municipal de Monteagudo, para que estos Gobiernos Autónomos en el marco de sus competencias, aseguren la disponibilidad de los predios destinados a la construcción del Aeropuerto “El Bañado” de Monteagudo del Departamento de Chuquisaca.
