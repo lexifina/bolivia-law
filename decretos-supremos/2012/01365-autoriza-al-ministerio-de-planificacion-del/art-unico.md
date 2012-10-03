@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Planificación del Desarrollo, incrementar la subpartida 25220 “Consultores de Línea” en Bs162.900.- (CIENTO SESENTA Y DOS mil novecientos 00/100 BOLIVIANOS), financiado con Fuente10 “Tesoro General de la Nación” y Organismo Financiador 111 “Tesoro General de la Nación”, a través de un traspaso presupuestario interinstitucional del Tesoro General de la Nación - TGN, destinado a la contratación de Consultores de Línea, para agilizar la homologación de la norma municipal que delimita el radio o área urbana.
