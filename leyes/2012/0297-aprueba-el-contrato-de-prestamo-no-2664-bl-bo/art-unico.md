@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a lo establecido en el Artículo 158, Parágrafo I, Atribución 10ª, de la Constitución Política del Estado, se aprueba el Contrato de Préstamo Nº 2664/BL-BO, suscrito entre el Estado Plurinacional de Bolivia y el Banco Interamericano de Desarrollo - BID en fecha 24 de julio de 2012, por la suma de hasta $us52.000.000.- (CINCUENTA Y DOS MILLONES 00/100 DÓLARES ESTADOUNIDENSES), destinados a financiar el “Programa de Mejora de la Gestión Municipal”.
