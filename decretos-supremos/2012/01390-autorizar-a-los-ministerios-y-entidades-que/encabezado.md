@@ -1,0 +1,11 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Decreto Supremo Nº 29292, de 3 de octubre de 2007, crea el Consejo Interministerial para la Erradicación de la Servidumbre, el trabajo forzoso y formas análogas y, aprueba y pone en ejecución el Plan Interministerial Transitorio 2007 - 2008 para el Pueblo Guaraní.
+- Que el Decreto Supremo Nº 29794, de 19 de noviembre de 2008, amplía la vigencia y ejecución del Plan Interministerial Transitorio 2007 - 2008 para el Pueblo Guaraní, hasta fines de la Gestión 2009.
+- Que el Parágrafo I del Artículo 6 de la Ley Nº 211, de 23 de diciembre de 2011, del Presupuesto General del Estado - Gestión 2012, autoriza al Órgano Ejecutivo transferir recursos públicos en efectivo y/o en especie e inversiones productivas a organizaciones económico - productivas, a organizaciones territoriales, a organizaciones privadas sin fines de lucro nacional, a organizaciones indígena originaria campesinas y a personas naturales, con el objetivo de estimular la actividad de desarrollo, seguridad alimentaria, reconversión productiva, educación, salud y vivienda, en el marco del Plan Nacional de Desarrollo y Planes Sectoriales. De todas las transferencias señaladas precedentemente, el importe, uso y destino de estos recursos será autorizado mediante Decreto Supremo y deberá contar con reglamentación específica.
+- Que los Parágrafos III y IV del Artículo 2 del Decreto Supremo Nº 1134, de 8 de febrero de 2012, establecen que cualquier otra entidad pública o unidad/programa del Órgano Ejecutivo del nivel central del Estado Plurinacional, no señalada en la mencionado norma, que requiera realizar transferencias público - privadas, deberá ser autorizada mediante Decreto Supremo. Asimismo, que el importe, uso y destino de la transferencia público - privada y la reglamentación específica deberán ser aprobadas por la máxima instancia resolutiva correspondiente de cada entidad pública, mediante norma expresa.
+- Que en el marco de la ejecución del Plan Interministerial Transitorio 2007 - 2008, ampliado a la Gestión 2009, existen saldos no ejecutados que deben ser reprogramados a fin de financiar proyectos de desarrollo socio económico del Pueblo Guaraní por lo que es necesario emitir una disposición normativa expresa.
+EN CONSEJO DE MINISTROS,
+DECRETA:

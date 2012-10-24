@@ -1,0 +1,4 @@
+# Artículo final único
+Artículo final Único.-
+I. Se autoriza al Ministerio de la Presidencia, a través de la Unidad de Apoyo a la Gestión Social, realizar transferencias público - privada para actividades que sean aprobadas mediante Resolución Ministerial; en el marco del Parágrafo III del Artículo 11 del Decreto Supremo Nº 29894, de 7 de febrero de 2009 y el Artículo 25 del Decreto Supremo Nº 21364, de 13 de agosto de 1986, modificado por el Decreto Supremo Nº 25682, de 25 de febrero de 2000.
+II. Para el cumplimiento de lo establecido en el Parágrafo precedente; la Unidad de Apoyo a la Gestión Social, además de las atribuciones establecidas en el Decreto Supremo Nº 27392, de 5 de marzo de 2004, tendrá la atribución de apoyar y coordinar las labores y las acciones que realiza la Presidenta o Presidente del Estado Plurinacional.
