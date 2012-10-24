@@ -1,0 +1,2 @@
+# Artículo final 9
+Artículo final 9°.- El Plan Nacional de Frecuencias será aprobado mediante Resolución Ministerial por el Ministerio de Obras Públicas, Servicios y Vivienda, en un plazo máximo de diez (10) días hábiles administrativos computables a partir de la publicación del presente Decreto Supremo. al momento de su aprobación, quedará sin efecto la Resolución Suprema Nº 216900, de 18 de noviembre de 1996 y sus modificaciones.

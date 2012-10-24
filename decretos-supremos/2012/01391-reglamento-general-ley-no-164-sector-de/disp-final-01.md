@@ -1,0 +1,2 @@
+# Artículo final 1
+Artículo final 1°.- La ATT, en un plazo no mayor a tres (3) meses computables a partir de la publicación del presente Decreto Supremo, elaborará y actualizará los Planes Técnicos Fundamentales, considerando las recomendaciones de la Unión Internacional de Telecomunicaciones - UIT u otras, en coordinación con el Ministerio de Obras Públicas, Servicios y Vivienda; entre tanto, los actuales quedarán vigentes.

@@ -1,0 +1,2 @@
+# Artículo final 8
+Artículo final 8°.- A los fines del reglamento, los servicios de radiodifusión provistos por entidades públicas o empresas estratégicas del Estado Plurinacional de Bolivia, que a la fecha de publicación del presente Decreto Supremo, se encuentren operando o que mediante Decreto Supremo tengan por objeto de creación la prestación de servicios de radiodifusión, son declarados como oficiales.

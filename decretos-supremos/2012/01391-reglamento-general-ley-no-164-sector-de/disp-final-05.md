@@ -1,0 +1,2 @@
+# Artículo final 5
+Artículo final 5°.- Los contratos de servicios que los operadores o proveedores suscribieron con sus usuarias o usuarios, deberán ser adecuados a los nuevos modelos de contrato aprobados por la ATT, en un plazo no mayor a seis (6) meses a partir de la publicación del presente Decreto Supremo. Las usuarias o usuarios migrarán automáticamente a estos nuevos contratos, previa comunicación del operador o proveedor

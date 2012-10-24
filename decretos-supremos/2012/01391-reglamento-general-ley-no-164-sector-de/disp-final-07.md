@@ -1,0 +1,2 @@
+# Artículo final 7
+Artículo final 7°.- Para expandir la infraestructura de internet de banda ancha, el Ministerio de Obras Públicas, Servicios y Vivienda, a través del Viceministerio de Telecomunicaciones, elaborará el Plan Nacional de Banda Ancha, que contemple, entre otros, conexiones para salida internacional e integración regional, así como conexiones de las ciudades capitales y ciudades intermedias.
