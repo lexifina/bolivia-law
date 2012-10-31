@@ -1,0 +1,7 @@
+# Artículo único
+Artículo Único.-
+I. El Gobierno del Estado Plurinacional de Bolivia, en solidaridad con la hermana República de Cuba, autoriza la donación de ciento veinte toneladas métricas (120 TM) de alimentos y agua a favor de este país.
+II. Para dar cumplimiento a lo establecido en el Parágrafo I, se instruye:
+  1. A la Empresa de Apoyo a la Producción de Alimentos - EMAPA, dependiente del Ministerio de Desarrollo Productivo y Economía Plural, a realizar todas las gestiones y gastos correspondientes para efectivizar esta donación, con cargo a su presupuesto institucional 2012; para tal efecto, el Ministerio de Economía y Finanzas Públicas queda autorizado a realizar las transferencias presupuestarias a EMAPA por el monto del costo de los alimentos y agua donados a la República de Cuba, de acuerdo a la disponibilidad del Tesoro General de la Nación - TGN, previa presentación de los descargos correspondientes.
+  2. A todas las entidades públicas involucradas, exceptuar los costos que demanden el traslado de los alimentos y agua donados como la certificación de origen, calidad y exportación; agenciamiento portuario u otros.
+  3. A Transportes Aéreos Bolivianos - TAB, a transportar la donación de alimentos y agua hasta la República de Cuba; los gastos operativos de transporte serán cubiertos por el Ministerio de Defensa con cargo al presupuesto del Viceministerio de Defensa Civil, con recursos que serán transferidos por el Ministerio de Economía y Finanzas Públicas.
