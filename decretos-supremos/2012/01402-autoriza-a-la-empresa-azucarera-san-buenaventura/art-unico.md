@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Empresa Azucarera San Buenaventura - EASBA, incrementar la subpartida 25230 “Auditorías Externas” en Bs22.272.- (VEINTIDÓS mil DOSCIENTOS SETENTA Y DOS 00/100 BOLIVIANOS) financiados con Fuente41 “Transferencias TGN” y Organismo Financiador 111 “Tesoro General de la Nación”, a través de un traspaso presupuestario intrainstitucional, afectando la partida 25300 “Comisiones y Gastos Bancarios” en el mismo monto, para la contratación de una auditoría financiera de cierre del Fondo de Fideicomiso a cargo de la EASBA.
