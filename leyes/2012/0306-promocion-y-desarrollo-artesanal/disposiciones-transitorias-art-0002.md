@@ -1,0 +1,4 @@
+# Disposiciones transitorias, Artículo 2
+Artículo 2°.-
+I. El Ministerio de Desarrollo Productivo y Economía Plural, tendrá un plazo de noventa (90) días a partir de la vigencia de la reglamentación, para implementar el registro y certificado artesanal; así como normativas y acciones señaladas en la presente Ley.
+II. Todas las asociaciones y organizaciones productivas artesanales, que hasta la fecha han venido operando como personas jurídicas bajo distintas modalidades reguladas por el Código Civil, el Código de Comercio y la Ley General de Sociedades Cooperativas, podrán obtener su reconocimiento como persona jurídica; para lo cual el Ministerio de Desarrollo Productivo y Economía Plural, deberá diseñar un programa especial con procesos simples, descentralizados y de bajo costo, teniendo un plazo de duración de vienticuatro (24) meses a partir de su implementación. Disposición derogatoria y abrogatoria
