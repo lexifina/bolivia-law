@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el Artículo 158, Parágrafo I Atribución 10ª, de la Constitución Política del Estado, se aprueba el Contrato de Préstamo suscrito entre el Estado Plurinacional de Bolivia y la Corporación Andina de Fomento - CAF, en fecha 4 de octubre de 2012, por la suma de hasta $us115.000.000.00.- (CIENTO QUINCE MILLONES 00/100 DÓLARES ESTADOUNIDENSES), destinados a financiar el “Programa Más Inversiones para el Agua II - MIAGUA II”.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación, asumir el repago de las obligaciones que sean contraídas en la ejecución del mencionado Contrato de Préstamo aprobado por la presente Ley.
