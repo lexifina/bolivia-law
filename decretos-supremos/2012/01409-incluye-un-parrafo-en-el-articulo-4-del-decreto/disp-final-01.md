@@ -1,0 +1,2 @@
+# Artículo final único
+Artículo final Único.- Previo cumplimiento de la normativa legal vigente, se autoriza la siembra y producción de caña de azúcar para el abastecimiento de materia prima a la EASBA, en la superficie de cuarenta y siete mil novecientos ochenta y seis hectáreas con siete mil quinientos siete metros cuadrados (47.986,7507 ha), ubicadas en la Provincia Abel Iturralde del Departamento de La Paz, conforme a las coordenadas descritas en el Anexo 1 que forma parte integrante del presente Decreto Supremo.
