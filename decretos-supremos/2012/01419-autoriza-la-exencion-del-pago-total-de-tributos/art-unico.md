@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza la exención del pago total de los tributos de importación de un (1) envío de sillas de ruedas, andadores y accesorios de sillas de ruedas, donación realizada por la Iglesia de Jesucristo de los Santos de los Últimos Días, con partes de recepción Nº 201 2012 419190 - SCZ-B207032, Nº 201 2012 418752 - SCZ-B207032 y Nº 201 2012 418760 - SCZ-B207032, a favor del Ministerio de la Presidencia, para ser destinadas a personas con discapacidad, a través de la Unidad de Apoyo a la Gestión Social.
