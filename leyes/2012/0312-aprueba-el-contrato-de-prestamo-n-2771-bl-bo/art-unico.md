@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a lo establecido en el Artículo 158, Parágrafo I Atribución 10ª, de la Constitución Política del Estado, se aprueba el Contrato de Préstamo N° 2771/BL-BO, suscrito entre el Estado Plurinacional de Bolivia y el Banco Interamericano de Desarrollo - BID, en fecha 20 de septiembre de 2012, por la suma de hasta $us78.000.000.00.- (SETENTA Y OCHO MILLONES 00/100 DÓLARES ESTADOUNIDENSES), destinados a financiar el Programa de Reformas de los Sectores de Agua, Saneamiento y de Recursos Hídricos en Bolivia.
