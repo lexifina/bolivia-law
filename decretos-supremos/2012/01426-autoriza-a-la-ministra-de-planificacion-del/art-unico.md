@@ -1,0 +1,7 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza a la Ministra de Planificación del Desarrollo, a suscribir con el Banco Interamericano de Desarrollo - BID, en nombre y representación del Estado Plurinacional de Bolivia, el Contrato de Préstamo N° 2786/BL-BO por un monto de hasta $us122.000.000.- (CIENTO VEINTIDÓS MILLONES 00/100 DÓLARES ESTADOUNIDENSES), destinados a financiar el proyecto Tramo de Doble Vía Montero - Yapacaní en la ruta Santa Cruz - Cochabamba.
+II. Una vez suscrito el Contrato de Préstamo, deberá ser remitido a consideración y aprobación de la Asamblea Legislativa Plurinacional, en cumplimiento al numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado.
+III. Se autoriza al Ministerio de Economía y Finanzas Públicas, la suscripción del respectivo Convenio Subsidiario para la transferencia de recursos externos y ejecución del Contrato de Préstamo con la Administradora Boliviana de Carreteras - ABC, en su condición de Organismo Ejecutor, a solicitud del Ministerio de Planificación del Desarrollo, a través del Viceministerio de Inversión Pública y Financiamiento Externo.
+IV. Se autoriza al Ministerio de Economía y Finanzas Públicas a través del Tesoro General de la Nación - TGN, efectuar el repago de la deuda del Contrato de Préstamo N° 2786/BL-BO.
+V. Se autoriza a la ABC, a inscribir en su presupuesto los recursos de contraparte local necesarios para la ejecución del proyecto Tramo de Doble Vía Montero - Yapacaní en la ruta Santa Cruz - Cochabamba.
