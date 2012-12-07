@@ -1,0 +1,2 @@
+# Disposiciones adicionales, Artículo 1
+Artículo 1°.- El nivel central del Estado, a través del Ministerio de Culturas, queda a cargo de la evaluación y rescate de las piezas y partes con valor patrimonial que puedan ser reutilizadas y que se encuentren en los inmuebles donde se ejecutaren las obras, además de generar la normativa de intervención que se requiera, conforme a procedimientos a ser establecidos para el efecto.

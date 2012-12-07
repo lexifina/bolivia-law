@@ -1,0 +1,2 @@
+# Disposiciones adicionales, Artículo 3
+Artículo 3°.- La construcción del edificio de la Asamblea Legislativa Plurinacional, se realizará con los fondos no ejecutados de las gestiones 2010-2011 y 2011-2012, de conformidad a lo establecido en el Artículo 39 de la Ley Nº 062 de 28 de noviembre de 2010 y el Artículo 35 de la Ley Nº 211 de 23 de diciembre de 2011, ambas del Presupuesto General del Estado, y con los fondos programados y no ejecutados de las siguientes gestiones hasta la conclusión de la obra.
