@@ -1,0 +1,2 @@
+# Anexo 2, Artículo 1
+Artículo 1°.- Previa a la aprobación de los Estatutos Autonómicos del Departamento de Tarija, la Escala Salarial del Fondo Rotatorio de Fomento Productivo Regional - FRFPR, será aprobada por su Directorio, la cual deberá estar enmarcada en los criterios y lineamientos de Política Salarial establecidos por el nivel central del Estado, debiendo remitir al Ministerio de Economía y Finanzas Públicas - MEFP, en un plazo de 15 días hábiles posterior a su emisión.

@@ -1,0 +1,6 @@
+# Disposiciones adicionales, Artículo 17
+Artículo 17°.- Se modifica el Artículo 152 de la Ley Nº 1990 de 28 de julio de 1999, Ley General de Aduanas, con el siguiente texto:
+“Abandono expreso o voluntario es el acto mediante el cual aquel que tiene el derecho de disposición sobre la mercancía, renuncia al mismo a favor del Estado, ya sea en forma total o parcial, expresando esta voluntad por escrito a la administración aduanera.
+La administración aduanera rechazará el abandono siempre y cuando las mercancías no se encuentren en depósitos aduaneros, almacenes fiscales o privados, o no se coloquen en ellos a costa del interesado, y que por su naturaleza y estado de conservación no puedan ser dispuestas o estén afectadas por algún gravamen o situación jurídica que pueda impedir su inmediata disposición.
+Las mercancías que no hayan sido rechazadas, serán adjudicadas por la Aduana Nacional al Ministerio de la Presidencia, a título gratuito y exentas del pago de tributos aduaneros de importación, multas y otros gastos emergentes, al día siguiente hábil de la fecha de emisión de la Resolución que acepte el abandono, bajo responsabilidad funcionaria.
+La Resolución de Aceptación o Rechazo será emitida en el plazo de dos (2) días hábiles administrativos siguientes a la formalización de abandono.”

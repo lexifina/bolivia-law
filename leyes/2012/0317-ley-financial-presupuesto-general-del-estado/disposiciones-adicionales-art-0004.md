@@ -1,0 +1,3 @@
+# Disposiciones adicionales, Artículo 4
+Artículo 4°.- Se modifica el Parágrafo I del Artículo 163 de la Ley Nº 2492 de 2 de agosto de 2003, con el siguiente texto:
+“I. El que omitiera su inscripción en los registros tributarios correspondientes, se inscribiera o permaneciera en un régimen tributario distinto al que el corresponda y de cuyo resultado se produjera beneficios o dispensas indebidas en perjuicio de la Administración Tributaria, será sancionado con la clausura del establecimiento hasta que regularice su inscripción. Sin perjuicio del derecho de la administración tributaria a inscribir de oficio, recategorizar, fiscalizar y determinar la deuda tributaria dentro el término de prescripción.”

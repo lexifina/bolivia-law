@@ -1,0 +1,4 @@
+# Disposiciones adicionales, Artículo 20
+Artículo 20°.- Se modifican los Parágrafos II y III del Artículo 156 de la Ley Nº 1990 de 28 de julio de 1999, Ley General de Aduanas, con el siguiente texto:
+“II. En caso de que dichas mercancías sean declaradas en abandono, la Aduana Nacional adjudicará las mismas al Ministerio de la Presidencia, a título gratuito y exentas del pago de tributos aduaneros de importación, multas y otros gastos emergentes, al día siguiente hábil de la ejecutoria de la Resolución que declara el abandono, bajo responsabilidad funcionaria.
+III. Si las mercancías no fueran aptas para la adjudicación, éstas deberán ser destruidas por la administración aduanera en coordinación con las instancias competentes, en un plazo no superior a cuarenta y cinco (45) días corridos posteriores a la emisión de la Resolución respectiva.”

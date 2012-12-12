@@ -1,0 +1,2 @@
+# Anexo 2, Artículo 2
+Artículo 2°.- Las mercancías declaradas en abandono, mediante Resolución notificada y no impugnada en los plazos establecidos por Ley, serán adjudicadas por la Aduana Nacional al Ministerio de la Presidencia o al Ministerio de Salud y Deportes, según corresponda, a título gratuito y exento del pago de tributos aduaneros de importación, en un plazo no mayor a cinco (5) días hábiles administrativos siguientes a la fecha de publicación de la presente Ley, bajo responsabilidad funcionaria.

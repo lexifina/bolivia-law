@@ -1,0 +1,2 @@
+# Disposiciones finales, Artículo 6
+Artículo 6°.- Las mercancías adjudicadas al Ministerio de la Presidencia y al Ministerio de Salud y Deportes, podrán ser transferidas a título gratuito, a instituciones del sector público, organizaciones sin fines de lucro o distribuida gratuitamente a la población. Las mercancías transferidas a entidades públicas deberán ser registradas por parte de la entidad beneficiaria, en sus activos fijos, según corresponda.

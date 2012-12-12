@@ -1,0 +1,3 @@
+# Disposiciones adicionales, Artículo 8
+Artículo 8°.- Se incluye un tercer párrafo al Artículo 124 de la Ley Nº 1990 de 28 de julio de 1999, Ley General de Aduanas:
+“Las mercancías cuyo consignatario sea una entidad del sector público o una empresa donde el Estado tenga participación mayoritaria, podrán ser objeto de Admisión Temporal para Reexportación en el Mismo Estado, con la presentación de la Declaración de Mercancías, y la constitución de una boleta de garantía bancaria, seguro de fianza o garantía prendaria consistente en la misma mercancía que cubra ante la Aduana Nacional los tributos aduaneros de importación suspendidos.”
