@@ -1,0 +1,2 @@
+# Artículo transitorio 4
+Artículo transitorio 4°.- El Ministerio de Educación elaborará la normativa consistente en reglamentos, guías, protocolos, manuales y otros instrumentos necesarios para la implementación de lo dispuesto por el Reglamento General de Universidades Privadas en el plazo máximo de doscientos setenta (270) días calendario, a partir de la publicación del presente Decreto Supremo.
