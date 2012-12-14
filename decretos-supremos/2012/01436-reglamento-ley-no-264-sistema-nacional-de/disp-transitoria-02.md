@@ -1,0 +1,2 @@
+# Artículo transitorio 2
+Artículo transitorio 2°.- Las Normas Regulatorias Sectoriales establecidas en el Artículo 27 del presente Decreto Supremo para la definición de las tarifas para seguridad ciudadana en servicios básicos, deberán ser aprobadas por la Autoridad de Fiscalización y Control Social de Electricidad y la Autoridad de Fiscalización y Control Social de Agua Potable y Saneamiento Básico en un plazo máximo de veinte (20) días hábiles computables a partir de la publicación del presente Decreto Supremo reglamentario.
