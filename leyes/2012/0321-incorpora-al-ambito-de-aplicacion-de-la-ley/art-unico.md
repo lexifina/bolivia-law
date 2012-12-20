@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En el marco de lo dispuesto en el Artículo 27 de la Ley Nº 1178 de Administración y Control Gubernamentales, y el Decreto Supremo Nº 26115 que aprueba las Normas Básicas del Sistema de Administración de Personal, los Gobiernos Autónomos Municipales deberán aprobar su Reglamento Específico del Sistema de Administración Personal, en el plazo de noventa (90) días de promulgada la presente Ley.
