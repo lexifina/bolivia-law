@@ -1,0 +1,2 @@
+# Artículo adicional único
+Artículo adicional Único.- Se autoriza al Ministerio de Economía y Finanzas Públicas a través del Tesoro General de la Nación - TGN, a realizar un aporte de capital al SEDEM, para inicio de actividades y puesta en marcha de la Empresa Pública Productiva Apícola, denominada PROMIEL, por un monto de hasta Bs42.219.426,23.- (CUARENTA Y DOS MILLONES DOSCIENTOS DIECINUEVE mil CUATROCIENTOS VEINTISÉIS 23/100 BOLIVIANOS).
