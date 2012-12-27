@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 158, parágrafo I atribución 14ª, de la Constitución Política del Estado, se ratifica el “Protocolo Facultativo de la Convención sobre los derechos del Niño Relativo a un Procedimiento de Comunicaciones”, aprobado mediante Resolución N° A/C3/66/L.66 de 2 de noviembre de 2011, de la Asamblea General de la Organización de Naciones Unidas.
