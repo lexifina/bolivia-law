@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 158, parágrafo I atribución 14ª, de la Constitución Política del Estado, se ratifica el “Acuerdo entre el Gobierno del Estado Plurinacional de Bolivia y el Gobierno de la República de Cuba, sobre Cooperación para combatir el Tráfico Ilícito de Estupefacientes y Sustancias Psicotrópicas u Otras Sustancias de Efectos Similares y los Delitos Conexos”, suscrito en la ciudad de La Habana, el 15 de octubre de 2010.
