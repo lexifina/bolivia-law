@@ -1,0 +1,2 @@
+# Anexo 1, Artículo 4
+Artículo 4°.- El Banco Unión S. A. como Entidad Bancaria Pública, en forma coordinada con el TGN, elaborará un plan de inversión y operación que deberá prever gradualmente la adecuación y/o ampliación de su infraestructura física, organizacional, tecnológica y demás medios que requiera para cubrir plenamente la prestación de servicios financieros a toda la Administración Pública en sus diferentes niveles de gobierno.

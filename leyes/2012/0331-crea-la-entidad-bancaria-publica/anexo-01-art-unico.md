@@ -1,0 +1,4 @@
+# Anexo 1, Artículo único
+Artículo Único.-
+I. Se faculta al Órgano Ejecutivo del nivel central del Estado y al Ministerio que ejerce la rectoría del Sistema Nacional de Tesorería y Crédito Público, a reglamentar mediante Decreto Supremo o Resolución Ministerial, según corresponda, la prestación de operaciones y servicios financieros a la Administración Pública, sus procesos, procedimientos y todo otro aspecto relacionado con el Sistema Nacional de Tesorería y Crédito Público, que deberán aplicar el BCB, la Entidad Bancaria Pública y las entidades del sector público en todos los niveles de gobierno.
+II. En tanto, se emita la reglamentación referida en el parágrafo precedente, serán aplicables las previsiones y disposiciones contractuales de administración delegada, guías operativas y otras disposiciones relacionadas. Disposición derogatoria y abrogatoria
