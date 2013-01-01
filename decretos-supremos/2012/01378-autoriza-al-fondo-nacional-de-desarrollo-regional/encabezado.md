@@ -1,0 +1,13 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Parágrafo I del Artículo 20 de la Constitución Política del Estado, determina que toda persona tiene derecho al acceso universal y equitativo a los servicios básicos de agua potable, alcantarillado, electricidad, gas domiciliario, postal y telecomunicaciones.
+- Que el Artículo 8 de la Ley Nº 1604, de 21 de diciembre de 1994, de Electricidad, establece que la otorgación de Concesiones y Licencias podrá estar sujeta al pago de un derecho, que estará definido en el pliego de licitación. El monto recaudado por concepto de estos derechos, será depositado en una cuenta bancaria de la Superintendencia de Electricidad, con destino al financiamiento de proyectos de electrificación en el área rural.
+- Que el Artículo 58 de la Ley Nº 1604, dispone que el importe de multas cobradas por la Superintendencia de Electricidad o los Titulares, será depositado en una cuenta bancaria de la Superintendencia de Electricidad con destino al financiamiento de proyectos de electrificación en el área rural.
+- Que el Decreto Supremo Nº 25379, de 10 de mayo de 1999, aprueba el Reglamento sobre Recursos del Sector Eléctrico destinados a Electrificación Rural.
+- Que el Artículo 1 del Decreto Supremo Nº 28557, de 22 de diciembre de 2005, establece la modalidad de financiamiento, a través del Fondo Nacional de Desarrollo Regional - FNDR o Fondo de Desarrollo del Sistema Financiero y de Apoyo al Sector Productivo - FONDESIF, para el desarrollo de proyectos de electrificación rural con Sistemas Fotovoltaicos - SFVs, picocentrales hidroeléctricas - pCHs, densificación de redes, usos productivos y otras iniciativas.
+- Que el Decreto Supremo Nº 29635, de 9 de julio de 2008, aprueba el “Programa Electricidad para Vivir con Dignidad”, integrando a todos los financiamientos nacionales e internacionales, bajo una sola estructura, coordinando e integrando acciones que involucran a instituciones, tanto del sector público como privado, con la finalidad de contribuir al incremento de la cobertura y acceso universal al servicio de electricidad hasta el año 2025.
+- Que con la finalidad de cumplir con las políticas establecidas en el “Programa Electricidad para Vivir con Dignidad” y ejecutar proyectos de electrificación en el área rural, lo que contribuirá a la universalización del servicio de energía eléctrica, es necesario transferir al Ministerio de Hidrocarburos y Energía, los recursos económicos disponibles que fueron generados por concepto de derechos de concesión y licencia, multas, sanciones y otros que han sido depositados por la ex Superintendencia de Electricidad.
+EN CONSEJO DE MINISTROS,
+DECRETA:
