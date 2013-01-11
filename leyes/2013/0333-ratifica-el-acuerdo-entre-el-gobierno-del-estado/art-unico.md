@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 158, parágrafo I atribución 14ª, de la Constitución Política del Estado, se ratifica el “Acuerdo entre el Gobierno del Estado Plurinacional de Bolivia y el Gobierno de la República Socialista de Vietnam sobre Supresión de Visas para Titulares de Pasaportes Diplomáticos, Oficiales y de Servicio”, suscrito en la ciudad de Hanói, República Socialista de Vietnam, el 25 de septiembre de 2012.
