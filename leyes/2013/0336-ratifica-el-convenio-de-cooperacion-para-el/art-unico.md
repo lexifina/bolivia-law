@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 158, parágrafo I atribución 14ª, de la Constitución Política del Estado, se ratifica el “Convenio de Cooperación para el Intercambio de Experiencias y la Implementación de Acciones Conjuntas en Materia de Políticas Públicas de Inclusión Digital, Telecomunicaciones y Contenidos Educativos y Culturales entre el Estado Plurinacional de Bolivia y la República Argentina”, suscrito en la ciudad de Cochabamba, el 18 de julio de 2012.
