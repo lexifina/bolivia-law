@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 158, parágrafo I atribución 14ª, de la Constitución Política del Estado Plurinacional, se ratifica el “Convenio de Reconocimiento de Títulos o Diplomas de Educación Superior entre los países miembros de la Alternativa Bolivariana para los Pueblos de Nuestra América (ALBA)”, suscrito en la ciudad de Maracay, República Bolivariana de Venezuela, el 24 de junio de 2009.
