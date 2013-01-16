@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se modifica el Parágrafo II del Artículo 8 del Decreto Supremo Nº 29847, de 10 de diciembre de 2008, con el siguiente texto: “II. Los excedentes generados por el SENAVEX, serán distribuidos entre esta entidad y PROMUEVE - BOLIVIA en un porcentaje del cincuenta por ciento (50%) para cada entidad. El Ministerio de Desarrollo Productivo y Economía Plural mediante Resolución Ministerial aprobará el procedimiento para la transferencia de los recursos.”
