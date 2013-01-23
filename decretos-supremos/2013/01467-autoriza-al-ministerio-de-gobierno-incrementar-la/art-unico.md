@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Gobierno incrementar la subpartida 25210 “Consultorías por Producto” en Bs2.363.000.- (DOS MILLONES TRESCIENTOS SESENTA Y TRES mil 00/100 BOLIVIANOS), financiado con fuente 10-111 “Tesoro General de la Nación” a través de un traspaso intrainstitucional, afectando la subpartida 26990 “Otros” en el mismo monto, destinadas a la contratación de personal especializado que lleven adelante los estudios complementarios al Estudio Integral de la Hoja de Coca en Bolivia.
