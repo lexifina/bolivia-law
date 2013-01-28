@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- Se incorpora el Parágrafo IV al Artículo 4 del Decreto Supremo Nº 26688, de 5 de julio de 2002, ampliado, complementado y modificado por los Decretos Supremos Nº 0224, de 24 de julio de 2009, Nº 0800, de 23 de febrero de 2011 y N° 1306, de 1 de agosto de 2012, con el siguiente texto:
+“IV. Se autoriza a la Empresa de Apoyo a la Producción de Alimentos - EMAPA, realizar contrataciones directas o por comparación de ofertas en territorio extranjero de bienes y servicios especializados cuando éstos no estén disponibles en el mercado nacional o no se puedan recibir ofertas en el país o la contratación de éstos sea de mayor beneficio económico para la empresa; pudiéndose adherir a los contratos elaborados por los proveedores y contratistas.”
