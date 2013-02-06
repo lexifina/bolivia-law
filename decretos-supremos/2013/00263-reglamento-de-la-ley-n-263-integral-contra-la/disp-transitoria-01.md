@@ -1,0 +1,2 @@
+# Artículo transitorio 1
+Artículo transitorio 1°.- El Ministerio de Gobierno, en coordinación con las instituciones involucradas, deberá diseñar e implementar protocolos de actuación nacional e internacional para la detección temprana de situaciones de trata y tráfico de personas y delitos conexos, en un plazo no mayor a los noventa (90) días calendario a partir de la publicación del presente Decreto Supremo.

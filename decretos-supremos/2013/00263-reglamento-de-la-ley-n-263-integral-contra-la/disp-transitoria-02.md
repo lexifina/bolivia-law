@@ -1,0 +1,2 @@
+# Artículo transitorio 2
+Artículo transitorio 2°.- El Ministerio de Relaciones Exteriores, elaborará un protocolo de repatriación de víctimas de trata y tráfico de personas de nacionalidad boliviana que se encuentren en el exterior, en un plazo no mayor a noventa (90) días hábiles, a partir de la publicación del presente Decreto Supremo, para consideración y aprobación en el Plenario del Consejo Plurinacional.
