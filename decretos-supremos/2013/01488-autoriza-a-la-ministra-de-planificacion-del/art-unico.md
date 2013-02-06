@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza a la Ministra de Planificación del Desarrollo, a suscribir con el Banco Interamericano de Desarrollo - BID, en nombre y representación del Estado Plurinacional de Bolivia, el Contrato de Préstamo N° 2828/BL-BO por un monto de hasta US$40.000.000.- (CUARENTA MILLONES 00/100 DÓLARES ESTADOUNIDENSES), destinados a financiar el Programa “Apoyo a la Educación Secundaria Comunitaria Productiva”.
+II. Una vez suscrito el Contrato de Préstamo N° 2828/BL-BO, deberá ser remitido a consideración y aprobación de la Asamblea Legislativa Plurinacional, en cumplimiento al numeral 10 del Parágrafo I del Artículo 158, de la Constitución Política del Estado.
+III. Se autoriza al Ministerio de Economía y Finanzas Públicas la suscripción de los respectivos convenios subsidiarios con el Ministerio de Educación y el Fondo Nacional de Inversión Productiva y Social - FPS, para la transferencia de recursos externos y la ejecución del Contrato de Préstamo, a solicitud del Ministerio de Planificación del Desarrollo a través del Viceministerio de Inversión Pública y Financiamiento Externo.
