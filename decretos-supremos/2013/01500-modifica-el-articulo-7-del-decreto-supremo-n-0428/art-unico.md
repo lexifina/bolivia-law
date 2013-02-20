@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- Se modifica el Artículo 7 del Decreto Supremo Nº 0428, de 10 de febrero de 2010, que reglamenta la intervención administrativa en el sector de electricidad; con el siguiente texto:
+“ARTÍCULO 7.- (PERIODO DE INTERVENCIÓN). La intervención tendrá una duración de hasta doce (12) meses, prorrogables por un periodo similar mediante Resolución Administrativa de la Autoridad de Fiscalización y Control Social de Electricidad - AE; o en su defecto, mediante Resolución Ministerial del Ministerio de Hidrocarburos y Energía, por razones debidamente justificadas y en razón de interés público.”
