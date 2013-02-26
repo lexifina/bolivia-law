@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a lo establecido en la atribución 10ª, parágrafo I del Artículo 158 de la Constitución Política del Estado, apruébase el Contrato de Préstamo suscrito en fecha 18 de diciembre de 2012, entre el Estado Plurinacional de Bolivia y la Corporación Andina de Fomento - CAF, por la suma de hasta $us.108.190.065,00.- (CIENTO OCHO MILLONES CIENTO NOVENTA mil SESENTA Y CINCO 00/100 DÓLARES ESTADOUNIDENSES), destinados al financiamiento parcial del “Proyecto Construcción de la Carretera Uyuni - Tupiza”.
