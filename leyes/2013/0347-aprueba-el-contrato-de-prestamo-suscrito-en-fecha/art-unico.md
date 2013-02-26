@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad a lo establecido en la atribución 10ª, parágrafo I del Artículo 158 de la Constitución Política del Estado, apruébase el Contrato de Préstamo suscrito en fecha 19 de diciembre de 2012, entre el Estado Plurinacional de Bolivia y la Corporación Andina de Fomento - CAF, por la suma de hasta $us.33.600.100,00.- (TREINTA Y TRES MILLONES SEISCIENTOS mil CIEN 00/100 DÓLARES ESTADOUNIDENSES), destinados al financiamiento parcial del “Proyecto Construcción de la Doble Vía Ruta F-04 entre Sacaba - Chiñata y Quillacollo - Suticollo”.
