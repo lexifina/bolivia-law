@@ -1,0 +1,3 @@
+# Artículo adicional 2
+Artículo adicional 2°.- Se modifica el Parágrafo III del Artículo 6 del Decreto Supremo Nº 1166, de 14 de marzo de 2012, con el siguiente texto:
+“III. A inicio del remate los participantes deberán entregar al Notario Martillero el monto establecido como garantía de seriedad de propuesta quien inscribirá estas entregas en un registro aperturado para el efecto. Una vez adjudicado el bien, este monto será, depositado en la CUT administrada por el Ministerio de Economía y Finanzas Públicas como parte de pago. Los montos de seriedad de propuesta, entregados al inicio del remate, serán devueltos a aquellos proponentes que no se hubieren adjudicado el bien rematado, en el mismo acto.”
