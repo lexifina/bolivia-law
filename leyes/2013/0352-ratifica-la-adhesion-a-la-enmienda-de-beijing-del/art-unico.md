@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con la atribución 14ª, parágrafo I del Artículo 158 de la Constitución Política del Estado, se ratifica la adhesión a la Enmienda de Beijing, del Protocolo de Montreal Relativo a las Sustancias que Agotan la Capa de Ozono de 1987, adoptada en la Décimo Primera Reunión de las Partes, celebrada en la ciudad de Beijing, República Popular de China, del 29 de noviembre al 03 de diciembre de 1999.
