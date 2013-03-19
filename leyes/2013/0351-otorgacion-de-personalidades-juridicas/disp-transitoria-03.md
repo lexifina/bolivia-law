@@ -1,0 +1,2 @@
+# Artículo transitorio 3
+Artículo transitorio 3°.- Para fines de registro, las personas colectivas que desarrollan actividades en más de un Departamento y que obtuvieron su personería jurídica con anterioridad a la vigencia de la presente Ley, deberán presentar ante el Ministerio de Autonomías una copia legalizada de su personería jurídica en el plazo de un (1) año a partir de la publicación de la presente Ley.

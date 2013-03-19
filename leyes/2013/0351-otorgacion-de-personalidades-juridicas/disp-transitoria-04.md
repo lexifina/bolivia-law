@@ -1,0 +1,2 @@
+# Artículo transitorio 4
+Artículo transitorio 4°.- En el plazo de dos (2) años a partir de la publicación de la presente Ley, las asociaciones religiosas con personalidad jurídica legalmente reconocidas, realizarán el trámite de homologación ante el Ministerio de Relaciones Exteriores. Transcurrido ese plazo y no habiéndose solicitado su homologación, el Ministerio de Relaciones Exteriores procederá a la revocatoria de la personalidad jurídica otorgada.
