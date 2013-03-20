@@ -1,0 +1,4 @@
+# Artículo adicional único
+Artículo adicional Único.-
+I. La Autoridad de Fiscalización y Control Social de Electricidad - AE, dentro el periodo tarifario vigente, podrá efectuar la modificación de las estructuras tarifarias de los consumidores de la categoría residencial o domiciliaria, incorporando un rango para consumos superiores a 1000 kilovatios - hora (kWh), y aprobará nuevos factores de estabilización, con la finalidad de contrarrestar el crecimiento de los Fondos de Estabilización.
+II. El rango de consumo establecido en el Parágrafo precedente, podrá ser modificado de forma progresiva por la AE mediante Resolución Administrativa y no deberá afectar a consumos inferiores a 500 kilovatios - hora (kWh). Para el efecto, la AE anualmente realizará un estudio de evaluación de la medida establecida. DISPOSICIONES ABROGATORIAS Y DEROGATORIAS Se abrogan y derogan todas las disposiciones contrarias al presente Decreto Supremo.
