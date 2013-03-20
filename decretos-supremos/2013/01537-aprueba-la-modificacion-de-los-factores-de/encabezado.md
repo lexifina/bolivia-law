@@ -1,0 +1,13 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que las Leyes Nº 033 y Nº 034, de 8 de agosto de 2010, crean los Municipios de Huatajata y Chua Cocani, respectivamente, mismos que se desprenden del Municipio de Achacachi del Departamento de La Paz y establecen la colindancia, ubicación geográfica, descripción de límites y coordenadas, listado de comunidades, registro de coordenadas y azimut, así como los anexos que incluyen los mapas territorial y jurisdiccional.
+- Que el Decreto Supremo Nº 26570, de 2 de abril de 2002, publica en anexo las tablas de datos oficiales de población, reportados por el Censo Nacional de Población y Vivienda del año 2001, mismos que determinan la distribución de recursos para municipios y departamentos.
+- Que los Decretos Supremos Nº 26608, de 29 de abril de 2002 y Nº 26722, de 30 de julio de 2002, modifican las mencionadas tablas, en lo que concierne a factores de distribución de recursos de coparticipación tributaria y recursos HIPC II, así como la población de algunos municipios.
+- Que el Decreto Supremo Nº 27366, de 17 de febrero de 2004 modifica el Decreto Supremo Nº 27086 de 18 de junio de 2003, faculta al entonces Ministerio de Desarrollo Sostenible, que una vez corregida la asignación de población, modifique los factores de distribución de recursos de coparticipación tributaria y recursos HIPC II, respecto de los datos del Censo Nacional de Población y Vivienda del año 2001.
+- Que el inciso k) del Artículo 30 del Decreto Supremo Nº 29894, de 7 de febrero de 2009, Organización del Órgano Ejecutivo, establece como atribución del Ministro de Autonomías, entre otros, conocer y resolver los procesos administrativos de creación, modificación y delimitación de las Unidades Territoriales, en el marco de la legislación vigente.
+- Que el inciso m) del Artículo 32 del Decreto Supremo Nº 29894, modificado por el Parágrafo VI del Artículo 2 del Decreto Supremo Nº 0802, de 23 de febrero de 2011, dispone entre las atribuciones del Viceministerio de Autonomías Indígena Originaria Campesinas y Organización Territorial, dependiente del Ministerio de Autonomías, efectuar el cálculo de los factores de distribución para la asignación de recursos de coparticipación tributaria y HIPC II, en el marco del Decreto Supremo Nº 27086, de 18 de junio de 2003.
+- Que es necesario ajustar los factores de distribución de recursos, hasta que se publiquen los resultados poblacionales del Censo 2012, a fin de que los municipios de Huatajata y Chua Cocani, puedan desarrollar sus actividades y ejercer las competencias que por Ley los corresponde.
+EN CONSEJO DE MINISTROS,
+DECRETA:
