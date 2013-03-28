@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Obras Públicas, Servicios y Vivienda, incrementar la subpartida 46110 “Consultoría por Producto para Construcciones de Bienes Públicos de Dominio Privado” hasta Bs2.000.000.- (DOS MILLONES 00/100 BOLIVIANOS), financiada a través de un traspaso presupuestario interinstitucional con recursos provenientes del Tesoro General de la Nación - TGN, para realizar los estudios e ingenierías del “Proyecto Construcción Ciudad UNASUR”.
