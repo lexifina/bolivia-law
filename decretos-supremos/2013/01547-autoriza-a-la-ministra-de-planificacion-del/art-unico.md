@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza a la Ministra de Planificación del Desarrollo a suscribir y remitir a la Corporación Interamericana de Inversiones - CII, en nombre y representación del Estado Plurinacional de Bolivia, el Instrumento de Suscripción de veintiséis (26) acciones ofertadas en la Primera Ronda de Suscripciones de las acciones disponibles del Aumento de Capital de 1999, con un valor nominal de $us10.000,00 (DIEZ mil 00/100 DÓLARES ESTADOUNIDENSES) cada una, haciendo un total de $us260.000,00 (DOSCIENTOS SESENTA mil 00/100 DÓLARES ESTADOUNIDENSES).
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas a través del Tesoro General de la Nación - TGN a pagar el importe total de $us260.000,00 (DOSCIENTOS SESENTA mil 00/100 DÓLARES ESTADOUNIDENSES) correspondiente a las acciones señaladas en el Parágrafo precedente, debiendo efectuar el pago dentro de los vienticuatro (24) meses, contados a partir de la fecha del Instrumento de Suscripción.
+III. Se autoriza al Ministerio de Economía y Finanzas Públicas, realizar las modificaciones presupuestarias correspondientes, para dar cumplimiento a lo dispuesto en el presente Decreto Supremo.
