@@ -1,0 +1,4 @@
+# Artículo adicional único
+Artículo adicional Único.- Se incorporan los numerales 14 y 15 en el Artículo 18 del Reglamento de la Unidad de Investigaciones Financieras, aprobado por Decreto Supremo Nº 24771, de 31 de julio de 1997, con el siguiente texto:
+“14.- Coordinar, promover y ejecutar en el marco de la cooperación más amplia, con Unidades de Inteligencia Financiera y autoridades competentes de otros países que ejerzan competencias análogas, el intercambio de información relativa a la Legitimación de Ganancias Ilícitas y al Financiamiento del Terrorismo, tendentes a viabilizar acciones rápidas y eficientes, de conformidad con acuerdos previamente suscritos u otros instrumentos o modalidades en base al principio de reciprocidad.
+15.- Aplicar y supervisar el régimen de congelamiento y descongelamiento de activos.”

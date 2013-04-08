@@ -1,0 +1,13 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Parágrafo I del Artículo 257 de la Constitución Política del Estado, en concordancia con el Artículo 410, determina que los tratados internacionales ratificados forman parte del ordenamiento jurídico interno con rango de ley.
+- Que la Ley de 9 de octubre de 1945 aprueba la Carta de las Naciones Unidas, suscrita en la ciudad de San Francisco de California el día 26 de junio de 1945, por los representantes de las cincuenta (50) potencias aliadas, la cual establece obligaciones jurídicamente vinculantes para los Estados miembros que incluyen ejecutar las decisiones adoptadas por el Consejo de Seguridad con arreglo a los Artículos 24, 25, y 48 de la Carta de las Naciones Unidas.
+- Que la Ley Nº 1430, de 11 de febrero de 1993, aprueba y ratifica la Convención Americana sobre Derechos Humanos, “Pacto de San José de Costa Rica”, suscrita en San José, Costa Rica, el 22 de noviembre de 1969.
+- Que la Ley Nº 262, de 30 de julio de 2012, Régimen de Congelamiento de Fondos y otros Activos de Personas Vinculadas con Acciones de Terrorismo y Financiamiento del Terrorismo, establece el régimen para el congelamiento de fondos y otros activos, por una parte, de personas vinculadas con acciones de terrorismo y financiamiento del terrorismo, consignadas en las listas públicas de Naciones Unidas o en los requerimientos de países en el marco de la cooperación internacional.
+- Que la Resolución N° 1267, de 15 de octubre de 1999, del Consejo de Seguridad de las Naciones Unidas, dispone que los Estados deben congelar los fondos y demás activos propiedad de los talibanes, exceptuando los que pueda autorizar el Comité del Consejo de Seguridad de las Naciones Unidas por razones de necesidad humanitaria.
+- Que el inciso c) de la Resolución N° 1373, de 28 de septiembre de 2001, del Consejo de Seguridad de las Naciones Unidas, decide que todos los Estados congelen sin dilación los fondos y demás activos financieros o recursos económicos de las personas que cometan, o intenten cometer actos de terrorismo, o participen en ellos o faciliten su comisión.
+- Que es necesario emitir la normativa legal correspondiente para que el régimen de congelamiento de fondos y otros activos de personas vinculadas con acciones de terrorismo y financiamiento del terrorismo, consignadas en las listas del Consejo de Seguridad de las Naciones Unidas y en requerimientos de países cursados en el marco de la cooperación internacional, prevean dentro su proceso, la liberación de fondos y otros activos que fueran necesarios para la subsistencia de la persona.
+EN CONSEJO DE MINISTROS,
+DECRETA:
