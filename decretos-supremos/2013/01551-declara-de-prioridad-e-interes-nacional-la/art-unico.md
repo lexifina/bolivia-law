@@ -1,0 +1,8 @@
+# Artículo único
+Artículo Único.-
+I. Se declara de prioridad e interés nacional la realización de la competencia deportiva mundial denominada “Dakar 2014”, que recorrerá el territorio del Estado Plurinacional de Bolivia.
+II. La Comisión responsable a cargo del “Dakar 2014”, está conformada por los Ministerios de la Presidencia; de Gobierno; de Defensa; de Economía y Finanzas Públicas; de Obras Públicas Servicio y Vivienda; de Salud y Deportes; de Culturas y Turismo; y de Comunicación, cuyas funciones y atribuciones serán determinadas mediante Resolución Multiministerial.
+III. La Comisión a cargo del “Dakar 2014”, estará presidida por el Ministro de la Presidencia, autorizado para la suscripción del Convenio de Cooperación en representación del Estado Plurinacional de Bolivia con Amaury Sport Organisation - ASO, a cargo de la organización del evento deportivo Rally Dakar.
+IV. Se autoriza al Tesoro General de la Nación - TGN a través del Ministerio de Economía y Finanzas Públicas, el desembolso de recursos suficientes para cubrir satisfactoriamente la realización del evento de acuerdo a su disponibilidad presupuestaria.
+V. Las entidades públicas que conforman la Comisión del “Dakar 2014”, quedan encargados de coordinar, dirigir y difundir las medidas necesarias en el marco de sus competencias, para apoyar y facilitar la realización del evento citado precedentemente en su recorrido por el Estado Plurinacional de Bolivia.
+VI. La Comisión del “Dakar 2014”, podrá solicitar la participación de otras entidades públicas y/o privadas involucradas con la señalada competencia deportiva, para lo cual se autoriza la suscripción de convenios respectivos.

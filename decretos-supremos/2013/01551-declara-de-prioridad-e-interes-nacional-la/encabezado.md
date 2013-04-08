@@ -1,0 +1,12 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Artículo 104 de la Constitución Política del Estado, determina que toda persona tiene derecho al deporte, a la cultura física y a la recreación. El Estado garantiza el acceso al deporte sin distinción de género, idioma, religión, orientación política, ubicación territorial, pertenencia social, cultural o de cualquier otra índole.
+- Que los Parágrafos I y II del Artículo 337 del Texto Constitucional, establecen que el turismo es una actividad económica estratégica que deberá desarrollarse de manera sustentable para lo que tomará en cuenta la riqueza de las culturas y el respeto al medio ambiente. Así también, dispone que el Estado promoverá y protegerá el turismo comunitario con el objetivo de beneficiar a las comunidades urbanas y rurales, y las naciones y pueblos indígena originario campesinos donde se desarrolle esta actividad.
+- Que en el mes de enero de la próxima gestión, comenzará la competencia del Rally Dakar, denominado “Dakar 2014”, el cual recorrerá por los Municipios de Villazón, Tupiza y Uyuni del Departamento de Potosí del Estado Plurinacional de Bolivia, en las modalidades de motos y cuatriciclos.
+- Que la realización de un evento deportivo de carácter mundial como el Rally Dakar, no solo coadyuva a la promoción y desarrollo del deporte, sino también permite promocionar en el ámbito internacional el turismo del país donde se desarrolla el mismo, convirtiéndose en un mecanismo para la oportuna construcción de la imagen del país.
+- Que el recorrido del “Dakar 2014” por territorio boliviano constituirá para Bolivia, además de un gran impacto deportivo, una forma de promocionar las regiones geográficas turísticas y culturales del país, así como la promoción de la Quinua Real, obteniendo un gran movimiento económico en beneficio de las regiones involucradas y de la sociedad boliviana en general, estableciéndose la necesidad de impulsar actividades dentro del nivel central del Estado en coordinación con las entidades territoriales autónomas involucradas para el éxito de la organización de este evento.
+- Que por lo expuesto es necesario contar con una disposición normativa expresa que declare de prioridad e interés nacional el “Dakar 2014”, la conformación de la comisión responsable, sus funciones, atribuciones y fuente de financiamiento además de otros aspectos para dicho efecto.
+EN CONSEJO DE MINISTROS,
+DECRETA:
