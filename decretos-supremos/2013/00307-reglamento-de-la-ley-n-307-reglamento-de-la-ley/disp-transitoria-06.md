@@ -1,0 +1,2 @@
+# Artículo transitorio 6
+Artículo transitorio 6°.- Los Certificados de Suficiencia de Abastecimiento Interno y Precio Justo, emitidos a favor de los exportadores de azúcar en el marco de los Decretos Supremos Nº 1111, de 21 de diciembre de 2011; Nº 1324, de 15 de agosto de 2012; Nº 1356, de 22 de septiembre de 2012 y Nº 1461, de 11 de enero de 2013, que se encuentren vigentes a la fecha, continuarán hasta su vencimiento.

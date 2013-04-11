@@ -1,0 +1,16 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+REGLAMENTO DE LA Ley Nº 307
+DEL COMPLEJO PRODUCTIVO DE LA CAÑA DE AZÚCAR
+CONSIDERANDO:
+- Que el Parágrafo II del Artículo 16 de la Constitución Política del Estado, determina que el Estado tiene la obligación de garantizar la seguridad alimentaria, a través de una alimentación sana, adecuada y suficiente para toda la población.
+- Que el Parágrafo I del Artículo 48 del Texto Constitucional, establece que las disposiciones sociales y laborales son de cumplimiento obligatorio.
+- Que el numeral 4 del Parágrafo II del Artículo 311 de la Constitución Política del Estado, dispone que el Estado podrá intervenir en toda la cadena productiva de los sectores estratégicos, buscando garantizar su abastecimiento para preservar la calidad de vida de todas las bolivianas y todos los bolivianos.
+- Que el Parágrafo I del Artículo 318 del Texto Constitucional, señala que el Estado determinará una política productiva industrial y comercial que garantice una oferta de bienes y servicios suficientes para cubrir de forma adecuada las necesidades básicas internas, y para fortalecer la capacidad exportadora.
+- Que el Artículo 26 de la Ley Nº 144, de 26 de junio de 2011, de la Revolución Productiva Comunitaria Agropecuaria, declara al sector agropecuario como sector estratégico para la producción de alimentos. A fin de garantizar su producción y abastecimiento a precio justo, el Estado tomará las medidas necesarias para garantizar la oferta oportuna y adecuada de alimentos estratégicos suficientes que permitan satisfacer las necesidades de alimentación del pueblo boliviano.
+- Que mediante Ley Nº 307, de 10 de noviembre de 2012, del Complejo Productivo de la Caña de Azúcar, se regulan las actividades y relaciones productivas, de transformación y comerciales del sector agrícola cañero y agroindustrial cañero, y la comercialización de productos principales y subproductos derivados de la caña de azúcar, debiendo elaborarse la reglamentación respectiva.
+- Que corresponde dar prioridad a la producción diversificada de alimentos para el autoconsumo y para el mercado nacional, basada en la producción agropecuaria y de transformación, con énfasis en la producción agroecológica y acorde con las necesidades de la población. Esto implica que la política de seguridad alimentaria con soberanía privilegiará la producción nacional en términos de cantidad y calidad para el mercado interno.
+- Que el Gobierno del Estado Plurinacional de Bolivia debe establecer criterios técnicos idóneos para su aplicación en la relación del sector agrícola cañero con el sector agroindustrial cañero, que permitirá garantizar la oferta de bienes y servicios suficientes para cubrir de forma adecuada las necesidades básicas internas y para fortalecer la capacidad exportadora, y la creación del Centro Nacional de la Caña de Azúcar que tendrá por objeto desarrollar la investigación de la caña de azúcar, productos principales y subproductos, para de esta manera lograr mayor productividad del Complejo Productivo de la Caña de Azúcar y así garantizar la seguridad con soberanía alimentaria nacional.
+EN CONSEJO DE MINISTROS,
+DECRETA:
