@@ -1,0 +1,2 @@
+# Anexo 1, Artículo abrogatorio único
+Artículo abrogatorio Único.- Queda abrogada la Ley General de Sociedades Cooperativas, aprobada por Decreto Ley Nº 5035 de 13 de septiembre de 1958; el Decreto Ley Nº 12008 de 29 de noviembre de 1974, de creación del Instituto Nacional de Cooperativas -INALCO; el Decreto Supremo Nº 12650 de 26 de junio de 1975, que aprueba el Estatuto Orgánico del INALCO; además se abrogan todas las disposiciones contrarias a la presente Ley.
