@@ -1,0 +1,2 @@
+# Artículo transitorio 2
+Artículo transitorio 2°.- Las organizaciones gremiales de trabajadoras y trabajadores de la prensa de Bolivia, deberán efectuar una actualización de sus registros de trabajadores de la prensa en ejercicio y remitirla a la Confederación de Trabajadores de la Prensa de Bolivia, en un plazo máximo de treinta (30) días hábiles de publicado el presente Decreto Supremo, a efectos de establecer la primera lista de beneficiarios del seguro.

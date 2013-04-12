@@ -1,0 +1,2 @@
+# Artículo final único
+Artículo final Único.- Los aportes establecidos en el Parágrafo I del Artículo 6 de la Ley Nº 315, comenzarán a devengarse a partir del 1 de junio de 2013, debiendo los medios de comunicación considerar los ingresos brutos mensuales correspondientes al mes de junio de 2013 para efectos del primer aporte al Fondo de Financiamiento, el mismo que deberá ser cancelado a partir del 1 de julio de 2013, en la Entidad Financiera contratada por el Consejo Directivo y dentro los plazos máximos establecido en el presente Decreto Supremo.

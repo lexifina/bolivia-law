@@ -1,0 +1,2 @@
+# Artículo transitorio 1
+Artículo transitorio 1°.- Los miembros del Consejo Directivo, establecidos en el Artículo 12 de la Ley Nº 315, deberán designar a sus representantes conforme los procedimientos establecidos en el presente Decreto Supremo, en un plazo máximo de quince (15) días hábiles de publicado el presente Decreto Supremo. Cumplido dicho plazo el Presidente del Consejo Directivo deberá convocar a la primera reunión de dicho Consejo.
