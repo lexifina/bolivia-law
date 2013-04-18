@@ -1,0 +1,2 @@
+# Artículo transitorio 3
+Artículo transitorio 3°.- Las autoridades ejecutivas de los gobiernos autónomos departamentales y las autoridades ejecutivas de los gobiernos autónomos municipales que tengan en su custodia documentos referentes a procedimientos voluntarios de conciliación extra proceso administrativo en materia de delimitación, deberán remitir a la autoridad competente que corresponda, dicha documentación en un plazo de treinta (30) días hábiles, posteriores a la publicación del presente Decreto Supremo.
