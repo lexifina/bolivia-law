@@ -1,0 +1,2 @@
+# Artículo final único
+Artículo final Único.- Para el cumplimiento del Artículo 13 del presente Decreto Supremo, el Ministerio de Desarrollo Productivo y Economía Plural en coordinación con INSUMOS - BOLIVIA, en el plazo de cinco (5) días hábiles, computables a partir de su publicación, elaborará el reglamento específico que contendrá las modalidades, procedimientos, plazos, criterios de evaluación y demás características de los procesos de contratación que realice, velando por la competitividad, eficiencia y transparencia de los mismos.
