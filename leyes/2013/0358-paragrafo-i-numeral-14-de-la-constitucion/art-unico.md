@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 158, Parágrafo I Numeral 14, de la Constitución Política del Estado, se ratifica el “Segundo Protocolo Facultativo del Pacto Internacional de Derechos Civiles y Políticos, Destinado a Abolir la Pena de Muerte”, aprobado mediante Resolución Nº 44/128 de 15 de diciembre de 1989, de la Asamblea General de la Organización de Naciones Unidas.
