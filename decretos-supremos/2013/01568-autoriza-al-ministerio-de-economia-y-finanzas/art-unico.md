@@ -1,0 +1,6 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación - TGN, emitir Notas de Crédito Fiscal a favor del Ministerio de Desarrollo Rural y Tierras.
+II. Las Notas de Crédito Fiscal señaladas en el Parágrafo precedente, serán utilizadas exclusivamente para el pago de tributos aduaneros, actualizaciones, intereses y sanciones pecuniarias; así como por el servicio de almacenaje y otros servicios prestados por el concesionario de los depósitos aduaneros, de las mercancías detallas en el Anexo del presente Decreto Supremo, como contraparte del Acuerdo de Cooperación en Materia Agropecuaria y de Desarrollo Rural entre la República de Bolivia y la República Bolivariana de Venezuela, ratificado por Ley Nº 3432, de 21 de junio de 2006.
+III. Para el cumplimiento del presente Decreto Supremo, los costos de almacenaje y otros servicios prestados por el concesionario de los depósitos aduaneros, concernientes a estas mercancías, serán pagados en un importe equivalente al cero punto cinco por ciento (0.5%) del valor CIF rebajado en un ochenta por ciento (80%).
+IV. Los beneficiarios finales de las mercancías importadas, deberán efectuar los trámites correspondientes para consolidar la transferencia definitiva del derecho propietario. Disposiciones adicionales
