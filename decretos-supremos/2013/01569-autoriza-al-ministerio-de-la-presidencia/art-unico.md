@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de la Presidencia, incrementar la subpartida 25220 “Consultores de Línea” por Bs619.200.- (SEISCIENTOS DIECINUEVE mil DOSCIENTOS 00/100 BOLIVIANOS), financiado con fuente 10-111 “Tesoro General de la Nación”, a través de un traspaso presupuestario interinstitucional del Tesoro General de la Nación - TGN, destinado a la contratación de Consultores de Línea para la Unidad de Apoyo a la Gestión Social, que permita agilizar la recepción, custodia y entrega de las mercancías adjudicadas por la Aduana Nacional.
