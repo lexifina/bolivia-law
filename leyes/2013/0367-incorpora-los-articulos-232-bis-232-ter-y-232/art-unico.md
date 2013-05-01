@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.- Se incorpora los Artículos 232 bis, 232 ter y 232 quater en el Capítulo II del Título VI del Libro Segundo del Código Penal, con el siguiente texto:
+“ARTÍCULO 232º bis.(AVASALLAMIENTO EN ÁREA MINERA). El que por cualquier razón ocupare área minera mediante violencia, amenazas, engaño o cualquier otro medio, impidiendo el ejercicio de actividades mineras o despojando derechos al Estado y/o a titulares de derechos mineros que se hallan en posesión legal del mismo, será sancionado con privación de libertad de cuatro (4) a ocho (8) años.
+Artículo 232º ter.(EXPLOTACIÓN ILEGAL DE RECURSOS MINERALES). El que realizare actividades de explotación de recursos minerales sin contar con autorización o derecho otorgado en el marco de la normativa vigente, será sancionado con privación de libertad de cuatro (4) a ocho (8) años.
+Artículo 232º quater.(VENTA O COMPRA ILEGAL DE RECURSOS MINERALES). El que vendiere o comprare recursos minerales producto de avasallamiento de área minera o de explotación ilegal de recursos minerales, incurrirá en la pena de privación de libertad de tres (3) a seis (6) años”
