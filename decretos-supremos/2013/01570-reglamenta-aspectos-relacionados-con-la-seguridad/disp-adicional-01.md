@@ -1,0 +1,3 @@
+# Artículo adicional 1
+Artículo adicional 1°.- Se modifica el inciso c) del Artículo 76 del Reglamento de Desarrollo Parcial a la Ley Nº 065, de Pensiones, en Materia de Prestaciones de Vejez, Prestaciones Solidarias de Vejez, Prestaciones por Riesgos, Pensiones por muerte derivadas de éstas y otros beneficios, aprobado por Decreto Supremo Nº 0822, de 16 de marzo de 2011, con el siguiente texto:
+“c) Los asegurados que cuenten con una resolución aprobada por la Comisión de Calificación de Rentas a través de la cual se otorgó una renta del Sistema de Reparto y no hayan efectuado ningún cobro de la misma, podrán solicitar el acceso directo a la Compensación de Cotizaciones por Procedimiento Manual.”
