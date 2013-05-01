@@ -1,0 +1,2 @@
+# Disposiciones finales, Artículo 1
+Artículo 1°.- Se exceptúa la suscripción de contratos mineros establecidos en la presente Ley: La reserva fiscal del salar de Uyuni; Los salares de: Coipasa, Chiguana, Empexa, Challviri, Pastos Grandes, Laguani, Capina, Laguna, Cañapa, Kachi, Colorada, Collpa, Lurique, Loromayu, Coruto, Busch o Kalina, Mama Khumu, Castor, Coranto, Celeste, Hedionda, Kara, Chulluncani, Hedionda Sud, Salares en Saucarí, Sajama y Sajama Sabaya; Áreas mineras cuya titularidad se encuentra registrada a nombre de la COMIBOL; Áreas protegidas.
