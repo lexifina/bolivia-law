@@ -1,0 +1,11 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministerio de Desarrollo Rural y Tierras, incrementar la subpartida 25230 “Auditorías Externas” en Bs482.463.- (CUATROCIENTOS OCHENTA Y DOS mil CUATROCIENTOS SESENTA Y TRES 00/100 BOLIVIANOS), financiados con fuente 10-111 “Tesoro General de la Nación” a través de un traspaso presupuestario interinstitucional, para realizar el cierre de los proyectos del “Programa Nacional de Fomento y Desarrollo Pecuario de Carne y Leche”.
+II. El monto señalado en el Parágrafo precedente, será asignado de acuerdo a lo siguiente:
+  a) “Fomento a la Producción de Forrajes con Cultivos Asociados con Alfalfa + Festuca y Brachiaria, para los Departamentos de Oruro, Beni y La Paz”, por un monto de Bs45.857.- (CUARENTA Y CINCO mil novecientos CINCUENTA Y siete 00/100 BOLIVIANOS);
+  b) “Producción de Forrajes con Cultivos de Alfalfa, Pasto Llorón, Pasto Ovillo y Pasto Brachiaria Decumbens en los Departamentos de Oruro, La Paz, Potosí, Chuquisaca, Tarija, Beni, Cochabamba y Santa Cruz”, por un monto de Bs32.557.- (TREINTA Y DOS mil QUINIENTOS CINCUENTA Y siete 00/100 BOLIVIANOS);
+  c) “Mejoramiento Genético de Ganado Bovino de Carne y Leche en los Departamentos de Oruro, La Paz, Santa Cruz y Beni”, por un monto de Bs141.687.- (CIENTO CUARENTA Y UN mil SEISCIENTOS OCHENTA Y siete 00/100 BOLIVIANOS);
+  d) “Construcción de Infraestructura y Equipamiento para la Producción de Carne y Leche en los Departamentos de Oruro, La Paz y Santa Cruz”, por un monto de Bs48.946.- (CUARENTA Y OCHO mil novecientos CUARENTA Y SEIS 00/100 BOLIVIANOS);
+  e) “Construcción de Infraestructura de Apoyo a la Producción de Leche y Carne en los Departamentos de Oruro, La Paz, Chuquisaca, Beni y Santa Cruz”, por un monto de Bs110.294.- (CIENTO DIEZ mil DOSCIENTOS NOVENTA Y CUATRO 00/100 BOLIVIANOS);
+  f) “Capacitación y Asistencia Técnica en Manejo Integral de Ganado Bovino para Pequeños y Medianos Productores en los Departamentos de Oruro, La Paz, Chuquisaca, Santa Cruz y Beni”, por un monto de Bs80.000.- (OCHENTA mil 00/100 BOLIVIANOS);
+  g) “Implementación de Cultivos de Alfalfa en el Municipio de Uncía del Departamento de Potosí”, por un monto de Bs23.122.- (VEINTITRÉS mil CIENTO VEINTIDÓS 00/100 BOLIVIANOS).
