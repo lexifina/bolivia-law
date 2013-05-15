@@ -1,0 +1,2 @@
+# Disposiciones adicionales, Artículo 1
+Artículo 1°.- Se dispone un reajuste al equivalente de siete (7) salarios mínimos nacionales mensualmente, a favor de las mujeres mineras que asumieron acciones en defensa de la democracia de nuestro país y que perciben el beneficio en virtud de la Resolución Camaral de la Cámara de Senadores N° 024/02-03 de fecha 10 de octubre de 2002. El beneficio con este incremento se pagará de por vida, a partir del primer mes siguiente a la fecha de promulgación de la presente Ley.
