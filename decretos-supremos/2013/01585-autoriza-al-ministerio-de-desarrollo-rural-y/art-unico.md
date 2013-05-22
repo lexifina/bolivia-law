@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministerio de Desarrollo Rural y Tierras reembolsar el monto de Bs140.902,89 (CIENTO CUARENTA mil novecientos DOS 89/100 BOLIVIANOS) a la Unión Europea, por la declaración de gastos no elegibles del Proyecto “Electrificación Rural Yungas Fase I” ejecutados por el Fondo Nacional de Desarrollo Alternativo - FONADAL, bajo el Convenio de Financiación Nº ALA/2004/016-688, “Apoyo a la nueva Estrategia de Desarrollo Alternativo de Bolivia mediante el Fondo Nacional de Desarrollo Alternativo (FONADAL YUNGAS)”, con gasto imputado a los Recursos del Tesoro General de la Nación - TGN asignados al FONADAL en la gestión 2013.
+II. El Ministerio de Desarrollo Rural y Tierras efectuará las acciones de recuperación de los recursos reembolsados a la Unión Europea por la declaración de gastos no elegibles y deberá depositar los mismos a la cuenta fiscal del TGN que el Ministerio de Economía y Finanzas Públicas señale.
+III. Se autoriza al Ministerio de Desarrollo Rural y Tierras efectuar las modificaciones presupuestarias correspondientes para el cumplimiento del presente Decreto Supremo.
