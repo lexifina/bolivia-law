@@ -1,0 +1,5 @@
+# Artículo adicional 1
+Artículo adicional 1°.- Con el objeto de amortizar la deuda de los beneficiarios del Programa Nacional de Transformación de Vehículos de Diesel Oíl a GNV, se crea el Fondo de Transformación de Vehículos de Diesel Oíl a Gas Natural Vehicular “FTDGNV”, a cargo de la EEC-GNV a través del SUIC-GNV, el cual está compuesto por los siguientes recursos:
+a) Recursos generados por la amortización de la deuda por parte de los beneficiarios del Programa Nacional de Transformación de Vehículos de Diesel Oíl a GNV, de acuerdo al modelo financiero establecido en Reglamento;
+b) Los recursos provenientes del Fondo de Recalificación y Reposición de Cilindros correspondientes a cada beneficiario del Programa Nacional de Transformación de Vehículos de Diesel Oíl a GNV, a partir de su transformación hasta la amortización correspondiente de su deuda;
+c) Los recursos provenientes del Fondo de Conversión de Vehículos a GNV, correspondientes a cada beneficiario del Programa Nacional de Transformación de Vehículos de Diesel Oíl a GNV, a partir de su transformación hasta la amortización correspondiente de su deuda.
