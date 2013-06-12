@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Desarrollo Rural y Tierras, transferir a título gratuito a favor del Ministerio de Economía y Finanzas Públicas, el bien inmueble ubicado en la Región de Seguencoma de la ciudad de La Paz, registrado a nombre del Ministerio de Desarrollo Rural y Tierras, con una superficie de 26.308 m2, inscrito en Derechos Reales del Distrito Judicial de La Paz bajo la Matrícula Computarizada Nº 2.01.0.99.0064142, con destino exclusivo a la implementación del Campo Ferial “Chuquiago Marka”.
