@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Corporación Gestora del Proyecto Abapó-Izozog - CORGEPAI, otorgar en comodato tres mil hectáreas (3.000 Has.) de su propiedad, ubicadas en la Provincia Cordillera del Departamento de Santa Cruz, a favor de la Empresa Pública Productiva denominada Empresa Estratégica de Producción de Semillas - EEPS, por el plazo de treinta (30) años, computables a partir de la suscripción del respectivo contrato, pudiendo ser renovado por un plazo similar mediante la suscripción de un contrato modificatorio.
