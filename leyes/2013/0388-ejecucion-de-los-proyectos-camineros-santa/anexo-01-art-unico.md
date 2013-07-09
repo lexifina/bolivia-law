@@ -1,0 +1,2 @@
+# Anexo 1, Artículo único
+Artículo Único.- El Ministerio de Planificación del Desarrollo, deberá gestionar la enmienda al Contrato de Préstamo suscrito entre el Estado Plurinacional de Bolivia y la República Bolivariana de Venezuela, de fecha 4 de agosto de 2008, en el marco del Acuerdo firmado en Riberalta el 18 de julio de 2008; a fin de modificar el uso y destino de los recursos del crédito o reducir el monto comprometido.
