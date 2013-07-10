@@ -1,0 +1,2 @@
+# Artículo transitorio 2
+Artículo transitorio 2°.- Sin perjuicio de lo establecido en la Disposición Transitoria Primera, se dispone transitoriamente la vigencia de los procedimientos utilizados para acogerse al Destino Aduanero Especial de Menaje Doméstico con anterioridad a la publicación del presente Decreto Supremo, mientras sean aprobados los instrumentos necesarios para la aplicación de la presente norma.

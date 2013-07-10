@@ -1,0 +1,2 @@
+# Artículo transitorio 1
+Artículo transitorio 1°.- Para el menaje doméstico en proceso de importación al territorio aduanero nacional o que se encuentre en depósitos aduaneros y no haya sido declarado en abandono, se podrá efectuar el despacho aduanero bajo las subpartidas arancelarias de menaje doméstico y aplicando la franquicia correspondiente, con la única condición de haber permanecido más de dos (2) años en el extranjero, para cuyo efecto se determina el plazo de seis (6) meses para su regularización a partir de la publicación del presente Decreto Supremo.
