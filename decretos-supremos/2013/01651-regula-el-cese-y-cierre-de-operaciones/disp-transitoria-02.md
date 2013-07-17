@@ -1,0 +1,2 @@
+# Artículo transitorio 2
+Artículo transitorio 2°.- De conformidad con el Parágrafo II del Artículo Único de la Ley Nº 364, el Ministerio de Salud y Deportes a través del Viceministerio de Deportes podrá realizar transferencias público - privadas, a favor de deportistas e instancias que conforman el Sistema Deportivo Boliviano y otros similares en el ámbito deportivo nacional e internacional, con el objeto de financiar la promoción, fomento, auspicio y patrocinio de la actividad deportiva en general.

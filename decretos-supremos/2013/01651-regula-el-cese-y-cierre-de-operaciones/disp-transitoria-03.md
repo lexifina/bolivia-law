@@ -1,0 +1,2 @@
+# Artículo transitorio 3
+Artículo transitorio 3°.- Se autoriza al Ministerio de Salud y Deportes por la gestión 2013, el incremento de la partida 25210 “Consultores por Producto” con fuente de financiamiento 10 -Tesoro General de la Nación, a través de traspasos presupuestarios hasta Bs700.000.- (SETECIENTOS mil 00/100 BOLIVIANOS), destinados a la contratación de técnicos deportivos, con cargo a los saldos presupuestarios que serán transferidos por las instituciones objeto de cierre.
