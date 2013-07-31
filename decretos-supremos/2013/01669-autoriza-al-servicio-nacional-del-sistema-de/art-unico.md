@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Servicio Nacional del Sistema de Reparto - SENASIR, incrementar la subpartida 25220 “Consultores de Línea” en Bs309.816.- (TRESCIENTOS NUEVE mil novecientos dieciséis 00/100 BOLIVIANOS) a través de un traspaso presupuestario intrainstitucional afectando la subpartida 26990 “Otros”, financiado con Fuentey Organismo Financiador 10-111 “Tesoro General de la Nación”, destinado a la realización de las actividades específicas registradas en la Adenda de 31 de enero de 2013 al Contrato de Gestión 2009 - 2013.
