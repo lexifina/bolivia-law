@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- La información sobre población obtenidas en el Censo Nacional de Población y Vivienda - 2012, publicados por el Instituto Nacional de Estadística, que en Anexo forman parte del presente Decreto Supremo, constituyen la información oficial sobre población del Estado Plurinacional de Bolivia y el Factor de Distribución correspondiente para la distribución y asignación de recursos de Coparticipación Tributaria y otros impuestos de acuerdo a normativa vigente.
