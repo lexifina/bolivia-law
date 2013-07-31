@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Salud y Deportes incrementar la subpartida 25820 “Consultores de Línea” en Bs386.250.- (TRECIENTOS OCHENTA Y SEIS mil DOSCIENTOS CINCUENTA 00/100 BOLIVIANOS), a través de un traspaso presupuestario interinstitucional financiado con fuente y organismo financiador 10-111 “Tesoro General de la Nación”, destinado al Proyecto “Fortalecimiento del Sistema de Salud a Nivel Nacional”.
