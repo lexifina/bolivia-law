@@ -1,0 +1,15 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el numeral 3 del Parágrafo I del Artículo 297 de la Constitución Política del Estado, determina que las competencias concurrentes son aquellas en las que la legislación corresponde al nivel central del Estado y los otros niveles ejercen simultáneamente las facultades reglamentaria y ejecutiva.
+- Que los numerales 8 y 9 del Parágrafo II del Artículo 299 del Texto Constitucional, establecen que se ejercerán de forma concurrente por el nivel central del Estado y las entidades territoriales autónomas, los residuos industriales y tóxicos; y los proyectos de agua potable y tratamiento de residuos sólidos.
+- Que los numerales 1, 2 y 3 del inciso a) del Parágrafo IV del Artículo 88 de la Ley Nº 031, de 19 de julio de 2010, Marco de Autonomías y Descentralización “Andrés Ibáñez”, distribuyen las competencias concurrentes establecidas en los numerales 8 y 9 del Parágrafo II del Artículo 299 de la Constitución Política del Estado.
+- Que en el marco legal precedentemente citado, el nivel central del Estado, debe formular el régimen y las políticas para el tratamiento de residuos sólidos, industriales y tóxicos para el ejercicio de las facultades, reglamentaria y ejecutiva; y los gobiernos autónomos municipales, deben reglamentar y ejecutar el régimen y las políticas de residuos sólidos, industriales y tóxicos en su jurisdicción.
+- Que el inciso i) del numeral 2.5.3 del punto 2.5 del Capítulo II “Bolivia Digna” del Plan Nacional de Desarrollo - PND, aprobado por Decreto Supremo Nº 29272, de 12 de septiembre de 2007, dispone que el Programa Nacional de Mejoramiento y Ampliación de los servicios de recolección y rellenos sanitarios reducirá el seis por ciento (6%) de la cantidad de residuos sólidos que van a relleno sanitario.
+- Que el punto 3 de las Estipulaciones Especiales del Contrato de Préstamo N° 2880/BL-BO, destinado a financiar el Programa para la Implementación de la Gestión Integral de los Residuos Sólidos en Bolivia, establece como Organismo Ejecutor al Ministerio de Medio Ambiente y Agua.
+- Que el Programa para la Implementación de la Gestión Integral de los Residuos Sólidos en Bolivia, establece como objetivo mejorar la gestión de los Residuos Sólidos Urbanos - RSU, en municipios del Estado Plurinacional de Bolivia, mediante la implementación de esquemas integrales que incluyan los servicios de barrido, recolección, transporte, aprovechamiento y disposición final de RSU.
+- Que el Estado Plurinacional de Bolivia ha gestionado ante el Banco Interamericano de Desarrollo - BID, el Contrato de Préstamo N° 2880/BL-BO por un monto de hasta $us20.000.000.- (VEINTE MILLONES 00/100 DÓLARES ESTADOUNIDENSES), destinados a financiar el Programa para la Implementación de la Gestión Integral de los Residuos Sólidos en Bolivia.
+- Que es necesario autorizar la suscripción del Contrato de Préstamo N° 2880/BL-BO con el BID, a objeto de materializar este financiamiento.
+EN CONSEJO DE MINISTROS,
+DECRETA:
