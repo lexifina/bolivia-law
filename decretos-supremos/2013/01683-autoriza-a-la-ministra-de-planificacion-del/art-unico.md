@@ -1,0 +1,6 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza a la Ministra de Planificación del Desarrollo, a suscribir con el Banco Interamericano de Desarrollo - BID, en nombre y representación del Estado Plurinacional de Bolivia, el Contrato de Préstamo N° 2908/BL-BO por un monto de hasta $us47.000.000.- (CUARENTA Y siete MILLONES 00/100 DÓLARES ESTADOUNIDENSES), destinados a financiar el Programa Multifase de Reordenamiento Urbano de La Ceja, Fase I.
+II. Suscrito el Contrato de Préstamo N° 2908/BL-BO, deberá ser remitido a consideración y aprobación de la Asamblea Legislativa Plurinacional, en cumplimiento al numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado.
+III. Se autoriza al Ministerio de Economía y Finanzas Públicas, la suscripción de los respectivos Convenios Subsidiarios con el Gobierno Autónomo Municipal de El Alto, en su condición de Organismo Ejecutor y el Fondo Nacional de Inversión Productiva y Social, para la transferencia de recursos externos y ejecución del Contrato de Préstamo, a solicitud del Ministerio de Planificación del Desarrollo a través del Viceministerio de Inversión Pública y Financiamiento Externo.
+IV. El aporte local establecido en el Contrato de Préstamo 2908/BL-BO, estará a cargo del Gobierno Autónomo Municipal de El Alto.
