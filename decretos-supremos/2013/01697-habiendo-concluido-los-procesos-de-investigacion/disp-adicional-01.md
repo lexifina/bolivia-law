@@ -1,0 +1,2 @@
+# Artículo adicional único
+Artículo adicional Único.- Se instruye al Viceministerio de Tierras del Ministerio de Desarrollo Rural y Tierras, la interposición de los recursos que correspondan, en el marco de sus atribuciones, en predios saneados sobre las tierras que comprende el caso BOLIBRAS que cuenten con resoluciones finales de saneamiento y/o títulos ejecutoriales emitidos en contravención a la Disposición Transitoria Décimo Primera de la Ley Nº 1715, de 18 de octubre de 1996, del Servicio Nacional de Reforma Agraria.
