@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- Se modifica la Disposición Final Sexta de la Ley Nº 211 de 23 de diciembre de 2011, con el siguiente texto:
+“SEXTA. Se autoriza al Ministerio de Relaciones Exteriores, cubrir el costo de pasajes y viáticos de representantes de organizaciones sociales, personalidades intelectuales y notables del exterior y de Bolivia, que se encuentren debidamente acreditados, sólo y exclusivamente en eventos oficiales en materia de diplomacia de los pueblos, mismo que deberá ser reglamentado mediante resolución biministerial, emitida por los ministerios de Relaciones Exteriores, y de Economía y Finanzas Públicas.”
