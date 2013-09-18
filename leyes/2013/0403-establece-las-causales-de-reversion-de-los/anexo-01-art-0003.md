@@ -1,0 +1,2 @@
+# Anexo 1, Artículo 3
+Artículo 3°.- En tanto se promulgue la Ley de Minería, la reversión efectuada por mandato de la presente Ley, no procede en relación a las áreas mineras registradas a nombre de la Corporación Minera de Bolivia - COMIBOL, y de las cooperativas mineras y operadores mineros unipersonales que tengan registradas menos de diez (10) cuadrículas o doscientas cincuenta (250) pertenencias mineras.
