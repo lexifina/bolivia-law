@@ -1,0 +1,4 @@
+# Cierre
+La señora Ministra de Estado en el Despacho de Justicia, queda encargada de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veinticinco días del mes de septiembre del año dos mil trece.
+Fdo. ALVARO MARCELO GARCÍA LINERA, David Choquehuanca Céspedes, Carlos Gustavo Romero Bonifaz, Rubén Aldo Saavedra Soto, Elba Viviana Caro Hinojosa MINISTRA DE PLANIFICACIÓN DEL DESARROLLO E INTERINA DE LA PRESIDENCIA, Juan José Hernando Sosa Soruco, Ana Teresa Morales Olivera, Arturo Vladimir Sánchez Escobar, Mario Virreira Iporre, Cecilia Luisa Ayllon Quinteros, Daniel Santalla Torrez, Juan Carlos Calvimontes Camargo, José Antonio Zamora Gutiérrez, Roberto Iván Aguilar Gómez, Nemesia Achacollo Tola MINISTRA DE DESARROLLO RURAL Y TIERRAS E INTERINA DE ECONOMÍA Y FINANZAS PÚBLICAS, Claudia Stacy Peña Claros, Nardy Suxo Iturry, Pablo Cesar Groux Canedo, Amanda Dávila Torres.
