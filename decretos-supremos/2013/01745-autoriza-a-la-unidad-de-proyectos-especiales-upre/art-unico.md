@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Unidad de Proyectos Especiales - UPRE, dependiente del Ministerio de la Presidencia, incrementar la subpartida 25220 “Consultores de Línea” en Bs344.320.- (TRESCIENTOS CUARENTA Y CUATRO mil TRESCIENTOS VEINTE 00/100 BOLIVIANOS), mediante un traspaso presupuestario interinstitucional, proveniente del Tesoro General de la Nación, financiados con fuente y organismo 10 - 111 “Tesoro General de la Nación”, destinados a la ejecución de proyectos en el marco del Programa “Bolivia Cambia”.
