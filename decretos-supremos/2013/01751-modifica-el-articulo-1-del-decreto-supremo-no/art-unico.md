@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.- Se modifica el Artículo 1 del Decreto Supremo Nº 0463, de 31 de marzo de 2010, con el siguiente texto:
+“I. Se establece que el pasaporte corriente de lectura mecánica, tiene un costo de $us70.- (SETENTA 00/100 DÓLARES ESTADOUNIDENSES) para el Ministerio de Relaciones Exteriores, recursos que deberá depositar, previo a la entrega física de los pasaportes, a la cuenta designada por el Ministerio de Economía y Finanzas Públicas.
+II. El Ministerio de Economía y Finanzas Públicas, entregará pasaportes corrientes de lectura mecánica al Ministerio de Relaciones Exteriores, cuando este último no cuente con los recursos suficientes para su adquisición. El Ministerio de Relaciones Exteriores, abonará el costo de los citados pasaportes mensualmente, a la cuenta designada por el Ministerio de Economía y Finanzas Públicas, en función a la venta realizada.
+III. Los recursos generados por la emisión de pasaportes para las bolivianas y los bolivianos en el exterior, serán depositados por el Ministerio de Relaciones Exteriores en la Cuenta Única del Tesoro.”
