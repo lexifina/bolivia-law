@@ -1,0 +1,2 @@
+# Artículo adicional 2
+Artículo adicional 2°.- El Ministerio de Justicia en el plazo de treinta (30) días hábiles, a partir de la aprobación de la reglamentación aplicable al proceso de selección de los miembros de los Tribunales de Ética, realizará la convocatoria pública a nivel nacional para el Tribunal Nacional y Tribunales Departamentales de Ética, en el marco de los plazos establecidos en la Ley Nº 387.
