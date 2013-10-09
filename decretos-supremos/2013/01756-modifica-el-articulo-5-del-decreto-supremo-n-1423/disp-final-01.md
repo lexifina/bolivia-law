@@ -1,0 +1,2 @@
+# Artículo final único
+Artículo final Único.- A partir de la vigencia de la Ley Nº 393, de 21 de agosto de 2013, de Servicios Financieros, para fines de la aplicación del Impuesto a la Venta de Moneda Extranjera, se entiende por entidades financieras bancarias y no bancarias a las entidades financieras comprendidas en los incisos a) y b) del Parágrafo I del Artículo 151 de la citada Ley, sujetas a las regulaciones de la Autoridad de Supervisión del Sistema Financiero.
