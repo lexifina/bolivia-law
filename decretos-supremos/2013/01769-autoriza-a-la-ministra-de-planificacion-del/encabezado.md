@@ -1,0 +1,14 @@
+# Encabezado
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el numeral 9 del Parágrafo II del Artículo 298 de la Constitución Política del Estado, determina como competencia exclusiva del nivel central del Estado, la planificación, diseño, construcción, conservación y administración de carreteras de la Red Fundamental.
+- Que el Capítulo IV “Bolivia Productiva” del Plan Nacional de Desarrollo - PND, aprobado por Decreto Supremo Nº 29272, de 12 de septiembre de 2007, señala como propuesta de cambio, mejorar e integrar el sistema de transporte nacional, en todas sus modalidades (caminera, ferroviaria, aeronáutica y fluvial lacustre) como componente significativo del desarrollo y la ampliación de mercados para la producción boliviana, contribuyendo a los esfuerzos integrales que permitirán a Bolivia salir efectivamente del subdesarrollo económico y social en que se encuentra.
+- Que el Artículo 3 del Decreto Supremo Nº 28946, de 25 de noviembre de 2006, establece que la Administradora Boliviana de Carreteras tiene como misión institucional la integración nacional, mediante la planificación y la gestión de la Red Vial Fundamental, las cuales comprenden actividades de: planificación, administración, estudios y diseños, construcción, mantenimiento, conservación y operación de la Red Vial Fundamental y sus accesos, en el marco del Plan Nacional de Desarrollo y de la gestión pública nacional, con el fin de contribuir al logro de servicios de transporte terrestre eficientes, seguros y económicos.
+- Que el Artículo 8 del Decreto Supremo Nº 25134, de 21 de agosto de 1998, dispone que dentro de la Red Fundamental de carreteras se encuentra la Ruta Fundamental N° 2 (F2), La Paz (Plaza de Armas) - Autopista La Paz/El Alto - Río Seco - Huarina - Copacabana - Khasani (Frontera con la República del Perú).
+- Que el Estado Plurinacional de Bolivia ha gestionado ante el Banco Interamericano de Desarrollo - BID, el Contrato de Préstamo N° 2981/BL-BO por un monto de hasta $us35.000.000.- (TREINTA Y CINCO MILLONES 00/100 DÓLARES ESTADOUNIDENSES) para la ejecución del proyecto Rehabilitación de la Autopista La Paz - El Alto.
+- Que el Punto 3 de las Estipulaciones Especiales del Contrato de Préstamo N° 2981/BL-BO, establece como Organismo Ejecutor a la Administradora Boliviana de Carreteras.
+- Que el numeral 1.01 del Punto 1 del Anexo Único del Contrato de Préstamo N° 2981/BL-BO, establece que el objetivo de dicho proyecto es mejorar las condiciones de transito de la Autopista La Paz - El Alto - ALPEA, reduciendo los tiempos y costos de viaje, y los niveles de accidentalidad, a través de la rehabilitación y mejora de la vía, lo cual favorecerá el desarrollo económico, local, regional y nacional.
+- Que es necesario autorizar la suscripción del Contrato de Préstamo N° 2981/BL-BO con el BID, a objeto de materializar este Financiamiento.
+EN CONSEJO DE MINISTROS,
+DECRETA:
