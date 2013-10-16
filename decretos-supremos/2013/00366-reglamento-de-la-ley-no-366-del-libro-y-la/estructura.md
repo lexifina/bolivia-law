@@ -1,0 +1,10 @@
+# Estructura
+Capítulo I: Disposiciones generales  [Artículo 1]
+Capítulo II: Fomento al libro y la lectura  [Artículo 3]
+Capítulo III: Fondo Editorial del Libro Boliviano - FONDOLIBRO  [Artículo 6]
+Capítulo IV: Régimen jurídico del libro  [Artículo 10]
+Capítulo V: Comité Plurinacional del Libro y la Lectura  [Artículo 13]
+Capítulo VI: Sistema Plurinacional de Archivos y Bibliotecas  [Artículo 17]
+Disposiciones adicionales  [Artículo adicional único]
+Disposiciones transitorias  [Artículo transitorio 1]
+Anexo: Anexo Decreto Supremo Nº 1768  [fin]
