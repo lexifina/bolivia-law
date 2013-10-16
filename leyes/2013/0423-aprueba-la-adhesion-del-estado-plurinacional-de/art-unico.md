@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 158, Parágrafo I Numeral 14, de la Constitución Política del Estado, se aprueba la Adhesión del Estado Plurinacional de Bolivia al “Protocolo de la Convención Americana de Derechos Humanos Relativo a la Abolición de la Pena de Muerte”, adoptado en la ciudad de Asunción, República del Paraguay, el 08 de junio de 1990, en ocasión del 20° Período Ordinario de Sesiones de la Asamblea General de la Organización de Estados Americanos - OEA.
