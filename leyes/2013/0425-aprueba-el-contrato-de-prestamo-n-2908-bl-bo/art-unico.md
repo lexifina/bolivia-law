@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el Artículo 158, Parágrafo I Numeral 10, de la Constitución Política del Estado, se aprueba el Contrato de Préstamo N° 2908/BL-BO suscrito entre el Estado Plurinacional de Bolivia y el Banco Interamericano de Desarrollo - BID, en fecha 14 de agosto de 2013, por la suma de hasta $us47.000.000.- (Cuarenta y siete Millones 00/100 Dólares Estadounidenses), destinados al financiamiento del “Programa Multifase de Reordenamiento Urbano de La Ceja, Fase I”.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación, asumir el repago de la deuda por el 92% equivalente a $us43.450.000.- (Cuarenta y Tres Millones Cuatrocientos Cincuenta mil 00/100 Dólares Estadounidenses).
+III. El aporte local establecido en el Contrato de Préstamo N° 2908/BL-BO, estará a cargo del Gobierno Autónomo Municipal de El Alto, así como el repago de la deuda por el 8% equivalente a $us.3.550.000.- (Tres Millones Quinientos Cincuenta mil 00/100 Dólares Estadounidenses).
