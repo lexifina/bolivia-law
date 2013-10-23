@@ -1,0 +1,8 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza a la Autoridad de Regulación y Fiscalización de Telecomunicaciones y Transportes - ATT, incrementar la subpartida 25210 “Consultorías por Producto”, en Bs1.440.000.- (UN MILLÓN CUATROCIENTOS CUARENTA mil 00/100 BOLIVIANOS), mediante un traspaso presupuestario interinstitucional financiado con fuente 41 “Transferencias TGN” y Organismo Financiador 111 “Tesoro General de la Nación”, destinado a la realización de la “Auditoría Técnica, Económica y Legal a la Empresa Ferroviaria Andina S. A.”.
+II. Se autoriza a la ATT, incrementar la subpartida 25210 “Consultorías por Producto”, en Bs1.850.000.- (UN MILLÓN novecientos CINCUENTA mil 00/100 BOLIVIANOS), a través de un traspaso presupuestario intrainstitucional financiado con fuente 41 “Transferencias TGN” y Organismo Financiador 111 “Tesoro General de la Nación”, afectando la subpartida 26990 “Otros” en el mismo monto, de acuerdo a lo siguiente:
+  a) “Evaluación de Metas de Calidad de los Operadores - Gestión 2012”, por Bs1.100.000.- (UN MILLÓN CIEN mil 00/100 BOLIVIANOS);
+  b) “Determinación de Áreas de Servicio para los Servicios de Telecomunicaciones al Público y Radiodifusión”, por Bs250.000.- (DOSCIENTOS CINCUENTA mil 00/100 BOLIVIANOS);
+  c) “Plan Técnico de Implementación para Televisión Digital Terrestre”, por Bs250.000.- (DOSCIENTOS CINCUENTA mil 00/100 BOLIVIANOS);
+  d) “Determinación de un Modelo de Regulación Tarifaria, Estudio de Costos y Fijación de Tarifas para el servicio de transporte terrestre de carga interdepartamental”, por Bs250.000.- (DOSCIENTOS CINCUENTA mil 00/100 BOLIVIANOS).
