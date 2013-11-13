@@ -1,0 +1,2 @@
+# Artículo transitorio 4
+Artículo transitorio 4°.- En un plazo no mayor a dieciocho (18) meses a partir de la publicación del presente Decreto Supremo, el Ministerio de Planificación del Desarrollo, en coordinación con el Ministerio de Obras Públicas, Servicios y Vivienda a través del Viceministerio de Telecomunicaciones y la ADSIB, elaborará el Plan de Implementación del Gobierno Electrónico y el Plan de Implementación de Software Libre y Estándares Abiertos que serán aprobados mediante Decreto Supremo.
