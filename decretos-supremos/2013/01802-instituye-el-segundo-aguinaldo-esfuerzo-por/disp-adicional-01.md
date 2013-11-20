@@ -1,0 +1,2 @@
+# Artículo adicional único
+Artículo adicional Único.- Para el pago de las duodécimas del Aguinaldo de Navidad y del Segundo Aguinaldo “Esfuerzo por Bolivia”, se debe considerar únicamente los servicios prestados en una misma entidad, empresa o institución pública o privada, y que se haya realizado por un mínimo de tres (3) meses de manera ininterrumpida durante la gestión fiscal, incluye las incorporaciones realizadas hasta el 1 de octubre de cada gestión.
