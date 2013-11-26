@@ -1,0 +1,13 @@
+# Estructura
+Título I: Disposiciones generales  [Artículo 1]
+  Capítulo I: Objeto, finalidad, Ámbito de aplicaciÓn y nomenclatura  [Artículo 1]
+  Capítulo II: Control de pesos y dimensiones vehiculares  [Artículo 5]
+  Capítulo III: Prohibiciones, infracciones y sanciones  [Artículo 14]
+Título II: Sistema de control de pesos y dimensiones vehiculares y marco institucional  [Artículo 25]
+  Capítulo I: Objetivo, implementación, tipos de balanzas y verificación  [Artículo 25]
+  Capítulo II: Marco institucional  [Artículo 32]
+  Disposiciones transitorias  [fin]
+  Disposiciones abrogatorias y derogatorias  [fin]
+Anexo I: Distancia entre ejes vehiculares  [fin]
+Anexo II: Pesos máximos permitidos por ejes y grupos de ejes y tolerancias del sistema de pesaje en la medición de ejes y grupos de ejes vehiculares  [fin]
+Anexo III: Pesos y dimensiones vehiculares permitidas según configuración vehicular  [fin]
