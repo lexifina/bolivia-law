@@ -1,0 +1,4 @@
+# Cierre
+Las señoras Ministras de Estado en los Despachos de Planificación del Desarrollo, y de Desarrollo Rural y Tierras, quedan encargadas de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en la ciudad de El Alto, a los veintisiete días del mes de noviembre del año dos mil trece.
+Fdo. EVO MORALES AYMA, David Choquehuanca Céspedes, Juan Ramón Quintana Taborga, Carlos Gustavo Romero Bonifaz, Rubén Aldo Saavedra Soto, Elba Viviana Caro Hinojosa, Luis Alberto Arce Catacora, Ana Teresa Morales Olivera, Arturo Vladimir Sánchez Escobar, Mario Virreira Iporre MINISTRO DE MINERÍA Y METALURGIA E INTERINO DE HIDROCARBUROS Y ENERGÍA, Cecilia Luisa Ayllon Quinteros, Daniel Santalla Torrez, Juan Carlos Calvimontes Camargo, José Antonio Zamora Gutiérrez, Roberto Iván Aguilar Gómez, Nemesia Achacollo Tola, Claudia Stacy Peña Claros, Nardy Suxo Iturry, Pablo Cesar Groux Canedo, Amanda Dávila Torres.
