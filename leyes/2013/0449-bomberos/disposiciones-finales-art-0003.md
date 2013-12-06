@@ -1,0 +1,2 @@
+# Disposiciones finales, Artículo 3
+Artículo 3°.- Las instituciones o empresas que por sus características y funciones requieran de los servicios de bomberos aeronáuticos o brigadas industriales de atención a emergencias, deberán dotar de un seguro contra accidentes, muerte e incapacidad total o parcial, que abarcará únicamente en el cumplimiento de la función bomberil, con cargo a sus recursos propios.
