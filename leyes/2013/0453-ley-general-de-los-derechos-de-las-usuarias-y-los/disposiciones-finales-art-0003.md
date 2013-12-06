@@ -1,0 +1,2 @@
+# Disposiciones finales, Artículo 3
+Artículo 3°.- Los procedimientos sancionatorios por reclamación de las usuarias y los usuarios que se encuentren en trámite al momento de la entrada en vigencia de la reglamentación de la presente Ley, culminarán con las disposiciones establecidas en el Decreto Supremo Nº 27172 de 15 de septiembre de 2003, Decreto Supremo Nº 71 de 9 de abril de 2009, y demás normativa sectorial vigente.
