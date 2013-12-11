@@ -1,0 +1,6 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza a la Ministra o al Ministro de Planificación del Desarrollo, a suscribir con la Corporación Andina de Fomento - CAF el Contrato de Préstamo por un monto de hasta US$138.850.000.- (CIENTO TREINTA Y OCHO MILLONES novecientos CINCUENTA mil 00/100 DÓLARES ESTADOUNIDENSES), destinados al financiamiento del “Proyecto Carretera Porvenir - Puerto Rico”.
+II. Suscrito el Contrato de Préstamo, deberá ser remitido a consideración y aprobación de la Asamblea Legislativa Plurinacional, en cumplimiento al numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado.
+III. Se autoriza al Ministerio de Economía y Finanzas Públicas, la suscripción del respectivo Convenio Subsidiario para la transferencia de recursos externos y ejecución del Contrato de Préstamo con la Administradora Boliviana de Carreteras, en su condición de Organismo Ejecutor, a solicitud del Ministerio de Planificación del Desarrollo, a través del Viceministerio de Inversión Pública y Financiamiento Externo.
+IV. La Administradora Boliviana de Carreteras, en su condición de Organismo Ejecutor, deberá gestionar los recursos de la contraparte local, con el Gobierno Autónomo Departamental de Pando, para la ejecución del “Proyecto Carretera Porvenir - Puerto Rico”.
