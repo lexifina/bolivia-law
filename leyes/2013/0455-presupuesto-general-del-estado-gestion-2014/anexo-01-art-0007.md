@@ -1,0 +1,6 @@
+# Anexo 1, Artículo 7
+Artículo 7°.- Se modifica la Ley Nº 1883, de Seguros, de 25 de junio de 1998, de acuerdo a lo establecido en los siguientes Parágrafos:
+I. El segundo párrafo del Artículo 34, se reemplaza con el siguiente texto:
+“Los recursos para inversión deben ser invertidos mediante mecanismos bursátiles, en valores de oferta pública y otros bienes que permite la presente Ley. Para casos de inversión en valores del TGN y BCB, también podrá efectuarse de manera directa a través del mercado primario extrabursátil. También podrán ser invertidos de manera directa en depósitos a plazo fijo en entidades financieras autorizadas por la Autoridad de Supervisión del Sistema Financiero - ASFI.”
+II. El sexto párrafo del Artículo 34, se reemplaza con el siguiente texto:
+“Las transacciones en valores de oferta pública correspondientes a los recursos para inversión, deben ser realizadas en mercados bursátiles primarios o secundarios locales o extranjeros, autorizados por la Autoridad de Fiscalización y Control de Pensiones y Seguros - APS o la institución supervisora extranjera del mercado de valores correspondiente. Las transacciones de valores del TGN y BCB también podrán ser realizadas en mercados primarios extrabursátiles de manera directa.”

@@ -1,0 +1,2 @@
+# Anexo 1, Artículo 9
+Artículo 9°.- Los intereses a favor de acreedores de deuda pública mediante la emisión de títulos valor en mercados de capital externos, están exentos del Impuesto sobre las Utilidades de las Empresas, así como los pagos por la prestación de servicios de asesoría legal y financiera, y de otros servicios especializados, vinculados a la operación de deuda pública antes mencionada.

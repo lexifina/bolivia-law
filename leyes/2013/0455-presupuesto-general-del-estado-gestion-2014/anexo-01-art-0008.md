@@ -1,0 +1,3 @@
+# Anexo 1, Artículo 8
+Artículo 8°.- Se modifica el primer párrafo del Artículo 28 de la Ley Nº 1834, del Mercado de Valores, de 31 de marzo de 1998, con el siguiente texto:
+“Artículo 28. OBJETO, ORGANIZACIÓN Y DENOMINACIÓN. Las bolsas de valores tienen por objeto establecer una infraestructura organizada, continua, expedita y pública del Mercado de Valores y proveer los medios necesarios para la realización eficaz de sus operaciones bursátiles, con valores, divisas e instrumentos financieros. Las operaciones con divisas se efectuarán mediante instrumentos definidos a través de reglamentación específica.”
