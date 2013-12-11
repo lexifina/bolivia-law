@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Liquidador de los ex Entes Gestores de la Seguridad Social, transferir a título oneroso a favor del Ministerio de Trabajo, Empleo y Previsión Social, el bien inmueble ubicado en la Avenida Ayacucho Nº 6056, de la ciudad de Cochabamba, con una superficie de 329,13 m2, registrado a nombre del Fondo Complementario Municipal, conforme al Folio Real con Matrícula 3.01.1.99.0007463.
+II. El Ministerio de Trabajo, Empleo y Previsión Social, por la transferencia del bien inmueble citado en el Parágrafo precedente, pagará el monto de Bs1.350.164,97 (UN MILLÓN TRESCIENTOS CINCUENTA mil CIENTO SESENTA Y CUATRO 97/100 BOLIVIANOS), con cargo a su presupuesto institucional.
+III. El Liquidador de los ex Entes Gestores de la Seguridad Social, estará a cargo de la suscripción de la minuta de transferencia por cuenta del Ministro de Economía y Finanzas Públicas y procederá a la entrega del bien inmueble al Ministerio de Trabajo, Empleo y Previsión Social, una vez que se haya pagado la totalidad del monto establecido en el Parágrafo precedente.
