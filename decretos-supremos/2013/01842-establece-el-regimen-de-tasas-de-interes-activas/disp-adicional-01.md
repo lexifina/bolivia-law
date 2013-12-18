@@ -1,0 +1,2 @@
+# Artículo adicional 1
+Artículo adicional 1°.- La Autoridad de Supervisión del Sistema Financiero en el plazo de treinta (30) días de la publicación del presente Decreto Supremo, deberá emitir la reglamentación que regule el proceso y plazo de adecuación de los Fondos Financieros Privados a la tipología de Banco PYME o Banco Múltiple. En ningún caso el plazo para el proceso de adecuación deberá exceder de ciento ochenta (180) días.
