@@ -1,0 +1,6 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza a la Ministra de Planificación del Desarrollo, a suscribir con el Fondo Financiero para el Desarrollo de la Cuenca del Plata - FONPLATA, el Contrato de Préstamo BOL—20/2013, por un monto de hasta US$35.000.000.- (TREINTA Y CINCO MILLONES 00/100 DOLARES ESTADOUNIDENSES), destinados a financiar el “Programa de Conservación Vial - Rehabilitación por Grados de Intervención (Mantenimiento Periódico) del Tramo Vial San Ramón - San Javier - Concepción - Río Uruguaito”.
+II. Suscrito el Contrato de Préstamo, deberá ser remitido a consideración y aprobación de la Asamblea Legislativa Plurinacional, en cumplimiento al numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado.
+III. Se autoriza al Ministerio de Economía y Finanzas Públicas, la suscripción del respectivo Convenio Subsidiario para la transferencia de recursos externos y ejecución del Contrato de Préstamo con la Administradora Boliviana de Carreteras, en su condición de Organismo Ejecutor, a solicitud del Ministerio de Planificación del Desarrollo, a través del Viceministerio de Inversión Pública y Financiamiento Externo.
+IV. La contraparte local estará a cargo del Gobierno Autónomo Departamental de Santa Cruz.
