@@ -1,0 +1,2 @@
+# Artículo transitorio 5
+Artículo transitorio 5°.- Las entidades y empresas del sector público cuyos recursos no son administrados a través de la Cuenta Única del Tesoro, y que utilicen servicios para el pago de haberes a sus servidores públicos, a través de una entidad financiera que no sea la Entidad Bancaria Pública, deberán concluir sus contratos con dichas entidades financieras y solicitar a la Entidad Bancaria Pública la prestación de este servicio conforme a los procedimientos y plazos que determine el Órgano Rector del Sistema de Tesorería y Crédito Público.

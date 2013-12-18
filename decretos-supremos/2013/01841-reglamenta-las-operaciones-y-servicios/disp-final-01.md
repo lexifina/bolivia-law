@@ -1,0 +1,2 @@
+# Artículo final 1
+Artículo final 1°.- Los precios estipulados en la Cláusula Quinta del Contrato SANO N° 123/2011 y la Guía Tarifario de Servicios Adicionales del Anexo IV del citado Contrato, se mantendrán vigentes por el lapso de dos (2) años a partir de la publicación del presente Decreto Supremo. Una vez concluido este periodo, entrará en vigencia el nuevo tarifario que sea tramitado por la Entidad Bancaria Pública conforme al procedimiento establecido en el presente Decreto Supremo.

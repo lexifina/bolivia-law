@@ -1,0 +1,2 @@
+# Artículo final 2
+Artículo final 2°.- Para la contratación que realicen las entidades públicas, en el marco de los numerales 3 y 6 del Parágrafo I del Artículo 6 de la Ley Nº 9331, son plenamente aplicables las disposiciones establecidas en las Normas Básicas del Sistema de Administración de Bienes y Servicios, aprobada por Decreto Supremo Nº 0181, de 28 de junio de 2009 y sus modificaciones, salvo la excepción dispuesta para régimen de garantías.
