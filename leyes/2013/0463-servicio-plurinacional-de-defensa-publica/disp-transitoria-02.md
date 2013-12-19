@@ -1,0 +1,2 @@
+# Artículo transitorio 2
+Artículo transitorio 2°.- El Servicio Nacional de Defensa Pública - SENADEP, en el plazo de ciento ochenta (Ley Nº 80) días, realizará el inventario físico y valorización de activos, balances de cierre y demás trámites administrativos para el cese de sus actividades y disolución de su razón social, y posterior transferencia de sus activos físicos tangibles e intangibles, a favor del Servicio Plurinacional de Defensa Pública.
