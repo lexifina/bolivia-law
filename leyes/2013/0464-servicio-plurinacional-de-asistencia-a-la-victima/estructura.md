@@ -1,0 +1,13 @@
+# Estructura
+Capítulo I: Disposiciones generales  [Artículo 1]
+Capítulo II: Normas comunes para el ejercicio del Servicio Plurinacional de Asistencia a la Víctima  [Artículo 7]
+Capítulo III: Sujetos de protección  [Artículo 13]
+Capítulo IV: Coordinación y cooperación  [Artículo 17]
+Capítulo V: Organización del Servicio Plurinacional de Asistencia a la Víctima  [Artículo 19]
+  Sección I: Estructura  [Artículo 19]
+  Sección II: Coordinación departamental  [Artículo 23]
+  Sección III: Personal del servicio  [Artículo 26]
+  Sección IV: Funciones del servicio  [Artículo 33]
+Capítulo VI: Régimen económico y administrativo  [Artículo 38]
+  Disposiciones transitorias  [Artículo transitorio 1]
+  Disposición abrogatoria y derogatoria  [Artículo único]
