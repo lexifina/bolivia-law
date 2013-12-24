@@ -1,0 +1,7 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza a la Ministra o al Ministro de Planificación del Desarrollo, a suscribir con la Corporación Andina de Fomento - CAF el Contrato de Préstamo por un monto de hasta US$94.889.536.- (NOVENTA Y CUATRO MILLONES novecientos OCHENTA Y NUEVE mil QUINIENTOS TREINTA Y SEIS 00/100 DÓLARES ESTADOUNIDENSES), destinados al financiamiento parcial del “Proyecto Hidroeléctrico San José”.
+II. Suscrito el Contrato de Préstamo, deberá ser remitido a consideración y aprobación de la Asamblea Legislativa Plurinacional, en cumplimiento al numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado.
+III. Se autoriza al Ministerio de Economía y Finanzas Públicas, la suscripción del respectivo Convenio Subsidiario con la Empresa Nacional de Electricidad (ENDE CORPORACIÓN), en su condición de Organismo Ejecutor, para la transferencia de recursos externos y ejecución del Contrato de Préstamo, a solicitud del Ministerio de Planificación del Desarrollo, a través del Viceministerio de Inversión Pública y Financiamiento Externo.
+IV. La contraparte local será financiada por la Empresa Nacional de Electricidad (ENDE CORPORACIÓN).
+V. La Empresa Nacional de Electricidad (ENDE CORPORACIÓN) deberá asumir el repago de la deuda que sea contraída en la ejecución del Contrato de Préstamo con la Corporación Andina de Fomento - CAF, para el financiamiento parcial del “Proyecto Hidroeléctrico San José”.
