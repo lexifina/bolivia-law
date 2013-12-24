@@ -1,0 +1,12 @@
+# Encabezado
+Decreto Supremo Nº 1849
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Parágrafo II del Artículo 16 de la Constitución Política del Estado, determina que el Estado tiene la obligación de garantizar la seguridad alimentaria, a través de una alimentación sana, adecuada y suficiente para toda la población.
+- Que el Decreto Supremo Nº 0255, de 19 de agosto de 2009, aprueba la Política de Subvención, dirigida a la producción y comercialización de productos agropecuarios y sus derivados, a precio justo, a ser implementada a través de la Empresa de Apoyo a la Producción de Alimentos - EMAPA. Los mecanismos de esta Política fueron modificados por los Decretos Supremos N° 0326, de 9 de octubre de 2009 y N° 1694, de 14 de agosto de 2013.
+- Que el Artículo 43 del Presupuesto General del Estado - Gestión 2010, vigente por disposición del inciso b) de la Disposición Final Segunda de la Ley Nº 455, de 11 de diciembre de 2013, del Presupuesto General de Estado - Gestión 2014, establece que en situaciones de emergencias, encarecimiento de precios, desastres naturales, inseguridad y desabastecimiento de alimentos e hidrocarburos, se autoriza al Órgano Ejecutivo, aprobar mediante Decreto Supremo, la aplicación de mecanismos de subvención con recursos del Tesoro General de la Nación - TGN, créditos y/o donaciones.
+- Que el Parágrafo I del Artículo 41 de la Ley Nº 144, de 26 de junio de 2011, de Revolución Productiva Comunitaria Agropecuaria, dispone que el nivel nacional de Estado fortalecerá a EMAPA, constituyéndose como Empresa Pública Nacional Estratégica, con el objeto de apoyar a los sectores de la cadena productiva de alimentos, la producción agropecuaria y agroindustrial, en productos que sean deficitarios en Bolivia, contribuir a la estabilización del mercado interno de productos agropecuarios y agroindustriales, y a la comercialización de la producción agrícola en el mercado interno y externo.
+- Que en el marco de la Política de fomento a la producción y comercialización de productos agropecuarios y sus derivados a precio justo, el gobierno nacional a través de EMAPA, brindará apoyo a los sectores de la cadena productiva de alimentos, y a la producción agropecuaria y agroindustrial, así como, implementar mecanismos y acciones necesarias para incrementar la producción de alimentos a nivel nacional con el objetivo de garantizar la seguridad y soberanía alimentaria del país.
+EN CONSEJO DE MINISTROS,
+DECRETA:
