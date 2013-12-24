@@ -1,0 +1,8 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Liquidador de los ex Entes Gestores de la Seguridad Social, a transferir a título oneroso el bien inmueble ubicado en las calles La Paz y Santa Cruz, de la ciudad de Trinidad del Departamento del Beni, inscrito en Derechos Reales bajo la Matrícula Nº 8.01.1.01.0013057, de propiedad del Fondo de Pensiones de Trabajadores de la Banca Privada, a favor del Servicio General de Identificación Personal - SEGIP.
+II. El SEGIP, por la transferencia del inmueble citado en el Parágrafo precedente, pagará el monto equivalente en US$152.464,64 (CIENTO CINCUENTA Y DOS mil CUATROCIENTOS SESENTA Y CUATRO 64/100 DÓLARES ESTADOUNIDENSES) al tipo de cambio vigente a la fecha de pago, que serán depositados a la cuenta del Tesoro General de la Nación - TGN, con cargo a la partida presupuestaria 41100 “Edificios”, inscrita en el presupuesto del SEGIP, de acuerdo al siguiente plan de pagos:
+  a) $us50.821,55 (CINCUENTA mil novecientos veintiún 55/100 DÓLARES ESTADOUNIDENSES) como intencionalidad de compra en la gestión 2013;
+  b) $us50.821,55 (CINCUENTA mil novecientos veintiún 55/100 DÓLARES ESTADOUNIDENSES) en la gestión 2014;
+  c) $us50.821,54 (CINCUENTA mil novecientos veintiún 54/100 DÓLARES ESTADOUNIDENSES) en la gestión 2015.
+III. El Liquidador de los ex Entes Gestores de la Seguridad Social, estará a cargo de la suscripción de la minuta de transferencia por cuenta del Ministro de Economía y Finanzas Públicas, una vez que se haya cancelado el primer pago del monto establecido en el Parágrafo anterior.
