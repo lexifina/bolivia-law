@@ -1,0 +1,2 @@
+# Artículo final 4
+Artículo final 4°.- Las empresas públicas, entidades o unidades productivas y sociedades de economía mixta que no se encuentren citadas en las Disposiciones Transitorias Primera, Segunda y Tercera y Disposición Final Tercera de la presente Ley, mantendrán temporalmente su naturaleza institucional y sujetarán su funcionamiento a la Constitución Política del Estado, a las normas específicas que las rigen y al Código de Comercio si correspondiese, e ingresarán al nuevo régimen dispuesto en la presente Ley en el plazo que para el efecto establezca el COSEEP.

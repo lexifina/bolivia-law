@@ -1,0 +1,2 @@
+# Artículo transitorio 6
+Artículo transitorio 6°.- Los sistemas de Contabilidad Integrada, de Tesorería y Crédito Público y Presupuesto se mantendrán en operación durante el periodo que establezcan los instructivos del Órgano Rector que emita para el efecto, únicamente para fines del cierre de la gestión contable, de tesorería y presupuesto de las empresas públicas nacionales estratégicas y de las empresas públicas que migren al nuevo régimen legal de las empresas públicas.

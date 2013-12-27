@@ -1,0 +1,4 @@
+# Artículo adicional 10
+Artículo adicional 10°.- Se modifica el Artículo 228 Ter. del Código Penal con el siguiente texto:
+“Artículo 228 Ter.(USO INDEBIDO DE INFORMACIÓN PRIVILEGIADA). El que en virtud de su cargo, empleo, posición o responsabilidad, teniendo acceso o conociendo información privilegiada, utilice, divulgue, transmita o disponga de la misma para lograr beneficios, directa o indirectamente, para sí o para un tercero, será sancionado con privación de libertad de uno (1) a cuatro (4) años.
+Esta misma sanción se aplicará a los miembros de las máximas instancias de decisión y a todo el personal de empresas públicas y empresas que cuenten con participación accionaria mayoritaria del Estado, que utilicen, divulguen, transmitan o dispongan información privilegiada, así como información confidencial sobre mapas y ubicación de yacimientos de recursos naturales no renovables.”

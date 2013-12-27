@@ -1,0 +1,2 @@
+# Artículo final 11
+Artículo final 11°.- La decisión de constituir Sociedades de Economía Mixta para el desarrollo de actividades económicas en sectores definidos por el COSEEP, deberá ser autorizada por Ley de la Asamblea Legislativa Plurinacional y el procedimiento de creación se sujetará al Código de Comercio, su funcionamiento deberá sujetarse a lo establecido en la Disposición Final precedente.

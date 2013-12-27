@@ -1,0 +1,5 @@
+# Artículo adicional 8
+Artículo adicional 8°.-
+I. El Servicio de Desarrollo de las Empresas Públicas Productivas - SEDEM, además de las atribuciones establecidas mediante Decreto Supremo Nº 590 de 04 de agosto de 2010, se ocupará de apoyar la creación de nuevas empresas a partir de ideas de negocio presentadas por las instancias sectoriales, prestando asesoramiento en las áreas técnica, financiera, jurídica, económica, tecnológica y otras necesarias, y acompañando las fases de creación de las empresas públicas desde la evaluación de la idea de negocio, hasta su puesta en marcha.
+II. Las ideas y planes de negocio de los rubros a cargo de Empresas Corporativas serán desarrolladas al interior de la corporación.
+III. Para el cumplimiento de lo dispuesto en el Parágrafo I de la presente Disposición el SEDEM en coordinación con el Ministerio de Desarrollo Productivo y Economía Plural, realizará las modificaciones necesarias al Decreto Supremo Nº 590 en el plazo de treinta (30) días a partir de la publicación de la presente Ley para su respectiva aprobación.

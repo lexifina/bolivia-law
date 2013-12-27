@@ -1,0 +1,2 @@
+# Artículo final 2
+Artículo final 2°.- La empresa que adopte una nueva tipología como efecto de lo dispuesto en la presente Ley, deberá incorporar a su denominación la tipología que el corresponda, de acuerdo a lo siguiente: Empresa Estatal o utilizar la abreviatura “EE”, Empresa Estatal Mixta o utilizar la abreviatura “EEM”, Empresa Mixta o utilizar la abreviatura “EM”, Empresa Estatal Intergubernamental o utilizar la abreviatura “EEI”.

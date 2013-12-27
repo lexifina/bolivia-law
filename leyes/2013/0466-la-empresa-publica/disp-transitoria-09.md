@@ -1,0 +1,2 @@
+# Artículo transitorio 9
+Artículo transitorio 9°.- Las empresas públicas productivas dependientes del SEDEM podrán ingresar al régimen de la empresa pública establecido en la presente Ley, previa evaluación realizada por el SEDEM, cuyo resultado determine la factibilidad y sostenibilidad de la empresa y recomiende al COSEEP el ingreso al nuevo régimen, en cuyo caso el SEDEM deberá elaborar los estatutos de la empresa y tramitar el Decreto Supremo de creación, en el marco de la normativa aplicable.
