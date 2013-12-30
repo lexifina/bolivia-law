@@ -1,0 +1,2 @@
+# Artículo transitorio 3
+Artículo transitorio 3°.- Los saldos correspondientes a las Cuentas Municipales de Salud — SUMI, al 31 de diciembre del año en curso, una vez que sean canceladas todas las deudas por concepto de atención del SUMI, en el marco de la Gestión del Sistema Nacional de Salud serán dispuestos por los Gobiernos Autónomos Municipales, para el mejoramiento de infraestructura y equipamiento de salud en su municipio.
