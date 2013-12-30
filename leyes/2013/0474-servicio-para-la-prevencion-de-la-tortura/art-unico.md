@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se crea el Servicio para la Prevención de la Tortura — SEPRET, institución pública descentralizada bajo tuición del Ministerio de Justicia, como un mecanismo para la prevención de la tortura y otros tratos o penas crueles, inhumanos, degradantes o humillantes, en sujeción al Protocolo Facultativo de la Convención Contra la Tortura y otros Tratos o Penas Crueles, Inhumanos o Degradantes, ratificado mediante Ley Nº 3298 de 12 de diciembre de 2005.
