@@ -1,0 +1,2 @@
+# Artículo transitorio único
+Artículo transitorio Único.- El Instituto Nacional de Reforma Agraria — INRA, garantizará el ejercicio del derecho posesorio y de propiedad sobre predios en proceso de Saneamiento en curso hasta el registro del Título Ejecutorial en Derechos Reales, adoptando, de oficio o a pedido de parte, las medidas precautorias que se requieran, conforme a lo señalado en la Disposición Transitoria Primera de la Ley Nº 3545, excepto en aquellos procesos que sean de conocimiento del Tribunal Agroambiental.
