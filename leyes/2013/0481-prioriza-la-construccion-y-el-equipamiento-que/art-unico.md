@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- El Órgano ejecutivo del nivel central del Estado, en el marco de lo establecido en la Ley Nº 070 “Ley de la Educación Avelino Siñani Elizardo Pérez”, coordinará y apoyará acciones destinadas a priorizar la construcción y el equipamiento que realicen los gobiernos autónomos municipales en las unidades educativas de los municipios fronterizos del Estado Plurinacional de Bolivia.
