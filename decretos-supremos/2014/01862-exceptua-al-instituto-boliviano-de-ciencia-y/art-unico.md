@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se exceptúa al Instituto Boliviano de Ciencia y Tecnología Nuclear - IBTEN de la presentación de los documentos exigidos en el Artículo 136 del Reglamento de la Ley General de Aduanas, aprobado por Decreto Supremo Nº 25870, de 11 de agosto de 2000, para la exportación definitiva de cuatrocientas dieciséis (416) fuentes radiactivas en desuso, de acuerdo al Anexo adjunto al presente Decreto Supremo.
