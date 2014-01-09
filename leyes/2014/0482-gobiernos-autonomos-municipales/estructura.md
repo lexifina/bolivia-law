@@ -1,0 +1,10 @@
+# Estructura
+Capítulo I: Disposiciones generales  [Artículo 1]
+Capítulo II: Gobierno Autónomo Municipal  [Artículo 4]
+Capítulo III: Concejo Municipal como órgano legislativo, deliberativo y fiscalizador  [Artículo 15]
+Capítulo IV: Órgano Ejecutivo Municipal  [Artículo 24]
+Capítulo V: Bienes de dominio municipal  [Artículo 30]
+Capítulo VI: Valores financieros y deuda municipal  [Artículo 36]
+Capítulo VII: Participación y control social  [Artículo 38]
+Disposiciones transitorias  [Artículo transitorio 1]
+Disposiciones abrogatorias y derogatorias  [Artículo abrogatorio único]
