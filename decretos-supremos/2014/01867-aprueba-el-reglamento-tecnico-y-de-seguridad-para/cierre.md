@@ -1,0 +1,5 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Hidrocarburos y Energía, queda encargado de la ejecución y cumplimiento del Presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los quince días del mes de enero del año dos mil catorce.
+Fdo. EVO MORALES AYMA, Juan Ramón Quintana Taborga, Elba Viviana Caro Hinojosa MINISTRA DE PLANIFICACIÓN DEL DESARROLLO E INTERINA DE RELACIONES EXTERIORES, Luis Alberto Arce Catacora, Juan José Hernando Sosa Soruco, Ana Teresa Morales Olivera, Arturo Vladimir Sánchez Escobar, Mario Virreira Iporre, Cecilia Luisa Ayllon Quinteros, Daniel Santalla Torrez MINISTRO DE TRABAJO, EMPLEO Y PREVISIÓN SOCIAL E INTERINO DE DEFENSA, Juan Carlos Calvimontes Camargo MINISTRO DE SALUD Y DEPORTES E INTERINO DE GOBIERNO, José Antonio Zamora Gutiérrez, Roberto Iván Aguilar Gómez, Nemesia Achacollo Tola, Claudia Stacy Peña Claros MINISTRA DE AUTONOMÍAS E INTERINA DE TRANSPARENCIA INSTITUCIONAL Y LUCHA CONTRA LA CORRUPCIÓN, Pablo Cesar Groux Canedo, Amanda Dávila Torres.
+Reglamento técnico y de seguridad para el servicio de transporte de gas natural comprimido - GNC
