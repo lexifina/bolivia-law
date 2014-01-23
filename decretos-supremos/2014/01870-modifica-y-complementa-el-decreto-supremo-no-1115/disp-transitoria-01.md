@@ -1,0 +1,2 @@
+# Artículo transitorio único
+Artículo transitorio Único.- El Ministerio de Salud, en un plazo no mayor a noventa (90) días calendario a partir de la publicación del presente Decreto Supremo, deberá actualizar los manuales, protocolos correspondientes para la adecuada práctica de la procuración, ablación, preservación, almacenamiento, transporte y trasplante de órganos, células y tejidos humanos y elaborar la Resolución Ministerial que establezca los requisitos para acceder al trasplante gratuito.
