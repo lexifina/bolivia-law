@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministerio de Economía y Finanzas Públicas, transferir recursos del Tesoro General de la Nación - TGN a favor del Ministerio de Relaciones Exteriores por un monto de hasta Bs6.427.250.00 (SEIS MILLONES CUATROCIENTOS veintisiete mil DOSCIENTOS CINCUENTA 00/100 BOLIVIANOS), destinados al funcionamiento de las oficinas asignadas al Embajador Representante Permanente Alterno del Estado Plurinacional de Bolivia ante las Naciones Unidas con el propósito de garantizar la celebración de la Cumbre del Grupo de Países en Vías de Desarrollo y China (G-77+China).
+II. Los recursos deben destinarse exclusivamente al cumplimento del objeto del presente Decreto Supremo y su ejecución será responsabilidad de la entidad beneficiaria. Disposiciones adicionales
