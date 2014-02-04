@@ -1,0 +1,2 @@
+# Artículo derogatorio único
+Artículo derogatorio Único.- Se deroga la definición de Referente Salarial Solidario de Vejez del Artículo 1 del Reglamento de Desarrollo Parcial a la Ley Nº 065, de Pensiones en Materia de Prestaciones de Vejez, Prestaciones Solidarias de Vejez, Prestaciones por Riesgos, Pensiones por Muerte derivadas de éstas y otros beneficios, aprobado por Decreto Supremo Nº 0822, de 16 de marzo de 2011. Se abrogan y derogan todas las disposiciones contrarias al presente Decreto Supremo.
