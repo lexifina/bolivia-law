@@ -1,0 +1,2 @@
+# Artículo transitorio 2
+Artículo transitorio 2°.- Las solicitudes de exención tributaria presentadas por los centros de rehabilitación y habilitación, las organizaciones de personas con discapacidad y las personas con discapacidad, con anterioridad a la publicación del presente Decreto Supremo, serán concluidas mediante Resolución Administrativa emitida por el Viceministerio de Política Tributaria del Ministerio de Economía y Finanzas Públicas.

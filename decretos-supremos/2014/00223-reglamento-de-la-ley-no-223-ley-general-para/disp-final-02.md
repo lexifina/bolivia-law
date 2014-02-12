@@ -1,0 +1,2 @@
+# Artículo final 2
+Artículo final 2°.- La aplicación del presente Decreto Supremo y los beneficios otorgados en el mismo, serán financiados con recursos asignados en los techos presupuestarios de los Ministerios del Órgano Ejecutivo relacionados con la temática de discapacidad y los recursos especificados en el Artículo 29 de la Ley Nº 223, sin comprometer recursos adicionales del Tesoro General de la Nación - TGN.
