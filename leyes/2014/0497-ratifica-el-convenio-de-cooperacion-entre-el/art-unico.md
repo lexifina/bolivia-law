@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 158, Parágrafo I numeral 14, de la Constitución Política del Estado, se ratifica el “Convenio de Cooperación entre el Gobierno del Estado Plurinacional de Bolivia y el Gobierno de la República del Ecuador, para la Protección, Conservación, Recuperación y restitución de bienes del Patrimonio Cultural, que hayan sido materia de Robo, Saqueo, Transporte, Tráfico y/o Comercialización Ilícitos”, suscrito en la ciudad de Quito, el 23 de julio de 2013.
