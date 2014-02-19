@@ -1,0 +1,6 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministerio de Gobierno y a la Policía Boliviana la transferencia definitiva de bienes inmuebles, de acuerdo al siguiente detalle:
+  a) Se autoriza al Ministerio de Gobierno transferir a favor de la Policía Boliviana, el bien inmueble ubicado en la Av. Arce Nº 2408 de la ciudad de La Paz, registrado en Derechos Reales conforme el Folio Real Nº 2.01.0.99.0181519, conforme a aclaración de superficie en un porcentaje de 56,26% establecida en Escritura Pública N° 377, de 13 de junio de 2013, con destino a la construcción del Nuevo Comando General de la Policía Boliviana;
+  b) Se autoriza a la Policía Boliviana a través del Comando General de la Policía Boliviana, transferir a favor del Ministerio de Gobierno, el bien inmueble ubicado en la Av.20 de Octubre Nº 2545 de la ciudad de La Paz, con una superficie de 1.357,33 m2, registrado en Derechos Reales conforme el Folio Real con Matrícula Nº 2.01.0.99.0150038, para el desarrollo de sus funciones.
+II. El Ministerio de Gobierno y la Policía Boliviana, dentro del rango de negociación efectuada entre ambas entidades, no solicitarán ni reconocerán monto adicional alguno sobre el valor que los corresponde a las edificaciones en el estado actual de los mismos.
