@@ -1,0 +1,6 @@
+# Artículo único
+Artículo Único.-
+I. Se modifica la definición de la variable PP1 del Artículo 2 del Decreto Supremo Nº 26917, de 14 de enero de 2003 y sus posteriores modificaciones, con el siguiente texto:
+“PP1 : Es el promedio del Gas Oíl 2 Waterborne publicado en el Platts Oilgram Price Report de los últimos cinco datos anteriores a la fecha de cálculo realizado por la Agencia Nacional de Hidrocarburos.”
+II. Se modifica el Parágrafo II del Artículo 4 del Decreto Supremo Nº 29814, de 26 de noviembre de 2008, con el siguiente texto: Disposiciones abrogatorias y derogatorias Se abrogan y derogan todas las disposiciones contrarias al presente Decreto Supremo.
+“II. A objeto del cálculo del Precio Final Internacional del Diesel Oíl Internacional, la Agencia Nacional de Hidrocarburos considerará como precio de referencia, dentro de la cadena de precios vigente, el promedio de las últimas trescientos sesenta y cinco (365) cotizaciones del producto de referencia publicado por el PLATTS mil GRAM PRICE REPORT, denominado GAS OÍL 2 Waterborne. Las variaciones que surjan dentro de la cadena de precios como consecuencia de la aplicación del presente mecanismo serán consideradas únicamente para fines de cálculo del Precio Final Internacional.”
