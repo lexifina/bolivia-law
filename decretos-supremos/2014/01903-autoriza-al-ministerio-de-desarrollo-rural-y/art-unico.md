@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Desarrollo Rural y Tierras incrementar la subpartida 25220 “Consultores Individuales de Línea” en Bs901.000.- (NOVECIENTOS UN mil 00/100 BOLIVIANOS) financiados con fuente y organismo financiador 10-111 “Tesoro General de la Nación”, a través de un traspaso presupuestario intrainstitucional, afectando la subpartida 26990 “Otros”, para dar continuidad a las actividades del Programa de Mecanización - PROMEC en su fase de cierre.
