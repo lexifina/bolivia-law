@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el Artículo 158, Parágrafo I numeral 10, de la Constitución Política del Estado, se aprueba el Contrato de Préstamo Nº 3091/BL-BO, suscrito entre el Estado Plurinacional de Bolivia y el Banco Interamericano de Desarrollo - BID, en fecha 8 de enero de 2014, por un monto de US$60.000.000.- (Sesenta Millones 00/100 Dólares Estadounidenses), destinados al financiamiento del “Programa de Agua Potable y Alcantarillado Periurbano Fase II”.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación, asumir el repago del 50% de las obligaciones que sean contraídas en la ejecución del mencionado Contrato de Préstamo aprobado por la presente Ley, y el restante 50% a los Gobiernos Autónomos Departamentales que reciban recursos del Contrato de Préstamo, en la cuota parte que los corresponda.
