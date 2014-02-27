@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el Artículo 158, Parágrafo I numeral 10, de la Constitución Política del Estado, se aprueba el Contrato de Préstamo BOL-20/2013, suscrito entre el Estado Plurinacional de Bolivia y el Fondo Financiero para el Desarrollo de la Cuenca del Plata (FONPLATA), en fecha 25 de enero de 2014, por un monto de $us35.000.000.- (Treinta y Cinco Millones 00/100 Dólares Estadounidenses), destinados a financiar el “Programa de Conservación Vial - Rehabilitación por Grados de Intervención (Mantenimiento Periódico) del Tramo Vial San Ramón - San Javier - Concepción - Río Uruguaito”.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación, asumir el repago de las obligaciones que sean contraídas en la ejecución del mencionado Contrato de Préstamo aprobado por la presente Ley.
