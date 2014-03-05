@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Economía y Finanzas Públicas, la transferencia de recursos de hasta Bs172.608.000.- (CIENTO SETENTA Y DOS MILLONES SEISCIENTOS OCHO mil 00/100 BOLIVIANOS) provenientes del Tesoro General de la Nación - TGN a favor del Ministerio de Defensa, para la compra de dos (2) helicópteros multipropósito; destinados al cumplimiento de las funciones de la Fuerza Aérea Boliviana y tareas de seguridad y defensa del Estado, defensa civil, lucha contra el narcotráfico y contrabando.
