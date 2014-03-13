@@ -1,0 +1,2 @@
+# Artículo adicional 2
+Artículo adicional 2°.- Los recursos del CIDAB inscritos en el Presupuesto General del Estado de la gestión 2014, serán transferidos al Ministerio de Desarrollo Rural y Tierras; para el funcionamiento de la Institución Pública Desconcentrada “PACU”, para lo cual se autoriza a los Ministerios de Planificación del Desarrollo, y de Economía y Finanzas Públicas a realizar las modificaciones presupuestarias, según sus atribuciones.
