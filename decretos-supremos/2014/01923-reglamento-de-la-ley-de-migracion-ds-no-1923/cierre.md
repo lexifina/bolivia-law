@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en sus respectivos Despachos quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los doce días del mes de marzo del año dos mil catorce.
+Fdo. EVO MORALES AYMA, Juan Ramón Quintana Taborga, Elba Viviana Caro Hinojosa, Juan José Hernando Sosa Soruco, Ana Teresa Morales Olivera MINISTRA DE DESARROLLO PRODUCTIVO Y ECONOMÍA PLURAL E INTERINA DE RELACIONES EXTERIORES E INTERINA DE GOBIERNO, Arturo Vladimir Sánchez Escobar, Mario Virreira Iporre, Elizabeth Sandra Gutierrez Salazar MINISTRA DE JUSTICIA E INTERINA DE AUTONOMÍAS, Daniel Santalla Torrez MINISTRO DE TRABAJO, EMPLEO Y PREVISIÓN SOCIAL E INTERINO DE DEFENSA, Juan Carlos Calvimontes Camargo, José Antonio Zamora Gutiérrez, Roberto Iván Aguilar Gómez, Nemesia Achacollo Tola, Nardy Suxo Iturry, Pablo Cesar Groux Canedo, Amanda Dávila Torres, Tito Rolando Montaño Rivera.

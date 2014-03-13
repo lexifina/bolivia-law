@@ -1,0 +1,2 @@
+# Artículo transitorio 1
+Artículo transitorio 1°.- La Resolución Ministerial que apruebe las tasas y aranceles por servicios migratorios y cuantía por tipo de infracción conforme lo establecido en el Artículo 6 y el Parágrafo II del Artículo 39 del presente Decreto Supremo, será emitida en un plazo máximo de treinta (30) días hábiles computables a partir de la publicación del presente Decreto Supremo.
