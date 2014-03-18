@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 158, Parágrafo I, Numeral 13 de la Constitución Política del Estado, se aprueba la enajenación por adjudicación del lote de terreno N° 173 con una superficie de 269 metros cuadrados, ubicado en la Urbanización “Villa San Juan Lazareto”, de propiedad del Gobierno Autónomo Municipal de La Paz, inscrito en el registro de Derechos Reales bajo la Matrícula Computarizada N° 2.01.0.99.0058094; a favor del señor Dionicio Condori Quispe, en la suma determinada en la Resolución Municipal N° 326 del 13 de junio de 1989.
