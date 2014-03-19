@@ -1,0 +1,2 @@
+# Artículo final único
+Artículo final Único.- La Procuraduría General del Estado y el Ministerio de Gobierno, quedan encargados de realizar todas las acciones legales correspondientes, a objeto de repetir el pago establecido en el Artículo 2 del presente Decreto Supremo, contra las personas responsables de los actos o hechos que motivaron las medidas indemnizatorias a los beneficiarios señalados en la Sentencia de 25 de noviembre de 2013, emitida por la Corte Interamericana de Derechos Humanos en el “CASO FAMILIA PACHECO TINEO VS. ESTADO PLURINACIONAL DE BOLIVIA”.
