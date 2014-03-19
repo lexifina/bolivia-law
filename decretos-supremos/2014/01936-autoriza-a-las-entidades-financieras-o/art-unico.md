@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza a las Entidades Financieras o responsables del pago de la Renta Solidaria, reglamentado por el Decreto Supremo Nº 1498, de 20 de febrero de 2013; procedan al referido pago con el carnet de personas con discapacidad vencido por no más de tres (3) gestiones, el cual será computable a partir de la fecha de publicación del presente Decreto Supremo hasta el 31 de diciembre de 2014.
+II. El Ministerio de Salud, a través de la Unidad de Discapacidad, Rehabilitación y Habilitación Biopsicosocial, deberá cumplir y concluir con la recalificación de las personas con discapacidad hasta el 15 de diciembre de 2014, que los permitirá la obtención y renovación de su carnet de discapacidad ante el Comité Departamental de Personas con Discapacidad - CODEPEDIS. Disposiciones abrogatorias y derogatorias Se abrogan y derogan todas las disposiciones contrarias al presente Decreto Supremo.
