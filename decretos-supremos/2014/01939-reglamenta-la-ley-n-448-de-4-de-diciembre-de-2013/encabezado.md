@@ -1,0 +1,16 @@
+# Encabezado
+Decreto Supremo Nº 1939
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Artículo 405 de la Constitución Política del Estado, determina que el desarrollo rural integral sustentable es parte fundamental de las políticas económicas del Estado, que priorizará sus acciones para el fomento de todos los emprendimientos económicos comunitarios y del conjunto de los actores rurales, con énfasis en la seguridad y en la soberanía alimentaria.
+- Que el Parágrafo I del Artículo 406 del Texto Constitucional, establece que el Estado garantizará el desarrollo rural integral sustentable por medio de políticas, planes, programas y proyectos integrales de fomento a la producción agropecuaria, artesanal, forestal y al turismo, con el objetivo de obtener el mejor aprovechamiento, transformación, industrialización y comercialización de los recursos naturales renovables.
+- Que el numeral 1 del Artículo 407 de la Constitución Política del Estado, dispone como uno de los objetivos de la política de desarrollo rural integral del Estado, garantizar la soberanía y seguridad alimentaria, priorizando la producción y el consumo de alimentos de origen agropecuario producidos en el territorio boliviano.
+- Que el Parágrafo II del Artículo 2 de la Ley Nº 448, de 4 de diciembre de 2013, señala que los programas: Programa Nacional de Frutas, Programa Nacional de Producción de Hortalizas, y Programa Nacional de Rumiantes Menores y Pesca, contempla como uno de sus componentes los servicios financieros; el resto de los componentes se establecerán a través de Decreto Supremo reglamentario.
+- Que el Parágrafo III del Artículo 2 de la Ley Nº 448, establece que el Ministerio de Desarrollo Rural y Tierras, será el encargado del proceso de implementación y ejecución de los programas: Programa Nacional de Frutas, Programa Nacional de Producción de Hortalizas, y Programa Nacional de Rumiantes Menores y Pesca.
+- Que el Artículo 5 de la Ley Nº 448, dispone que con el propósito de ejecutar el componente de servicios financieros, el Ministerio de Desarrollo Rural y Tierras, queda facultado a seleccionar y suscribir contratos de administración y prestación de servicios financieros con Entidades de Intermediación Financiera reguladas por la Autoridad de Supervisión del Sistema Financiero - ASFI y/o Instituciones Financieras de Desarrollo - IFD en proceso de incorporación al ámbito de aplicación de la normativa vigente.
+- Que el Decreto Supremo Nº 1858, de 8 de enero de 2014, crea la Institución Pública Desconcentrada “SOBERANÍA ALIMENTARIA” bajo dependencia directa del Ministerio de Desarrollo Rural y Tierras.
+- Que el Decreto Supremo Nº 1922, de 12 de marzo de 2014, crea la Institución Pública Desconcentrada de Pesca y Acuicultura “PACU”, bajo dependencia del Ministerio de Desarrollo Rural y Tierras.
+- Que con el objetivo de dar cumplimiento a lo establecido en la Ley Nº 448 y fortalecer el sistema productivo del sector agropecuario para garantizar la seguridad alimentaria con soberanía, se tiene la necesidad de establecer los componentes de los Programas Nacionales de Frutas, Hortalizas, Rumiantes Menores y Pesca.
+EN CONSEJO DE MINISTROS,
+DECRETA:
