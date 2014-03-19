@@ -1,0 +1,2 @@
+# Artículo final único
+Artículo final Único.- Se autoriza a la OFEP, incrementar la partida 25200 “Estudios, Investigaciones, Auditorías Externas y Revalorizaciones” en Bs400.000.- (CUATROCIENTOS mil 00/100 BOLIVIANOS) financiados con fuente 41-111 “Transferencias T. G. N.”, a través de un traspaso presupuestario interinstitucional del TGN, destinado a la contratación de servicios de consultoría para la OFEP.
