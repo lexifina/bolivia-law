@@ -1,0 +1,14 @@
+# Encabezado
+Decreto Supremo Nº 1946
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Parágrafo III del Artículo 339 de la Constitución Política del Estado, determina que los ingresos del Estado se invertirán conforme con el plan general de desarrollo económico y social del país, el Presupuesto General del Estado y con la ley.
+- Que el Artículo 7 de la Ley Nº 211, de 23 de diciembre de 2011, del Presupuesto General del Estado - Gestión 2012, vigente por disposición del inciso g) de la Disposición Final Segunda de la Ley Nº 455, de 11 de diciembre de 2013, del Presupuesto General del Estado - Gestión 2014, autoriza al Órgano Ejecutivo, constituir fideicomisos con instituciones financieras autorizadas, los cuales deben ser aprobados mediante Decreto Supremo.
+- Que el Artículo 31 del Decreto Supremo Nº 1861, de 8 de enero de 2014, establece los aspectos generales de los fideicomisos y la recuperación de los recursos en fideicomisos.
+- Que el Artículo 8 del Decreto Supremo Nº 27952, de 22 de diciembre de 2004, señala que el Fondo Nacional de Desarrollo Regional - FNDR, en el ámbito de sus atribuciones establecidas por Ley, podrá administrar patrimonios autónomos constituidos por el Gobierno Nacional, organismos financieros internacionales o agencias de cooperación, y otros, con la finalidad de financiar programas, proyectos y actividades orientadas a la promoción del desarrollo económico, la ampliación de cobertura de servicios públicos, fortalecimiento institucional y otros.
+- Que el Artículo 1 del Decreto Supremo Nº 1572, de 1 de mayo de 2013, autoriza al Ministerio de Economía y Finanzas Públicas, para que en su condición de fideicomitente, suscriba un contrato de fideicomiso con recursos del Tesoro General de la Nación - TGN, a ser administrado por el FNDR, en su condición de fiduciario, mediante la transmisión temporal y no definitiva de recursos monetarios al fiduciario, por un monto de hasta Bs182.000.000,00 (CIENTO OCHENTA Y DOS MILLONES 00/100 BOLIVIANOS).
+- Que el Ministerio de Economía y Finanzas Públicas y el FNDR, en fecha 23 de mayo de 2013, suscribieron el contrato de fideicomiso en el marco del Decreto Supremo Nº 1572.
+- Que el FNDR ha elaborado una propuesta de implementación del Programa “Accesos Seguros para Vivir Bien” para el financiamiento a los Gobiernos Autónomos Departamentales, que los permita la ejecución de proyectos de adquisición de maquinaria y equipo, así como de aportes locales para el desarrollo de las gobernaciones del país, por lo que es necesario transferir a esta entidad recursos públicos para incrementar el monto del fideicomiso autorizado por el Decreto Supremo Nº 1572 y ampliar la finalidad de este fideicomiso para proyectos de infraestructura.
+EN CONSEJO DE MINISTROS,
+DECRETA:
