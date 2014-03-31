@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. El presente Decreto Supremo norma la continuidad de la aplicación de la Tarifa Dignidad, a favor de las familias de menores recursos económicos de la categoría domiciliaria a ser aplicada en todo el territorio del Estado Plurinacional de Bolivia. La Tarifa Dignidad consiste en un descuento del veinticinco por ciento (25%) respecto al importe total por consumo mensual de electricidad, a los usuarios domiciliarios de servicio público de electricidad de un consumo de hasta 70 kWh/mes atendidos por Distribuidores y otros Operadores.
+II. La Tarifa Dignidad será cubierta conforme a los acuerdos establecidos en el Convenio de Alianza Estratégica, suscrito entre el Gobierno del Estado Plurinacional de Bolivia a través del Ministerio de Hidrocarburos y Energía y las Empresas del Sector Eléctrico.
+III. Las características, el procedimiento de aplicación, la forma de facturación, así como el seguimiento y control de la Tarifa Dignidad, son las establecidas en el Decreto Supremo Nº 0465, de 31 de marzo de 2010. Disposiciones abrogatorias y derogatorias
