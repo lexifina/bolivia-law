@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza la exención del pago total de los tributos de importación de un (1) equipo de Análisis de Fibra y sus accesorios, para la implementación del Centro de Innovación Productiva Textil, ubicado en la ciudad de El Alto, con parte de recepción Nº 211 2014 41907 - 074-18773440, adquiridos con recursos de donación de la Unión Europea en el marco del Convenio de Financiación Nº DCI-ALA/2009/019-774, suscrito el 22 de noviembre de 2010, para la ejecución del Programa de Apoyo al Plan Sectorial Desarrollo Productivo con Empleo Digno a favor de Pro - Bolivia institución dependiente del Ministerio de Desarrollo Productivo y Economía Plural.
+II. El equipo y sus accesorios serán destinados al Gobierno Autónomo Municipal de El Alto, quedando el Municipio exento de los tributos de importación y del impuesto por transferencia.
