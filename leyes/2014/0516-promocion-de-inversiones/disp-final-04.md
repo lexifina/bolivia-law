@@ -1,0 +1,2 @@
+# Artículo final 4
+Artículo final 4°.- El Ministerio de Planificación del Desarrollo, en coordinación con los Ministerios competentes, elaborará una propuesta de Ley especial que reglamente la aplicación del Parágrafo I del Artículo 262 de la Constitución Política del Estado. Esta Ley especial deberá abrogar la Ley Nº 1961, de Corredores de Exportación de Energía, Hidrocarburos y Telecomunicaciones de Necesidad Nacional, de 23 de marzo de 1999.

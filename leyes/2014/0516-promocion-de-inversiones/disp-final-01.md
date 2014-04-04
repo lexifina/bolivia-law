@@ -1,0 +1,2 @@
+# Artículo final 1
+Artículo final 1°.- Los Ministerios de Economía y Finanzas Públicas, y de Planificación del Desarrollo, elaborarán y/o adecuarán las normas referidas a los procedimientos de registro y de administración presupuestaria, para efectivizar el aporte de recursos públicos destinados a la inversión estatal productiva o a la inversión mixta, garantizando el acceso a los recursos de inversión de acuerdo a las condiciones establecidas en los documentos legales respectivos.

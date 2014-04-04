@@ -1,0 +1,10 @@
+# Estructura
+Capítulo I: Objeto y generalidades  [Artículo 1]
+Capítulo II: Tratamiento a las inversiones  [Artículo 5]
+Capítulo III: Inversión estatal productiva  [Artículo 16]
+Capítulo IV: Incentivos a la inversión  [Artículo 21]
+Capítulo V: Instancia competente para la promoción de la inversión  [Artículo 24]
+Capítulo VI: Solución de controversias  [Artículo 26]
+Disposiciones adicionales  [Artículo adicional 1]
+Disposiciones finales  [Artículo final 1]
+Disposición abrogatoria y derogatoria  [Artículo único]

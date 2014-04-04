@@ -1,0 +1,2 @@
+# Artículo final 2
+Artículo final 2°.- Las inversiones realizadas en el país con anterioridad a la vigencia de la presente Ley, se sujetarán a la normativa e instrumentos jurídicos que las establecieron en todo lo que no contradiga a la Constitución Política del Estado. Para acogerse a los incentivos establecidos en la presente Ley, los nuevos aportes de inversión deberán sujetarse a las regulaciones establecidas en ésta y la normativa sectorial aplicable.

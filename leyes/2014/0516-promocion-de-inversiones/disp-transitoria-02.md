@@ -1,0 +1,2 @@
+# Artículo transitorio 2
+Artículo transitorio 2°.- En un plazo de tres (3) meses a partir de la publicación de la presente Ley, las autoridades públicas competentes cuyas atribuciones se vinculen al tratamiento de las inversiones en el país, deberán elaborar, adecuar y publicar la normativa de su sector cuando así corresponda, para el cumplimiento de lo establecido en la presente Ley y la Constitución Política del Estado. La normativa antes referida deberá regular procedimientos con plazos breves y sencillos, en el marco del principio de Simplicidad.
