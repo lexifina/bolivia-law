@@ -1,0 +1,2 @@
+# Artículo adicional 1
+Artículo adicional 1°.- A partir de la próxima gestión, el Ministerio de Economía y Finanzas Públicas, mediante Resolución Ministerial asignará los recursos económicos para la adquisición de víveres, en favor de las entidades públicas que cuenten con este beneficio, previa otorgación de los precios referenciales de los productos por parte del Ministerio de Desarrollo Productivo y Economía Plural.
