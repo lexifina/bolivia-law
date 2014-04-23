@@ -1,0 +1,3 @@
+# Artículo final único
+Artículo final Único.- La Empresa Estatal de Transporte por Cable “Mi Teleférico”, asume competencia sobre todos los procesos de contratación de obras, bienes, servicios generales y servicios de consultoría, iniciados por el Ministerio de Obras Públicas, Servicios y Vivienda inherentes a este servicio.
+I. La Empresa Estatal de Transporte por Cable “Mi Teleférico”, asume los derechos y obligaciones emergentes de los contratos de obras, bienes, servicios generales y servicios de consultoría suscritos por el Ministerio de Obras Públicas, Servicios y Vivienda inherentes a este servicio.
