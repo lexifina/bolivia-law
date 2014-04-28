@@ -1,0 +1,2 @@
+# Artículo transitorio 3
+Artículo transitorio 3°.- (Entrega de información) Las diferentes directivas, comisiones y asambleístas que hayan participado en organismos parlamentarios supranacionales y otras instancias de integración, entregarán toda la información que posean sobre estos organismos y reuniones como base para el Archivo documentado que será elaborado por las y los representantes electos.

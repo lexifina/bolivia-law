@@ -1,0 +1,2 @@
+# Artículo transitorio 2
+Artículo transitorio 2°.- (Reglamento) En un plazo de ciento veinte (120) días calendario, desde la conformación de la Comisión Permanente de “Organismos Parlamentarios Supraestatales de Integración”, las y los representantes electos elaborarán un Reglamento interno para normar su trabajo como representantes y en el ámbito de la Asamblea Legislativa Plurinacional. Este Reglamento será aprobado por dos tercios de votos de las y los representantes.

@@ -1,0 +1,2 @@
+# Artículo transitorio 1
+Artículo transitorio 1°.- (Convocatoria) En cumplimiento de la Constitución Política del Estado, de la Ley del Régimen Electoral y de conformidad con la regulación establecida en la presente Ley, se convoca a la elección de representantes del Estado Plurinacional de Bolivia ante organismos parlamentarios supraestatales, para el día de las Elecciones Generales 2014, según la convocatoria y el calendario electoral, emitidos por el Tribunal Supremo Electoral-TSE para este proceso.
