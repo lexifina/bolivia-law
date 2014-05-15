@@ -1,0 +1,2 @@
+# Artículo adicional 2
+Artículo adicional 2°.- Se entenderá como derecho preconstituido a los títulos y derechos generados por disposiciones legales, contratos otorgados a favor de las cooperativas mineras suscritos por el Estado, antes de la Constitución Política del Estado en vigencia. La Cooperativa que reclame su reconocimiento y protección jurídica debe acreditar la vigencia del mismo, en el marco de la Ley sectorial vigente.

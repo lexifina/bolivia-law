@@ -1,0 +1,2 @@
+# Artículo transitorio 4
+Artículo transitorio 4°.- Las consejeras y consejeros de administración y de vigilancia elegidos con anterioridad a la publicación del presente Decreto Supremo, concluirán su mandato dentro del período de gestión establecido en su Estatuto Orgánico en vigencia. El período de funciones de las consejeras y los consejeros que regula el Artículo 59 de la Ley Nº 356, se computará a partir de la publicación del presente Decreto Supremo.
