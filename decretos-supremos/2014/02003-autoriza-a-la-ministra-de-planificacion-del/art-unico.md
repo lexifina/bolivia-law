@@ -1,0 +1,6 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza a la Ministra de Planificación del Desarrollo, a suscribir con la Corporación Andina de Fomento - CAF, en nombre y representación del Estado Plurinacional de Bolivia, un Contrato de Préstamo por un monto de hasta $us132.155.000,00 (CIENTO TREINTA Y DOS MILLONES CIENTO CINCUENTA Y CINCO mil 00/100 DÓLARES ESTADOUNIDENSES), para el financiamiento parcial del “Proyecto de Rehabilitación y Reconstrucción de la Carretera F07 Tramo Epizana - Comarapa y construcción del Puente El Torno - Espejos”.
+II. Suscrito el Contrato de Préstamo, deberá ser remitido a consideración y aprobación de la Asamblea Legislativa Plurinacional, en cumplimiento al numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado.
+III. Se autoriza al Ministerio de Economía y Finanzas Públicas la suscripción del respectivo Convenio Subsidiario con la Administradora Boliviana de Carreteras - ABC, en su condición de Organismo Ejecutor, para la transferencia de recursos externos y ejecución del Contrato de Préstamo, a solicitud del Ministerio de Planificación del Desarrollo, a través del Viceministerio de Inversión Pública y Financiamiento Externo.
+IV. La ABC, como Organismo Ejecutor, deberá gestionar ante el Gobierno Autónomo Departamental de Cochabamba y Santa Cruz el aporte local señalado en el Contrato de Préstamo.
