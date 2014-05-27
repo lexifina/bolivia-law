@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 158, Parágrafo I numeral 14 de la Constitución Política del Estado y el Artículo 37 de la Ley Nº 401, de fecha 18 de septiembre de 2013, se ratifica el “Acuerdo de Sede entre el Gobierno del Estado Plurinacional de Bolivia y la Comisión Trinacional para el Desarrollo de la Cuenca del Río Pilcomayo“, suscrito en la ciudad de Buenos Aires, República Argentina, en fecha 7 de marzo de 2014.
