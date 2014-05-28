@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Educación incrementar la subpartida 25220 “Consultores Individuales de Línea” por un monto de Bs354.900.- (TRESCIENTOS CINCUENTA Y CUATRO mil novecientos 00/100 BOLIVIANOS), financiados con fuente y organismo financiador 10-111 “Tesoro General de la Nación”, a través de un traspaso presupuestario intrainstitucional, afectando la subpartida 26990 “Otros”, para la implementación de las actividades del Programa “Escuelas Comunitarias para Vivir Bien”.
