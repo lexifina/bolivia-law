@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Educación incrementar la subpartida 25820 “Consultores Individuales de Línea” por un monto de Bs1.080.100.- (UN MILLÓN OCHENTA mil CIEN 00/100 BOLIVIANOS), financiados con fuente y organismo financiador 11-000 “T. G. N. Otros Ingresos”, a través de un traspaso presupuestario intrainstitucional, afectando la subpartida 26990 “Otros”, para la implementación de las actividades del Programa de Formación Complementaria para Maestras y Maestros en Ejercicio - PROFOCOM.
