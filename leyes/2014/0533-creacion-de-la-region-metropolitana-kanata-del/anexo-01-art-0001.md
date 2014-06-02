@@ -1,0 +1,2 @@
+# Anexo 1, Artículo 1
+Artículo 1°.- En aplicación del numeral 24 del Artículo 16 de la Ley Nº 482, de Gobiernos Autónomos Municipales, y el Artículo 26 de la Ley Nº 031, Marco de Autonomías y Descentralización “Andrés Ibáñez”, los Órganos Deliberativos de las entidades territoriales autónomas, autorizarán a las máximas autoridades de sus Órganos Ejecutivos para integrar el Consejo Metropolitano, en un plazo no mayor a treinta (30) días después de la publicación de la presente Ley.
