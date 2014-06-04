@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Desarrollo Rural y Tierras, incrementar la subpartida 25820 “Consultores Individuales de Línea” a través de un traspaso presupuestario interinstitucional, financiado con recursos del Tesoro General de la Nación - TGN para los Programas Nacionales establecidos en la Ley Nº 448, de 4 de diciembre de 2013, a ser ejecutados por la Institución Pública Desconcentrada Soberanía Alimentaria, bajo el siguiente detalle:
+a) Por un monto de Bs715.000.- (SETECIENTOS QUINCE mil 00/100 BOLIVIANOS) para la ejecución del proyecto “Implementación del Programa Nacional de Frutas”;
+b) Por un monto de Bs536.250.- (QUINIENTOS TREINTA Y SEIS mil DOSCIENTOS CINCUENTA 00/100 BOLIVIANOS) para la ejecución del Proyecto “Implementación del Programa Nacional de Producción de Hortalizas”;
+c) Por un monto de Bs446.875.- (CUATROCIENTOS CUARENTA Y SEIS mil novecientos SETENTA Y CINCO 00/100 BOLIVIANOS) para la ejecución del Proyecto “Implementación del Programa Nacional de Rumiantes Menores”.
