@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Liquidador de los ex Entes Gestores de la Seguridad Social, transferir a título oneroso el bien inmueble ubicado en la Zona Valle Hermoso, Cantón Sipe Sipe, Provincia Quillacollo, del Departamento de Cochabamba, con una superficie de 8.470 m2, inscrito en Derechos Reales bajo la Matrícula Nº 3.09.2.01.0006885, de propiedad del Fondo Complementario de Seguridad Social de Aeronáutica Nacional y R. A. en liquidación, a favor del Gobierno Autónomo Municipal de Sipe Sipe.
+II. Por la transferencia del inmueble citado en el Parágrafo precedente, el monto de Bs1.050.818,99 (UN MILLÓN CINCUENTA mil novecientos DIECIOCHO 99/100 BOLIVIANOS), será depositado en la cuenta del Tesoro General de la Nación - TGN.
+III. El Liquidador de los ex Entes Gestores de la Seguridad Social, estará a cargo de la suscripción de la minuta de transferencia por cuenta del Ministro de Economía y Finanzas Públicas, una vez que se haya cancelado el monto establecido en el Parágrafo precedente.
