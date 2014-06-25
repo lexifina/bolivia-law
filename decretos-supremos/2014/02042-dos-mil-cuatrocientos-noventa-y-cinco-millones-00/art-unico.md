@@ -1,0 +1,7 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza a la Ministra de Planificación del Desarrollo, a suscribir con la Agencia de Cooperación Internacional del Japón - JICA, el Contrato de Préstamo por un monto que no excederá los ¥2.495.000.000.- (DOS mil CUATROCIENTOS NOVENTA Y CINCO MILLONES 00/100 YENES JAPONESES), destinados al financiamiento del “Proyecto de Construcción de la Planta Geotérmica Laguna Colorada (Fase 1 de la Primera Etapa)”.
+II. Suscrito el Contrato de Préstamo, deberá ser remitido a consideración y aprobación de la Asamblea Legislativa Plurinacional, en cumplimiento al numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado.
+III. Se autoriza al Ministerio de Economía y Finanzas Públicas, la suscripción del respectivo Convenio Subsidiario con el Ministerio de Hidrocarburos y Energía como Cabeza de Sector y la Empresa Nacional de Electricidad - ENDE CORPORACIÓN en su condición de Organismo Ejecutor, para la transferencia de recursos externos y ejecución del Contrato de Préstamo, a solicitud del Ministerio de Planificación del Desarrollo, a través del Viceministerio de Inversión Pública y Financiamiento Externo.
+IV. La contraparte local será asumida por la ENDE CORPORACIÓN.
+V. El Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación - TGN asumirá el repago de la deuda. Todos los recursos que demande el repago de la deuda, serán considerados como aporte de capital del Estado - TGN a favor de ENDE CORPORACIÓN. Disposiciones finales
