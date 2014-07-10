@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Academia Nacional de Ciencias incrementar la subpartida 25230 “Auditorías Externas” en Bs28.700.- (VEINTIOCHO mil novecientos 00/100 BOLIVIANOS), financiada con fuente 20 “Recursos Específicos” y organismo financiador 230 “Otros Recursos Específicos”, a través de un traspaso presupuestario intrainstitucional, afectando la subpartida 24110 “Mantenimiento y Reparación de Inmuebles”, destinado al análisis de confiabilidad de los estados financieros correspondientes a las gestiones 2004 a 2012.
