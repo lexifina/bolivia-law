@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 158, Parágrafo I numeral 14, de la Constitución Política del Estado, y los Artículos 37 y 55 de la Ley Nº 401 de 18 de septiembre de 2013, de Celebración de Tratados, se ratifica el Tratado Constitutivo del Centro Regulador de Medicamentos del ALBA - TCP y del Registro Grannacional de los Medicamentos de Uso Humano del ALBA - TCP (ALBAMED), suscrito en la ciudad de Guayaquil, República del Ecuador, el 30 de julio de 2013.
