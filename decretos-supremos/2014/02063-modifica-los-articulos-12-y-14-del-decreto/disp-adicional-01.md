@@ -1,0 +1,2 @@
+# Artículo adicional único
+Artículo adicional Único.- Para la autorización de compra de vehículo(s) referida en el Parágrafo I del Artículo 2 del presente Decreto Supremo, se emitirá un Decreto Supremo mensual en el cual se consolidarán las solicitudes que se presenten hasta el quince (15) de cada mes; excepcionalmente se podrá emitir más de un Decreto Supremo mensual, cuando la compra tenga carácter de urgencia.

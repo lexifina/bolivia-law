@@ -1,0 +1,2 @@
+# Artículo final 1
+Artículo final 1°.- Quedan excluidos de la Certificación de SENAPE, y de la autorización de la compra mediante Decreto Supremo, los siguientes tipos de vehículos: - Sembradora directa de grano; - Cosechadora; - Tractor; - Motoniveladora; - Retroexcavadora; - Compactadora; - Topadora; - Excavadora; - Camión; - Volqueta; - Ambulancia y Hospitales móviles; - Carros bomberos; - Lanchas; - Cuadratracks; - Cisternas (Tracto Camión y Tanque).
