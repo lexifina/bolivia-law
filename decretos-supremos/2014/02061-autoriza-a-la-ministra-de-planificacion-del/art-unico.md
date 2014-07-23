@@ -1,0 +1,8 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza a la Ministra de Planificación del Desarrollo o en su defecto al Encargado de Negocios de la Embajada de Bolivia en los Estados Unidos de Norteamérica en nombre y representación del Estado Plurinacional de Bolivia, a suscribir con la Asociación Internacional de Fomento - AIF del Banco Mundial - BM, el Convenio de Financiamiento por un monto equivalente a DEG32.400.000.- (TREINTA Y DOS MILLONES CUATROCIENTOS mil 00/100 DERECHOS ESPECIALES DE GIRO), destinados al financiamiento del “Proyecto de Acceso a Energía Eléctrica y Energía Renovable”.
+II. Suscrito el Convenio de Financiamiento, deberá ser remitido a consideración y aprobación de la Asamblea Legislativa Plurinacional, en cumplimiento al numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado.
+III. Se autoriza al Ministerio de Economía y Finanzas Públicas la suscripción del respectivo Convenio Subsidiario con el Ministerio de Hidrocarburos y Energía en su condición de Organismo Ejecutor, para la transferencia de recursos externos y ejecución del Convenio de Financiamiento, a solicitud del Ministerio de Planificación del Desarrollo, a través del Viceministerio de Inversión Pública y Financiamiento Externo.
+IV. El Ministerio de Hidrocarburos y Energía gestionará la contraparte establecida en el Convenio de Financiamiento.
+V. Los Gobiernos Autónomos Departamentales de Chuquisaca y Potosí asumirán el repago de la deuda correspondiente a la Parte 1 del Proyecto.
+VI. El Ministerio de Economía y Finanzas Públicas a través del Tesoro General de la Nación - TGN asumirá el repago de la deuda correspondiente a las Partes 2 y 3 del Proyecto.
