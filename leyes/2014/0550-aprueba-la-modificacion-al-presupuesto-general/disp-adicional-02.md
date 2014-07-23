@@ -1,0 +1,3 @@
+# Artículo adicional 2
+Artículo adicional 2°.- Se modifica el Parágrafo III del Artículo 3 de la Ley Nº 232 de 9 de abril de 2012, del Fondo para la Revolución Industrial Productiva - FINPRO, con el siguiente texto:
+“III. Los emprendimientos productivos que financie FINPRO, estarán orientados a la transformación de la matriz productiva, industrialización de materias primas, plantas de concentración y fundición de minerales, fortalecimiento de la capacidad extractiva minera, plantas de producción de textiles, plantas de industrialización de alimentos en el marco de la política de seguridad y soberanía alimentaria, y otros proyectos productivos.”
