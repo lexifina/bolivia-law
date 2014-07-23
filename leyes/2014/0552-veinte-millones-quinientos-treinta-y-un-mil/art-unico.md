@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el Artículo 158, Parágrafo I numeral 10, de la Constitución Política del Estado, se aprueba el Contrato de Préstamo BOL-22/2014, suscrito entre el Estado Plurinacional de Bolivia y el Fondo Financiero para el Desarrollo de la Cuenca del Plata - FONPLATA, en fecha 26 de mayo de 2014, por un monto de hasta $us20.531.123.- (Veinte Millones Quinientos treinta y uno mil Ciento Veintitrés 00/100 Dólares Estadounidenses) destinados a financiar el “Proyecto Doble Vía Montero - Cristal Mayu, Tramo Puente Mariposas - Puente Chimoré”.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación - TGN, asumir el repago de las obligaciones que sean contraídas en la ejecución del mencionado Contrato de Préstamo aprobado por la presente Ley.
