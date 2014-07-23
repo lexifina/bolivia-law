@@ -1,0 +1,2 @@
+# Artículo transitorio 1
+Artículo transitorio 1°.- A partir de la aprobación del presente Decreto Supremo, por el lapso de un (1) año, el sistema informático o plataforma electrónica gestionará información en línea y parametrizada únicamente para el Ministerio de Transparencia Institucional y Lucha Contra la Corrupción, habilitándose posteriormente de manera gradual a las otras entidades especializadas en la lucha contra la corrupción.

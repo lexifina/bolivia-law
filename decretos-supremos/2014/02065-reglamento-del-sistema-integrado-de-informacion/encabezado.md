@@ -1,0 +1,15 @@
+# Encabezado
+Decreto Supremo Nº 2065
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+REGLAMENTO DEL SISTEMA INTEGRADO DE INFORMACIÓN ANTICORRUPCIÓN Y DE RECUPERACIÓN DE BIENES DEL ESTADO “SIIARBE”
+CONSIDERANDO:
+- Que el numeral 8 del Artículo 108 de la Constitución Política del Estado, determina que son deberes de las bolivianas y los bolivianos denunciar y combatir todos los actos de corrupción.
+- Que el Parágrafo I del Artículo 23 de la Ley Nº 004, de 31 de marzo de 2010, de Lucha Contra la Corrupción, Enriquecimiento Ilícito e Investigación de Fortunas, “Marcelo Quiroga Santa Cruz”, crea el Sistema Integrado de Información Anticorrupción y de Recuperación de Bienes del Estado - SIIARBE, a cargo del Ministerio de Transparencia Institucional y Lucha Contra la Corrupción. El mismo tiene por objeto la centralización e intercambio de información de las entidades relacionadas con la lucha contra la corrupción, para diseñar y aplicar políticas y estrategias preventivas, represivas y sancionatorias, además del eficiente seguimiento y monitoreo de procesos en el ámbito de la lucha contra la corrupción.
+- Que los Parágrafos II y III del Artículo 23 de la Ley Nº 004, establecen que el SIIARBE tendrá dentro sus atribuciones la verificación de oficio de las declaraciones juradas de bienes y rentas de aquellos servidores públicos clasificados de acuerdo a indicadores, parámetros y criterios definidos por las entidades relacionadas con la lucha contra la corrupción; y que un Decreto Supremo establecerá sus alcances, organización interna, atribuciones y procedimientos a ser aplicados.
+- Que el numeral 2 del Artículo 78 de la Ley Nº 164, de 8 de agosto de 2011, Ley General de Telecomunicaciones, Tecnologías de Información y Comunicación, dispone que tiene validez jurídica y probatoria el mensaje electrónico de datos.
+- Que los incisos b), g), k) y n) del Artículo 26 del Decreto Supremo Nº 29894, de 7 de febrero de 2009, Organización del Órgano Ejecutivo, señalan como atribuciones de la Ministra(o) de Transparencia Institucional y Lucha Contra la Corrupción, proponer proyectos normativos tendientes a la erradicación de prácticas corruptas y conseguir mayores niveles de transparencia institucional; promover que cada entidad pública posea mecanismos destinados a la preservación, custodia y conservación de toda la información que tenga en su poder; promover y coordinar acciones de investigación de fortunas y legitimación de ganancias ilícitas; y diseñar políticas e implementar acciones para la recuperación del patrimonio del Estado, sustraído por actos de corrupción en coordinación con las entidades pertinentes.
+- Que el Parágrafo IV del Artículo 19 del Decreto Supremo Nº 1233, de 16 de mayo de 2012, establece que el Ministerio de Transparencia Institucional y Lucha Contra la Corrupción, efectuará la verificación de oficio de la Declaración Jurada de Bienes y Rentas, en el marco de sus competencias.
+- Que es necesario aprobar mediante Decreto Supremo, los alcances, organización interna, atribuciones y procedimientos a ser aplicados por el SIIARBE.
+EN CONSEJO DE MINISTROS,
+DECRETA:
