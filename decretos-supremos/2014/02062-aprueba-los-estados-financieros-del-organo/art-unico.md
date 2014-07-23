@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueban los Estados Financieros del Órgano Ejecutivo del Estado Plurinacional de la gestión 2013, que comprenden la agregación de la ejecución presupuestaria, tesorería y contabilidad de los Ministerios de Estado, sus desconcentradas y otras unidades que conforman el Órgano Ejecutivo, lo cual no deslinda la responsabilidad por la administración directa realizada por sus Máximas Autoridades Ejecutivas.
