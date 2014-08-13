@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- La información del Censo Nacional de Población y Vivienda - 2012, contenida en la base de datos versión final aprobada por el Instituto Nacional de Estadística - INE a través de la Resolución Administrativa N° DGE/080/2014, de 30 de junio de 2014, constituye la información oficial sobre población del Estado Plurinacional de Bolivia, que en Anexo forma parte del presente Decreto Supremo; aplicable a la distribución de recursos por coparticipación tributaria y otros impuestos.
