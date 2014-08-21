@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 158, Parágrafo I numeral 14, de la Constitución Política del Estado, y el Artículo 37 de la Ley Nº 401 de 18 de septiembre de 2013, de Celebración de Tratados, se ratifica el “Acuerdo entre el Estado Plurinacional de Bolivia y la República Oriental del Uruguay, sobre Cooperación en el ámbito de la Defensa”, suscrito en la ciudad de La Paz, Estado Plurinacional de Bolivia, el 20 de junio de 2013.
