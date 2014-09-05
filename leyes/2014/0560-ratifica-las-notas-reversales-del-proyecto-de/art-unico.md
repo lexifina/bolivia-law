@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 158, Parágrafo I numeral 14, de la Constitución Política del Estado, y los Artículos 37 y 55 de la Ley Nº 401 de 18 de septiembre de 2013, de Celebración de Tratados, se ratifican las “Notas Reversales del Proyecto de Construcción de la Planta Geotérmica Laguna Colorada con el Estado del Japón”, (Fase 1 de la Primera Etapa), suscrito el 5 de mayo de 2014 en la ciudad de La Paz, Estado Plurinacional de Bolivia.
