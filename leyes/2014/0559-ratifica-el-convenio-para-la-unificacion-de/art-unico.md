@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 158, Parágrafo I numeral 14, de la Constitución Política del Estado, y los Artículos 37 y 55 de la Ley Nº 401 de 18 de septiembre de 2013, de Celebración de Tratados, se ratifica el “Convenio para la Unificación de Ciertas Reglas para el Transporte Aéreo Internacional”, Convenio de Montreal / MC99 de la Organización de Aviación Civil, suscrito el 28 de mayo de 1999, en la ciudad de Montreal, Canadá.
