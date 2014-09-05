@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+i. De conformidad a lo establecido en el Artículo 158, Parágrafo I numeral 10, de la Constitución Política del Estado, se aprueba el Contrato de Préstamo suscrito entre el Estado Plurinacional de Bolivia y la Corporación Andina de Fomento - CAF, en fecha 7 de julio de 2014, por un monto de hasta $us132.155.000,00.- (Ciento Treinta y Dos Millones Ciento Cincuenta y Cinco mil 00/100 Dólares Estadounidenses), para el financiamiento parcial del “Proyecto de Rehabilitación y Reconstrucción de la Carretera F07 Tramo Epizana - Comarapa y construcción del Puente El Torno - Espejos”.
+  I. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación - TGN, asumir el repago de las obligaciones que sean contraídas en la ejecución del mencionado Contrato de Préstamo, aprobado por la presente Ley.
