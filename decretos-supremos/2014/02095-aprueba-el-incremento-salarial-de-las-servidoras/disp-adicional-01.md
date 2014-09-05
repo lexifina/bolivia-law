@@ -1,0 +1,2 @@
+# Artículo adicional único
+Artículo adicional Único.- Se autoriza a la Empresa Pública Nacional Textil - ENATEX, la compra de bienes muebles consistentes en equipos y maquinaria a medio uso, de propiedad de la Empresa América Textil S. A. en Liquidación.- AMETEX S. A. en Liquidación, relacionada al complejo industrial textil, para lo cual ENATEX elaborará el reglamento para la compra, mismo que deberá ser aprobado mediante Resolución.
