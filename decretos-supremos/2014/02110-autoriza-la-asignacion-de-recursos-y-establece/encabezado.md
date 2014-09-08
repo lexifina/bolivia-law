@@ -1,0 +1,17 @@
+# Encabezado
+Decreto Supremo Nº 2110
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Parágrafo II del Artículo 16 de la Constitución Política del Estado, determina que el Estado tiene la obligación de garantizar la seguridad alimentaria, a través de una alimentación sana, adecuada y suficiente para toda la población.
+- Que la Ley Nº 232, de 9 de abril de 2012, crea el Fondo para la Revolución Industrial Productiva - FINPRO y establece los mecanismos de financiamiento y asignación de sus recursos, para la implementación de emprendimientos productivos.
+- Que la Disposición Adicional Segunda de la Ley Nº 550, de 21 de julio de 2014, modifica el Parágrafo III del Artículo 3 de la Ley Nº 232, ampliando la finalidad del FINPRO a otros proyectos productivos.
+- Que el Artículo 5 del Decreto Supremo Nº 1367, de 3 de octubre de 2012, que Reglamenta la Ley Nº 232, señala el procedimiento general para la aprobación de proyectos del FINPRO. Asimismo, el Artículo 6 del mencionado Decreto Supremo, dispone que una vez que los emprendimientos productivos cuenten con la homologación respectiva por parte del Comité, la asignación de recursos deberá ser aprobada mediante Decreto Supremo, a ser tramitada de acuerdo a normativa vigente.
+- Que el inciso b) del Artículo 64 del Decreto Supremo Nº 29894, de 7 de febrero de 2009, Organización del Órgano Ejecutivo, determina como una atribución de la Ministra(o) de Desarrollo Productivo y Economía Plural, construir una matriz productiva en coordinación con las regiones con capacidad de asegurar la generación de empleos estables.
+- Que el Decreto Supremo Nº 0590, de 4 de agosto de 2010, crea el Servicio de Desarrollo de las Empresas Públicas Productivas - SEDEM, con la finalidad de apoyar la puesta en marcha de las Empresas Públicas Productivas y acompañar las etapas posteriores de desarrollo de las mismas, bajo los principios de generación de valor agregado y su articulación a la matriz productiva.
+- Que el Decreto Supremo Nº 1447, de 25 de diciembre de 2012, establece la creación de la Empresa Pública Productiva Apícola denominada “PROMIEL”, cuya función principal es el fomento al desarrollo del sector apícola nacional en toda la cadena productiva.
+- Que mediante Resolución Ministerial MDPyEP/DESPACHO/N° 208.2014, de 22 de agosto de 2014, se aprueban los Estudios de Identificación de los proyectos complementarios entre sí “Producción Primaria de Stevia en el Trópico de Cochabamba” e “Implementación de la Planta de Procesamiento de Stevia”, mismos que fueron remitidos a consideración del Comité de Homologación de Proyectos del FINPRO.
+- Que una vez cumplidos los requisitos exigidos al efecto, el proyecto “Producción Primaria de Stevia en el Trópico de Cochabamba”, y el proyecto “Implementación de la Planta de Procesamiento de Stevia”, presentados por el Ministerio de Desarrollo Productivo y Economía Plural, han sido homologados mediante Resolución del Comité de Homologación de proyectos del FINPRO Nº CHPF/011/2014, de 5 de septiembre de 2014.
+- Que corresponde la emisión del Decreto Supremo con la finalidad de autorizar el préstamo a favor del SEDEM, para la Empresa Pública Productiva Apícola - PROMIEL, para la implementación y puesta en marcha de los proyectos complementarios entre sí “Producción Primaria de Stevia en el Trópico de Cochabamba” e “Implementación de la Planta de Procesamiento de Stevia”.
+EN CONSEJO DE MINISTROS,
+DECRETA:
