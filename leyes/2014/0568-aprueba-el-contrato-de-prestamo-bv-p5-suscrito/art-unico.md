@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el Artículo 158, Parágrafo I numeral 10, de la Constitución Política del Estado, se aprueba el Contrato de Préstamo BV-P5, suscrito entre el Estado Plurinacional de Bolivia y la Agencia de Cooperación Internacional del Japón - JICA, en fecha 2 de julio de 2014, por un monto de hasta ¥2.495.000.000.- (Dos mil Cuatrocientos Noventa y Cinco Millones 00/100 Yenes Japoneses), destinados a financiar el “Proyecto de Construcción de la Planta Geotérmica Laguna Colorada, Fase I de la Primera Etapa”.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación - TGN, asumir el repago de las obligaciones que sean contraídas en la ejecución del mencionado Contrato de Préstamo aprobado por la presente Ley.
