@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Corporación Minera de Bolivia - COMIBOL, incrementar la subpartida 25210 “Consultorías por Producto” en Bs5.764.350.- (CINCO MILLONES novecientos SESENTA Y CUATRO mil TRESCIENTOS CINCUENTA 00/100 BOLIVIANOS) recursos destinados a la Empresa Metalúrgica Karachipampa, financiada con fuente 20 “Recursos Específicos” y Organismo Financiador 230 “Otros Recursos Específicos”, a través de un traspaso presupuestario intrainstitucional, afectando la subpartida 34200 “Productos Químicos y Farmacéuticos” en el mismo monto.
