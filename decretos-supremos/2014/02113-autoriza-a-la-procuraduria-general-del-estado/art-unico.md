@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza a la Procuraduría General del Estado, incrementar las subpartidas 25210 “Consultorías por Producto” en Bs80.000.- (OCHENTA mil 00/100 BOLIVIANOS) y 25220 “Consultores Individuales de Línea” en Bs155.400.- (CIENTO CINCUENTA Y CINCO mil CUATROCIENTOS 00/100 BOLIVIANOS); destinados a la contratación de consultores especializados en áreas económica, minera, penal y civil.
+II. El incremento en las subpartidas mencionadas en el Parágrafo precedente, se financiará a través de un traspaso presupuestario interinstitucional por Bs200.000.- (DOSCIENTOS mil 00/100 BOLIVIANOS) financiado con recursos del Tesoro General de la Nación y un traspaso presupuestario intrainstitucional por Bs35.400.- (TREINTA Y CINCO mil CUATROCIENTOS 00/100 BOLIVIANOS) financiado con fuente 41 “Transferencias TGN” y organismo financiador 111 “Tesoro General de la Nación”, afectando la partida 43500 “Equipo de Comunicación”.
