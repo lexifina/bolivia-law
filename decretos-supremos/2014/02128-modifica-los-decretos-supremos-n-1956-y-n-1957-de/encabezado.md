@@ -1,0 +1,14 @@
+# Encabezado
+Decreto Supremo Nº 2128
+ÁLVARO MARCELO GARCÍA LINERA
+PRESIDENTE EN EJERCICIO DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el numeral 11 del Parágrafo II del Artículo 298 de la Constitución Política del Estado, determina que es competencia exclusiva del nivel central del Estado, las obras públicas de infraestructura del nivel central del Estado.
+- Que el Artículo 405 del Texto Constitucional, dispone que el desarrollo rural integral sustentable es parte fundamental de las políticas económicas del Estado, que priorizará sus acciones para el fomento de todos los emprendimientos económicos comunitarios y del conjunto de los actores rurales, con énfasis en la seguridad y en la soberanía alimentaria.
+- Que el Parágrafo I del Artículo 406 de la Constitución Política del Estado, establece que el Estado garantizará el desarrollo rural integral sustentable por medio de políticas, planes, programas y proyectos integrales de fomento a la producción agropecuaria, artesanal, forestal y al turismo, con el objetivo de obtener el mejor aprovechamiento, transformación, industrialización y comercialización de recursos naturales renovables.
+- Que en el marco de la Ley Nº 2140, de 25 de octubre de 2000, para la Reducción de Riesgos y Atención de Desastres, se aprobaron los Decretos Supremos N° 1956 y N° 1957, de 2 de abril de 2014, que tienen por objeto autorizar la constitución de un fideicomiso para el otorgamiento de créditos destinados a la compra de materia prima, procesamiento y reposición o refacción de la infraestructura de producción y comercialización de castaña; y la rehabilitación y construcción de deflectores y defensivos; la construcción de camellones y rehabilitación de sistemas ambientales en el marco del Plan “Patuju” de Recuperación y Prevención.
+- Que el Gobierno del Estado Plurinacional de Bolivia, ha visto necesario apoyar la recuperación de la capacidad productiva del sector maderero, a través de un Fideicomiso para el otorgamiento de créditos destinados a las actividades del sector maderero.
+- Que el Artículo 2 del Decreto Supremo Nº 1957, autoriza al Ministerio de Economía y Finanzas Públicas a transferir recursos del Tesoro General de la Nación - TGN, a la Agencia para el Desarrollo de las Macrorregiones y Zonas Fronterizas - ADEMAF, por un monto de Bs140.000.000.- (CIENTO CUARENTA MILLONES 00/100 BOLIVIANOS), para financiar concurrentemente la rehabilitación y construcción de deflectores y defensivos.
+- Que el Gobierno del Estado Plurinacional de Bolivia, ha visto necesario apoyar la reposición y mejoramiento de la infraestructura de los barrios afectados por los eventos climatológicos con los recursos asignados por el Decreto Supremo Nº 1957, a la rehabilitación y construcción de deflectores y defensivos.
+EN CONSEJO DE MINISTROS,
+DECRETA:
