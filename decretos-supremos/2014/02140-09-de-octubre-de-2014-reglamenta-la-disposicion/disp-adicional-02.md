@@ -1,0 +1,4 @@
+# Artículo adicional 2
+Artículo adicional 2°.-
+I. El Ministerio de Economía y Finanzas Públicas, pagará parte del precio de los bienes inmuebles señalados en el Parágrafo I del Artículo 2 del presente Decreto Supremo, mediante la transferencia de recursos en forma directa, por cuenta de ECOBOL, al Servicio Nacional del Sistema de Reparto - SENASIR por la suma de hasta el uno punto treinta y tres por ciento (1.33%) del total adeudado por esta empresa como cuota inicial.
+II. Se autoriza al SENASIR, de manera excepcional y por única vez, suscribir un Convenio de Pago por Aportes Devengados al Sistema de Reparto del Seguro Social de Largo Plazo con ECOBOL, de hasta sesenta (60) cuotas mensuales computables desde la fecha de suscripción del Convenio, a objeto de cumplir con el total de las obligaciones.

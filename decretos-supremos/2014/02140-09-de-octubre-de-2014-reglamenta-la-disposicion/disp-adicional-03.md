@@ -1,0 +1,2 @@
+# Artículo adicional 3
+Artículo adicional 3°.- El Ministerio de Economía y Finanzas Públicas, pagará parte del precio de los bienes inmuebles señalados en el Parágrafo I del Artículo 2 del presente Decreto Supremo mediante la transferencia de recursos en forma directa, por cuenta de ECOBOL al SENAPE el monto de Bs90.550,73.- (NOVENTA mil QUINIENTOS CINCUENTA 73/100 BOLIVIANOS) para cubrir la deuda con el ex Fondo Complementario de Seguridad Social de Comunicaciones.
