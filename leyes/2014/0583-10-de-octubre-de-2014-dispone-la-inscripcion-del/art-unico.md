@@ -1,0 +1,6 @@
+# Artículo único
+Artículo Único.-
+I. Se dispone la inscripción del derecho propietario en el registro de Derechos Reales, a favor del Ministerio de Planificación del Desarrollo, de los siguientes bienes inmuebles ubicados en:
+  a) Calle 9, N° 104 de la zona de Obrajes de la ciudad de La Paz, con una superficie de terreno de 7.469,95 metros cuadrados (m²) y sus construcciones, colindante al Sur, con la avenida Guido Capra Gemio; al Norte, con tres lotes vecinos; al Este, con la calle 10; al Oeste, con el Hospital Caja Petrolera; y al Suroeste, con la calle 9.
+  b) Calle Sempértegui, entre calle 3 y avenida Ferroviaria N° 22, de la zona de Villa Dolores de la ciudad de El Alto, con una superficie de terreno de 8.445,53 metros cuadrados (m²) y sus construcciones, colindante al Sur, con dos lotes vecinos; al Norte, con la calle 3 de Villa Dolores; al Este, con la avenida Ferroviaria; y al Oeste, con la calle Sempértegui.
+II. La presente Ley se constituye en instrumento legal suficiente para la inscripción del derecho propietario de los bienes inmuebles señalados en el Parágrafo precedente, en Derechos Reales y demás registros ante otras instancias. Disposición abrogatoria y derogatoria
