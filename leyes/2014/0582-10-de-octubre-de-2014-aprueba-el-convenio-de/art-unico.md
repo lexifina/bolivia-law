@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el Artículo 158, Parágrafo I numeral 10, de la Constitución Política del Estado, se aprueba el Convenio de Financiamiento N° 5484-BO/5485-BO, suscrito entre el Estado Plurinacional de Bolivia y la Asociación Internacional de Fomento - AIF del Banco Mundial - BM, en fecha 21 de agosto de 2014, por un monto de hasta DEG15.083.200.- (Quince Millones Ochenta y Tres mil Doscientos 00/100 Derechos Especiales de Giro), destinados a financiar el “Proyecto de Financiamiento Adicional para el Fortalecimiento de la Capacidad Estadística y la Base de Información para la Planificación Basada en Evidencia”.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación - TGN, asumir el repago de las obligaciones que sean contraídas en la ejecución del mencionado Convenio de Financiamiento aprobado por la presente Ley.
