@@ -1,0 +1,2 @@
+# Artículo transitorio único
+Artículo transitorio Único.- Se autoriza a CODESUR en la gestión 2014, incrementar la subpartida 25220 “Consultores Individuales de Línea” por un monto de hasta Bs315.117.- (TRESCIENTOS QUINCE mil CIENTO diecisiete 00/100 BOLIVIANOS), financiados con fuente y organismo 10-111 “Tesoro General de la Nación”, a través de un traspaso presupuestario interinstitucional del Ministerio de Deportes, para inicio de las actividades relacionadas con los XI Juegos Suramericanos Cochabamba 2018.
