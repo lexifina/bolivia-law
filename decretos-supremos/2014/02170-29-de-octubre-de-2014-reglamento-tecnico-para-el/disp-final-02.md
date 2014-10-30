@@ -1,0 +1,2 @@
+# Artículo final 2
+Artículo final 2°.- Las Plantas de Suministro de Combustibles de Aviación en Aeropuertos que se encuentren en etapa de construcción o en trámite para la autorización de construcción y operación, deberán adecuar su construcción o su solicitud de autorización respectivamente, a lo prescrito en el presente Reglamento; para tal efecto el Ente Regulador requerirá los documentos necesarios en el marco del presente Reglamento.

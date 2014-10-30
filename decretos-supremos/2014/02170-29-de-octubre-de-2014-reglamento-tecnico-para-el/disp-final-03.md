@@ -1,0 +1,2 @@
+# Artículo final 3
+Artículo final 3°.- La Agencia Nacional de Hidrocarburos - ANH implementará sistemas de control a través de un sistema informático en línea en un plazo de hasta un (1) año a partir de la publicación de la presente norma, mediante el cual las empresas inscritas en la ANH como reguladas deberán reportar los volúmenes de movimiento de producto, el cual estará sujeto a reglamentación por parte de la ANH.
