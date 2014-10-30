@@ -1,0 +1,2 @@
+# Artículo final 1
+Artículo final 1°.- Se crea la Comisión de Seguimiento y Monitoreo de la presente Ley, como instancia de decisión y fiscalización del proceso de implementación para el descongestionamiento del Sistema Penal, la misma que estará constituida por la o el Ministro de Justicia, la o el Fiscal General del Estado, la o el Presidente del Tribunal Supremo de Justicia y la o el Presidente del Consejo de la Magistratura.
