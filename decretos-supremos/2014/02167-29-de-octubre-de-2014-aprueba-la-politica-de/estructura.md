@@ -1,0 +1,12 @@
+# Estructura
+Anexo: Consejo Nacional de Alimentacion y Nutricion  [fin]
+La politica de alimentacion y nutricion en el marco del saber alimentarse para vivir bien  [fin]
+Eje estratégico 1: agricultura familiar comunitaria sustentable para la producción, transformación y comercialización de alimentos.  [fin]
+Eje estratégico 2: alimentación y nutrición en el ciclo de la vida.  [fin]
+Eje estratégico 3: acceso al agua para la vida.  [fin]
+Eje estratégico 4: educación para la alimentación y nutrición.  [fin]
+Eje estratégico 5: más y mejor empleo e ingresos para la seguridad con soberanía alimentaria para el pueblo boliviano.  [fin]
+Ejes transversales.  [fin]
+Manejo y control de riesgos climáticos y reducción de la contaminación.  [fin]
+Participación y control social.  [fin]
+Matriz de evaluacion, monitoreo y seguimiento  [fin]
