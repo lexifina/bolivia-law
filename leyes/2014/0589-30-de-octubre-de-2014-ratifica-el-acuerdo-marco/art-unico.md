@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 158, Parágrafo I numeral 14, de la Constitución Política del Estado, y el Artículo 37 de la Ley Nº 401 de 18 de septiembre de 2013, “Ley de Celebración de Tratados”, se ratifica el “Acuerdo Marco de Cooperación entre el Gobierno del Estado Plurinacional de Bolivia y el Gobierno de la República de Corea”, suscrito en la ciudad de Santa Cruz de la Sierra, Estado Plurinacional de Bolivia, el 31 de mayo de 2014.
