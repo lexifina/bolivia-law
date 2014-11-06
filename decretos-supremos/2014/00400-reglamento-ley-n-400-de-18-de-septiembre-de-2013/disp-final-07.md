@@ -1,0 +1,2 @@
+# Artículo final 7
+Artículo final 7°.- Las mercancías señaladas en el Anexo I del presente Decreto Supremo, reemplazan parcialmente la nómina de mercancías incluidas en el Anexo aprobado por el Decreto Supremo Nº 0572, de 14 de julio de 2010 sujetas a autorización por parte del Ministerio de Defensa, excepto las mercancías que requieren autorización de la Organización para la Prohibición de Armas Químicas - OPAQ.

@@ -1,0 +1,2 @@
+# Artículo transitorio 4
+Artículo transitorio 4°.- Las misiones oficiales, organismos internacionales y delegaciones oficiales que se encuentren en el territorio del Estado Plurinacional de Bolivia con autorización de tenencia y portación de armas de fuego, anteriores a la vigencia del presente Decreto Supremo, deberán adecuarse conforme a lo establecido en el Artículo 93 del presente Decreto Supremo, en un plazo de noventa (90) días calendario, computables a partir de la publicación del presente Decreto Supremo.
