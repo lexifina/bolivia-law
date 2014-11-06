@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Máxima Autoridad Ejecutiva de la Cámara de Diputados, el pago de $US756.173,18.- (Setecientos Cincuenta y Seis mil Ciento Setenta y Tres 18/100 Dólares Americanos), en bolivianos al tipo de cambio oficial, en concepto de justo precio, a favor de la Sociedad Protectora de la Infancia, propietaria del inmueble registrado en Derechos Reales bajo la Matricula N° 2.01.0.99.0110736, conforme a la previsión contenida en el Parágrafo I del Artículo 2 de la Ley Nº 207, de 15 de diciembre de 2011.
