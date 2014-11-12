@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el Artículo 158, Parágrafo I numeral 10, de la Constitución Política del Estado, se aprueba el Contrato de Préstamo BOL-23/2014, suscrito entre el Estado Plurinacional de Bolivia y el Fondo Financiero para el Desarrollo de la Cuenca del Plata - FONPLATA, en fecha 25 de septiembre de 2014, por un monto de hasta $US26.000.000.- (Veintiséis Millones 00/100 de Dólares Estadounidenses), para la ejecución del “Proyecto Construcción Carretera Nazacara - Hito IV, Tramo I Nazacara - San Andrés de Machaca”.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación, asumir el repago de las obligaciones que sean contraidas en la ejecución del mencionado Contrato de Préstamo aprobado por la presente Ley.
