@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con lo establecido por el Artículo 362, Parágrafo II, de la Constitución Política del Estado, se autoriza a Yacimientos Petrolíferos Fiscales Bolivianos - YPFB, suscribir el contrato de servicios petroleros, para la exploración y explotación de áreas reservadas a favor de YPFB, correspondiente al Área Carohuaicho 8B, ubicada en el Departamento de Santa Cruz, con las empresas YPFB CHACO S. A. y YPFB ANDINA S. A.
