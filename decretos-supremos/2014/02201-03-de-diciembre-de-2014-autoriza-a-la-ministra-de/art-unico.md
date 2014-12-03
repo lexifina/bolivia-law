@@ -1,0 +1,6 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza a la Ministra de Planificación del Desarrollo, a suscribir con la Corporación Andina de Fomento - CAF, en nombre y representación del Estado Plurinacional de Bolivia, un Contrato de Préstamo por un monto de hasta $us79.555.000.- (SETENTA Y NUEVE MILLONES QUINIENTOS CINCUENTA Y CINCO mil 00/100 DÓLARES ESTADOUNIDENSES), para el financiamiento parcial del “Proyecto Carretera Monteagudo - Muyupampa - Ipati, Túnel de Incahuasi y Puente Fisculco”.
+II. Suscrito el Contrato de Préstamo deberá ser remitido a consideración y aprobación de la Asamblea Legislativa Plurinacional, en cumplimiento al numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado.
+III. Se autoriza al Ministerio de Economía y Finanzas Públicas, la suscripción de un Convenio Subsidiario con la Administradora Boliviana de Carreteras - ABC y una Resolución Bi-Ministerial con el Ministerio de Planificación del Desarrollo, para la transferencia de recursos externos y ejecución del Contrato de Préstamo, a solicitud del Ministerio de Planificación del Desarrollo, a través del Viceministerio de Inversión Pública y Financiamiento Externo.
+IV. La ABC, como Organismo Ejecutor, deberá gestionar ante los Gobiernos Autónomos Departamentales de Santa Cruz, Chuquisaca y Potosí el aporte local establecido en el Contrato de Préstamo.
