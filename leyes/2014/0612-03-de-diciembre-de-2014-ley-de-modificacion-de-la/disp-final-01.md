@@ -1,0 +1,2 @@
+# Artículo final 1
+Artículo final 1°.- A los efectos de la aplicación de la presente Ley se entenderá el término establecido en la Ley Nº 044, “Ley para el Juzgamiento de la Presidenta o Presidente y/o de la Vicepresidenta o Vicepresidente, de Altas Autoridades del Tribunal Supremo de Justicia, Tribunal Agroambiental, Consejo de la Magistratura, Tribunal Constitucional Plurinacional y del Ministerio Público”, de fecha 8 de octubre de 2010, de imputada o imputado por sumariada o sumariado.
