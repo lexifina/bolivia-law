@@ -1,0 +1,7 @@
+# Encabezado
+Ley Nº 613
+LEY DE 12 DE DICIEMBRE DE 2014
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+Por cuanto, la Asamblea Legislativa Plurinacional, ha sancionado la siguiente Ley:
+LA ASAMBLEA LEGISLATIVA PLURINACIONAL,
+DECRETA:
