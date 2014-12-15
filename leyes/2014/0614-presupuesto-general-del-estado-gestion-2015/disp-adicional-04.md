@@ -1,0 +1,3 @@
+# Artículo adicional 4
+Artículo adicional 4°.- Se modifica el Artículo 7 de la Ley Nº 331 de 27 de diciembre de 2012, con la incorporación del siguiente texto como segundo párrafo:
+“Las sociedades en las cuales la Entidad Bancaria Pública tiene o pueda tener participación accionaria mayoritaria, serán consideradas empresas públicas, las cuales se regirán por las normas sectoriales que regulan su creación, actividad, organización y otros aspectos propios de su funcionamiento, las que serán de aplicación preferente respecto a cualquier otra disposición legal de igual jerarquía. Se regirán por la Ley Nº 466 de 26 de diciembre de 2013, de la Empresa Pública, solamente en cuanto a lo establecido para la Entidad Bancaria Pública en su Disposición Final Sexta.”
