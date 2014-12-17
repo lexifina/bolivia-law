@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el Artículo 158, Parágrafo I numeral 10, de la Constitución Política del Estado, se aprueba el Convenio de Financiamiento N° 5461-BO, suscrito entre el Estado Plurinacional de Bolivia y la Asociación Internacional de Fomento - AIF del Banco Mundial - BM, en fecha 1 de octubre de 2014, por un monto de hasta DEG13.000.000.- (Trece Millones 00/100 Derechos Especiales de Giro), para el financiamiento del proyecto “Mejora de la Empleabilidad y los Ingresos Laborales de Jóvenes”.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación - TGN, asumir el repago de las obligaciones que sean contraídas en la ejecución del mencionado Convenio de Financiamiento aprobado por la presente Ley.
