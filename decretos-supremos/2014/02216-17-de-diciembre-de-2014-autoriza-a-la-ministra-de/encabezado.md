@@ -1,0 +1,13 @@
+# Encabezado
+Decreto Supremo Nº 2216
+ÁLVARO MARCELO GARCÍA LINERA
+PRESIDENTE EN EJERCICIO DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el numeral 11 del Parágrafo II del Artículo 299 de la Constitución Política del Estado, determina como competencia concurrente por el nivel central del Estado y las entidades territoriales autónomas, la protección de cuencas.
+- Que el subíndice vi) del numeral 4.4.4 del punto 4.4 del Capítulo IV “Bolivia Productiva” del Plan Nacional de Desarrollo - PND aprobado por Decreto Supremo Nº 29272, de 12 de septiembre de 2007, establece que la estrategia nacional de planificación ambiental y de riesgos, como mecanismo que garantice la sostenibilidad ambiental en los procesos de desarrollo a partir de las sinergias programáticas inter-sectoriales e inter-territoriales, permitirá el diseño e implementación de políticas, estrategias, instrumentos, programas y proyectos de gestión de riesgos y protección, manejo y uso sostenible de los recursos naturales, desde la perspectiva del desarrollo sectorial y subnacional en equilibrio con la conservación del medio ambiente.
+- Que el Parágrafo IV del Artículo 87 de la Ley Nº 031, de 19 de julio de 2010, Marco de Autonomías y Descentralización “Andrés Ibáñez”, dispone que de acuerdo a las competencias concurrentes de los numerales 4 y 11 del Parágrafo II del Artículo 299 de la Constitución Política del Estado se distribuye como competencia de Gobiernos Departamentales Autónomos, el ejecutar la política general de conservación y protección de cuencas, suelos, recursos forestales y bosques.
+- Que el numeral 1 del Anexo Único del Contrato de Préstamo BOL-24/2014, establece como objetivo del Proyecto el reducir la vulnerabilidad ante riesgos de desbordes de ríos e inundaciones en centros poblados y áreas de producción agropecuaria de las cuencas de los ríos Grande, Chané, Piraí, Yapacani, Surutú e Ichilo, en el Departamento de Santa Cruz.
+- Que en este marco se ha gestionado ante el Fondo Financiero para el Desarrollo de la Cuenca del Plata - FONPLATA, un préstamo por un monto de hasta $us13.400.000.- (TRECE MILLONES CUATROCIENTOS mil 00/100 DÓLARES ESTADOUNIDENSES), para la ejecución del Proyecto “Construcción de Obras de Protección contra Inundaciones en Cuencas del Departamento de Santa Cruz”.
+- Que es necesario autorizar la suscripción del Contrato de Préstamo BOL-24/2014 con el FONPLATA, a objeto de materializar el financiamiento para la ejecución del Proyecto “Construcción de Obras de Protección contra Inundaciones en Cuencas del Departamento de Santa Cruz”.
+EN CONSEJO DE MINISTROS,
+DECRETA:
