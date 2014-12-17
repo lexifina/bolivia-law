@@ -1,0 +1,2 @@
+# Artículo adicional 1
+Artículo adicional 1°.- El Ministerio de Planificación del Desarrollo, a través del Viceministerio de Inversión Pública y Financiamiento Externo, verificará que en los convenios y acuerdos de cooperación no reembolsable, las entidades ejecutoras o beneficiarias incorporen en sus respectivos presupuestos, los recursos necesarios para el cumplimiento de las obligaciones tributarias que corresponda, como contraparte nacional. Asimismo, verificará su inscripción en el presupuesto de proyectos de inversión pública.
