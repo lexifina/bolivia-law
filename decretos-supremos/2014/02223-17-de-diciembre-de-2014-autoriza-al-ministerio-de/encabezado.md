@@ -1,0 +1,11 @@
+# Encabezado
+Decreto Supremo Nº 2223
+ÁLVARO MARCELO GARCÍA LINERA
+PRESIDENTE EN EJERCICIO DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Parágrafo II del Artículo 103 de la Constitución Política del Estado, determina que el Estado asumirá como política la implementación de estrategias para incorporar el conocimiento y aplicación de nuevas tecnologías de información.
+- Que el Parágrafo I del Artículo 65 de la Nº Ley Nº 164, de 8 de agosto de 2011, Ley General de Telecomunicaciones, Tecnologías de Información y Comunicación, crea el Programa Nacional de Telecomunicaciones de Inclusión Social - PRONTIS, dependiente del Ministerio de Obras Públicas, Servicios y Vivienda, destinado al financiamiento de programas y proyectos de telecomunicaciones y tecnologías de información y comunicación, que permitan la expansión de redes de telecomunicaciones y desarrollo de contenidos y aplicaciones, para el logro del acceso universal en áreas rurales y de interés social.
+- Que el Artículo 15 de la Ley Nº 455, de 11 de diciembre de 2013, del Presupuesto General del Estado - Gestión 2014, autoriza al Ministerio de Obras Públicas, Servicios y Vivienda, transferir de los recursos del PRONTIS, el ochenta por ciento (80%) a favor de la Empresa Nacional de Telecomunicaciones - ENTEL S. A. y el veinte por ciento (20%) a favor del Ministerio de Comunicación; previa deducción de hasta el cero punto cinco por ciento (0.5%) del total de las recaudaciones de la gestión, que será destinado para el funcionamiento de la Unidad de Ejecución de Proyecto PRONTIS.
+- Que el Ministerio de Comunicación aprobó los proyectos referidos a “Fortalecimiento y potenciamiento digital de equipos televisivos para optimizar la producción y cobertura de información de Bolivia TV” y “Desarrollo de tecnologías de información y comunicación para la inclusión social”, en el marco del Convenio Interinstitucional de Transferencia de Recursos Gestión 2014 suscrito con el Ministerio de Obras Públicas, Servicios y Vivienda.
+- Que es necesario ampliar los alcances de la ejecución de proyectos vinculados al PRONTIS a favor de la Empresa Estatal de Televisión BOLIVIA TV, para la universalización del acceso a la información con prioridad en áreas rurales y de interés social. EL CONSEJO DE MINISTROS,
+DECRETA:
