@@ -1,0 +1,2 @@
+# Artículo final 1
+Artículo final 1°.- A partir de la vigencia del presente Decreto Supremo, los vehículos automotores y las motocicletas, que ingresen a zonas francas comerciales o industriales, están prohibidos de ser cedidos o transferidos. Se exceptúa de esta prohibición a las transferencias realizadas en la zona franca comercial e industrial de Cobija, en el plazo y conforme a lo dispuesto a Ley Nº 1850, de 7 de abril de 1998 y su reglamentación aprobado por Decreto Supremo Nº 25933, de 10 de octubre de 2000.
