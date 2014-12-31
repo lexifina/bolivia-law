@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Instituto Nacional de Seguros de Salud - INASES, transferir anualmente el veinte por ciento (20%) de los recursos provenientes de la fuente de financiamiento 42 “Transferencias de Recursos Específicos” y organismo financiador 230 “Otros Recursos Específicos” al Ministerio de Salud para garantizar la sostenibilidad del proceso de formación de profesionales especialistas en el Sistema Nacional de Residencia Médica y en el exterior del país.
