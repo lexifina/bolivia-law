@@ -1,0 +1,2 @@
+# Artículo transitorio 1
+Artículo transitorio 1°.- En el plazo de ciento ochenta (180) días, el Ministerio de Desarrollo Productivo y Economía Plural, implementará el “Registro de las Unidades Productivas” para el registro de las Asociaciones de Pequeños Productores Rurales-APPR, Organizaciones Económicas Campesinas, Indígena Originarias-OECAS, Organizaciones Económicas Comunitarias-OECOM, que realicen actividades de transformación.

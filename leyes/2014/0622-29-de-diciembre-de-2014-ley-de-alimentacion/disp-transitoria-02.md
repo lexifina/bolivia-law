@@ -1,0 +1,2 @@
+# Artículo transitorio 2
+Artículo transitorio 2°.- En el plazo de ciento ochenta (180) días, el Ministerio de Desarrollo Rural y Tierras, implementará el “Registro Único de la Agricultura Familiar Sustentable” para el registro de las Asociaciones de Pequeños Productores Rurales-APPR, Organizaciones Económicas Campesinas, Indígena Originarias-OECAS, Organizaciones Económicas Comunitarias-OECOM, y familias productoras indígena originario campesinas, interculturales y afrobolivianas organizadas en la agricultura familiar, que realicen actividades de producción primaria.

@@ -1,0 +1,2 @@
+# Artículo adicional 1
+Artículo adicional 1°.- Cuando los proveedores locales de alimentos, establecidos en el Artículo 6 de la presente Ley, no se encuentren inscritos en el Régimen General de Tributación del Servicio de Impuestos Nacionales y no emitan factura, los gobiernos autónomos municipales deberán realizar la retención del Impuesto a las Transacciones-IT en el tres por ciento (3%), y del Impuesto sobre las Utilidades de las Empresas-IUE en el doce coma cinco por ciento (12,5%), sobre el monto total pagado y empozar los importes retenidos al fisco.
