@@ -1,0 +1,2 @@
+# Artículo adicional 1
+Artículo adicional 1°.- Toda entidad que sea beneficiaria de asignaciones de Gas Oíl desde la vigencia del Decreto Supremo Nº 29133, de 17 de mayo de 2007, y cuyo sistema aislado se interconecte al Sistema Interconectado Nacional - SIN, deberá entregar el remanente al nuevo operador del sistema sin costo alguno. El nuevo operador deberá utilizar dicho combustible exclusivamente para la generación eléctrica.
