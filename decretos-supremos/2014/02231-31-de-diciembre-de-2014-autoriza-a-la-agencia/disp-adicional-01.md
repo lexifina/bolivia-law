@@ -1,0 +1,4 @@
+# Artículo adicional único
+Artículo adicional Único.-
+I. Se autoriza al Ministerio de Obras Públicas, Servicios y Vivienda, la transferencia de todos los activos y pasivos adquiridos por el PVS y la Unidad Ejecutora de Viviendas en Emergencia, a favor de la AEVIVIENDA.
+II. Para la transferencia de activos prevista en el Parágrafo precedente el Ministerio de Obras Públicas, Servicios y Vivienda, en coordinación con la AEVIVIENDA, efectuará un inventario, emitiéndose para el efecto los Informes Técnicos de ambas entidades, con lo cual se procederá a la suscripción del acta final de entrega y recepción de activos, quedando facultados el Ministerio de Obras Públicas, Servicios y Vivienda y la AEVIVIENDA a realizar la baja y alta contable, según corresponda, de los activos con la suscripción del acta correspondiente. Disposiciones transitorias
