@@ -1,0 +1,5 @@
+# Artículo final único
+Artículo final Único.-
+I. Los aportes de los medios de comunicación a los que se refiere el Parágrafo I del Artículo 6 de la Ley Nº 315, de 10 de diciembre de 2012, modificada por la Ley Nº 554, de 1 de agosto de 2014, comenzarán a devengarse a partir de la publicación del presente Decreto Supremo.
+II. Los medios de comunicación deberán considerar los ingresos reales y efectivos correspondientes para efectos del primer aporte y siguientes al Fondo de Financiamiento, los mismos deberán ser depositados en la Entidad Financiera una vez que ésta sea contratada por el Consejo Directivo.
+III. El primer depósito correspondiente a uno o más aportes, no generará la aplicación de multas y sanciones establecidas en los Artículos 25 y 26 del Decreto Supremo Nº 1557 modificados por el presente Decreto Supremo, en tanto no se tenga abierta la cuenta para tal efecto en la Entidad Financiera contratada. Disposiciones abrogatorias y derogatorias Disposiciones derogatorias Se deroga el Artículo 4 del Decreto Supremo Nº 1557, de 10 de abril de 2013.
