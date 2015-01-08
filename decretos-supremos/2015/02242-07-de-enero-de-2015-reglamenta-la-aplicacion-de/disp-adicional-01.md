@@ -1,0 +1,4 @@
+# Artículo adicional 1
+Artículo adicional 1°.- Se modifica el Artículo 235 del Reglamento a la Ley General de Aduanas, aprobado por Decreto Supremo Nº 25870, de 11 de agosto de 2000, con el siguiente texto:
+“ARTÍCULO 235º (ALCANCE).- La exoneración de tributos aduaneros en la importación de equipos, medicamentos, suministros e insumos médicos consignados a las instituciones públicas de salud y para la maquinaria consignada al sector público, se autorizará mediante Resolución Ministerial expresa emitida por el Ministerio de Economía y Finanzas Públicas, debiendo cumplirse con la presentación de los documentos que constituyen requisitos para el despacho aduanero, a través de la oficina de Despachos Oficiales de la Aduana Nacional.
+El procedimiento aplicable, será el previsto en el régimen de admisión de mercancías con exoneración de tributos.”
