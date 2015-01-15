@@ -1,0 +1,3 @@
+# Artículo adicional único
+Artículo adicional Único.- Se modifica el Artículo 11 del Decreto Supremo Nº 1367, de 3 de octubre de 2012, con el siguiente texto:
+“ARTÍCULO 11.- (DÉBITO AUTOMÁTICO). El contrato de préstamo a suscribir entre la entidad prestataria y el BDP S. A. M., en calidad de entidad fiduciaria del Fideicomiso del FINPRO, deberá establecer la autorización expresa de la entidad prestataria para que la entidad fiduciaria, por intermedio de las instancias competentes, gestione y procese el débito automático de las cuentas corrientes fiscales y de las cuentas en el Sistema Financiero Nacional que se señalen para tal propósito, a efectos de realizar la cobranza del servicio de la deuda.”

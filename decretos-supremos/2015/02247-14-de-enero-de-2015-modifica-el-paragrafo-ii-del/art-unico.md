@@ -1,0 +1,6 @@
+# Artículo único
+Artículo Único.-
+I. Se modifica el Parágrafo II del Artículo 4 del Decreto Supremo Nº 2066, de 23 de julio de 2014, con el siguiente texto:
+“II. En caso de que los Bonos del Tesoro señalados en el Parágrafo I del presente Artículo sean efectivizados, el Ministerio de Economía y Finanzas Públicas podrá debitar automáticamente los importes que correspondan de las cuentas que mantiene la Empresa Eléctrica CORANI S. A. en el Banco Central de Bolivia - BCB y de las cuentas corrientes fiscales, así como solicitar el débito de las cuentas que mantenga en el Sistema Financiero Nacional que para el efecto deberá autorizar el prestatario.”
+II. Se incorpora el Parágrafo III en el Artículo 4 del Decreto Supremo Nº 2066, de 23 de julio de 2014, con el siguiente texto: Disposiciones adicionales
+“III. En caso de que el Ministerio de Economía y Finanzas Públicas se vea imposibilitado de efectuar el débito señalado en el Parágrafo II, queda autorizado a debitar automáticamente los importes que correspondan de las cuentas que mantiene la Empresa Nacional de Electricidad - ENDE Matriz en el Banco Central de Bolivia - BCB y de las cuentas corrientes fiscales hasta que la empresa eléctrica CORANI S. A., adopte la tipología de Empresa Estatal Mixta conforme a la Ley Nº 466 , de 26 de diciembre de 2013, de la Empresa Pública.”
