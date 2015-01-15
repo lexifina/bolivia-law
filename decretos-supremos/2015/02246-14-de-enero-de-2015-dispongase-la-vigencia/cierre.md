@@ -1,0 +1,5 @@
+# Cierre
+Los señores Ministros de Estado en sus respectivos Despachos, quedan encargados de la ejecución y cumplimiento del Presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los catorce días del mes de enero del año dos mil quince.
+Fdo. EVO MORALES AYMA, David Choquehuanca Céspedes, Juan Ramón Quintana Taborga, Jorge Perez Valenzuela, Rubén Aldo Saavedra Soto, Elba Viviana Caro Hinojosa, Luis Alberto Arce Catacora, Juan José Hernando Sosa Soruco, Ana Teresa Morales Olivera, Arturo Vladimir Sánchez Escobar, Felix Cesar Navarro Miranda, Elizabeth Sandra Gutierrez Salazar, Daniel Santalla Torrez, Juan Carlos Calvimontes Camargo, José Antonio Zamora Gutiérrez, Roberto Iván Aguilar Gómez, Nemesia Achacollo Tola, Claudia Stacy Peña Claros, Nardy Suxo Iturry, Pablo Cesar Groux Canedo, Amanda Dávila Torres, Tito Rolando Montaño Rivera.
+Acuerdo de alcance parcial de complementación económica N° 70 suscrito entre el Estado Plurinacional de Bolivia, la República de Cuba, la República de Nicaragua y la República Bolivariana de Venezuela
