@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el Artículo 158, Parágrafo I numeral 10, de la Constitución Política del Estado, se aprueba el Contrato de Préstamo BOL-24/2014, suscrito entre el Estado Plurinacional de Bolivia y el Fondo Financiero para el Desarrollo de la Cuenca del Plata - FONPLATA, en fecha 18 de diciembre de 2014, por un monto de hasta $us13.400.000.- (Trece Millones Cuatrocientos mil 00/100 de Dólares Estadounidenses), para la ejecución del “Proyecto Construcción de Obras de Protección contra Inundaciones en Cuencas del Departamento de Santa Cruz”.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación - TGN, asumir el repago de las obligaciones que sean contraídas en la ejecución del mencionado Contrato de Préstamo aprobado por la presente Ley.
