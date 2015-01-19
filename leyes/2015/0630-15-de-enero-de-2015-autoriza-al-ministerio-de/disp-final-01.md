@@ -1,0 +1,2 @@
+# Artículo final 1
+Artículo final 1°.- Se autoriza la inscripción del derecho propietario a favor de la Empresa Estatal de Transporte por Cable “Mi Teleférico”, de las áreas identificadas como necesarias y útiles para el sistema de transporte por cable; así como todos los trámites emergentes de ésta, con matrículas y superficies independientes en la Oficina de Registro de Derechos Reales de la jurisdicción que corresponda, de acuerdo a las superficies identificadas.

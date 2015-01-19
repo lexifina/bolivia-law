@@ -1,0 +1,2 @@
+# Artículo final 2
+Artículo final 2°.- Los Gobiernos Autónomos Municipales de las ciudades de La Paz y El Alto, a través de sus instancias correspondientes y el procedimiento respectivo, quedan facultados a otorgar el derecho temporal de uso de bienes de dominio público a su cargo, a favor de la Empresa Estatal de Transporte por Cable “Mi Teleférico”, en tanto se disponga su transferencia definitiva.
