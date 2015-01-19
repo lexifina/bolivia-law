@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En uso de la atribución conferida por el numeral 13 del Artículo 158 de la Constitución Política del Estado, se aprueba la enajenación, a título oneroso, de un lote de terreno efectuado por el Gobierno Autónomo Municipal de La Paz, en favor del siguiente beneficiario: Agustín José Mamani Kunu, con el lote Nº 38, con una superficie de 150 metros cuadrados (m²), ubicado en la Región de San Isidro, zona de Miraflores de la ciudad de La Paz.
