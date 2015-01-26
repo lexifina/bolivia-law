@@ -1,0 +1,2 @@
+# Artículo final único
+Artículo final Único.- En los procedimientos expropiatorios que lleve adelante la Empresa Estatal de Transporte por Cable “Mi Teleférico”, una vez efectuada la indemnización y solamente en caso de resistencia de la entrega del bien inmueble expropiado, por parte de los propietarios o terceros, mediante orden judicial será el Juez Civil quien disponga la entrega del inmueble con la ayuda de la fuerza pública en caso de ser necesario.
