@@ -1,0 +1,2 @@
+# Artículo final 1
+Artículo final 1°.- Se autoriza al Ministerio de Salud y al Ministerio de Culturas y Turismo, a identificar las potencialidades de las aguas termales minerales y medicinales de Obrajes, así como la elaboración a diseño final del proyecto para el uso tradicional, terapéutico, medicinal, turístico y de recreación, en coordinación con las Entidades Territoriales Autónomas respectivas.
