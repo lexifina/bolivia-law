@@ -1,0 +1,4 @@
+# Cierre
+Las señoras Ministros de Estado en los Despachos de Desarrollo Rural y Tierras, y de Transparencia Institucional y Lucha Contra la Corrupción, quedan encargadas de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los vienticuatro días del mes de febrero del año dos mil quince.
+Fdo. EVO MORALES AYMA, David Choquehuanea Céspedes, Juan Ramón Quintana Taborga, José Hugo Moldiz Mercado, Jorge Ledezma Cornejo, Rene Gonzalo Orellana llalkyer, Luis Alberto Arce Catacora, Luis Alberto Sanchez Fernandez, Ana Veronica Ramos Morales, Milton Claros Hinojosa, Félix Cesar Navarro Miranda, Virginia Velasco Condori, José Gonzalo Trigoso Agudo, Ariana Campero Nava, María Alexandra Moreira Lopez, Roberto Iván Aguilar Gómez, Nemesia Achacollo Tola, Hugo José Siles Nuñez del Prado, Lenny Tatiana Valdivia Bautista, Marko Marcelo Machicao Bankovíc, Marianela Paco Duran, Tito Rolando Montaño Rivera.
