@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Economía y Finanzas Públicas, de manera excepcional y por única vez, a transferir recursos del Tesoro General de la Nación - TGN al Ministerio de Culturas y Turismo, por un monto de hasta Bs12.392.280.- (DOCE MILLONES TRESCIENTOS NOVENTA Y DOS mil DOSCIENTOS OCHENTA 00/100 BOLIVIANOS), para la Promoción del Turismo de los destinos “Salar de Uyuni y Lagunas de Colores” y “Parque Madidi, Rurrenabaque y Pampas del Yacuma”, en mercados nacionales e internacionales.
