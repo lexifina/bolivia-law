@@ -1,0 +1,2 @@
+# Artículo adicional 3
+Artículo adicional 3°.- Se modifica el Artículo 259 del Reglamento a la Ley General de Aduanas aprobado por Decreto Supremo Nº 25870, de 11 de agosto de 2000, con el siguiente texto: “ARTÍCULO 259º (AUTORIZACIÓN DEL LEVANTE DE MERCANCÍAS CON CONTROL POSTERIOR).- La Administración Aduanera autorizará el levante de las mercancías con observaciones y sin la emisión del Informe de Variación de Valor, remitiendo el despacho aduanero a control posterior.”

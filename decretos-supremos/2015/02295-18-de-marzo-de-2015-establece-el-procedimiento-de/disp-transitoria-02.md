@@ -1,0 +1,2 @@
+# Artículo transitorio 2
+Artículo transitorio 2°.- Las administraciones de aduana interior, que a la fecha de publicación del presente Decreto Supremo, estuvieran efectuando el despacho aduanero sobre el medio y/o unidad de transporte de conformidad al Artículo 107 del Reglamento a la Ley General de Aduanas, aprobado por Decreto Supremo Nº 25870, continuarán efectuando dichas operaciones, excepto para las mercancías destinadas a despachos en frontera mediante Resolución Ministerial.

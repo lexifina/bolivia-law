@@ -1,0 +1,2 @@
+# Artículo transitorio 1
+Artículo transitorio 1°.- Las mercancías a granel, homogéneas, de gran volumen o fácil reconocimiento contenidas en la lista y establecida en la Resolución del Ministerio de Economía y Finanzas Públicas que a la fecha de aplicación del presente Decreto Supremo hayan iniciado el proceso de importación o que se encuentren en zonas francas, podrán concluir su proceso conforme a las disposiciones contenidas en el Reglamento a la Ley General de Aduanas, aprobado por Decreto Supremo Nº 25870, de 11 de agosto de 2000.
