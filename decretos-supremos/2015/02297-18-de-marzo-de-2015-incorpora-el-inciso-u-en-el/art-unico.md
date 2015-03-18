@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se incorpora el inciso u) en el Artículo 65 del Decreto Supremo Nº 0181, de 28 de junio de 2009, Normas Básicas del Sistema de Administración de Bienes y Servicios, con el siguiente texto: “u) Cuando una convocatoria nacional efectuada por una entidad territorial autónoma para proyectos productivos e infraestructura de apoyo a dicho sector hubiese sido declarada desierta por primera vez.”
