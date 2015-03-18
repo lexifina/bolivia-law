@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- Se incorporan los Parágrafos II y III en la Disposición Transitoria Primera del Decreto Supremo Nº 2231, de 31 de diciembre de 2014, con el siguiente texto: “II. Se autoriza a la AEVIVIENDA, en calidad de Fideicomitente y a su requerimiento, instruir al FONDESIF la(s) transferencia(s) de forma anticipada de hasta Bs965.000.000.- (NOVECIENTOS SESENTA Y CINCO MILLONES 00/100 BOLIVIANOS), de los saldos en efectivo de la cuenta del dos por ciento (2%) del aporte patronal público y privado para vivienda al FIDEICOMISO AEVIVIENDA, constituido en el Banco Unión S. A.
+I. El FONDESIF transferirá los recursos señalados en el Parágrafo precedente, en un plazo de cinco (5) días hábiles posteriores a la instrucción de la AEVIVIENDA.”
