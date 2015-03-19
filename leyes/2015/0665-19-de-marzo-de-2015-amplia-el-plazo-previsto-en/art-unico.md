@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se amplía el plazo previsto en la Disposición Transitoria Cuarta de la Ley Nº 351 de 19 de marzo de 2013, de Otorgación de Personalidades Jurídicas, estableciéndose un plazo adicional de cinco (5) años a partir de la publicación de la presente Ley, para que las asociaciones religiosas con personalidad jurídica legalmente reconocidas, puedan realizar el trámite de homologación ante el Ministerio de Relaciones Exteriores.
