@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Dirección Administrativa y Financiera del Órgano Judicial, la compra de cuatro (4) camionetas doble cabina tipo estándar, diez (10) jeeps 4x4, y treinta y seis (36) motocicletas tipo estándar, para actividades operativas que ayuden a cumplir las funciones de los Tribunales Departamentales de Justicia de Chuquisaca, Santa Cruz, Oruro, Potosí, Cochabamba y Pando.
