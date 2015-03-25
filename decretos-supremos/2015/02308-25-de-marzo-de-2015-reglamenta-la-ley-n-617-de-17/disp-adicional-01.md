@@ -1,0 +1,2 @@
+# Artículo adicional 1
+Artículo adicional 1°.- Los convenios subsidiarios reembolsables y no reembolsables suscritos por las entidades correspondientes, incorporarán una disposición que permita operativizar el débito automático en los casos que corresponda, misma que será aplicable en caso de incumplimiento de las obligaciones tributarias asumidas a través de las entidades públicas ejecutoras o beneficiarias.

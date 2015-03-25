@@ -1,0 +1,2 @@
+# Artículo adicional 2
+Artículo adicional 2°.- Con el objeto de dar cumplimiento a los Convenios suscritos y ratificados por el Estado Plurinacional de Bolivia, se exceptúa de la prohibición establecida en la Disposición Final Primera del Decreto Supremo Nº 2232, de 31 de diciembre de 2014, a las transferencias de vehículos en las zonas francas comerciales, a favor de las Misiones Diplomáticas, Oficinas Consulares, Misiones Permanentes, Organismos Internacionales, Gubernamentales, Intergubernamentales, Multilaterales, Regionales y Sub regionales.

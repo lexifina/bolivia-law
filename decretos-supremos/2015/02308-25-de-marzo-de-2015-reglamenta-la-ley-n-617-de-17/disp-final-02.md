@@ -1,0 +1,2 @@
+# Artículo final 2
+Artículo final 2°.- La Aduana Nacional, en coordinación con el Ministerio de Relaciones Exteriores, mediante normativa administrativa establecerá el procedimiento interno para la importación de mercancías con la exención de tributos aduaneros destinadas a la ejecución de programas y proyectos de cooperación técnica, en un plazo de treinta (30) días hábiles, computables a partir de la publicación del presente Decreto Supremo.
