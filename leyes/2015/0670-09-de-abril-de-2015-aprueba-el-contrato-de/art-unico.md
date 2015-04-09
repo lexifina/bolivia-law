@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con lo establecido por el Artículo 362, Parágrafo II, de la Constitución Política del Estado, y la autorización dispuesta por la Ley Nº 609 de 24 de noviembre de 2014, se aprueba el Contrato de Servicios Petroleros para la Exploración y Explotación de Áreas Reservadas, a favor de Yacimientos Petrolíferos Fiscales Bolivianos - YPFB, correspondiente al Área Carohuaicho 8A, ubicada en el Departamento de Santa Cruz, suscrito en fecha 24 de diciembre de 2014, entre YPFB y la Empresa YPFB CHACO S. A.
