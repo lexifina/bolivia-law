@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el Artículo 158, Parágrafo I numeral 10, de la Constitución Política del Estado, se aprueba el Contrato de Ampliación al Contrato de Préstamo y de Aporte Financiero, suscrito entre el Estado Plurinacional de Bolivia y el Kreditanstalt für Wiederaufbau - KfW, en fecha 31 de diciembre de 2014, por un monto de hasta Euros5.000.000.- (Cinco Millones 00/100 Euros) que corresponden al Préstamo y un monto de hasta Euros1.000.000.- (Un Millón 00/100 Euros) que corresponden al Aporte Financiero, destinados a financiar la ejecución del Programa Nacional de Riego SIRIC II - 2006 66 040 y 2007 70 164.
+II. Se autoriza a los Gobiernos Autónomos Departamentales de Chuquisaca y Santa Cruz, asumir el repago de las obligaciones que sean contraídas en la ejecución del mencionado Contrato de Ampliación al Contrato de Préstamo y de Aporte Financiero aprobado por la presente Ley.
