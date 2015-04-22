@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministerio de Economía y Finanzas Públicas a través del Tesoro General de la Nación - TGN, a emitir Notas de Crédito Fiscal - NOCRE’s, como aporte de capital del Estado, a favor de la Empresa Nacional de Electricidad - ENDE, por un monto de hasta Bs91.578.646.- (NOVENTA Y UN MILLONES QUINIENTOS SETENTA Y OCHO mil SEISCIENTOS CUARENTA Y SEIS 00/100 BOLIVIANOS).
+II. Las NOCRE’s señaladas en el Parágrafo precedente, serán utilizadas exclusivamente para el pago de Impuesto sobre las Utilidades de las Empresas - IUE de la gestión 2014, generadas por la compensación de la transferencia de acciones a favor de ENDE de las empresas eléctricas nacionalizadas Corani S. A., Valle Hermoso S. A., Guaracachi S. A. y Transportadora de Electricidad S. A. Disposiciones adicionales
