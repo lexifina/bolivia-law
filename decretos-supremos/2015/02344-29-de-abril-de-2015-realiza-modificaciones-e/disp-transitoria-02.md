@@ -1,0 +1,2 @@
+# Artículo transitorio 2
+Artículo transitorio 2°.- Las misiones diplomáticas, organismos internacionales y delegaciones oficiales que se encuentren en el territorio del Estado Plurinacional de Bolivia con autorización de tenencia y portación de armas de fuego, deberán adecuarse a lo establecido en el Artículo 93 del Decreto Supremo Nº 2175, en un plazo máximo de ciento ochenta (180) días hábiles, computable a partir de la publicación del presente Decreto Supremo.
