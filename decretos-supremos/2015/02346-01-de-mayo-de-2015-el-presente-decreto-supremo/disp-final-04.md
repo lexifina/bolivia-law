@@ -1,0 +1,2 @@
+# Artículo final 4
+Artículo final 4°.- Los Gobiernos Autónomos Departamentales y Municipales, y sus respectivas instituciones desconcentradas y descentralizadas, conforme establece la Constitución Política del Estado y el Artículo 113 de la Ley Nº 031, de 19 de julio de 2010, Marco de Autonomías y Descentralización “Andrés Ibáñez”, podrán fijar incrementos salariales acorde y dentro los parámetros del presente Decreto Supremo.
