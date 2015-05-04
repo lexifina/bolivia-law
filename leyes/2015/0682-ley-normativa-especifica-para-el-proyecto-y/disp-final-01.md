@@ -1,0 +1,4 @@
+# Artículo final único
+Artículo final Único.-
+I. al tratarse de un Proyecto de prioridad nacional, se autoriza a la Máxima Autoridad Ejecutiva de la Cámara de Diputados, a realizar todas las contrataciones de bienes, servicios y obras, inherentes al proyecto y construcción del “Nuevo Edificio de la Asamblea Legislativa Plurinacional” en todas sus fases, incluidos servicios de consultoría y adquisición de equipamiento en la fase de operación, bajo las modalidades ANPE, Directa, Licitación Pública y de Excepción, indiferentemente, de acuerdo al cronograma elaborado por la Unidad Ejecutora y a los fines de cumplimiento de lo previsto en la presente Ley.
+II. La construcción del “Nuevo Edificio de la Asamblea Legislativa Plurinacional”, será contratada bajo la modalidad de Licitación Pública, considerando los procedimientos establecidos en las Normas Básicas del Sistema de Administración de Bienes y Servicios, vigentes.
