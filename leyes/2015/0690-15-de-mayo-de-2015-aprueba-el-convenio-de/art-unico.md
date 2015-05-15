@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el Artículo 158, Parágrafo I numeral 10, de la Constitución Política del Estado, se aprueba el Convenio de Financiamiento suscrito entre el Estado Plurinacional de Bolivia y la Asociación Internacional de Fomento - AIF, en fecha 12 de marzo de 2015, por un monto de hasta DEG69.100.000 (Sesenta y Nueve Millones Cien mil 00100 de Derechos Especiales de Giro), equivalentes a $us.100.000.000 (Cien millones 00/100 de Dólares Estadounidenses), para cumplir lo establecido en el “Convenio de Financiamiento de Desarrollo de Políticas en Gestión de Riesgo de Desastres”.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación - TGN, asumir el repago de las obligaciones que sean contraídas en la ejecución del mencionado Convenio de Financiamiento aprobado por la presente Ley.
