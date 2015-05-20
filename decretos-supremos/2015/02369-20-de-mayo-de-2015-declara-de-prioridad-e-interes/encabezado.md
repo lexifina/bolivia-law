@@ -1,0 +1,14 @@
+# Encabezado
+Decreto Supremo Nº 2369
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Artículo 4 de la Constitución Política del Estado, establece que el Estado respeta y garantiza la libertad de religión y de creencias espirituales, de acuerdo con sus cosmovisiones.
+- Que el Parágrafo I del Artículo 10 del Texto Constitucional, determina que Bolivia es un Estado pacifista, que promueve la cultura de la paz y el derecho a la paz, así como la cooperación entre los pueblos de la región y del mundo, a fin de contribuir al conocimiento mutuo, al desarrollo equitativo y a la promoción de la interculturalidad, con pleno respeto a la soberanía de los Estados.
+- Que el numeral 3 del Artículo 21 y el numeral 2 del Parágrafo II del Artículo 30 de la Constitución Política del Estado, disponen que las bolivianas y bolivianos tienen derecho a la libertad de pensamiento, espiritualidad, religión y culto expresados en forma individual o colectiva, tanto en público como en privado con fines lícitos; a su identidad cultural, creencia religiosa, espiritualidades, prácticas y costumbres, y a su propia cosmovisión.
+- Que la Disposición Final Única de la Ley Nº 396, de 26 de agosto de 2013, que modifica la Disposición Final Sexta de la Ley Nº 211, de 23 de diciembre de 2011, vigente por disposición del inciso k) de la Disposición Final Segunda de la Ley Nº 614, de 13 de diciembre de 2014, del Presupuesto General del Estado - Gestión 2015, autoriza al Ministerio de Relaciones Exteriores, cubrir el costo de pasajes y viáticos de representantes de organizaciones sociales, personalidades intelectuales y notables del exterior y de Bolivia, que se encuentren debidamente acreditados solo y exclusivamente en eventos oficiales en materia de diplomacia de los pueblos.
+- Que por gestiones realizadas por el Presidente del Estado Plurinacional de Bolivia, durante su visita al Vaticano, se ha concretado la llegada de Su Santidad, el Papa Francisco, Vicario de la Iglesia Católica, al Estado Plurinacional de Bolivia.
+- Que confirmada la visita del Papa Francisco, en comunicado oficial, esta tiene primordialmente un carácter pastoral, buscando renovar y confirmar la fe de todos los que conforman la Iglesia Católica, así como ofrecer un fuerte impulso a la misión evangelizadora de la Iglesia en Bolivia.
+- Que con la finalidad de optimizar la organización de la visita de Su Santidad, el Papa Francisco, Vicario de la Iglesia Católica, al Estado Plurinacional de Bolivia, se requiere contar con una disposición normativa expresa que declare de prioridad e interés nacional dicho evento, establecer la conformación de la comisión responsable, sus funciones y financiamiento además de que permita a las entidades involucradas, realizar contrataciones directas de obras, bienes y servicios.
+EN CONSEJO DE MINISTROS,
+DECRETA:
