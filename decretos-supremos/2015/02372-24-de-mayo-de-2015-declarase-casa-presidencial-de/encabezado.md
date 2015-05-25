@@ -1,0 +1,12 @@
+# Encabezado
+Decreto Supremo Nº 2372
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Parágrafo I del Artículo 10 de la Constitución Política del Estado, determina que Bolivia es un Estado pacifista, que promueve la cultura de la paz y el derecho a la paz, así como la cooperación entre los pueblos de la región y del mundo, a fin de contribuir al conocimiento mutuo, al desarrollo equitativo y a la promoción de la interculturalidad, con pleno respeto a la soberanía de los estados.
+- Que el Parágrafo II del Artículo 99 del Texto Constitucional, señala que el Estado garantizará el registro, protección, restauración, recuperación, revitalización, enriquecimiento, promoción y difusión de su patrimonio cultural, de acuerdo con la ley.
+- Que los numerales 1 y 2 del Parágrafo I del Artículo 86 de la Ley Nº 031, de 19 de julio de 2010, Marco de Autonomías y Descentralización “Andrés Ibáñez”, establecen que el nivel central del Estado elaborara la Ley Nacional de Patrimonio Cultural; y definirá las políticas estatales para la protección, conservación, promoción, recuperación, defensa, enajenación, traslado, destrucción, lucha, preservación o resguardo de yacimientos, monumentos o bienes arqueológicos, y control del patrimonio cultural material e inmaterial de interés general y sitios y actividades declarados patrimonio cultural de la humanidad, así como las políticas culturales para la descolonización, investigación, difusión y prácticas de culturas ancestrales de naciones originarias y pueblos indígenas e idiomas oficiales del Estado Plurinacional.
+- Que el Artículo 2 de la Ley Nº 530, de 23 de mayo de 2014, del Patrimonio Cultural Boliviano, tiene como finalidad poner en valor las identidades culturales del Estado Plurinacional de Bolivia, sus diversas expresiones y legados, promoviendo la diversidad cultural, el dinamismo intercultural y la corresponsabilidad de todos los actores y sectores sociales, como componentes esenciales del desarrollo humano y socioeconómico del pueblo Boliviano.
+- Que Sucre capital de Departamento de Chuquisaca, declarado Patrimonio Cultural de la Humanidad; atesora una gran variedad de muestras arquitectónicas, coloniales y republicanas, entre los que se encuentra el “Palacete la Florida”, morada del entonces Presidente de Bolivia, Aniceto Arce Ruiz; Por lo que mediante una disposición normativa expresa, se hace menester su revalorización y promoción cultural.
+EN CONSEJO DE MINISTROS,
+DECRETA:
