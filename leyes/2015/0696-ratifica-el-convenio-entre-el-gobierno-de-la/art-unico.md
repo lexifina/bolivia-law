@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 158, Parágrafo I numeral 14, de la Constitución Política del Estado y el Artículo 37 de la Ley Nº 401 de 18 de septiembre de 2013, de Celebración de Tratados, se ratifica el “Convenio entre el Gobierno de la República Federal de Alemania y el Gobierno del Estado Plurinacional de Bolivia sobre Cooperación Financiera 2013”, suscrito el 2 de diciembre de 2014, en la ciudad de La Paz, Estado Plurinacional de Bolivia.
