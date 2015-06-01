@@ -1,0 +1,12 @@
+# Estructura
+Título I: Disposiciones generales  [Artículo 1]
+  Capítulo I: Objeto, ámbito de aplicación y alcance  [Artículo 1]
+  Capítulo II: Principios, fines y definiciones  [Artículo 4]
+Título II: Responsabilidades y procedimientos  [Artículo 7]
+  Capítulo I: Responsabilidades  [Artículo 7]
+  Capítulo II: Procedimientos  [Artículo 11]
+Título III: Coordinación interinstitucional y financiamiento  [Artículo 16]
+  Capítulo I: Coordinación  [Artículo 16]
+  Capítulo II: Financiamiento  [Artículo 21]
+  Disposición adicional  [Artículo único]
+  Disposiciones transitorias  [Disposiciones transitorias, Artículo 1]
