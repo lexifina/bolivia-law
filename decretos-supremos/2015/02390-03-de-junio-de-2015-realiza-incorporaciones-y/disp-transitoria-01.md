@@ -1,0 +1,2 @@
+# Artículo transitorio 1
+Artículo transitorio 1°.- Las mercancías alcanzadas por lo dispuesto en el Parágrafo I del Artículo 45 del Reglamento del Régimen Especial de Zonas Francas, aprobado por Decreto Supremo Nº 0470, de 7 de abril de 2010, tendrán el plazo de treinta (30) días hábiles, a partir de la publicación del presente Decreto Supremo, para que la Aduana Nacional acepte su declaración de importación a consumo con la correspondiente desgravación arancelaria.
