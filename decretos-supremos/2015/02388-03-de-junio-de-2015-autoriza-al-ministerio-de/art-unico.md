@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Trabajo, Empleo y Previsión Social, incrementar la subpartida 25210 “Consultorías por Producto” en Bs70.000.- (SETENTA mil 00/100 BOLIVIANOS), financiada con Fuentey Organismo 11-000 “T. G. N. Otros Ingresos”, a través de un traspaso presupuestario intrainstitucional, afectando la partida 39500 “Útiles de Escritorio y Oficina”, destinada a la contratación de consultores que ejerzan la función de sumariantes externos en esta cartera de Estado.
