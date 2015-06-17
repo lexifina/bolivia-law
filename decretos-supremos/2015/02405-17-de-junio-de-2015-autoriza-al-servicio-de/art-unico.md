@@ -1,0 +1,8 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Servicio de Impuestos Nacionales - SIN, la compra de diez (10) vagonetas, diez (10) camionetas doble cabina, siete (7) minibuses, treinta y seis (36) motocicletas y once (11) motonetas, de características estándar, para actividades de notificación, fiscalización y otras de carácter operativo de la oficina central y de las gerencias operativas.
+II. Se autoriza al Ministerio de Desarrollo Rural y Tierras, la compra de tres (3) camionetas doble cabina 4x4, tipo estándar, para actividades operativas a nivel nacional que coadyuven al Observatorio Agroambiental Productivo - OAP.
+III. Se autoriza al Ministerio de Desarrollo Rural y Tierras, para que a través de la Institución Pública Desconcentrada “Soberanía Alimentaria”:
+  a) Realice la compra de cincuenta y tres (53) motocicletas tipo estándar, tres (3) camionetas 4x4 doble cabina, tipo estándar, destinadas al uso operativo en actividades de los Programas Nacionales de Producción de frutas, hortalizas y fortalecimiento de la producción de tomate y trigo;
+  b) Realice la compra de dos (2) camionetas doble cabina 4x4 tipo estándar, en favor del Programa de Desarrollo Sostenible de la Ganadería Bovina en Bolivia, para uso operativo en actividades que coadyuven a la ejecución, cumplimiento y desarrollo de labores de la Unidad.
+IV. Se autoriza al Ministerio de Desarrollo Rural y Tierras, la compra de cinco (5) camionetas 4x4 doble cabina, tipo estándar para la Unidad Desconcentrada EMPODERAR destinadas al uso operativo en actividades de supervisión, seguimiento, verificación y fiscalización de los proyectos en ejecución, destinadas al Proyecto Apoyo al Crecimiento Económico Sostenible e Inclusivo a Nivel Nacional (DETI-FASE II).
