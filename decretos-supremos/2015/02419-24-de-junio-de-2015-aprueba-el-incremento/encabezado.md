@@ -1,0 +1,13 @@
+# Encabezado
+Decreto Supremo Nº 2419
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Parágrafo II del Artículo 49 de la Constitución Política del Estado, establece que la Ley regulará las relaciones laborales relativas a contratos y convenios colectivos; salarios mínimos generales, sectoriales e incrementos salariales.
+- Que el Artículo 123 del Texto Constitucional, determina que la Ley sólo dispone para lo venidero y no tendrá efecto retroactivo, excepto en materia laboral, cuando lo determine expresamente a favor de las trabajadoras y de los trabajadores.
+- Que el Parágrafo IV de la Disposición Transitoria Primera de la Ley Nº 466, de 26 de diciembre de 2013, de la Empresa Pública, dispone que la empresa continuará desarrollando sus actividades conforme a su normativa hasta el día siguiente hábil a la notificación con el registro de la empresa que establezca la adopción de la nueva tipología.
+- Que el Decreto Supremo Nº 29694, de 3 de septiembre de 2008, crea la Empresa Pública Nacional Estratégica denominada Depósitos Aduaneros Bolivianos - DAB, como una persona jurídica de derecho público, con patrimonio propio, autonomía de gestión administrativa, financiera, legal y técnica; bajo tuición del Ministerio de Hacienda, actual Ministerio de Economía y Finanzas Públicas.
+- Que el Decreto Supremo Nº 2348, de 1 de mayo de 2015, señala que el incremento salarial para las trabajadoras y los trabajadores de las Empresas Públicas del nivel central del Estado será autorizado mediante Decreto Supremo expreso; asimismo establece los requisitos para ser beneficiarios del mismo.
+- Que es necesario aprobar el incremento salarial de las trabajadoras y los trabajadores de la Empresa Pública Nacional Estratégica DAB, con el fin de establecer una remuneración justa, a fin de asegurar la subsistencia de las trabajadoras, los trabajadores y de sus familias, incentivando a los mismos a prestar un mejor servicio logístico, de almacenaje y control de tránsitos.
+EN CONSEJO DE MINISTROS,
+DECRETA:
