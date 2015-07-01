@@ -1,0 +1,10 @@
+# Estructura
+Capítulo I: Disposiciones generales  [Artículo 1]
+Capítulo II: Registro Único de la Medicina Tradicional Ancestral Boliviana  [Artículo 3]
+Capítulo III: Promoción y articulación  [Artículo 6]
+Capítulo IV: Educación, investigación, promoción de la protección de saberes, conocimientos y prácticas  [Artículo 8]
+Capítulo V: Consejo Nacional de Medicina Tradicional Ancestral Boliviana  [Artículo 12]
+Capítulo VI: Establecimientos de la Medicina Tradicional Ancestral Boliviana  [Artículo 13]
+Capítulo VII: Infracciones y sanciones administrativas  [Artículo 17]
+Disposiciones abrogatorias y derogatorias  [Artículo final único]
+Disposiciones finales  [Artículo final único]

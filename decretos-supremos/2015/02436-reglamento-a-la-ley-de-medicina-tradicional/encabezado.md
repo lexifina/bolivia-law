@@ -1,0 +1,16 @@
+# Encabezado
+Decreto Supremo Nº 2436
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+REGLAMENTO A LA Ley Nº 459 ,
+DE 19 DE DICIEMBRE DE 2013,
+LEY DE MEDICINA TRADICIONAL ANCESTRAL BOLIVIANA
+CONSIDERANDO:
+- Que los Parágrafos I y II del Artículo 42 de la Constitución Política del Estado, establecen la responsabilidad del Estado de promover y garantizar el respeto, uso, investigación y práctica de la medicina tradicional, rescatando los conocimientos y prácticas ancestrales desde el pensamiento y valores de todas las naciones y pueblos indígenas originario campesinos; y la promoción de la medicina tradicional incorporará el registro de medicamentos naturales y de sus principios activos, así como la protección de su conocimiento como propiedad intelectual, histórica, cultural y como patrimonio de las naciones y pueblos indígena originario campesinos.
+- Que el Artículo 1 de la Ley Nº 459, de 19 de diciembre de 2013, Medicina Tradicional Ancestral Boliviana, señala que la citada ley tiene como objeto regular el ejercicio, la práctica y la articulación de la medicina tradicional ancestral boliviana en el Sistema Nacional de Salud; regular la estructura, organización y funcionamiento de las instancias asociativas, consultivas, formativas y de investigación, y los derechos y deberes de las usuarias y los usuarios de la medicina tradicional ancestral boliviana en todas sus formas, modalidades y procedimientos terapéuticos; y promover y fortalecer el ejercicio y la práctica de la medicina tradicional ancestral boliviana.
+- Que el numeral 1 del Parágrafo I del Artículo 81 de la Ley Nº 031, de 19 de julio de 2010, Marco de Autonomías y Descentralización “Andrés Ibáñez”, determina que de acuerdo a la competencia del numeral 17 del Parágrafo II del Artículo 298 y la competencia concurrente del numeral 2 del Parágrafo II del Artículo 299 de la Constitución Política del Estado, el nivel central del Estado tiene como una de las competencias el de elaborar la política nacional de salud y las normas nacionales que regulen el funcionamiento de todos los sectores, ámbitos y prácticas relacionados con la salud.
+- Que el inciso f) del Artículo 4 de la Ley Nº 1737, de 17 de diciembre de 1996, Política Nacional del Medicamento, reconoce como medicamento a los productos de origen vegetal, animal o mineral que tengan propiedades medicinales. Asimismo, el Artículo 138 del Decreto Supremo Nº 25235, de 30 de noviembre de 1998, establece el registro sanitario de medicamentos naturales y tradicionales.
+- Que el Artículo 13 del Decreto Supremo Nº 26873, de 21 de diciembre de 2002, autoriza el uso del listado básico de productos naturales tradicionales, a ser establecido por el Ministerio de Salud y Previsión Social actual Ministerio de Salud, de acuerdo a normativa vigente.
+- Que el Estado Plurinacional de Bolivia, tiene la necesidad de organizar y articular la Medicina Tradicional Ancestral Boliviana en el Sistema Nacional de Salud tomando en cuenta las condiciones económicas, geográficas, sociales y culturales, así como sus métodos de prevención, prácticas curativas, medicamentos y productos naturales tradicionales con enfoque intercultural que ayude a mejorar la atención de las personas, familias y comunidades.
+EN CONSEJO DE MINISTROS,
+DECRETA:
