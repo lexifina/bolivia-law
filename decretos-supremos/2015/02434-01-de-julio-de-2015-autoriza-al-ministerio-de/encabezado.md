@@ -1,0 +1,11 @@
+# Encabezado
+Decreto Supremo Nº 2434
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Artículo 5 de la Ley Nº 2042, de 21 de diciembre de 1999, de Administración Presupuestaria, determina que las entidades públicas no podrán comprometer ni ejecutar gasto alguno con cargo a recursos no declarados en sus presupuestos aprobados.
+- Que el Artículo 2 del Decreto Supremo Nº 1858, de 8 de enero de 2014, crea la Institución Pública Desconcentrada “SOBERANÍA ALIMENTARIA” para la gestión, implementación y ejecución de programas y proyectos de soberanía y seguridad alimentaria, priorizando a los pequeños y medianos productores, así como la agricultura familiar y comunitaria.
+- Que el Parágrafo I del Artículo 4 del Decreto Supremo Nº 2242, de 7 de enero de 2015, que reglamenta la aplicación de la Ley Nº 614, de 13 de diciembre de 2014, del Presupuesto General del Estado - Gestión 2015, señala que en el marco de sus competencias, se autoriza al Ministerio de Economía y Finanzas Públicas y al Viceministerio de Inversión Pública y Financiamiento Externo dependiente del Ministerio de Planificación del Desarrollo, la inscripción o incremento de las partidas de gasto 25200 “Estudios, Investigaciones, Auditorías Externas y Revalorizaciones”, 25800 “Estudios e Investigaciones para Proyectos de Inversión No Capitalizables” y 46000 “Estudios y Proyectos para Inversión”, con recursos de financiamiento externo de crédito, donación y/o contraparte nacional establecidos en los convenios específicos, no amerita Decreto Supremo. Para las demás fuentes de financiamiento el incremento de estas partidas deberá aprobarse mediante Decreto Supremo.
+- Que el Ministerio de Desarrollo Rural y Tierras a través de la Institución Pública Desconcentrada “SOBERANÍA ALIMENTARIA”, en el marco del Convenio Interinstitucional de Financiamiento y Ejecución suscrito entre la Unidad de Proyectos Especiales - UPRE dependiente del Ministerio de la Presidencia y el Ministerio de Desarrollo Rural y Tierras, requiere contratar Consultorías por Producto, con el fin de dar continuidad al proyecto “Granjas de Ganado Bovino de Doble Propósito en el TIPNIS”.
+EN CONSEJO DE MINISTROS,
+DECRETA:

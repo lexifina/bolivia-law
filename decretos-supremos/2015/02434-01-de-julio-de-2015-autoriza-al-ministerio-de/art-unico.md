@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Desarrollo Rural y Tierras, incrementar la subpartida 25810 “Consultorías por Producto” por Bs366.300.- (TRESCIENTOS SESENTA Y SEIS mil TRESCIENTOS 00/100 BOLIVIANOS), a través de un traspaso presupuestario intrainstitucional, financiado con Fuentey Organismo Financiador 10-111 “Tesoro General de la Nación”, afectando la subpartida 26990 “Otros” en el mismo monto, para dar continuidad al proyecto “Granjas de Ganado Bovino de Doble Propósito en el TIPNIS”.
