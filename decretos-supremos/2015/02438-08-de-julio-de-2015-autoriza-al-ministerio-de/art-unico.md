@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministerio de Economía y Finanzas Públicas, transferir a título gratuito a favor del Ministerio de la Presidencia, el bien inmueble ubicado en la calle Uruguay de la Zona Central de la ciudad de La Paz, registrado a nombre del Ministerio de Economía y Finanzas Públicas, bajo la partida Nº 2.01.0.99.0021172, con una superficie de 2.011,30 m2 de acuerdo a los documentos de propiedad y superficie construida de 3.783 m2, inscrito en Derechos Reales del Distrito Judicial de La Paz, con destino a la implementación de oficinas administrativas para el Órgano Ejecutivo.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas de acuerdo a disponibilidad financiera, transferir recursos del Tesoro General de la Nación - TGN, al Ministerio de la Presidencia, para realizar la demolición del área construida en el inmueble descrito en el Parágrafo precedente.
