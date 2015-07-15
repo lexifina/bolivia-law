@@ -1,0 +1,16 @@
+# Encabezado
+Decreto Supremo Nº 2450
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Parágrafo II del Artículo 49 de la Constitución Política del Estado, determina que la ley regulará las relaciones laborales relativas a contratos y convenios colectivos; salarios mínimos generales, sectoriales e incrementos salariales.
+- Que el Artículo 123 del Texto Constitucional, establece que la ley sólo dispone para lo venidero y no tendrá efecto retroactivo, excepto en materia laboral, cuando lo determine expresamente a favor de las trabajadoras y de los trabajadores.
+- Que el Parágrafo IV de la Disposición Transitoria Primera de la Ley Nº 466, de 26 de diciembre de 2013, de la Empresa Pública, dispone que la empresa continuará desarrollando sus actividades conforme a su normativa hasta el día siguiente hábil a la notificación con el registro de la empresa que establezca la adopción de la nueva tipología.
+- Que el numeral I del Artículo 17 de la Ley Nº 614, de 13 de diciembre de 2014, del Presupuesto General del Estado Gestión 2015, señala que la remuneración máxima en el sector público, no podrá ser igual ni superior a la establecida para el Presidente del Estado Plurinacional. Se exceptúa a los servidores públicos que prestan servicios en el exterior del país.
+- Que el numeral VII del Artículo 17 de la Ley Nº 614, establece que las Empresas Públicas Nacionales Estratégicas - EPNE, excepcionalmente, en casos de personal especializado en áreas estratégicas, podrán incorporar en sus Escalas Salariales, niveles de remuneraciones mayores al establecido para el Presidente del Estado Plurinacional, debiendo ser aprobadas expresamente mediante Decreto Supremo.
+- Que el Parágrafo III del Artículo 14 del Decreto Supremo Nº 2242, de 7 de enero de 2015, que reglamenta la aplicación de la Ley Nº 614, dispone que el Decreto Supremo que aprueba la escala salarial para el personal especializado de una EPNE, tendrá vigencia indefinida en tanto no se modifique la estructura salarial y de cargos de la misma.
+- Que el Artículo 3 del Decreto Supremo Nº 2348, de 1 de mayo de 2015, señala que el porcentaje de incremento salarial no podrá ser superior al incremento salarial aprobado anualmente para el sector público, de acuerdo a la utilidad neta y disponibilidad financiera de cada empresa.
+- Que las proyecciones productivas de la Empresa Metalúrgica Vinto - EMV a partir de la puesta en marcha del Horno de Fundición AUSMELT, representan el inicio de una nueva etapa productiva para la empresa, lo cual permitirá a la EMV incrementar su producción. En este sentido, debe contar con personal altamente calificado tanto a nivel técnico, operativo, así como gerencial, que permita mantener las condiciones de una remuneración justa.
+- Que el Ministerio de Minería y Metalurgia en atención a las solicitudes efectuadas y en el marco del Decreto Supremo Nº 2348, establece que las Empresas Mineras Colquiri, Corocoro y Metalúrgica Vinto cumplen con los requisitos exigidos para tramitar un incremento salarial para sus trabajadoras y trabajadores, aspecto que permitirá incentivar la prestación de un mejor servicio en las actividades que desarrollan; así como permitirles contar con una remuneración que los asegure su subsistencia y la de sus familias.
+EN CONSEJO DE MINISTROS,
+DECRETA:
