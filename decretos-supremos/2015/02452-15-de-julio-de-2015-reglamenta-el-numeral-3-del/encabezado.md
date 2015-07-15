@@ -1,0 +1,15 @@
+# Encabezado
+Decreto Supremo Nº 2452
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que los numerales 4 y 21 del Parágrafo II del Artículo 298 de la Constitución Política del Estado, determinan como competencias exclusivas del nivel Central del Estado, los recursos genéticos y biogenéticos, así como la sanidad e inociudad agropecuaria, respectivamente.
+- Que el Artículo 409 del Texto Constitucional, establece que la producción, importación y comercialización de transgénicos será regulada por ley.
+- Que el inciso a) del numeral 2 del Artículo 18 del Protocolo de Cartagena sobre Seguridad de la Biotecnología del Convenio sobre la Diversidad Biológica, ratificado por Ley Nº 2274, de 22 de noviembre de 2001, señala que cada Parte adoptará las medidas para requerir que la documentación que acompaña a organismos vivos modificados destinados a uso directo como alimento humano o animal, o para procesamiento, identifica claramente que “pueden llegar a contener” organismos vivos modificados y que no están destinados para su introducción intencional en el medio, así como un punto de contacto para solicitar información adicional.
+- Que el numeral 3 del Artículo 15 de la Ley Nº 144, de 26 de junio de 2011, de la Revolución Productiva Comunitaria Agropecuaria, establece que todo producto destinado al consumo humano de manera directa o indirecta, que sea, contenga o derive de organismos genéticamente modificados, obligatoriamente deberá estar debidamente identificado e indicar esa condición.
+- Que el Artículo 13 de la Ley Nº 453, de 4 de diciembre de 2013, General de los Derechos de las Usuarias y los Usuarios y de las Consumidoras y los Consumidores, establece que las usuarias y los usuarios, las consumidoras y los consumidores tienen derecho a recibir información fidedigna, veraz, completa, adecuada, gratuita y oportuna sobre las características y contenidos de los productos que consuman y servicios que utilicen.
+- Que el Artículo 10 de la Ley Nº 3460, de 15 de agosto de 2006, de Fomento a la Lactancia Materna y Comercialización de sus Sucedáneos, establece que el registro sanitario de sucedáneos de la leche materna, fórmulas infantiles, fórmulas de seguimiento y formulas especiales será otorgado como medicamento, a través de la autoridad competente del Ministerio de Salud.
+- Que el Artículo 11 de la Ley Nº 3460, señala que el registro sanitario de alimentos complementarios y fórmulas de seguimiento para mayores de dos (2) años, será otorgado como alimento por el Servicio Nacional de Sanidad Agropecuaria e Inociudad Alimentaria - SENASAG, respectivamente.
+- Que es necesario emitir la normativa específica a fin de garantizar el derecho a la información fidedigna, veraz, completa, adecuada, gratuita y oportuna de las consumidoras y los consumidores y las usuarias y los usuarios, para lo cual el Estado debe establecer la obligatoriedad del etiquetado de todos los alimentos destinados al consumo humano de manera directa o indirecta que sea, contenga o derive de organismos genéticamente modificados.
+EN CONSEJO DE MINISTROS,
+DECRETA:
