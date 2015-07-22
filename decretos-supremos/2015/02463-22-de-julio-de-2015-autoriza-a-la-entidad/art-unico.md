@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza a la Entidad Ejecutora de Medio Ambiente y Agua - EMAGUA, bajo tuición del Ministerio de Medio Ambiente y Agua, la compra de dos (2) camionetas doble cabina 4x4 tipo estándar, destinadas a actividades operativas de supervisión y seguimiento de los proyectos a ejecutarse en el marco del Programa de Agua y Saneamiento en Áreas Periurbanas - PASAP, para las unidades departamentales de La Paz y Oruro.
+II. Se autoriza al Ministerio de Medio Ambiente y Agua la compra de dos (2) camionetas doble cabina 4x4 tipo estándar, a favor de la Unidad de Coordinación y Ejecución del “Programa Nacional de Riego con Enfoque de Cuenca II - UCEP PRONAREC II”, para ser utilizadas en actividades operativas que apoyen al seguimiento y monitoreo en la construcción de obras de infraestructura de riego y desarrollo de la asistencia técnica, en proyectos que conforman la cartera del programa en los Departamentos de Tarija y Chuquisaca.
