@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de la Presidencia incrementar la subpartida 25220 “Consultores Individuales de Línea” en Bs543.400.- (QUINIENTOS CUARENTA Y TRES mil CUATROCIENTOS 00/100 BOLIVIANOS), a través de un traspaso presupuestario interinstitucional con recursos provenientes del Tesoro General de la Nación - TGN, destinados a la Unidad de Proyectos Especiales - UPRE para el cumplimiento de sus funciones.
