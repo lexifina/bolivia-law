@@ -1,0 +1,2 @@
+# Artículo transitorio 1
+Artículo transitorio 1°.- Las servidoras y servidores públicos que no hablen una lengua indígena originaria campesina en el plazo determinado por la Ley Nº 269, obligatoriamente deberán iniciar el aprendizaje de una lengua indígena originaria campesina en un tiempo razonable, el mismo que se justificará con la presentación de la boleta de inscripción a un centro de enseñanza de lenguas.
