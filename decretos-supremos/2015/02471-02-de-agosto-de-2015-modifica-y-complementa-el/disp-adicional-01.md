@@ -1,0 +1,2 @@
+# Artículo adicional único
+Artículo adicional Único.- Con la finalidad de coadyuvar al cumplimiento de lo establecido en el Parágrafo II del Artículo 7 de la Ley Nº 622, y el Parágrafo II del Artículo 3 del Decreto Supremo Nº 2294, el Ministerio de Economía y Finanzas Públicas, en el plazo de treinta (30) días calendario, computables a partir de la vigencia del presente Decreto Supremo, elaborará un modelo referencial de reglamento de contratación directa para uso de las entidades públicas contratantes.
