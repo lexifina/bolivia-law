@@ -1,0 +1,2 @@
+# Artículo final 2
+Artículo final 2°.- A los efectos de la representación del Estado Plurinacional de Bolivia, ante los Organismos Financieros Internacionales en los cuales el Estado Plurinacional de Bolivia forme parte integrante, las servidoras o servidores públicos designados expresamente por autoridad competente y acreditados ante el Organismo Financiero Internacional, cuando suscriban instrumentos internacionales por cuenta del Estado, no requerirán Plenos Poderes y entrarán en vigor a su sola firma.

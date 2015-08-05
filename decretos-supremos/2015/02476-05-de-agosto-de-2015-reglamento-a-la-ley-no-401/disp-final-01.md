@@ -1,0 +1,2 @@
+# Artículo final 1
+Artículo final 1°.- A los efectos del Artículo 18 de la Ley Nº 401, el Ministerio de Relaciones Exteriores, según la especificidad de cada caso en particular, definirá en la nota de remisión o instructivo, según corresponda, los plazos en virtud de los cuales los Ministerios u otras Instituciones Públicas deberán elaborar los Informes correspondientes. Los Ministerios del Órgano Ejecutivo y Otras Instituciones Públicas, tienen la obligación de atender los requerimientos, oportunamente y en función al interés del Estado.

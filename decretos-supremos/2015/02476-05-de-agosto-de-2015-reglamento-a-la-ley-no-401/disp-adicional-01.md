@@ -1,0 +1,4 @@
+# Artículo adicional único
+Artículo adicional Único.-
+I. Otros Instrumentos Internacionales, cualquiera sea su denominación, y que no se adecuen a lo establecido en el presente Decreto Supremo, que suscriban las Instituciones Públicas de creación constitucional que no estén bajo tuición o dependencia de otra entidad, y Empresas Públicas al amparo de su Legislación Especial y en el ámbito de sus competencias, se coordinarán con el Ministerio de Relaciones Exteriores, sólo en caso que su contenido y materia involucren aspectos inherentes a la Política Exterior del Estado Plurinacional de Bolivia.
+II. Estos Instrumentos, una vez suscritos se remitirán al Ministerio de Relaciones Exteriores, para fines de archivo, custodia, registro y ulterior clasificación y seguimiento en el marco de la Política Exterior Boliviana. Disposiciones finales
