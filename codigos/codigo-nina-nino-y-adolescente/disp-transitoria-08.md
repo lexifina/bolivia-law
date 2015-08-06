@@ -1,0 +1,2 @@
+# Artículo transitorio 8
+Artículo transitorio 8°.- El Ministerio de Educación, en un plazo no mayor a 180 días calendario computables a partir de la puesta en vigencia del presente Código, diseñará e implementará todas las políticas, programas y planes de convivencia pacífica y armónica, bajo los lineamientos establecidos en los Artículos 150, 151 y 152 del presente Código, sobre protección contra violencia en el sistema educativo.

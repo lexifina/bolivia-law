@@ -1,0 +1,7 @@
+# Artículo adicional 4
+Artículo adicional 4°.-
+I. Para el cumplimiento del “Programa Integral de Lucha contra la Violencia Sexual a Niñas, Niños o Adolescentes”, se deberán implementar y ejecutar las siguientes medidas:
+  a) El Ministerio de Gobierno en coordinación con la Dirección General de Régimen Penitenciario, creará un sistema de registro nacional con la nómina de personas con sentencia condenatoria ejecutoriada por delitos contra la libertad sexual de niñas, niños o adolescentes.
+  b) El registro señalado en el Parágrafo precedente, será de acceso público para fines de prevención, e identificará a la persona y sus datos, incluyendo su fotografía, por lo que serán actualizados con periodicidad.
+  c) El Estado deberá implementar equipos multidisciplinarios de seguimiento y tratamiento psicológico o psiquiátrico obligatorio, como medidas de seguridad, para atención de personas con sentencia condenatoria ejecutoriada por delitos contra la libertad sexual de niñas, niños o adolescentes que hubieren cumplido con su condena. Estos equipos efectuarán informes periódicos presentados ante la Defensoría de la Niñez y Adolescencia, y brindarán la documentación que sea necesaria sobre sus evaluaciones y tratamientos, ante la autoridad competente que así lo requiera.
+II. El Ministerio de Gobierno y la Dirección General de Régimen Penitenciario, tendrán un plazo de trescientos sesenta y cinco (365) días, a partir de la puesta en vigencia del presente Código.

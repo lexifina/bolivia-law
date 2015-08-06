@@ -1,0 +1,2 @@
+# Artículo transitorio 4
+Artículo transitorio 4°.- Los Gobiernos Autónomos Departamentales, en un plazo de trescientos sesenta y cinco (365) días a partir de la puesta en vigencia del presente Código, crearán los centros especializados para el cumplimiento de las medidas socio- educativas, restrictivas y privativas de libertad, así como la implementación de programas y servicios para el cumplimiento de las medidas socio-educativas en libertad, y para la materialización de los mecanismos de justicia restaurativa.

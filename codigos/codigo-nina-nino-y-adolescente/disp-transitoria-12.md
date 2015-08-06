@@ -1,0 +1,2 @@
+# Artículo transitorio 12
+Artículo transitorio 12°.- El ente rector en un plazo no mayor a seis (6) meses a partir de la puesta en vigencia del presente Código, diseñará y deberá articular con el Ministerio de Salud, Ministerio de Gobierno, Ministerio Público, Órgano Judicial y Régimen Penitenciario, la implementación de los programas de prevención, atención y protección contra la violencia sexual a niñas, niños y adolescentes.
