@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el Artículo 158, Parágrafo I numeral 10, de la Constitución Política del Estado, se aprueba el Convenio Crédito Preferencial al Comprador, suscrito entre el Estado Plurinacional de Bolivia y el Banco de China de Exportaciones - Importaciones - EXIMBANK, en fecha 30 de junio de 2015, por un monto de hasta US$492.400.000.- (Cuatrocientos Noventa y Dos Millones Cuatrocientos mil 00/100 Dólares Estadounidenses), para el financiamiento del “Proyecto Carretera Rurrenabaque - Riberalta”.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación - TGN, asumir el repago de las obligaciones que sean contraídas en la ejecución del mencionado Convenio Crédito Preferencial al Comprador, aprobado por la presente Ley.
