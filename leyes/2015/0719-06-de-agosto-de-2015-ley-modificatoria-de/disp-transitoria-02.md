@@ -1,0 +1,2 @@
+# Artículo transitorio 2
+Artículo transitorio 2°.- Los recursos económicos programados para la implementación de la Ley Nº 439 de 19 de noviembre de 2013, “Código Procesal Civil”, y la Ley Nº 603 de 19 de noviembre de 2014, “Código de las Familias y del Proceso Familiar”, podrán ser reprogramados de acuerdo a las prioridades aprobadas por la Comisión de Seguimiento e Implementación de las normas mencionadas precedentemente, mismos que serán ejecutados por la Sala Plena del Consejo de la Magistratura.

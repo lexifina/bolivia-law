@@ -1,0 +1,2 @@
+# Artículo transitorio 1
+Artículo transitorio 1°.- El Ministerio de Justicia, el Tribunal Supremo de Justicia y el Consejo de la Magistratura, en coordinación con las Universidades Públicas, adoptarán una agenda común de implementación de la Ley Nº 439 de 19 de noviembre de 2013, “Código Procesal Civil”, y la Ley Nº 603 de 19 de noviembre de 2014, “Código de las Familias y del Proceso Familiar”, de conformidad al Anexo de la presente Ley.
