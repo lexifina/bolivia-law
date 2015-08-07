@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el Artículo 158, Parágrafo I numeral 10, de la Constitución Política del Estado, se aprueba el Contrato de Préstamo y de Ejecución del Proyecto, entre el Estado Plurinacional de Bolivia y el Kreditanstalt für Wiederaufbau - KfW, Frankfurt am Main, suscrito en fecha 24 de junio de 2015, por un monto de hasta Euros20.000.000.- (Veinte Millones 00/100 Euros), que corresponde al préstamo destinado a financiar la ejecución del Proyecto de Abastecimiento de Agua Potable Sucre III - 2009 65 608.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas y al Gobierno Autónomo Departamental de Chuquisaca, asumir el repago de las obligaciones que sean contraídas en la ejecución del mencionado Contrato de Préstamo y de Ejecución del Proyecto aprobado por la presente Ley.
