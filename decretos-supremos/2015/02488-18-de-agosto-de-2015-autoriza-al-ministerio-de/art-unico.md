@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Medio Ambiente y Agua, incrementar la subpartida 25220 “Consultores Individuales de Línea”, en Bs1.124.284.- (UN MILLÓN CIENTO vienticuatro mil DOSCIENTOS OCHENTA Y CUATRO 00/100 BOLIVIANOS), a través de un traspaso presupuestario interinstitucional, financiado con Fuentey Organismo 10-111 “Tesoro General de la Nación”, para dar continuidad a los programas de agua y saneamiento.
