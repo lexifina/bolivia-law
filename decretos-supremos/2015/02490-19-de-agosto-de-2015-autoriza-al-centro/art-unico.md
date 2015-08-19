@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza a la institución pública descentralizada Centro Internacional de la Quinua - CIQ, entidad bajo tuición del Ministerio de Desarrollo Rural y Tierras, la compra de una (1) vagoneta 4x4, tipo estándar, para uso operativo en actividades de traslado del equipo técnico, a fin de realizar talleres de socialización, capacitación y coordinación con los productores de quinua de los Departamentos de La Paz, Oruro y Potosí.
+II. Se autoriza a la Contraloría General del Estado, la compra de una (1) camioneta y dos (2) furgonetas, destinadas a las actividades operativas que apoyen el ejercicio del control gubernamental, para la Gerencia de Auditoría en Proyectos de Inversión Pública dependiente de la Subcontraloría de Auditorías Técnicas y las Gerencias Departamentales de Cochabamba y Santa Cruz.
