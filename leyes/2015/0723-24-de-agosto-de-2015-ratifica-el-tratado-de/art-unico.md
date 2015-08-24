@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad al Artículo 158, Parágrafo I numeral 14, de la Constitución Política del Estado, y el Artículo 37 de la Ley Nº 401 de 18 de septiembre de 2013, de Celebración de Tratados, se ratifica el “Tratado de Extradición entre el Estado Plurinacional de Bolivia y la República Argentina”, suscrito en fecha 22 de agosto de 2013, en la ciudad de Buenos Aires, República Argentina.
