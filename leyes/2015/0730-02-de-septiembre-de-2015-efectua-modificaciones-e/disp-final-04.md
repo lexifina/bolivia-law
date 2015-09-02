@@ -1,0 +1,2 @@
+# Artículo final 4
+Artículo final 4°.- En el marco del programa “Bolivia Cambia”, las entidades del nivel central del Estado y las entidades territoriales autónomas, podrán ejecutar, supervisar y cofinanciar obras públicas de infraestructura de interés del nivel central del Estado, en predios que no sean de su propiedad, siempre que sean bienes de dominio público o destinados a la prestación de un servicio público.

@@ -1,0 +1,2 @@
+# Artículo final 2
+Artículo final 2°.- Las entidades territoriales autónomas y los Ministerios que hayan suscrito un Convenio Intergubernativo o Interinstitucional con el Ministerio de la Presidencia o las instituciones públicas bajo su dependencia, podrán realizar excepcionalmente las gestiones que correspondan para expropiar bienes inmuebles, en el marco del numeral 11 del Parágrafo II del Artículo 298 de la Constitución Política del Estado.

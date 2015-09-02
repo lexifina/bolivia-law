@@ -1,0 +1,2 @@
+# Artículo final 1
+Artículo final 1°.- Las entidades territoriales autónomas podrán suscribir Acuerdos o Convenios Intergubernativos con el Ministerio de la Presidencia o las instituciones públicas bajo su dependencia, para efectuar la supervisión, fiscalización y/o cofinanciamiento de programas, proyectos y actividades que fuesen cofinanciados y/o ejecutados por el nivel central del Estado, en el marco del numeral 11 del Parágrafo II del Artículo 298 de la Constitución Política del Estado.
