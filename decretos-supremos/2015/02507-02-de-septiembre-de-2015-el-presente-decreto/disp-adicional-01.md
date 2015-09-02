@@ -1,0 +1,2 @@
+# Artículo adicional 1
+Artículo adicional 1°.- Se autoriza a las entidades públicas acreedoras por deudas de la ECE y el Comando de Ingeniería del Ejército y asumidas por COFADENA, a establecer planes de pago a largo plazo para el cumplimiento de las mismas, plazo que deberá ser establecido en función a los importes adeudados y que en caso de incumplimiento del pago de las deudas, serán cubiertas con el patrimonio de COFADENA.
