@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Salud, la compra de trece (13) camionetas 4x4, doble cabina, tipo estándar, para uso operativo de las Coordinaciones de Redes de Salud, las Unidades de Salud Materna/Salud Sexual y Reproductiva y de Promoción de la Salud del Servicio Departamental de Salud - SEDES Potosí y el Hospital de Segundo Nivel Madre Obrera de Llallagua del Departamento de Potosí, misma que será financiada con recursos provenientes del Crédito BID-2614/BL-BO.
