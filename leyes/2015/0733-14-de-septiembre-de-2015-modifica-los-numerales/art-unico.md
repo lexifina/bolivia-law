@@ -1,0 +1,6 @@
+# Artículo único
+Artículo Único.- Se modifican los numerales 21 y 22 del Artículo 16, y los numerales 27 y 28 del Artículo 26, de la Ley Nº 482 de 9 de enero de 2014, “Ley de Gobiernos Autónomos Municipales”, de acuerdo a la siguiente redacción: “ Artículo 16.(ATRIBUCIONES DEL CONCEJO MUNICIPAL). El Concejo Municipal tiene las siguientes atribuciones:
+1. Autorizar mediante Resolución emitida por dos tercios de votos del total de sus miembros, la enajenación de Bienes de Dominio Público del Gobierno Autónomo Municipal, para que la Alcaldesa o el Alcalde prosiga con lo dispuesto en el numeral 13 del Parágrafo I del Artículo 158 de la Constitución Política del Estado.
+2. Aprobar mediante Ley Municipal por dos tercios de votos, la enajenación de Bienes Municipales Patrimoniales y de Patrimonio Institucional, debiendo cumplir con lo dispuesto en la Ley del nivel central del Estado.” “ Artículo 26.(ATRIBUCIONES DE LA ALCALDESA O EL ALCALDE MUNICIPAL). La Alcaldesa o el Alcalde Municipal, tiene las siguientes atribuciones:
+3. Presentar al Concejo Municipal, el Proyecto de Ley de enajenación de Bienes Municipales Patrimoniales y de Patrimonio Institucional.
+4. Presentar al Concejo Municipal, el Proyecto de Ley de autorización de enajenación de Bienes de Dominio Público, una vez promulgada, remitirla a la Asamblea Legislativa Plurinacional para su aprobación.”
