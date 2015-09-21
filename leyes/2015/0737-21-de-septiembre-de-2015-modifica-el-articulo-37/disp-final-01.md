@@ -1,0 +1,2 @@
+# Artículo final 1
+Artículo final 1°.- Los Seguros Generales y los Seguros de Personas, podrán ser contratados o comercializados a distancia a través de medios electrónicos, utilizando documentos y firmas digitales, los cuales, para que tengan validez jurídica y probatoria, y produzcan todos los efectos previstos por el ordenamiento jurídico, deberán cumplir los requisitos establecidos en la Ley Nº 164 de 8 de agosto de 2011, Ley General de Telecomunicaciones, Tecnologías de Información y Comunicación.
