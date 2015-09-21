@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 158, Parágrafo I Numeral 14, de la Constitución Política del Estado, y el Artículo 37 de la Ley Nº 401 de 18 de septiembre de 2013, de Celebración de Tratados, se ratifica el “Acuerdo de Cooperación Cultural, Científica y Tecnológica entre el Gobierno del Estado Plurinacional de Bolivia y el Gobierno de la República Italiana”, suscrito el 3 de marzo de 2010, en la ciudad de La Paz, Estado Plurinacional de Bolivia.
