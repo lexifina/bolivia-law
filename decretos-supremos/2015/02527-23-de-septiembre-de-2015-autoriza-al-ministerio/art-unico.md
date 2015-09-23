@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Gobierno incrementar la subpartida 25210 “Consultorías por Producto” por Bs81.877.- (OCHENTA Y UN mil novecientos SETENTA Y siete 00/100 BOLIVIANOS), a través de un traspaso presupuestario intrainstitucional, financiado con Fuentey Organismo Financiador 10-111 “Tesoro General de la Nación”, afectando las subpartidas 24300 “Otros Gastos por Concepto de Instalación, Mantenimiento y Reparación” y 26990 “Otros”, a fin de dar continuidad a las actividades del “Centro de Operaciones Antinarcóticos Ichilo”.
