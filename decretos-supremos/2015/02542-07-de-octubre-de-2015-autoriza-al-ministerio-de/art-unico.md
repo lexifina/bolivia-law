@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministerio de Planificación del Desarrollo, la compra de una (1) camioneta 4x4, doble cabina, tipo estándar, para uso operativo en el traslado del equipo técnico y ejecución de actividades regionales en las áreas de cobertura del proyecto, destinada al Proyecto Plan Vida de la oficina nacional de la ciudad de La Paz, en el marco del Convenio de Préstamo Nº 800-BO.
+II. Se autoriza al Fondo Nacional de Inversión Productiva y Social - FPS, la compra de tres (3) camionetas 4x4, doble cabina, con accesorios adicionales de seguridad, para uso operativo en actividades propias de la entidad en el marco de la ejecución del Programa Nacional de Riego con Enfoque de Cuenca - II (MI RIEGO), destinados a las Oficinas Regionales de Chuquisaca, Tarija y Cochabamba.
+III. Se autoriza a la Dirección Departamental de Educación de Cochabamba, la compra de una (1) vagoneta 4x4, tipo estándar, para uso operativo en actividades, trabajos administrativos, propios de la institución y de supervisión de las cuarenta y tres (43) direcciones distritales de educación de los municipios de Cochabamba.
