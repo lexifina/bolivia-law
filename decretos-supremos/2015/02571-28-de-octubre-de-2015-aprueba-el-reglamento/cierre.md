@@ -1,0 +1,5 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Hidrocarburos y Energía, queda encargado de la ejecución y cumplimiento del Presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veintiocho días del mes de octubre del año dos mil quince.
+Fdo. EVO MORALES AYMA, David Choquehuanca Céspedes, Juan Ramón Quintana Taborga MINISTRO DE LA PRESIDENCIA E INTERINO DE PLANIFICACIÓN DEL DESARROLLO, Carlos Gustavo Romero Bonifaz , Reymi Luis Ferreira Justiniano MINISTRO DE DEFENSA E INTERINO DE MINERÍA Y METALURGIA, Luis Alberto Sanchez Fernandez, Ana Veronica Ramos Morales, Milton Claros Hinojosa, Virginia Velasco Condori, José Gonzalo Trigoso Agudo, Ariana Campero Nava, María Alexandra Moreira Lopez, Roberto Iván Aguilar Gómez, Cesar Hugo Cocarico Yana MINISTRO DE DESARROLLO RURAL Y TIERRAS E INTERINO DE ECONOMÍA Y FINANZAS PÚBLICAS, Hugo José Siles Nuñez del Prado, Lenny Tatiana Valdivia Bautista, Marko Marcelo Machicao Bankovic, Marianela Paco Duran, Tito Rolando Montaño Rivera.
+Reglamento técnico y de seguridad para el servicio de transporte de gas natural licuado – GNL
