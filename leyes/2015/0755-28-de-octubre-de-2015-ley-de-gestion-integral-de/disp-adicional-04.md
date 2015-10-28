@@ -1,0 +1,2 @@
+# Artículo adicional 4
+Artículo adicional 4°.- Se incorpora el numeral 11 al Artículo 216 de la Ley Nº 1768 de 10 de marzo de 1997, Código Penal, con el siguiente texto: “11) Vertiere lixiviados generados en sitios de disposición final, en cuerpos o cursos de agua, así como el que disponga residuos o establezca botaderos adyacentes a cuerpos o cursos de agua, afectando la salud humana o la seguridad alimentaria, y no haya implementado medidas correctivas y de reparación.”

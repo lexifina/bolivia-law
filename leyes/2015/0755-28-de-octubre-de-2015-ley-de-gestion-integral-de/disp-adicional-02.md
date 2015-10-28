@@ -1,0 +1,2 @@
+# Artículo adicional 2
+Artículo adicional 2°.- El Órgano Ejecutivo del nivel central de Estado, a través de las entidades competentes, deberá elaborar o actualizar los instrumentos normativos para la gestión de residuos de las actividades del sector hidrocarburos, energía, minería y metalurgia, industrial manufacturero, agroindustrial y de establecimientos de salud, así como los residuos radiactivos, mediante reglamentación sectorial, en el marco de las políticas de la presente Ley.

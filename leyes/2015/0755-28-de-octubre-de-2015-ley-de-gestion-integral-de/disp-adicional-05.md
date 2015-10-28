@@ -1,0 +1,2 @@
+# Artículo adicional 5
+Artículo adicional 5°.- Se modifica el Artículo 31 de la Ley Nº 1333 de 27 de abril de 1992, del Medio Ambiente, con el siguiente texto: “Artículo 31. Queda prohibida la introducción, depósito y tránsito por territorio nacional, de residuos tóxicos, peligrosos, radiactivos u otros generados en países extranjeros, que por sus características constituyan un peligro para la salud de la población y el medio ambiente. El tráfico ilícito de residuos peligrosos será sancionado de conformidad a las penalidades establecidas por Ley.”

@@ -1,0 +1,2 @@
+# Artículo adicional 1
+Artículo adicional 1°.- Los instrumentos de regulación o cualquier otro instrumento de evaluación y control ambiental aplicable de acuerdo a legislación ambiental vigente, deberán someterse a un proceso de revisión y ajustarse a los principios, fines y disposiciones de esta Ley, en base a propuestas que se elaboren a instancia del Ministerio de cabeza de sector, en coordinación con las instancias correspondientes.
