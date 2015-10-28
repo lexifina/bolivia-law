@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. A partir de la publicación del presente Decreto Supremo y durante los próximos ciento veinte (120) días calendario, el Ministerio de Defensa, por única vez, otorgará el certificado de registro y autorización de transporte a los usuarios de explosivos para actividades mineras que lo soliciten, sin exigir la presentación de las pólizas de seguro. Durante el lapso de tiempo de la ampliación decretada en el párrafo precedente, la responsabilidad civil emergente de un eventual accidente será asumida por los propietarios de la carga explosiva.
+II. Cumplido el plazo señalado en el Parágrafo precedente, los usuarios de explosivos para actividades mineras que hubieran obtenido el certificado de registro y la autorización de transporte, deberán presentar ante el Ministerio de Defensa las pólizas de seguro que correspondan, caso contrario los mismos quedarán sin efecto.
