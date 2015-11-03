@@ -1,0 +1,2 @@
+# Artículo adicional 2
+Artículo adicional 2°.- ENDE Corporación deberá suscribir el contrato para la ejecución del Proyecto Hidroeléctrico de Generación de Energía - Rositas durante la presente gestión, en el marco de las previsiones del presente Decreto Supremo, debiendo condicionar la validez del contrato, además de lo señalado en el Parágrafo I del Artículo 4, a la conclusión y aprobación de los estudios del proyecto que ya se encuentra contratado.
