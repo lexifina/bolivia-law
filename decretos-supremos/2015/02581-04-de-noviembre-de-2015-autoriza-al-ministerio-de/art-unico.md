@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Desarrollo Rural y Tierras incrementar la subpartida 25220 “Consultores Individuales de Línea”, en Bs71.608.- (SETENTA Y UN mil SEISCIENTOS OCHO 00/100 BOLIVIANOS), financiado con Fuente11-000 “TGN Otros Ingresos”, a través de un traspaso presupuestario intrainstitucional, afectando la subpartida 26990 “Otros”, destinados al seguimiento y evaluación de los Programas de Mecanización del Agro.
