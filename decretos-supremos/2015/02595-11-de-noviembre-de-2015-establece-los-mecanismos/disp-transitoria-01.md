@@ -1,0 +1,2 @@
+# Artículo transitorio único
+Artículo transitorio Único.- Si al momento de emitirse el presente Decreto Supremo, la empresa responsable contaría con un documento bajo el cual fue aprobado el procedimiento de remediación según la modalidad pertinente, se considerará como válido y equivalente al documento establecido en la presente norma. Asimismo, aplicará al presente procedimiento establecido en lo que corresponda, hasta obtener el Certificado de Conformidad Ambiental.

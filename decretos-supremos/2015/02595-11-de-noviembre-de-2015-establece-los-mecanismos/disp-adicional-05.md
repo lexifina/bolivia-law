@@ -1,0 +1,2 @@
+# Artículo adicional 5
+Artículo adicional 5°.- Para los casos en los cuales las empresas responsables cuenten con recursos económicos previstos para la remediación de los pasivos ambientales y estos hubieran generado intereses y/o los costos estimados en el Plan de Trabajo sean menores al monto establecido en la Auditoría Ambiental de Fase I y/o Fase II; dichos saldos deberán ser ejecutados en la remediación de los pasivos ambientales existentes, que son objeto de este Decreto Supremo.

@@ -1,0 +1,10 @@
+# Estructura
+Capítulo I: Disposiciones generales  [Artículo 3]
+Capítulo II: Marco institucional  [Artículo 4]
+Capítulo III: Modalidades de remediación y conclusión  [Artículo 6]
+Capítulo IV: Contenido de los instrumentos de remediación ambiental  [Artículo 10]
+Capítulo V: Procedimiento de remediación revisión, aprobación y del control y seguimiento  [Artículo 13]
+  Sección I: Procedimiento general  [Artículo 16]
+  Sección II: Pronunciamiento ambiental  [Artículo 19]
+  Disposiciones transitorias  [Artículo transitorio único]
+  Disposiciones abrogatorias y derogatorias  [fin]
