@@ -1,0 +1,7 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministerio de Desarrollo Productivo y Economía Plural, la compra de una (1) camioneta 4x4, doble cabina, tipo estándar, destinada al Fondo PROLECHE para uso operativo en actividades de fortalecimiento al Complejo Productivo Lácteo.
+II. Se autoriza al Ministerio de Defensa, la compra de tres (3) camionetas 4x4, doble cabina, tipo estándar y una (1) motocicleta tipo estándar, destinadas a la Armada Boliviana, para uso operativo y ejecución de operaciones especiales, coadyuvando a la seguridad y defensa del Estado, fortaleciendo al equipamiento del Batallón de Comandos Anfibios y al Centro de Instrucción de Buceo en Altura.
+III. Se autoriza al Instituto del Seguro Agrario, la compra de dos (2) camionetas 4x4, doble cabina, tipo estándar, para uso operativo en actividades de registro de productores agrícolas, evaluación de daños a cultivos, y otras de carácter institucional que coadyuven al fortalecimiento de la entidad.
+IV. Se autoriza a la Autoridad de Fiscalización y Control de Pensiones y Seguros - APS, la compra de una (1) vagoneta 4x4, tipo estándar, para uso ejecutivo de la Entidad.
+V. Se autoriza al Ministerio de Desarrollo Rural y Tierras, la compra de tres (3) camionetas 4x4, doble cabina, tipo estándar, para el Programa EMPODERAR, destinadas al Proyecto de Inversión Comunitaria en Áreas Rurales - PICAR, para uso operativo en actividades de ejecución y seguimiento de los subproyectos de las comunidades beneficiarias.
