@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 158, Parágrafo I, numeral 14 de la Constitución Política del Estado, Artículo 37 de la Ley Nº 401 de 18 de septiembre de 2013, de Celebración de Tratados y Artículo 13 del Decreto Supremo Nº 2476 de 5 de agosto de 2015, se ratifica el “Convenio de Minamata sobre Mercurio”, suscrito en Kumamoto, Estado de Japón, el 10 de octubre de 2013.
