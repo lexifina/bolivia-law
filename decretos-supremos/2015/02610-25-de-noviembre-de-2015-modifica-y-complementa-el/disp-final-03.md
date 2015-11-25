@@ -1,0 +1,2 @@
+# Artículo final 3
+Artículo final 3°.- Para el cumplimiento del Parágrafo V del Artículo 13 del Decreto Supremo Nº 2145, modificado por el presente Decreto Supremo, serán aplicables los procedimientos establecidos en los Decretos Supremos N° 1436, de 14 de diciembre de 2012 y N° 1617, 19 de junio de 2013, reglamentarios de la Ley Nº 264, de 31 de julio de 2012, del Sistema Nacional de Seguridad Ciudadana “Para una Vida Segura” en lo que corresponda.
