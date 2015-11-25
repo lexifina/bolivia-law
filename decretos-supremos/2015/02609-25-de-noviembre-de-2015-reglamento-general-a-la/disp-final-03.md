@@ -1,0 +1,2 @@
+# Artículo final 3
+Artículo final 3°.- La Autoridad Competente en Turismo, en coordinación con la Autoridad Ambiental Competente y el Servicio Nacional de Áreas Protegidas, en el plazo de noventa (90) días calendario, a partir de la vigencia de la presente norma, elaborará el Reglamento Ambiental para Actividades Turísticas - RAAT, a efectos de promover un Turismo en Armonía con la Madre Tierra, el Medio Ambiente, el Sistema Nacional de Áreas Protegidas - SNAP y la Biodiversidad.
