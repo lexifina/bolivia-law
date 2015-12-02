@@ -1,0 +1,12 @@
+# Encabezado
+Decreto Supremo Nº 2616z
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Artículo 220 de la Ley Nº 025, de 24 de junio de 2010, del Órgano Judicial, establece que la Escuela de Jueces del Estado es una entidad descentralizada del Órgano Judicial, que tiene por objeto la formación y capacitación técnica de las y los servidores judiciales con la finalidad de prestar un eficaz y eficiente servicio en la administración de justicia.
+- Que los incisos a) y b) del Artículo 80 del Decreto Supremo Nº 29894, de 7 de febrero de 2009, Organización del Órgano Ejecutivo, señalan que la Ministra(o) de Justicia tiene las atribuciones de coordinar las relaciones del Órgano Ejecutivo con el Órgano Judicial, Tribunal Constitucional Plurinacional, Tribunal Agroambiental, Policía Boliviana, Ministerio Público, Procuraduría General del Estado, Defensor del Pueblo, y las Comisiones de Constitución, Justicia y Policía Judicial del Órgano Legislativo, para lograr el acceso a la justicia y la protección de los derechos fundamentales; y proponer y dirigir las políticas y el desarrollo normativo del sector justicia, orientado a lograr justicia social.
+- Que el Parágrafo I del Artículo 65 de la Ley Nº 164, de 8 de agosto de 2011, General de Telecomunicaciones, Tecnologías de Información y Comunicación, crea el Programa Nacional de Telecomunicaciones de Inclusión Social - PRONTIS, dependiente del Ministerio de Obras Públicas, Servicios y Vivienda, destinado al financiamiento de programas y proyectos de telecomunicaciones y tecnologías de información y comunicación, que permitan la expansión de redes de telecomunicaciones y desarrollo de contenidos y aplicaciones, para el logro del acceso universal en áreas rurales y de interés social.
+- Que el Parágrafo I del Artículo 12 del Decreto Supremo Nº 0283, de 2 de septiembre de 2009, modificado por el Parágrafo I del Artículo 2 del Decreto Supremo Nº 2063, de 23 de julio de 2014, señala que independientemente de la fuente de financiamiento, la compra de vehículos debe ser autorizada mediante Decreto Supremo expreso.
+- Que las entidades solicitantes requieren la compra de vehículos automotores, para la ejecución, desarrollo y cumplimiento de sus actividades programadas, en el marco de sus atribuciones y competencias establecidas en la normativa vigente.
+EN CONSEJO DE MINISTROS,
+DECRETA:
