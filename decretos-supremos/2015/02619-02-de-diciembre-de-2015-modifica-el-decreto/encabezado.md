@@ -1,0 +1,13 @@
+# Encabezado
+Decreto Supremo Nº 2619
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Parágrafo III del Artículo 339 de la Constitución Política del Estado, determina que los ingresos del Estado se invertirán conforme con el Plan General de Desarrollo Económico y Social del país, el Presupuesto General del Estado y con la ley.
+- Que el Parágrafo I del Artículo 7 de la Ley Nº 211, de 23 de diciembre de 2011, del Presupuesto General del Estado - Gestión 2012, vigente por disposición del inciso g) de la Disposición Final Segunda de la Ley Nº 614, de 13 de diciembre de 2014, del Presupuesto General del Estado - Gestión 2015, autoriza al Órgano Ejecutivo, constituir fideicomisos con instituciones financieras autorizadas, los cuales deben ser aprobados mediante Decreto Supremo.
+- Que el Artículo 8 del Decreto Supremo Nº 27952, de 22 de diciembre de 2004, establece que el Fondo Nacional de Desarrollo Regional - FNDR en el ámbito de sus atribuciones establecidas por Ley, podrá administrar patrimonios autónomos constituidos por el Gobierno Nacional, organismos financieros internacionales o agencias de cooperación, y otros, con la finalidad de financiar programas, proyectos y actividades orientadas a la promoción del desarrollo económico, la ampliación de cobertura de servicios públicos, fortalecimiento institucional y otros.
+- Que el Artículo 1 del Decreto Supremo Nº 1572, de 1 de mayo de 2013, autoriza al Ministerio de Economía y Finanzas Públicas, para que en su condición de fideicomitente, suscriba un Contrato de Fideicomiso con recursos del Tesoro General de la Nación - TGN a ser administrado por el FNDR, en su condición de fiduciario, mediante la transmisión temporal y no definitiva de recursos monetarios al fiduciario, por un monto de hasta Bs182.000.000,00 (CIENTO OCHENTA Y DOS MILLONES 00/100 BOLIVIANOS).
+- Que el Artículo Único del Decreto Supremo Nº 1946, de 26 de marzo de 2014, modifica el Decreto Supremo Nº 1572, ampliando la finalidad del Fideicomiso para el financiamiento a los Gobiernos Autónomos Departamentales para proyectos de infraestructura; con un nuevo monto del mismo, de hasta Bs408.200.000,00 (CUATROCIENTOS OCHO MILLONES DOSCIENTOS mil 00/100 BOLIVIANOS) y el plazo a once (11) años.
+- Que es necesario ampliar la finalidad, monto y plazo del Fideicomiso “Accesos Seguros para Vivir Bien” a fin de que se pueda otorgar financiamiento a los Gobiernos Autónomos Municipales, permitiéndoles la ejecución de planes, programas y proyectos nuevos o en ejecución de infraestructura, adquisición de maquinaria y equipo, así como de aportes locales.
+EN CONSEJO DE MINISTROS,
+DECRETA:
