@@ -1,0 +1,4 @@
+# Artículo adicional 1
+Artículo adicional 1°.- Se modifican los Parágrafos I y III del Artículo 5 del Decreto Supremo Nº 2136, de 9 de octubre de 2014, con el siguiente texto:
+“I. Los Fondos de Garantía tendrán por objeto garantizar operaciones de microcrédito y crédito Pyme destinadas al sector productivo para capital de operaciones y/o capital de inversión, incluidas operaciones de crédito para financiamiento del sector turismo y producción intelectual según definiciones y normativa emitida por ASFI.”
+“III. La administración de los Fondos de Garantía de Créditos para el sector productivo estará a cargo de la entidad bancaria aportante de los recursos, pudiendo delegar a otra entidad regulada por la Ley Nº 393 , de 21 de agosto de 2013, de Servicios Financieros o por la Ley Nº 1834 , de 31 de marzo de 1998, del Mercado de Valores, previa no objeción del Ministerio de Economía y Finanzas Públicas.”

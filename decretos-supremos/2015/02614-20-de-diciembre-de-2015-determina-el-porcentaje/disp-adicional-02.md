@@ -1,0 +1,3 @@
+# Artículo adicional 2
+Artículo adicional 2°.- Se modifica el Parágrafo IV del Artículo 6 del Decreto Supremo Nº 2136, de 9 de octubre de 2014, con el siguiente texto:
+“IV. El Fondo de Garantía de Crédito para el sector productivo pagará la cobertura en un término no mayor a quince (15) días hábiles, transcurridos desde que hubieran sido iniciadas las acciones de cobranza judicial; o también podrá pagar en cualquier momento de la situación en mora en que se encontrara el crédito bajo la condición de que el Banco acreedor inicie la cobranza judicial en el plazo máximo de treinta (30) días calendario de la fecha de pago de la garantía, sujeto a reembolso del Banco acreedor al Fondo de Garantía en caso de que no lo hiciera.”
