@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministerio de Defensa, la compra de una (1) camioneta 4x4, doble cabina, tipo estándar, para uso operativo en el traslado de recursos humanos y materiales, a fin de dar cumplimiento a actividades de Seguridad y Defensa.
+II. Se autoriza al Ministerio de Desarrollo Rural y Tierras, la compra de nueve (9) camionetas 4x4, doble cabina, tipo estándar y seis (6) jeeps 4x4, tipo estándar, en favor del Servicio Nacional de Sanidad Agropecuaria e Inociudad Alimentaria - SENASAG, para uso operativo en actividades que coadyuven a la ejecución, cumplimiento y desarrollo de labores de los Programas de Fortalecimiento de Puestos de Control Fronterizos y Fortalecimiento del Programa de Sanidad Aviar.
+III. Se autoriza a la Zona Franca Comercial e Industrial de Cobija - ZOFRACOBIJA, la compra de seis (6) motocicletas, para uso operativo en actividades que coadyuven a realizar trabajos operativos de investigación, seguimiento, control, supervisión, tanto de las mercancías ingresadas, como del personal.
