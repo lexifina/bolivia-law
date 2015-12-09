@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. En el marco del Decreto Supremo Nº 24511, de 26 de febrero de 1997, se autoriza al Ministerio de Educación, realizar los trámites necesarios para el perfeccionamiento del derecho propietario ante las oficinas de Derechos Reales como Primer Registro a nombre de esta Cartera de Estado, con la creación de una nueva partida del bien inmueble ubicado en la Avenida 6 de Agosto Nº 2353, de la ciudad de La Paz, con Código Catastral 022-0005-0003; con una superficie de terreno de 1.576,08 m2, colindante al Sud-Oeste con la Avenida 6 de Agosto, al Sud-Este con el pasaje Caracas, al Nor-Este con vecinos y al Nor-Oeste con vecinos.
+II. El presente Decreto Supremo se constituye en instrumento legal suficiente, para la inscripción del derecho propietario del bien inmueble señalado en el Parágrafo precedente en Derechos Reales y demás registros ante otras instancias.
