@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 158, Parágrafo I numeral 14, de la Constitución Política del Estado, y el Artículo 37 de la Ley Nº 401 de 18 de septiembre de 2013, de Celebración de Tratados, se ratifica el “Acuerdo Bilateral entre el Estado Plurinacional de Bolivia y la República del Perú para Fortalecer la Lucha contra la Trata de Personas, el Tráfico Ilícito de Migrantes y Delitos Conexos”, suscrito en la ciudad de Puno, República del Perú, en fecha 23 de junio de 2015.
