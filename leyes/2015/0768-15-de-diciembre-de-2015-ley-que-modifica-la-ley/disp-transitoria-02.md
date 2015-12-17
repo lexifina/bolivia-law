@@ -1,0 +1,7 @@
+# Artículo transitorio 2
+Artículo transitorio 2°.-
+I. En el plazo de seis (6) meses computables a partir de la publicación del Decreto Supremo reglamentario, las y los abogados que trabajan en la administración pública del Estado, deberán ser registrados en el Registro de Abogados del Estado - RAE.
+II. En el plazo de seis (6) meses a partir de la publicación del Decreto Supremo reglamentario, deberá procederse a la implementación del Sistema de Registro Obligatorio de Procesos del Estado - ROPE.
+III. En el plazo de seis (6) meses de concluido la implementación del Registro Obligatorio de Procesos del Estado - ROPE, las unidades jurídicas o la instancia a cargo de los procesos de la administración pública, deberán realizar el registro de todos los procesos que se encuentren a su cargo, en el Sistema de Registro Obligatorio de Procesos del Estado.
+IV. Finalizado el Registro Obligatorio de Procesos del Estado - ROPE, la Procuraduría General del Estado establecerá el monto de la cuantía a la que hace referencia el numeral 17 del Artículo 8 de la presente Ley.
+V. El Procurador General del Estado, mediante Resolución Procuradurial, establecerá los parámetros de cierre de los procesos de seguimiento y supervisión desarrollados por la Sub Procuraduría de Evaluación, Seguimiento y Formación de las Unidades Jurídicas de la Administración Publica, en el plazo de seis (6) meses a partir de la publicación del Decreto Supremo reglamentario del Registro de Abogados del Estado - RAE, y del Registro Obligatorio de Procesos del Estado - ROPE. Disposición adicional
