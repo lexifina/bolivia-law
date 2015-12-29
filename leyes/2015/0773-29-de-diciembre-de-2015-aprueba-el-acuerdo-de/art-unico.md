@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el Artículo 158, Parágrafo I numeral 10, de la Constitución Política del Estado, se aprueba el Acuerdo de Financiamiento 5712-BO y 5713-BO, suscrito entre el Estado Plurinacional de Bolivia y la Asociación Internacional de Financiamiento - AIF del Banco Mundial, en fecha 16 de noviembre de 2015, por la suma de hasta DEG43.200.000.- (Cuarenta y Tres Millones Doscientos mil 00/100 Derechos Especiales de Giro), destinados para el “Financiamiento Adicional para el Proyecto de Inversión Comunitaria en Áreas Rurales”.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación, asumir el repago de las obligaciones que sean contraídas en la ejecución del Acuerdo de Financiamiento 5712-BO y 5713-BO, aprobado por la presente Ley.
