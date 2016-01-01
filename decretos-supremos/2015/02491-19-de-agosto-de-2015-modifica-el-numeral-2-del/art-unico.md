@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- Se modifica el numeral 2 del inciso c) del Artículo 8 del Decreto Supremo Nº 21531, de 27 de febrero de 1987, con el siguiente texto:
+“2. El equivalente a la alícuota correspondiente al Impuesto al Valor Agregado - IVA aplicada sobre el monto de un (1) Salario Mínimo Nacional, en compensación al IVA que se presume, sin admitir prueba en contrario, corresponde a las compras que el contribuyente hubiera efectuado en el período a sujetos pasivos de los regímenes tributarios especiales vigentes, prohibidos de emitir facturas, notas fiscales o documentos equivalentes.”
