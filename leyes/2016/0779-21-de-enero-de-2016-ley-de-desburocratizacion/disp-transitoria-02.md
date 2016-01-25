@@ -1,0 +1,2 @@
+# Artículo transitorio 2
+Artículo transitorio 2°.- El Ministerio de Desarrollo Productivo y Economía Plural, mediante Resolución Ministerial, aprobará la reglamentación necesaria para la implementación y funcionamiento de la Gaceta Electrónica del Registro de Comercio, en un plazo no mayor a noventa (90) días calendario a partir de la publicación de la presente Ley. Las disposiciones contenidas en la presente Ley, relativas a la Gaceta Electrónica del Registro de Comercio, entrarán en vigencia a partir de su reglamentación.
