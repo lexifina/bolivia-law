@@ -1,0 +1,6 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministro de Planificación del Desarrollo, suscribir con la Corporación Andina de Fomento - CAF, en nombre y representación del Estado Plurinacional de Bolivia, un Contrato de Préstamo, por un monto de hasta $us172.000.000.- (CIENTO SETENTA Y DOS MILLONES 00/100 DÓLARES ESTADOUNIDENSES), para el financiamiento parcial del “Proyecto Construcción de la Carretera San Borja - San Ignacio de Moxos”.
+II. Una vez suscrito el Contrato de Préstamo, deberá ser remitido a consideración de la Asamblea Legislativa Plurinacional, en cumplimiento a lo dispuesto en el numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado.
+III. Se autoriza al Ministerio de Economía y Finanzas Públicas la suscripción del respectivo Convenio Subsidiario con la Administradora Boliviana de Carreteras - ABC, en su condición de Organismo Ejecutor, para la transferencia de recursos externos y ejecución del Contrato de Préstamo, a solicitud del Ministerio de Planificación del Desarrollo, a través del Viceministerio de Inversión Pública y Financiamiento Externo.
+IV. La ABC, como Organismo Ejecutor, deberá gestionar ante el Gobierno Autónomo Departamental de Beni el aporte local establecido en el Contrato de Préstamo.
