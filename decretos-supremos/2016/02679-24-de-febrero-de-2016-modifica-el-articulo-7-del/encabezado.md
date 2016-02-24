@@ -1,0 +1,15 @@
+# Encabezado
+Decreto Supremo Nº 2679
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Artículo 1 del Decreto Supremo Nº 2274, de 24 de febrero de 2015, dispone la intervención administrativa-financiera, técnica operativa del Fondo de Desarrollo para los Pueblos Indígenas Originarios y Comunidades Campesinas – FDPPIOYCC, así como el plazo, tiempo, funciones y acciones necesarias para su eficaz y eficiente cumplimiento.
+- Que el Decreto Supremo Nº 2493, de 26 de agosto de 2015, crea el Fondo de Desarrollo Indígena y la Unidad de liquidación del FDPPIOYCC.
+- Que el Parágrafo I del Artículo 7 del Decreto Supremo Nº 2493, establece que el presupuesto de funcionamiento se financiará en su totalidad con recursos del Fondo de Desarrollo Indígena, cuyo monto será hasta el cuatro por ciento (4%) de los recursos anuales asignados.
+- Que el Parágrafo II del Artículo 7 del Decreto Supremo Nº 2493, determina que mientras dure el proceso de liquidación del ex FDPPIOYCC, del porcentaje señalado en el Parágrafo precedente el uno punto cinco por ciento (1.5%) será destinado a la Unidad de Liquidación del FDPPIOYCC, quedando el saldo restante de dos punto cinco por ciento (2.5%) para el funcionamiento del Fondo de Desarrollo Indígena.
+- Que el Artículo 17 del Decreto Supremo Nº 2493, señala que el plazo para la liquidación del FDPPIOYCC, será de un (1) año computable a partir de la fecha de publicación del citado Decreto Supremo.
+- Que el Parágrafo I del Artículo 4 del Decreto Supremo Nº 2644, de 30 de diciembre de 2015, que reglamenta la aplicación de la Ley Nº 769, de 17 de diciembre de 2015, del Presupuesto General del Estado Gestión 2016, en el marco de sus competencias autoriza al Ministerio de Economía y Finanzas Públicas y al Viceministerio de Inversión Pública y Financiamiento Externo, dependiente del Ministerio de Planificación del Desarrollo, la inscripción o incremento de las partidas de gasto 25200 “Estudios, Investigaciones, Auditorías Externas y Revalorizaciones”, 25800 “Estudios e Investigaciones para Proyectos de Inversión No Capitalizables” y 46000 “Estudios y Proyectos para Inversión”, con recursos de financiamiento externo de crédito, donación y/o contraparte nacional establecidos en los convenios específicos, no amerita Decreto Supremo. Para las demás fuentes de financiamiento el incremento de estas partidas deberá aprobarse mediante Decreto Supremo.
+- Que el Artículo 16 del Decreto Supremo Nº 2644, dispone que la definición de las remuneraciones de los consultores individuales de línea, debe estar establecida en función a la escala salarial; para lo cual, las unidades administrativas de cada entidad, elaborarán el cuadro de equivalencia de funciones que será avalado por la Unidad Jurídica y con Visto Bueno (Vo. Bo.) de la Máxima Autoridad Ejecutiva – MAE.
+- Que dentro de la planificación de la liquidación, se tienen identificadas las tareas concretas para la recuperación de recursos de los proyectos que no concluyeron su ejecución, así como la revisión de descargos no presentados.
+EN CONSEJO DE MINISTROS,
+DECRETA:
