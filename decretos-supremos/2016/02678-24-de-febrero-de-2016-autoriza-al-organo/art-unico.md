@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Órgano Electoral Plurinacional, incrementar las subpartidas 25210 “Consultorías por Producto” en Bs15.080.- (QUINCE mil OCHENTA 00/100 BOLIVIANOS), y 25220 “Consultores Individuales de Línea” en Bs1.502.088.- (UN MILLÓN QUINIENTOS DOS mil OCHENTA Y OCHO 00/100 BOLIVIANOS), a través de un traspaso presupuestario intrainstitucional afectando la subpartida 26990 “Otros” en Bs1.517.168.- (UN MILLÓN QUINIENTOS diecisiete mil CIENTO SESENTA Y OCHO 00/100 BOLIVIANOS), destinados al proceso del Referendo Constitucional Aprobatorio.
