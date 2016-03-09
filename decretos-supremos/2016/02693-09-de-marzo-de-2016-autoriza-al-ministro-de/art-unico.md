@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministro de Planificación del Desarrollo, suscribir con el Banco Internacional de Reconstrucción y Fomento - BIRF del Banco Mundial, en nombre y representación del Estado Plurinacional de Bolivia, el Convenio de Préstamo 8552-BO por un monto de hasta $us165.950.000.- (CIENTO SESENTA Y CINCO MILLONES novecientos CINCUENTA mil 00/100 DÓLARES ESTADOUNIDENSES), para apoyar en la financiación del “Proyecto de Desarrollo de Capacidades en el Sector Vial”.
+II. Suscrito el Convenio de Préstamo 8552-BO deberá ser remitido a consideración y aprobación de la Asamblea Legislativa Plurinacional, en cumplimiento al numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado.
+III. Se autoriza al Ministerio de Economía y Finanzas Públicas la suscripción del respectivo Convenio Subsidiario con la Administradora Boliviana de Carreteras - ABC, en su condición de Organismo Ejecutor, para la transferencia de recursos externos y ejecución del Convenio de Préstamo 8552-BO, a solicitud del Ministerio de Planificación del Desarrollo, a través del Viceministerio de Inversión Pública y Financiamiento Externo.
