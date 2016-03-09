@@ -1,0 +1,6 @@
+# Artículo adicional 1
+Artículo adicional 1°.-
+I. El servidor público militar, es responsable de la custodia, conservación y uso de las armas de fuego, municiones, equipos especiales de protección individual, explosivos y otros artefactos y materiales relacionados de uso militar, sean estos de asignación institucional o dotación individual.
+II. En caso de pérdida, robo, caso fortuito o siniestro de los bienes detallados en el Parágrafo anterior, corresponderá la aplicación del sumario informativo que establezca si existe o no responsabilidad atribuible al servidor público militar.
+III. Si se demostrase que no existe responsabilidad alguna atribuible al servidor público militar, quedará exento de la reposición del valor del bien. Los Comandos Generales de Fuerza gestionarán ante las instancias correspondientes la reposición del bien.
+IV. Si se demostrase la existencia de responsabilidad atribuible al servidor público militar, éste deberá reponer el valor total del bien sin depreciación del costo de adquisición, de acuerdo a reglamentación interna aprobada por el Ministerio de Defensa, en la cuenta fiscal designada, sin perjuicio de la sanción disciplinaria. Asimismo, si corresponde, dicho servidor público militar será remitido a la jurisdicción militar u ordinaria.
