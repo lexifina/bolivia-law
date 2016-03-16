@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Orquesta Sinfónica Nacional, entidad descentralizada, bajo tuición del Ministerio de Culturas y Turismo, incrementar la subpartida 25220 “Consultores Individuales de Línea” en Bs149.040.- (CIENTO CUARENTA Y NUEVE mil CUARENTA 00/100 BOLIVIANOS) a través de un traspaso presupuestario intrainstitucional financiado con fuente 20 “Recursos Específicos” y organismo financiador 230 “Otros Recursos Específicos”, afectando la subpartida 26990 “Otros”, para los conciertos sinfónicos programados en la gestión 2016.
