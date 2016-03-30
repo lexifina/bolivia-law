@@ -1,0 +1,6 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministro de Planificación del Desarrollo, suscribir con el Banco Interamericano de Desarrollo - BID, en nombre y representación del Estado Plurinacional de Bolivia, un Contrato de Préstamo por un monto de hasta $us90.000.000,00 (NOVENTA MILLONES 00/100 DÓLARES ESTADOUNIDENSES), destinados a cumplir lo establecido en el Contrato de Préstamo relativo al Programa de Reformas de los Sectores de Agua, Saneamiento y de Recursos Hídricos en Bolivia, SegundaOperación (Programa deApoyo aReforma de Política).
+II. Suscrito el Contrato de Préstamo deberá ser remitido a consideración y aprobación de la Asamblea Legislativa Plurinacional, en cumplimiento al numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado.
+III. Se autoriza al Ministerio de Economía y Finanzas Públicas, la suscripción de la respectiva Resolución Multiministerial con el Ministerio de Planificación del Desarrollo y el Ministerio de Medio Ambiente y Agua, para establecer las responsabilidades de los tres (3) Ministerios, en el marco de lo señalado en el Contrato de Préstamo.
+IV. Los recursos del Contrato de Préstamo serán depositados a la Libreta de Recursos Ordinarios de la Cuenta Única del Tesoro - CUT, para apoyo presupuestario.
