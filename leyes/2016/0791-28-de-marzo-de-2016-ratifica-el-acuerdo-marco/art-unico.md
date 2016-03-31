@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 158, Parágrafo I numeral 14, de la Constitución Política del Estado, y los Artículos 33 y 37 de la Ley Nº 401 de 18 de septiembre de 2013, de Celebración de Tratados, se ratifica el “Acuerdo Marco entre el Estado Plurinacional de Bolivia y la República Argentina para la Prevención e Investigación del Delito de la Trata de Personas y la Asistencia y Protección de sus Víctimas”, suscrito el 15 de julio de 2015.
