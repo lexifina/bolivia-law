@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, se aprueba el Convenio de Financiación N° 2000000784 suscrito entre el Estado Plurinacional de Bolivia y el Fondo Internacional de Desarrollo Agrícola - FIDA, en fecha 23 de diciembre de 2015, por un monto de hasta DEG12.870.000.- (Doce Millones novecientos Setenta mil 00/100 Derechos Especiales de Giro), destinados a financiar el Programa de Fortalecimiento Integral del Complejo Camélidos en el Altiplano (PRO-CAMÉLIDOS).
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación, asumir el repago de las obligaciones que sean contraídas en la ejecución del mencionado Convenio de Finanaciación N° 2000000784, aprobado por la presente Ley.
