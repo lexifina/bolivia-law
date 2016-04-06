@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Instituto Nacional de Estadística - INE, incrementar la subpartida 25210 “Consultorías por Producto” por Bs1.259.960.- (UN MILLÓN DOSCIENTOS CINCUENTA Y NUEVE mil novecientos SESENTA 00/100 BOLIVIANOS), a través de un traspaso presupuestario intrainstitucional, financiado con Fuente41 “Transferencias T. G. N.” y Organismo Financiador 111 “Tesoro General de la Nación”, afectando la subpartida 26990 “Otros” en el mismo monto, para el cierre de actividades del Registro Único de Beneficiarios.
