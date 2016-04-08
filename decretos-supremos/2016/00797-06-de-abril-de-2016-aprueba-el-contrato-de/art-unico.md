@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, se aprueba el Contrato de Préstamo N° 3540/BL-BO, suscrito entre el Estado Plurinacional de Bolivia y el Banco Interamericano de Desarrollo - BID, en fecha 9 de marzo de 2016, por un monto de hasta US$178.570.000.- (Ciento Setenta y Ocho Millones Quinientos Setenta mil 00/100 Dólares Estadounidenses), para contribuir a la financiación y ejecución del “Programa de Infraestructura Vial de Apoyo al Desarrollo y Gestión de la Red Vial Fundamental II”.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación, asumir el repago de las obligaciones que sean contraídas en la ejecución del mencionado Contrato de Préstamo N° 3540/BL-BO, aprobado por la presente Ley.
