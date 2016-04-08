@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 158, Parágrafo I numeral 14, de la Constitución Política del Estado, y el Artículo 37 de la Ley Nº 401 de 18 de septiembre de 2013, de Celebración de Tratados, se ratifican las “Notas Reversales referidas al Ajuste del Ámbito Territorial de Aplicación del Acuerdo entre la República Argentina y la República de Bolivia (ahora Estado Plurinacional), sobre la Construcción del Puente en el Paso Fronterizo Salvador Mazza - Yacuiba”, suscritas en fechas 22 de septiembre y 29 de octubre de 2015.
