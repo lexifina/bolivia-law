@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el numeral 14 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, y el Artículo 37 de la Ley Nº 401 de 18 de septiembre de 2013, de Celebración de Tratados, se ratifica el “Acuerdo Modificatorio del Acuerdo para la Concesión de un Plazo de Noventa (90) días a los Turistas Nacionales de los Estados Partes del MERCOSUR y Estados Asociados”, suscrito en fecha 16 de diciembre de 2014, en la ciudad de Paraná, República Argentina.
