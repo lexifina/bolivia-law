@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. El Gobierno del Estado Plurinacional de Bolivia, en solidaridad con la hermana República del Ecuador, autoriza la donación de medicamentos, insumos y agua a favor de este país.
+II. Para dar cumplimiento a lo establecido en el Parágrafo I del presente Decreto Supremo: Se autoriza a los Ministerios de Defensa y de Salud, el uso de los recursos del Fondo para la Reducción de Riesgos y Atención de Desastres y/o Emergencias - FORADE, para la donación de medicamentos, insumos y agua, y apoyo con recursos humanos para la asistencia humanitaria en la República del Ecuador; Se autoriza al Ministerio de Economía y Finanzas Públicas, realizar las transferencias presupuestarias al Ministerio de Defensa para cubrir los costos de transporte de la ayuda humanitaria a la República del Ecuador, de acuerdo a la disponibilidad financiera del Tesoro General de la Nación - TGN, previa presentación de los descargos correspondientes.
