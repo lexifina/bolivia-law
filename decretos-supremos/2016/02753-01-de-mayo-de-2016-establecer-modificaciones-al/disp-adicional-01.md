@@ -1,0 +1,2 @@
+# Artículo adicional único
+Artículo adicional Único.- El Ministerio de Desarrollo Productivo y Economía Plural, establecerá plazos de entrega referenciales para productos específicos de acuerdo a las condiciones de producción de la industria nacional. Las entidades contratantes deberán considerar dichos plazos en sus procesos de contratación. En caso que el Ministerio de Desarrollo Productivo y Economía Plural no haya establecido plazos de entrega referenciales para un determinado bien, la entidad contratante establecerá los plazos correspondientes.
