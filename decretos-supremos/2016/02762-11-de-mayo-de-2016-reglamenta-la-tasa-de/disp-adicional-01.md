@@ -1,0 +1,6 @@
+# Artículo adicional único
+Artículo adicional Único.-
+I. Se modifica el párrafo segundo del Artículo 59 del Reglamento de Precios y Tarifas de la Ley de Electricidad, aprobado por Decreto Supremo Nº 26094, de 2 de marzo de 2001, modificado por el Parágrafo I del Artículo 2 del Decreto Supremo Nº 27003, de 17 de abril de 2003, con el siguiente texto:
+“Las facturas se emitirán mensualmente e incluirán toda la información que determine la Autoridad de Fiscalización y Control Social de Electricidad, necesaria para su verificación y cancelación. No se incluirá en las facturas ningún cobro que no tenga relación directa con el suministro, excepto la tasa por alumbrado público, la tasa de aseo y recojo de la basura y, el cobro de los Certificados de Aportación que los cooperativistas asuman de manera expresa y voluntaria, además de la Tasa de Regulación para la Autoridad de Fiscalización y Control de Cooperativas - AFCOOP.”
+II. Se incorpora un párrafo final en el Artículo 32 del Reglamento de Servicio Público de Suministro de Electricidad, aprobado por Decreto Supremo Nº 26302, de 1 de septiembre de 2001, con el siguiente texto: Disposiciones transitorias
+“Se podrán incluir a la factura los importes por concepto de Tasa de Regulación, a favor de la Autoridad de Fiscalización y Control de Cooperativas - AFCOOP.”
