@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Culturas y Turismo incrementar la subpartida 25210 “Consultorías por Producto”, en Bs3.386.200.- (TRES MILLONES TRESCIENTOS OCHENTA Y SEIS mil DOSCIENTOS 00/100 BOLIVIANOS) a través de un traspaso presupuestario interinstitucional financiado con fuente 10 “Tesoro General de la Nación” y organismo financiador 111 “Tesoro General de la Nación”, para el desarrollo de la estrategia de posicionamiento y comercialización del Destino Bolivia en mercados internacionales.
