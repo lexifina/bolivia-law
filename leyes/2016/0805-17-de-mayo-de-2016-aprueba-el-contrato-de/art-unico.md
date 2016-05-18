@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, se aprueba el Contrato de Préstamo N° 3667/BL-BO suscrito entre el Estado Plurinacional de Bolivia y el Banco Interamericano de Desarrollo - BID, en fecha 7 de abril de 2016, por un monto de hasta $us90.000.000,00.- (Noventa Millones 00/100 Dólares Estadounidenses), destinados a cumplir lo establecido en el Contrato de Préstamo relativo al Programa de Reformas de los Sectores de Agua, Saneamiento y de Recursos Hídricos en Bolivia, Segunda Operación (Programa de Apoyo a Reforma de Política).
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación - TGN, asumir el repago de las obligaciones que sean contraídas en la ejecución del mencionado Contrato de Préstamo N° 3667/BL-BO, aprobado por la presente Ley.
