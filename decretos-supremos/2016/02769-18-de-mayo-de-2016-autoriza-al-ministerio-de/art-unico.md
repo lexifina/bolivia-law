@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministerio de Relaciones Exteriores, realizar los trámites necesarios para el perfeccionamiento del derecho propietario ante las oficinas de Derechos Reales como primer registro a nombre de esta Cartera de Estado, con la creación de una nueva partida del bien inmueble ubicado en la calle Junín esquina calle Ingavi Nº 1099 de la ciudad de La Paz, con Código Catastral 002-0002-0003, con una superficie de terreno de 1.634,23 m2, colindante al Nor-Este con la Unidad Táctica de Operaciones Policiales - UTOP, al Nor-Oeste con vecino, al Sud-Este con la Calle Junín y al Sud-Oeste con la calle Ingavi.
+II. El presente Decreto Supremo se constituye en instrumento legal suficiente para la inscripción del Derecho Propietario del bien inmueble señalado en el Parágrafo precedente en Derechos Reales y demás registros ante otras Instancias.
