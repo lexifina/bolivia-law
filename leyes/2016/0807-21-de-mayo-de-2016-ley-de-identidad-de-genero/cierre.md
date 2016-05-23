@@ -1,0 +1,6 @@
+# Cierre
+Es dado en la Sala de Sesiones de la Asamblea Legislativa Plurinacional, a los veinte días del mes de mayo del año dos mil dieciséis .
+Fdo. José Alberto Gonzales Samaniego, Lilly Gabriela Montaño Viaña, Eliana Mercier Herrera, Noemí Natividad Díaz Taborga, Mario Mita Daza, Ana Vidal Velasco.
+Por tanto, la promulgo para que se tenga y cumpla como Ley del Estado Plurinacional de Bolivia.
+Palacio de Gobierno de la ciudad de La Paz, a los veintiún días del mes de mayo del año dos mil dieciséis .
+Fdo. ÁLVARO GARCÍA LINERA, Juan Ramón Quintana Taborga, Carlos Gustavo Romero Bonifaz, Rene Gonzalo Orellana Halkyer MINISTRO DE PLANIFICACIÓN DEL DESARROLLO E INTERINO DE RELACIONES EXTERIORES, Luis Alberto Arce Catacora, Luis Alberto Sanchez Fernandez, Ana Veronica Ramos Morales MINISTRA DE DESARROLLO PRODUCTIVO Y ECONOMÍA PLURAL E INTERINA DE DESARROLLO RURAL Y TIERRAS, Milton Claros Hinojosa, Félix Cesar Navarro Miranda, Virginia Velasco Condori, José Gonzalo Trigoso Agudo MINISTRO DE TRABAJO, EMPLEO Y PREVISIÓN SOCIAL E INTERINO DE SALUD, María Alexandra Moreira Lopez, Hugo José Siles Nuñez del Prado MINISTRO DE AUTONOMÍAS E INTERINO DE DEFENSA, Lenny Tatiana Valdivia Bautista, Marko Marcelo Machicao Bankovic MINISTRO DE CULTURAS Y TURISMO E INTERINO DE EDUCACIÓN, Marianela Paco Duran, Tito Rolando Montaño Rivera.
