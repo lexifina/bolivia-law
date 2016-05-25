@@ -1,0 +1,4 @@
+# Artículo transitorio 4
+Artículo transitorio 4°.-
+I. Los concesionarios actuales de las Zonas Francas Industriales, en un plazo máximo de ciento veinte (120) días calendario, computables a partir de la publicación del presente Decreto Supremo, podrán solicitar la prórroga de su concesión, cumpliendo los requisitos y procedimientos establecidos en el Parágrafo II del Artículo 16 del Reglamento aprobado por el presente Decreto Supremo. Durante este plazo, las concesiones de Zonas Francas Industriales existentes continuarán operando de acuerdo a las normas establecidas en el Reglamento aprobado por el presente Decreto Supremo.
+II. La falta de presentación de la solicitud de prórroga en el plazo previsto en el Parágrafo anterior, dará lugar a la revocatoria automática de la concesión y al cierre definitivo de la Zona Franca Industrial, conforme al procedimiento establecido en el Reglamento aprobado por el presente Decreto Supremo.
