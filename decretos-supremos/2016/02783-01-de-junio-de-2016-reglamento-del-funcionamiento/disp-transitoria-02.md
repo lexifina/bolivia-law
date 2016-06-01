@@ -1,0 +1,2 @@
+# Artículo transitorio 2
+Artículo transitorio 2°.- Las entidades ejecutoras de programas sociales implementarán progresivamente el llenado de la Ficha Única de Caracterización Socioeconómica, siendo el 2 de enero de 2017 el plazo máximo para su implementación, generando condiciones para la transferencia de la información a la base de datos del PREGIPS a través de sistemas y/o servicios web en línea.

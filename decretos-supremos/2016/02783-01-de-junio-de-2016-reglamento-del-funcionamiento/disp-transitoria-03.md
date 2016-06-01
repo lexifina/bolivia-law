@@ -1,0 +1,2 @@
+# Artículo transitorio 3
+Artículo transitorio 3°.- Las entidades ejecutoras cuya información forma parte de la Plataforma PREGIPS designarán a un funcionario de grado jerárquico mediante Resolución expresa, para coordinar el levantamiento, traspaso y mantenimiento de la información en la Plataforma PREGIPS, así como cualquier información relevante sobre el programa social que ejecutan, en un plazo no mayor a los treinta (30) días a partir de la firma de los convenios.

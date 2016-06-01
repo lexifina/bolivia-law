@@ -1,0 +1,2 @@
+# Artículo transitorio 1
+Artículo transitorio 1°.- La firma de convenios entre las entidades ejecutoras de programas sociales y el Ministerio de Planificación del Desarrollo en el marco de la aplicación del presente Decreto Supremo, así como la compatibilidad y articulación de los registros de los programas sociales con la Ficha Única de Caracterización Socioeconómica será realizada en un plazo no mayor a los noventa (90) días a partir de la publicación del presente Decreto Supremo.
