@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Desarrollo Rural y Tierras, la compra de dos (2) camionetas 4x4, doble cabina, tipo estándar, para uso operativo en actividades de traslado de recursos humanos y materiales para la verificación del cumplimiento del compromiso de producción de alimentos y restitución de bosques del Programa de Producción de Alimentos y Restitución de Bosques, con alcance en todo el territorio del Estado Plurinacional de Bolivia.
