@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Salud, incrementar la subpartida 25210 “Consultorías por Producto” en Bs603.090.- (SEISCIENTOS TRES mil NOVENTA 00/100 BOLIVIANOS), a través de un traspaso presupuestario interinstitucional, financiado con fuente y organismo 10-111 “Tesoro General de la Nación”, para el Programa Técnico Operativo en Infraestructura y Equipamiento Médico - PTOIEM.
