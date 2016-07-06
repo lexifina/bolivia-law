@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Comunicación, incrementar la subpartida 25220 “Consultores Individuales de Línea” en Bs713.124.- (SETECIENTOS TRECE mil CIENTO vienticuatro 00/100 BOLIVIANOS), a través de un traspaso presupuestario interinstitucional, financiado con fuente y organismo 10-111 “Tesoro General de la Nación”, destinados a la contratación de veintiún (21) consultores de línea para el cumplimiento de los objetivos institucionales.
