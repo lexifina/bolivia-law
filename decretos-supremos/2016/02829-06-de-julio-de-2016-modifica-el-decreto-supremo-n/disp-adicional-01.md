@@ -1,0 +1,2 @@
+# Artículo adicional único
+Artículo adicional Único.- A partir de la publicación del presente Decreto Supremo, los aportes de los afiliados a MUSERPOL destinados al seguro de vida establecido por el Decreto Supremo Nº 1446, realizados desde mayo 2013 a la fecha de vigencia de la presente norma, son acreditados a los beneficios de cuota mortuoria y auxilio mortuorio establecido en la presente disposición normativa.
