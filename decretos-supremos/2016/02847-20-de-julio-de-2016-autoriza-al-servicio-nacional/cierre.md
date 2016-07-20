@@ -1,0 +1,4 @@
+# Cierre
+La señora Ministra de Estado en el Despacho de Medio Ambiente y Agua queda encargada de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en la ciudad de La Paz, a los veinte días del mes de julio del año dos mil dieciséis .
+Fdo. EVO MORALES AYMA, Juan Ramón Quintana Taborga, Carlos Gustavo Romero Bonifaz MINISTRO DE GOBIERNO E INTERINO DE RELACIONES EXTERIORES, Reymi Luis Ferreira Justiniano, Rene Gonzalo Orellana Halkyer, Luis Alberto Arce Catacora, Luis Alberto Sanchez Fernandez, Ana Veronica Ramos Morales, Milton Claros Hinojosa, Félix Cesar Navarro Miranda, Virginia Velasco Condori, José Gonzalo Trigoso Agudo, Ariana Campero Nava, María Alexandra Moreira Lopez, Cesar Hugo Cocarico Yana, Hugo José Siles Nuñez del Prado, Lenny Tatiana Valdivia Bautista, Marko Marcelo Machicao Bankovic MINISTRO DE CULTURAS Y TURISMO E INTERINO DE EDUCACIÓN, Marianela Paco Duran, Tito Rolando Montaño Rivera.
