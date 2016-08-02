@@ -1,0 +1,2 @@
+# Artículo transitorio 2
+Artículo transitorio 2°.- En un plazo no mayor a diez (10) días hábiles computables a partir de la vigencia del presente Decreto Supremo, el Ministerio de Desarrollo Productivo y Economía Plural aprobará el reglamento operativo para la compra e importación de maíz, harina de trigo, semilla certificada de arroz y agroquímicos para su comercialización en el mercado interno, mismo que será elaborado por INSUMOS BOLIVIA.

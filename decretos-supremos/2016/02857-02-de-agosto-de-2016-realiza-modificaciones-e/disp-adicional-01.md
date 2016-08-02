@@ -1,0 +1,2 @@
+# Artículo adicional único
+Artículo adicional Único.- De manera excepcional las importaciones de maíz, harina de trigo, semilla certificada de arroz y agroquímicos realizadas por INSUMOS BOLIVIA en el marco de la presente norma, no estarán sujetas a la aplicación del procedimiento de nacionalización de mercancías en frontera sobre medios y unidades de transporte, establecido en el Decreto Supremo Nº 2295, de 18 de marzo de 2015.
