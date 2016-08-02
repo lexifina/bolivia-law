@@ -1,0 +1,2 @@
+# Artículo transitorio 1
+Artículo transitorio 1°.- A partir de la publicación del presente Decreto Supremo en un plazo de hasta treinta (30) días hábiles, el Ministerio de Desarrollo Rural y Tierras elaborará la reglamentación correspondiente para el funcionamiento y puesta en marcha del Programa de Fortalecimiento Integral del Complejo Camélidos en el Altiplano (PRO-CAMÉLIDOS), y aprobada la misma, mediante Resolución Ministerial.
