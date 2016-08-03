@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- El presente Decreto Supremo tiene por objeto modificar el Artículo 3 del Decreto Supremo Nº 27150, de 3 de septiembre de 2003, con el siguiente texto:
+“ARTÍCULO 3.- (MODIFICACIONES). La Lista de Exoneración y Extensión de Visas podrá ser modificada por el Ministerio de Relaciones Exteriores, en virtud a la suscripción de instrumentos internacionales de carácter bilateral y/o multilateral en la materia, a través de Resolución Ministerial que será comunicada oportunamente a la Dirección General de Migración del Ministerio de Gobierno y las Oficinas Consulares para su aplicación.”
