@@ -1,0 +1,14 @@
+# Encabezado
+Decreto Supremo Nº 2880
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Parágrafo III del Artículo 77 de la Constitución Política del Estado, determina que el sistema educativo está compuesto por las instituciones educativas fiscales, instituciones educativas privadas y de convenio.
+- Que el Artículo 8 de la Ley Nº 070, de 20 de diciembre de 2010, de la Educación “Avelino Siñani - Elizardo Pérez”, señala que el Sistema Educativo Plurinacional comprende: el Subsistema de Educación Regular; Subsistema de Educación Alternativa y Especial, y Subsistema de Educación Superior de Formación Profesional.
+- Que el Artículo 23 del Decreto Supremo Nº 23968, de 24 de febrero de 1995, establece que la educación es un servicio público en el cual la continuidad y regularidad de las actividades educativas es esencial para el logro de sus objetivos con calidad y equidad. Los paros, huelgas e inasistencias no justificadas, según el reglamento en el Servicio de Educación Pública, no serán remunerados ni serán objeto de compensación de ninguna naturaleza.
+- Que el Artículo 24 del Decreto Supremo Nº 23968, dispone que los fondos resultantes de los descuentos dispuestos por paros, huelgas e inasistencias injustificadas, serán destinados a las Unidades Escolares donde se hubieran producido dichas interrupciones del trabajo educativo. Las Juntas Escolares de dichas unidades quedan encargadas de la administración de esos recursos con el apoyo técnico del Director de la Unidad. Estos recursos serán desembolsados al mes siguiente de haberse recuperado.
+- Que el Parágrafo I del Artículo Único del Decreto Supremo Nº 1089, de 30 de noviembre de 2011, autoriza al Ministerio de Educación administrar los saldos de los recursos provenientes de los descuentos por paros, huelgas e inasistencias injustificadas del personal docente y administrativo, acumulados hasta la gestión 2009, en beneficio de las instituciones educativas fiscales a nivel nacional.
+- Que el Ministerio de Educación tiene en custodia recursos económicos, provenientes por descuentos efectuados al personal docente y administrativo del Servicio de Educación Pública, por concepto de paros, huelgas e inasistencias injustificadas, desde la gestión 2010 hasta la gestión 2015, mismos que no fueron ejecutados por no contar con la segregación correspondiente de las instituciones educativas del Servicio de Educación Pública del Estado Plurinacional de Bolivia.
+- Que por la naturaleza y origen de estos recursos, y al no formar parte del presupuesto institucional, es necesario definir su uso y destino, conforme a las políticas del Ministerio de Educación, en beneficio de las instituciones educativas del Servicio de Educación Pública del Estado Plurinacional de Bolivia.
+EN CONSEJO DE MINISTROS,
+DECRETA:
