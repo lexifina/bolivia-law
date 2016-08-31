@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- Se incorpora el Parágrafo VI en el Artículo 4 del Decreto Supremo Nº 29701, de 10 de septiembre de 2008, modificado por el Decreto Supremo Nº 0801, de 23 de febrero de 2011, con el siguiente texto:
+“VI. Los beneficiarios de los créditos otorgados en el marco del Decreto Supremo Nº 29701 , de 10 de septiembre de 2008, modificado por el Decreto Supremo Nº 0801 , de 23 de febrero de 2011, ubicados en los Municipios o Departamentos que hayan sido declarados en desastres y/o emergencias conforme la Ley Nº 602 , de 14 de noviembre de 2014, de Gestión de Riesgos y Decreto Supremo Nº 2342 , de 29 de abril de 2015, podrán acogerse a la reprogramación de sus créditos por un plazo de hasta tres (3) años adicionales, cuando corresponda.”
