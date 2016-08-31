@@ -1,0 +1,13 @@
+# Encabezado
+Decreto Supremo Nº 2885
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Artículo 232 de la Constitución Política del Estado, determina que la Administración Pública se rige entre otros, por el Principio de Responsabilidad; y el numeral 2 del Artículo 235 del Texto Constitucional, establece entre las obligaciones de las y los servidores públicos el cumplir con sus responsabilidades, de acuerdo con los principios de la función pública.
+- Que los Artículos 28 y 29 de la Ley Nº 1178, de 20 de julio de 1990, de Administración y Control Gubernamentales, disponen que todo servidor público responderá de los resultados emergentes del desempeño de las funciones, deberes y atribuciones asignados a su cargo; y que la responsabilidad es administrativa cuando la acción u omisión contraviene el ordenamiento jurídico-administrativo y las normas que regulan la conducta funcionaria del servidor público.
+- Que la Ley Nº 465, de 19 de diciembre de 2013, que establece la naturaleza del Servicio de Relaciones Exteriores del Estado Plurinacional de Bolivia y abroga la Ley Nº 1444, de 15 de febrero de 1993, en el Artículo 48 señala que toda servidora o servidor público, ex servidor o ex servidora pública del Ministerio de Relaciones Exteriores, asume plena responsabilidad por sus acciones u omisiones, debiendo conforme a decisión legal aplicable, rendir cuenta ante la autoridad o instancia correspondiente, por la forma de su desempeño y los resultados obtenidos del mismo.
+- Que el Parágrafo II del Artículo 12 del Reglamento de la Responsabilidad por la Función Pública, aprobado por Decreto Supremo Nº 23318-A, de 3 de noviembre de 1992, modificado por el Artículo 1 del Decreto Supremo Nº 26237, de 29 de junio de 2001, establece que la autoridad legal competente y el procedimiento para la determinación de responsabilidad administrativa en el Servicio Exterior, se regirá por su legislación especial aplicable.
+- Que el Decreto Supremo Nº 0303, de 16 de septiembre de 2009, aprueba el Reglamento de la Junta de Procesos Administrativos del Ministerio de Relaciones Exteriores, en conformidad con lo dispuesto en el Artículo 13 de la Ley Nº 1444, que regulaba el procedimiento para la determinación de la Responsabilidad Administrativa, prevista en el Artículo 29 de la Ley Nº 1178.
+- Que es necesario elaborar y aprobar un nuevo Reglamento de la Junta de Procesos Administrativos del Ministerio de Relaciones Exteriores en el marco de la Ley Nº 465, que permita determinar la Responsabilidad Administrativa.
+EN CONSEJO DE MINISTROS,
+DECRETA:
