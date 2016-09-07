@@ -1,0 +1,11 @@
+# Estructura
+Capítulo I: Disposiciones generales  [Artículo 1]
+Capítulo II: Acciones en materia de sanidad agropecuaria e inociudad alimentaria y la autoridad nacional competente  [Artículo 8]
+Capítulo III: Sanidad agropecuaria e inociudad alimentaria  [Artículo 11]
+Capítulo IV: Institucionalidad  [Artículo 13]
+Capítulo V: Comité plurinacional de sanidad agropecuaria e inociudad alimentaria  [Artículo 18]
+Capítulo VI: Tasas por servicios prestados por el servicio nacional de sanidad agropecuaria e inociudad alimentaria  [Artículo 20]
+Disposiciones adicionales  [Artículo único]
+Anexo: Ley N° 830  [fin]
+I. Tasas fijas de prestación de servicios  [fin]
+II. TASAS VARIABLES DE PRESTACIÓN DE SERVICIOS.  [fin]
