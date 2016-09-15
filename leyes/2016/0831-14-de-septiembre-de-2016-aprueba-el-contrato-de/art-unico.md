@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba el Contrato de Asociación DGAJ-CTTO. MIN-039/2016, de fecha 24 de mayo de 2016, en los términos de su redacción contenida en treinta y cinco cláusulas, suscrito entre la Corporación Minera de Bolivia - COMIBOL, y la Empresa Minera Ambiental Bactech S. A.- EMABSA, destinados a desarrollar e implementar una operación tecnológica para el tratamiento y remediación ambiental de las Colas Antiguas del distrito minero de Telamayu, para beneficio y comercialización de concentrados de minerales.
