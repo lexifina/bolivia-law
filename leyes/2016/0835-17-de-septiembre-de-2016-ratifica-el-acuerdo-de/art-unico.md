@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el numeral 14 del Parágrafo I del Artículo 158 de la Constitución Política del Estado; Artículos 33 y 37 de la Ley Nº 401 de 18 de septiembre de 2013, de Celebración de Tratados, se ratifica el “Acuerdo de París” que fue adoptado el 12 de diciembre de 2015, durante la Vigésima Primera Conferencia de las Partes (COP 21) de la “Convención de Naciones Unidas sobre Cambio Climático”; a su vez fue suscrito por el Presidente del Estado Plurinacional de Bolivia, el 22 de abril de 2016.
