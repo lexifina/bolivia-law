@@ -1,0 +1,2 @@
+# Artículo final 1
+Artículo final 1°.- Se reconocen como válidas las licencias y autorizaciones previas de importación, apertura de empresas, cambios de razón social, certificaciones de buenas prácticas de manufactura o almacenamiento en el ámbito de regulación y fiscalización de medicamentos y tecnologías en salud emitidas a través de Resoluciones Ministeriales con anterioridad a la implementación de la AGEMED.
