@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Órgano Electoral Plurinacional, incrementar las subpartidas de gasto 25210 “Consultorías por Producto” en Bs160.000.- (CIENTO SESENTA mil 00/100 BOLIVIANOS) y 25220 “Consultores Individuales de Línea” en Bs904.698.- (NOVECIENTOS CUATRO mil SEISCIENTOS NOVENTA Y OCHO 00/100 BOLIVIANOS), a través de un traspaso presupuestario intrainstitucional afectando la partida 25500 “Publicidad”, destinado al apoyo de la organización y ejecución de las actividades del Órgano Electoral Plurinacional.
