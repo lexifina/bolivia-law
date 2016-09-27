@@ -1,0 +1,2 @@
+# Artículo transitorio único
+Artículo transitorio Único.- En un plazo de treinta (30) días hábiles a partir de la publicación del presente Decreto Supremo, el Ministerio de Medio Ambiente y Agua deberá elaborar y aprobar mediante Resolución Ministerial, los reglamentos que correspondan para la organización y funcionamiento de la Estrategia Nacional de Implementación del PNFR, estableciendo además la estructura y atribuciones de las instancias de ejecución, coordinación e implementación de la Estrategia Nacional de Implementación del PNFR.
