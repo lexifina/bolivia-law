@@ -1,0 +1,2 @@
+# Artículo transitorio 2
+Artículo transitorio 2°.- La Autoridad de Fiscalización y Control Social de Bosques y Tierra - ABT, en coordinación con el Ministerio de Medio Ambiente y Agua, en el plazo de sesenta (60) días hábiles a partir de la publicación de presente Decreto Supremo, podrá adecuar su estructura organizativa y procesos normativos y técnicos conforme a lo dispuesto en el presente Decreto Supremo.

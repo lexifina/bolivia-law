@@ -1,0 +1,10 @@
+# Estructura
+Capítulo I: Disposiciones generales  [Artículo 1]
+Capítulo II: Monitoreo y control de la deforestaciÓn  [Artículo 6]
+Capítulo III: Monitoreo, prevenciÓn, control y combate de incendios forestales  [Artículo 10]
+Capítulo IV: Manejo integral del fuego  [Artículo 15]
+Capítulo V: Recuperación de bosques en Áreas degradadas  [Artículo 19]
+Capítulo VI: Régimen sancionatorio  [Artículo 21]
+Capítulo VII: Acciones de seguimiento, promociÓn y fomento  [Artículo 23]
+Capítulo VIII: Financiamiento  [Artículo 25]
+Disposiciones abrogatorias y derogatorias  [fin]
