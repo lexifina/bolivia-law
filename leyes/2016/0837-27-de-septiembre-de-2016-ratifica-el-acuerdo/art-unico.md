@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 158, Parágrafo I numeral 14, de la Constitución Política del Estado, y el Artículo 37 de la Ley Nº 401 de 18 de septiembre de 2013, de Celebración de Tratados, se ratifica el “Acuerdo entre el Gobierno del Estado Plurinacional de Bolivia y el Gobierno de la República Francesa relativo al Establecimiento de las Actividades de la Agencia Francesa de Desarrollo en el Estado Plurinacional de Bolivia”, suscrito en fecha 9 de noviembre de 2015, en la ciudad de París, República Francesa.
