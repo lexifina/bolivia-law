@@ -1,0 +1,2 @@
+# Artículo transitorio único
+Artículo transitorio Único.- El Viceministerio de la Micro y Pequeña Empresa del Ministerio de Desarrollo Productivo y Economía Plural en coordinación con PRO-BOLIVIA, elaborarán la reglamentación correspondiente para el funcionamiento y puesta en marcha del “Programa Centros de Servicios Productivos de Madera”, que será aprobada mediante Resolución Ministerial, en un plazo de hasta treinta (30) días hábiles, computables a partir de la publicación del presente Decreto Supremo.
