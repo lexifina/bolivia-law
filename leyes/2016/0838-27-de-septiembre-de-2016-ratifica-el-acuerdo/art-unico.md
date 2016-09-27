@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 158, Parágrafo I numeral 14, de la Constitución Política del Estado, y los Artículos 33 y 37 de la Ley Nº 401 de 18 de septiembre de 2013, de Celebración de Tratados, se ratifica el “Acuerdo entre el Gobierno de la República Francesa y el Gobierno del Estado Plurinacional de Bolivia relativo al Empleo Remunerado de Miembros de las Familias del Personal de las Misiones Oficiales de un Estado en el otro”, suscrito en fecha 9 de noviembre de 2015, en la ciudad de París, República Francesa.
