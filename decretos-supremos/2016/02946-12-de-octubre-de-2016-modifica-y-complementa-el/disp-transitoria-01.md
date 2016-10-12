@@ -1,0 +1,2 @@
+# Artículo transitorio único
+Artículo transitorio Único.- En tanto se aprueben los lineamientos generales para la migración de las empresas públicas establecidos en la Ley Nº 466, de 26 de diciembre de 2013, de la Empresa Pública, el SEDEM podrá elaborar los estatutos y tramitar el Proyecto de Decreto Supremo de las Empresas Públicas Productivas bajo su dependencia, para su ingreso al régimen transitorio de la empresa pública, establecido en el Decreto Supremo Nº 1978, de 16 de abril de 2014.
