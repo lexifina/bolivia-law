@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el Artículo 158, Parágrafo I numeral 14, de la Constitución Política del Estado, y los Artículos 33 y 37 de la Ley Nº 401 de 18 de septiembre de 2013, de Celebración de Tratados, se ratifica el “Acuerdo sobre la Creación e Implementación de un Sistema de Acreditación de Carreras Universitarias para el Reconocimiento Regional de la Calidad Académica de las respectivas titulaciones en el MERCOSUR y Estados Asociados”, suscrito en fecha 30 de junio de 2008, en la ciudad de San Miguel de Tucumán, República Argentina.
