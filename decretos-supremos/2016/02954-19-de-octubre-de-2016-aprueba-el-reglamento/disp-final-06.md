@@ -1,0 +1,2 @@
+# Artículo final 6
+Artículo final 6°.- A partir de la publicación del presente Decreto Supremo, en un plazo de hasta dos (2) años, el Órgano Ejecutivo del nivel central de Estado, a través de las entidades competentes, deberá elaborar o actualizar los instrumentos normativos para la gestión de residuos de las actividades del sector Hidrocarburos, Energía, Minería y Metalurgia, Industrial Manufacturero, Agroindustrial y de Establecimientos de Salud, así como los residuos radiactivos, mediante reglamentación sectorial en el marco de sus funciones y atribuciones.

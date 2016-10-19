@@ -1,0 +1,2 @@
+# Artículo final 5
+Artículo final 5°.- A partir de la publicación del presente Decreto Supremo, en un plazo de hasta dos (2) años, el Ministerio de Desarrollo Productivo y Economía Plural en coordinación con el Ministerio de Medio Ambiente y Agua y otras instancias competentes, desarrollarán la reglamentación para la adecuación progresiva y la normativa técnica en la producción de envases de plástico, para el uso de material reciclado y el registro de productores que empleen material reciclado.
