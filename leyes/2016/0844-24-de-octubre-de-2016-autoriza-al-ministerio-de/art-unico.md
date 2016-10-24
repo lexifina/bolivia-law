@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Con la finalidad de garantizar la realización de los XI Juegos Suramericanos - Cochabamba 2018, se autoriza al Ministerio de Obras Públicas, Servicios y Vivienda, a través de la Agencia Estatal de Vivienda, y al Ministerio de Deportes, la ejecución de obras de Viviendas Sociales y la Villa Deportiva, en los predios del Gobierno Autónomo Departamental de Cochabamba que el fueron transferidos por la Universidad Mayor de San Simón, ubicados en la zona denominada “La Tamborada”, Distrito N° 9 de la ciudad de Cochabamba, en cumplimiento de la Ley Nº 2868 de 1° de octubre de 2004.
+II. Para el cumplimiento del Parágrafo precedente, se destinan siete (7) hectáreas para la ejecución e implementación de la Villa Deportiva, y seis (6) hectáreas para la ejecución de viviendas sociales, de acuerdo con el Plano Georeferenciado que en Anexo forma parte de la presente Ley. Disposición final
