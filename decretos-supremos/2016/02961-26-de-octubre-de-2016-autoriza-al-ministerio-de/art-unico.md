@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Gobierno incrementar la subpartida 25230 “Auditorías Externas” en Bs948.600.- (NOVECIENTOS CUARENTA Y OCHO mil SEISCIENTOS 00/100 BOLIVIANOS), financiada con fuente y organismo 11-000 “TGN - Otros Ingresos”, a través de un traspaso presupuestario intrainstitucional afectando la partida 22500 “Seguros”, para realizar el revalúo técnico de activos fijos de esta Cartera de Estado. El señor Ministro de Estado en el Despacho de Gobierno, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
