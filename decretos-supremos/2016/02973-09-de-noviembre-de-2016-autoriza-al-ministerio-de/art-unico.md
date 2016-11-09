@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Economía y Finanzas Públicas, transferir recursos del Tesoro General de la Nación - TGN a favor del Fondo Nacional de Inversión Productiva y Social - FPS, por un monto de hasta Bs2.570.000.- (DOS MILLONES QUINIENTOS SETENTA mil 00/100 BOLIVIANOS), destinados a la implementación de la museografía y equipamiento del Bloque Quirquincho del Museo de la Revolución Democrática y Cultural, ubicado en la Localidad de Orinoca del Municipio de Santiago de Andamarca del Departamento de Oruro”.
