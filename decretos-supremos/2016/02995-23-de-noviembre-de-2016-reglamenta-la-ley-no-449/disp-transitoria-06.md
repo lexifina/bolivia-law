@@ -1,0 +1,2 @@
+# Artículo transitorio 6
+Artículo transitorio 6°.- Con la finalidad de contar con un estándar de registro, autorización y suspensión de las organizaciones de primera respuesta, salvamento y rescate de las Fuerzas Armadas, el Ministerio de Gobierno a través del Viceministerio de Seguridad Ciudadana y el Ministerio de Defensa a través del Viceministerio de Defensa Civil coordinarán e intercambiarán información de forma periódica.

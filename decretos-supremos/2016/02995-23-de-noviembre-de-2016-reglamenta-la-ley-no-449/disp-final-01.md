@@ -1,0 +1,2 @@
+# Artículo final 1
+Artículo final 1°.- La recaudación por la emisión de certificados de cumplimiento del SIPPCI estará destinada al fortalecimiento de la Dirección Nacional de Bomberos, Direcciones Departamentales de Bomberos y Unidades de Bomberos de la Policía Boliviana, la gestión y procedimiento de aplicación de importes económicos serán reglamentados por Resolución Administrativa y homologados por Resolución Ministerial.

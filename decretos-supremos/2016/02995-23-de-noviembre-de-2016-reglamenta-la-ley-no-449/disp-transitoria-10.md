@@ -1,0 +1,2 @@
+# Artículo transitorio 10
+Artículo transitorio 10°.- Los trámites que cuenten con la autorización emitida por el Viceministerio de Seguridad Ciudadana, que se encuentren pendientes de regularización ante la Administración Aduanera, podrán acogerse a la exención del pago total de tributos aduaneros, en un plazo improrrogable de sesenta (60) días hábiles administrativos a partir de la publicación del presente Decreto Supremo.

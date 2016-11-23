@@ -1,0 +1,2 @@
+# Artículo transitorio 12
+Artículo transitorio 12°.- El Ministerio de Gobierno, a través de la Dirección Nacional de Bomberos de la Policía Boliviana, en coordinación con el Ministerio de Hidrocarburos y Energía, emitirá en un plazo no mayor a sesenta (60) días hábiles computables a partir de la publicación del presente Decreto Supremo, la reglamentación específica para el Sistema de Prevención, Protección y Seguridad Humana Contra Incendios en todas las actividades del área de hidrocarburos, y la obtención del Certificado correspondiente.

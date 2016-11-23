@@ -1,0 +1,2 @@
+# Artículo transitorio 7
+Artículo transitorio 7°.- El Comando General de la Policía Boliviana a través de la Dirección Nacional de Bomberos elaborará el Reglamento del SIPPCI en el plazo de sesenta (60) días hábiles computables a partir de la publicación del presente Decreto Supremo, que será aprobado por Resolución Administrativa del Comando General de la Policía Boliviana, homologada por Resolución Ministerial del Ministerio de Gobierno.

@@ -1,0 +1,2 @@
+# Artículo transitorio 1
+Artículo transitorio 1°.- Las instituciones públicas y privadas, propietarios de inmuebles donde se desarrollen actividades económicas, industrias, almacenes y depósitos deben adecuar sus infraestructuras a la normativa establecida en el presente Decreto Supremo en el plazo de dos (2) años computables a partir de su publicación, quedando sujetos a sanción por autoridad competente.

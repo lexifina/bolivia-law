@@ -1,0 +1,12 @@
+# Estructura
+Capítulo I: Disposiciones generales  [Artículo 1]
+Capítulo II: Servicio de auxilio y rescate turístico  [Artículo 4]
+Capítulo III: Autorización y registro de organizaciones de bomberos y equipos voluntarios de primera respuesta a incidentes, emergencias y/o desastres  [Artículo 7]
+Capítulo IV: Registro de bomberos aeronáuticos, brigadas industriales de atención a incidentes, emergencias y/o desastres y brigadas forestales  [Artículo 14]
+Capítulo V: Sistema de Comando de Incidentes Boliviano  [Artículo 16]
+Capítulo VI: Sistema de Prevención y Proteccion Contra Incendios - SIPPCI  [Artículo 18]
+Capítulo VII: Medidas generales del sistema de prevención y protección contra incendios - SIPPCI  [Artículo 24]
+Capítulo VIII: Evacuación  [Artículo 28]
+Disposiciones abrogatorias y derogatorias  [Artículo final 1]
+Disposiciones finales  [Artículo final 1]
+Anexo: Mercancías importadas con exención del pago total de tributos aduaneros  [fin]

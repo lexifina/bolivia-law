@@ -1,0 +1,2 @@
+# Artículo transitorio 5
+Artículo transitorio 5°.- El Ministerio de Gobierno y Ministerio de Defensa estarán a cargo de aprobar mediante Resolución Biministerial el Sistema de Comando de Incidentes Boliviano, en el plazo de treinta (30) días hábiles computables a partir de la publicación del presente Decreto Supremo, en el marco de la Ley Nº 449, y la Ley Nº 602, de 14 de noviembre de 2014, de Gestión de Riesgo.
