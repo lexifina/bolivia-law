@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se declara Patrimonio Cultural Material Inmueble del Estado Plurinacional de Bolivia, a los “Campos de Batalla de Ingavi” y al “Fortín Pan de Azúcar” en cercanías de la Comunidad Ingavi, ubicados en el Municipio de Viacha, Provincia Ingavi del Departamento de La Paz, por su valor histórico, cívico, militar y en reconocimiento a la victoria y consolidación de la Independencia de Bolivia, hoy Estado Plurinacional de Bolivia.
