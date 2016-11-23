@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Fondo de Desarrollo Indígena incrementar la subpartida 25220 “Consultores Individuales de Línea” en Bs178.977.- (CIENTO SETENTA Y OCHO mil novecientos SETENTA Y siete 00/100 BOLIVIANOS), financiado con fuente 41 “Transferencias TGN” y organismo 119 “Tesoro General de la Nación - Impuesto Directo a los Hidrocarburos” a través de un traspaso presupuestario intrainstitucional afectando la partida 57100 “Incremento de Caja y Bancos”, destinado al cumplimiento de objetivos institucionales.
