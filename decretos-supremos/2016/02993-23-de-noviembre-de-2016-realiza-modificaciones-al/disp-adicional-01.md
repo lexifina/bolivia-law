@@ -1,0 +1,2 @@
+# Artículo adicional 1
+Artículo adicional 1°.- Conforme a lo establecido en la Disposición Final Primera de la Ley Nº 812, de 30 de junio de 2016, las deudas tributarias con el Servicio de Impuestos Nacionales y la Aduana Nacional, existentes con anterioridad a la vigencia de la citada Ley, que no sean regularizadas hasta el 31 de diciembre de 2016 o se encuentren excluidas por la Disposición Transitoria Primera, serán calculadas de acuerdo a lo previsto en el Artículo 47 de la Ley Nº 2492, modificado por la Ley Nº 812.
