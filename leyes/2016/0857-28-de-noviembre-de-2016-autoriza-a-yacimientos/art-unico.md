@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con lo establecido por el Parágrafo II del Artículo 362 de la Constitución Política del Estado, se autoriza a Yacimientos Petrolíferos Fiscales Bolivianos - YPFB, suscribir el Contrato de Servicios Petroleros para la Exploración y Explotación de Áreas Reservadas a favor de YPFB, correspondiente al Área AGUARAGÜE CENTRO, ubicada en el Departamento de Tarija, con la empresa YPFB CHACO S. A.
