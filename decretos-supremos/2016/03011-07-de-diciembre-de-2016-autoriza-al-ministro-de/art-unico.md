@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministro de Planificación del Desarrollo, suscribir con el Fondo Financiero para el Desarrollo de la Cuenca del Plata - FONPLATA, en nombre y representación del Estado Plurinacional de Bolivia, un Contrato de Préstamo BOL-27/2016 por un monto de hasta $us50.000.000.- (CINCUENTA MILLONES 00/100 DÓLARES ESTADOUNIDENSES), para el financiamiento del Proyecto “Doble Vía Montero - Cristal Mayu. Tramo: Puente SN 4 - Villa Tunari”.
+II. Suscrito el Contrato de Préstamo BOL-27/2016deberá ser remitido a consideración y aprobación de la Asamblea Legislativa Plurinacional, en cumplimiento al numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado.
+III. Se autoriza al Ministerio de Economía y Finanzas Públicas la suscripción del respectivo Convenio Subsidiario con la Administradora Boliviana de Carreteras - ABC, en su condición de Organismo Ejecutor, para la transferencia de recursos externos y ejecución del Contrato de Préstamo BOL-27/2016, a solicitud del Ministerio de Planificación del Desarrollo, a través del Viceministerio de Inversión Pública y Financiamiento Externo.
