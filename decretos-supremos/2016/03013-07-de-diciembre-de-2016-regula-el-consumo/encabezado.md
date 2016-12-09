@@ -1,0 +1,13 @@
+# Encabezado
+Decreto Supremo Nº 3013
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el numeral 6 del Artículo 9 de la Constitución Política del Estado, determina que son fines y funciones esenciales del Estado, entre otras, promover y garantizar el aprovechamiento responsable y planificado de los recursos naturales e impulsar su industrialización, a través del desarrollo y del fortalecimiento de la base productiva en sus diferentes dimensiones y niveles, así como la conservación del medio ambiente, para el bienestar de las generaciones actuales y futuras.
+- Que los Parágrafos I, III y V del Artículo 318 del Texto Constitucional, establecen que el Estado determinará una política productiva industrial y comercial que garantice una oferta de bienes y servicios suficientes para cubrir de forma adecuada las necesidades básicas internas y para fortalecer la capacidad exportadora; El Estado fortalecerá la infraestructura productiva, manufactura e industrial y los servicios básicos para el sector productivo; y el Estado promoverá y apoyará la exportación de bienes con valor agregado y los servicios.
+- Que el numeral 3 del Artículo 14 de la Ley Nº 300, de 15 de octubre de 2012, Marco de la Madre Tierra y Desarrollo Integral para Vivir Bien, dispone la promoción y fortalecimiento de conductas individuales y colectivas que valoren el consumo de los alimentos ecológicos nacionales, el uso racional de energía, la conservación del agua, la reducción del consumismo, el tratamiento de los residuos sólidos y el reciclaje.
+- Que el numeral 1 del Artículo 31 de la Ley Nº 300, promueve la transformación de los patrones de producción y hábitos de consumo en el país y la recuperación y reutilización de los materiales y energías contenidos en los residuos, bajo un enfoque de gestión cíclica de los mismos.
+- Que el inciso c) del Artículo 9 de la Ley Nº 755, de 28 de octubre de 2015, de Gestión Integral de Residuos, señala como política de Estado el aprovechamiento de residuos y fomento al desarrollo de mercados para la comercialización y consumo de productos reciclables.
+- Que el papel y cartón constituyen hasta un noventa por ciento (90%) de los residuos generados en las oficinas del sector público, las cuales se constituyen como los principales demandantes de papel por lo que es necesario adoptar una política responsable en el consumo y reciclaje en el sector público, a través de la producción de papel reciclado con precios accesibles y competitivos, evitando la deforestación de nuestros bosques, ahorrando energía, sustituyendo las importaciones y fortaleciendo la industria nacional.
+EN CONSEJO DE MINISTROS,
+DECRETA:
