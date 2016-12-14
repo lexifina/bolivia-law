@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Embajador de Bolivia en la República Popular de China, suscribir con el Banco de China de Exportaciones - Importaciones - EXIMBANK, en nombre y representación del Estado Plurinacional de Bolivia, el Convenio de Crédito Concesional por un monto de hasta ¥350.000.000.- (TRESCIENTOS CINCUENTA MILLONES 00/100 YUANES RENMINBI), destinado a financiar el Proyecto “Implementación del Sistema de Comando y Control Para Seguridad Ciudadana”.
+II. Suscrito el Convenio de Crédito Concesional, deberá ser remitido a consideración y aprobación de la Asamblea Legislativa Plurinacional, en cumplimiento al numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado.
+III. Se autoriza al Ministerio de Economía y Finanzas Públicas la suscripción del respectivo Convenio Subsidiario con el Ministerio de Gobierno, en su condición de Organismo Ejecutor, para la transferencia de recursos externos y ejecución del Convenio de Crédito Concesional, a solicitud del Ministerio de Planificación del Desarrollo, a través del Viceministerio de Inversión Pública y Financiamiento Externo.
