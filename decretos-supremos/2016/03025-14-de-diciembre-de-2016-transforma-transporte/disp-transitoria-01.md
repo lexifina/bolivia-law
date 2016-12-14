@@ -1,0 +1,4 @@
+# Artículo transitorio único
+Artículo transitorio Único.-
+I. A partir de la publicación del presente Decreto Supremo, la Empresa Pública TAM deberá adecuarse, en un plazo de cuarenta y cinco (45) días calendario, a la normativa técnica, regulatoria y demás disposiciones nacionales e internacionales de Aeronáutica Civil vigentes.
+II. Mientras dure la adecuación establecida en el Parágrafo precedente, la Empresa Pública TAM: Operará bajo las regulaciones aeronáuticas de la Fuerza Aérea Boliviana, desarrollando actividades aéreas en diferentes zonas del territorio nacional para el transporte de pasajeros, carga y correo; En lo administrativo, continuará como programa del Ministerio de Defensa. Disposiciones abrogatorias y derogatorias Se abrogan y derogan todas las disposiciones contrarias al presente Decreto Supremo.
