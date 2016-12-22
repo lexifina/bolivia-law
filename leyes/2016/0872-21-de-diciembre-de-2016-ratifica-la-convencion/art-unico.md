@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el numeral 14 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, y los Artículos 33 y 37 de la Ley Nº 401 de 18 de septiembre de 2013, de Celebración de Tratados, se ratifica la “Convención Interamericana sobre la Protección de los Derechos Humanos de las Personas Mayores”, adoptada el 15 de junio de 2015 en Washington D. C., Estados Unidos de América, y suscrita el 9 de junio de 2016, por el Representante Permanente del Estado Plurinacional de Bolivia ante la Organización de Estados Americanos (OEA).
