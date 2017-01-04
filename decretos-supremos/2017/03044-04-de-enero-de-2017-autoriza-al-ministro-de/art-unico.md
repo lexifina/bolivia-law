@@ -1,0 +1,6 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministro de Planificación del Desarrollo, suscribir con la Corporación Andina de Fomento - CAF, en nombre y representación del Estado Plurinacional de Bolivia, el Contrato de Préstamo por un monto de hasta $us30.000.000.- (TREINTA MILLONES 00/100 DÓLARES ESTADOUNIDENSES), para financiar parcialmente el “Programa Más Inversión para el Agua (MIAGUA) IV - Fase 2”.
+II. Suscrito el Contrato de Préstamo deberá ser remitido a consideración y aprobación de la Asamblea Legislativa Plurinacional, en cumplimiento al numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado.
+III. Se autoriza al Ministerio de Economía y Finanzas Públicas la suscripción de los respectivos Convenios Subsidiarios con el Ministerio de Medio Ambiente y Agua y el Fondo Nacional de Inversión Productiva y Social - FPS, para la transferencia de recursos externos y ejecución del Contrato de Préstamo, a solicitud del Ministerio de Planificación del Desarrollo, a través del Viceministerio de Inversión Pública y Financiamiento Externo.
+IV. El Ministerio de Medio Ambiente y Agua y el FPS deberán gestionar ante las entidades territoriales autónomas beneficiarias del Programa, el aporte local para el “Programa Más Inversión para el Agua (MIAGUA) IV - Fase 2”.
