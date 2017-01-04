@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Gobierno, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los cuatro días del mes de enero del año dos mil diecisiete.
+Fdo. EVO MORALES AYMA, Juan Ramón Quintana Taborga, Carlos Gustavo Romero Bonifaz, Rene Gonzalo Orellana Halkyer MINISTRO DE PLANIFICACIÓN DEL DESARROLLO E INTERINO DE RELACIONES EXTERIORES, Luis Alberto Arce Catacora, Luis Alberto Sanchez Fernandez, Ana Veronica Ramos Morales, Milton Claros Hinojosa, Félix Cesar Navarro Miranda, Virginia Velasco Condori, José Gonzalo Trigoso Agudo, Ariana Campero Nava, María Alexandra Moreira Lopez, Roberto Iván Aguilar Gómez, Cesar Hugo Cocarico Yana, Hugo José Siles Nuñez del Prado MINISTRO DE AUTONOMÍAS E INTERINO DE DEFENSA, Lenny Tatiana Valdivia Bautista, Marko Marcelo Machicao Bankovic, Marianela Paco Duran, Tito Rolando Montaño Rivera.
