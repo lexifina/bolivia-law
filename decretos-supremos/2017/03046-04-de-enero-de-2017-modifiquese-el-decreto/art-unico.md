@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Modifíquese el Decreto Presidencial Nº 2985, de 16 de noviembre de 2016, en cuanto a la fecha de interinato de la ciudadana Lenny Tatiana Valdivia Bautista, Ministra de Transparencia y Lucha Contra la Corrupción Institucional, como interina del Ministerio de Trabajo, Empleo y Previsión Social, objeto del Decreto Presidencial referido, del 17 al 24 de noviembre de 2016, quedando los demás términos firmes y subsistentes.
