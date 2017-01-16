@@ -1,0 +1,7 @@
+# Cierre
+Remítase al Órgano Ejecutivo para fines constitucionales.
+Es dado en la Sala de Sesiones de la Asamblea Legislativa Plurinacional, a los diez días del mes de enero del año dos mil diecisiete.
+Fdo. José Alberto Gonzales Samaniego, Lilly Gabriela Montaño Viaña, Eliana Mercier Herrera, Víctor Hugo Zamora Castedo, Ana Vidal Velasco, Jhovana M. Jordan Antonio.
+Por tanto, la promulgo para que se tenga y cumpla como Ley del Estado Plurinacional de Bolivia.
+Palacio de Gobierno de la ciudad de La Paz, a los trece días del mes de enero del año dos mil diecisiete.
+Fdo. EVO MORALES AYMA, Juan Ramón Quintana Taborga, Ariana Campero Nava, Hugo José Siles Nuñez del Prado.
