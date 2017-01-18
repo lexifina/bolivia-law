@@ -1,0 +1,12 @@
+# Encabezado
+Decreto Supremo Nº 3053
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Parágrafo I del Artículo 351 de Constitución Política del Estado, determina que el Estado, asumirá el control y la dirección sobre la exploración, explotación, industrialización, transporte y comercialización de los recursos naturales estratégicos a través de entidades públicas, cooperativas o comunitarias, las que podrán a su vez contratar a empresas privadas y constituir empresas mixtas.
+- Que el Artículo 356 del Texto Constitucional dispone que las actividades de exploración, explotación, refinación, industrialización, transporte y comercialización de los recursos naturales no renovables tendrán el carácter de necesidad estatal y utilidad pública.
+- Que el Artículo 85 de la Ley Nº 535, de 28 de mayo de 2014, de Minería y Metalurgia establece que el Servicio Nacional de Registro y Control de la Comercialización de Minerales y Metales - SENARECOM, es la entidad pública descentralizada, bajo tuición del Ministerio de Minería y Metalurgia, encargada del registro y control de la comercialización de minerales y metales en el mercado interno y operaciones de comercio exterior, de acuerdo a la presente Ley y los Decretos Supremos N°29577, de 21 de mayo de 2008, y N°29165, de 13 de junio de 2007, modificado por el Decreto Supremo Nº 29581, de 27 de mayo de 2008.
+- Que el Parágrafo I del Artículo 4 del Decreto Supremo Nº 3034, de 28 de diciembre de 2016, señala que en el marco de sus competencias, se autoriza al Ministerio de Economía y Finanzas Públicas y al Viceministerio de Inversión Pública y Financiamiento Externo dependiente del Ministerio de Planificación del Desarrollo, la inscripción o incremento de las partidas de gasto 25200 “Estudios, Investigaciones, Auditorías Externas y Revalorizaciones”, 25800 “Estudios e Investigaciones para Proyectos de Inversión No Capitalizables” y 46000 “Estudios y Proyectos para Inversión”, con recursos de financiamiento externo de crédito, donación y/o contraparte nacional establecidos en los convenios específicos, no amerita Decreto Supremo. Para las demás fuentes de financiamiento el incremento de estas partidas deberá aprobarse mediante Decreto Supremo.
+- Que es necesario fortalecer los mecanismos de control de la comercialización de minerales y metales, como prioridad del Estado Plurinacional de Bolivia, por lo que se requiere la emisión del presente Decreto Supremo.
+EN CONSEJO DE MINISTROS,
+DECRETA:
