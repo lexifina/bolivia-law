@@ -1,0 +1,9 @@
+# Artículo transitorio 1
+Artículo transitorio 1°.-
+I. La creación del nuevo Ministerio, los ajustes y readecuaciones establecidos en el presente Decreto Supremo no implicarán costos adicionales al Tesoro General de la Nación, debiendo ajustarse a los recursos económicos fijados en el Presupuesto General del Estado 2017.
+II. El presupuesto, ítems del personal que corresponda, activos, pasivos y patrimonio de los Ministerios o Viceministerios suprimidos, deberán formar parte de las transferencias en las nuevas estructuras ministeriales.
+III. Los servidores públicos responsables entregarán la documentación y toda la información que el concierna a la nueva autoridad bajo responsabilidad.
+IV. Las actividades administrativas y recurrentes de los Ministerios y Viceministerios que son parte de los ajustes y readecuaciones, no sufrirán paralización alguna, debiendo los Ministerios receptores dar continuidad a estas actividades, comprendiendo procesos licitatorios, modificaciones presupuestarias, relaciones contractuales, procesos y recursos administrativos.
+V. El personal de los Ministerios y Viceministerios suprimidos podrán ser incorporados en los Ministerios y Viceministerios que asuman las competencias y atribuciones, previa evaluación y acorde a la estructura salarial aprobada.
+VI. Se ratifican los acuerdos y convenios celebrados por los Ministerios reestructurados, con las entidades de la Cooperación Internacional, entidades públicas del Órgano Ejecutivo, Gobiernos Autónomos Departamentales y Municipales, debiendo readecuar dichos acuerdos o convenios considerando lo dispuesto en el presente Decreto Supremo y los márgenes financieros previstos en el Presupuesto General del Estado 2017.
+VII. Los activos y pasivos financieros fijos e intangibles de los Ministerios y Viceministerios fusionados y modificados, serán asumidos por los nuevos Ministerios a los cuales el presente Decreto Supremo asigna las responsabilidades correspondientes.

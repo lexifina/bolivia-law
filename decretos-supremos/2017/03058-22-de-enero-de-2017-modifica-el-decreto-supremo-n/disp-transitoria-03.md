@@ -1,0 +1,3 @@
+# Artículo transitorio 3
+Artículo transitorio 3°.- Las Instituciones Públicas Desconcentradas, Descentralizadas del Ministerio creado así como de los Ministerios y Viceministerios fusionados, readecuarán sus políticas y objetivos, y definirán sus estructuras en el marco de las disposiciones, lineamientos y mandatos establecidos en presente Decreto Supremo y la norma expresa que se dicte para el efecto.
+DISPOSICIONES DEROGATORIAS.- Se derogan los Artículos 25, 26, 27, 28, 29, 30, 31, 32, 61 y 62, y el inciso i) del Artículo 75 del Decreto Supremo Nº 29894, de 7 de febrero de 2009. Se abrogan y derogan todas las disposiciones contrarias al presente Decreto Supremo.
