@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, se aprueba el Convenio de Crédito Concesional suscrito entre el Estado Plurinacional de Bolivia y el Banco de China de Exportaciones - Importaciones - EXIMBANK, en fecha 19 de diciembre de 2016, por la suma de hasta ¥350.000.000.- (Trescientos Cincuenta Millones 00/100 Yuanes Renminbi), destinado a financiar el Proyecto “Implementación del Sistema de Comando y Control Para Seguridad Ciudadana”.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación - TGN, asumir el repago de las obligaciones que sean contraídas en la ejecución del Convenio de Crédito Concesional aprobado por la presente Ley.
