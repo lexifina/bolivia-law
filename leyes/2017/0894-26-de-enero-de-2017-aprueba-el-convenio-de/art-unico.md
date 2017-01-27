@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, se aprueba el Convenio de Crédito Preferencial al Comprador suscrito entre el Estado Plurinacional de Bolivia y el Banco de China de Exportaciones - Importaciones - EXIMBANK, en fecha 19 de diciembre de 2016, por la suma de hasta $us215.050.000.- (Doscientos Quince Millones Cincuenta mil 00/100 Dólares Estadounidenses), para el financiamiento del Proyecto de Construcción Carretero “El Espino - Charagua - Boyuibe”.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación - TGN, asumir el repago de las obligaciones que sean contraídas en la ejecución del Convenio de Crédito Preferencial al Comprador, aprobado por la presente Ley.
