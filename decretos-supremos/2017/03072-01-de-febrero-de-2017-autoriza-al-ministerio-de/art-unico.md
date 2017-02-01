@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Culturas y Turismo, incrementar las subpartidas 25210 “Consultorías por Producto” en Bs20.000.- (VEINTE mil 00/100 BOLIVIANOS) y 25220 “Consultores Individuales de Línea” en Bs545.927.- (QUINIENTOS CUARENTA Y CINCO mil novecientos VEINTISIETE 00/100 BOLIVIANOS), financiado con fuente y organismo 10 - 111 “Tesoro General de la Nación”, a través de un traspaso presupuestario interinstitucional del Tesoro General de la Nación - TGN, destinados al cumplimiento de sus objetivos institucionales.
