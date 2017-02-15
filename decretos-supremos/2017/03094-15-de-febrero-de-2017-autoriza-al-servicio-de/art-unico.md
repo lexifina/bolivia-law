@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Servicio de Impuestos Nacionales, incrementar la subpartida 25220 “Consultores Individuales de Línea”, financiada con Fuente41 “Transferencias TGN” y Organismo Financiador 111 “Tesoro General de la Nación”, a través de un traspaso presupuestario interinstitucional del Tesoro General de la Nación - TGN, por un monto de Bs63.628.168.- (SESENTA Y TRES MILLONES SEISCIENTOS VEINTIOCHO mil CIENTO SESENTA Y OCHO 00/100 BOLIVIANOS), destinados al cumplimiento de los objetivos institucionales en beneficio de la población.
