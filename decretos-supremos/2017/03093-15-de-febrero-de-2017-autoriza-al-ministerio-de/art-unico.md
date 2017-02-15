@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Deportes, incrementar la subpartida 25210 “Consultorías por Producto” en Bs4.081.868.- (CUATRO MILLONES OCHENTA Y UN mil novecientos SESENTA Y OCHO 00/100 BOLIVIANOS), financiada con Fuentey Organismo 10-111 “Tesoro General de la Nación”, a través de un traspaso presupuestario interinstitucional proveniente del Tesoro General de la Nación - TGN, para coadyuvar en la implementación del Centro de Alto Rendimiento Gral. Federico Román.
