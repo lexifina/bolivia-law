@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con los numerales 8 y 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, se aprueba las Notas Reversales suscritas en fecha 27 de septiembre de 2016, entre el Gobierno del Estado Plurinacional de Bolivia y el Gobierno del Estado de Japón, para el Préstamo del monto de hasta ¥61.485.000.000.- (Sesenta y Un mil Cuatrocientos Ochenta y Cinco Millones 00/100 Yenes) y su Memoria de Discusiones, también firmada el 27 de septiembre de 2016.
