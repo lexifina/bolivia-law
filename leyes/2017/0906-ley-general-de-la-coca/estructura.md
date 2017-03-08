@@ -1,0 +1,13 @@
+# Estructura
+Capítulo I: Disposiciones generales  [Artículo 1]
+Capítulo II: Revalorización  [Artículo 11]
+Capítulo III: Producción  [Artículo 15]
+Capítulo IV: Comercialización, circulación y transporte  [Artículo 21]
+Capítulo V: Investigación e industrialización  [Artículo 25]
+Capítulo VI: Infracciones y sanciones  [Artículo 28]
+Capítulo VII: Institucionalidad  [Artículo 29]
+Capítulo VIII: Centro de Investigación Integral de la Coca  [Artículo 32]
+Capítulo IX: Tasa  [Artículo 35]
+Disposiciones transitorias  [fin]
+Disposición final  [fin]
+Disposición derogatoria y abrogatoria  [fin]
