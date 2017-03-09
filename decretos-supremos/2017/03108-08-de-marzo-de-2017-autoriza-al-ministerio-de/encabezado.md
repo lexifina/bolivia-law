@@ -1,0 +1,12 @@
+# Encabezado
+Decreto Supremo Nº 3108
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el numeral 1 del Artículo 9 de la Constitución Política del Estado, determina como fin y función esencial del Estado, construir una sociedad justa y armoniosa, cimentada en la descolonización, sin discriminación ni explotación, con plena justicia social, para consolidar las identidades plurinacionales.
+- Que el numeral 21 del Parágrafo I del Artículo 298 del Texto Constitucional, establece como competencia privativa del nivel central del Estado la codificación sustantiva y adjetiva en materia civil, familiar, penal, tributaria, laboral, comercial, minería y electoral.
+- Que el inciso b) del Artículo 80 del Decreto Supremo Nº 29894, de 7 de febrero de 2009, Organización del Órgano Ejecutivo, modificado por el Parágrafo XII del Artículo 8 del Decreto Supremo Nº 3058, de 22 de enero de 2017, señala como atribución de la Ministra(o) de Justicia y Transparencia Institucional, proponer y dirigir las políticas y el desarrollo normativo del sector justicia, orientado a lograr justicia social.
+- Que el Parágrafo I del Artículo 4 del Decreto Supremo Nº 3034, de 28 de diciembre de 2016, que reglamenta la aplicación de la Ley Nº 856, de 28 de noviembre de 2016, del Presupuesto General del Estado Gestión 2017, en el marco de sus competencias, autoriza al Ministerio de Economía y Finanzas Públicas y al Viceministerio de Inversión Pública y Financiamiento Externo dependiente del Ministerio de Planificación del Desarrollo, la inscripción y/o incremento de las partidas de gasto 25200 “Estudios, Investigaciones, Auditorías Externas y Revalorizaciones”, 25800 “Estudios e Investigaciones para Proyectos de Inversión No Capitalizables” y 46000 “Estudios y Proyectos para Inversión”, con recursos de financiamiento externo de crédito, donación y/o contraparte nacional establecidos en los convenios específicos, no amerita Decreto Supremo. Para las demás fuentes de financiamiento el incremento de estas partidas deberá aprobarse mediante Decreto Supremo.
+- Que el Artículo 16 del Decreto Supremo Nº 3034, establece que la definición de las remuneraciones de los consultores individuales de línea, debe estar establecida en función a la escala salarial; para lo cual, las unidades administrativas de cada entidad, elaborarán el cuadro de equivalencia de funciones que será avalado por la Unidad Jurídica y con Visto Bueno (Vo. Bo.) de la Máxima Autoridad Ejecutiva - MAE.
+EN CONSEJO DE MINISTROS,
+DECRETA:
