@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, se aprueba el Convenio de Préstamo 8648-BO, suscrito entre el Estado Plurinacional de Bolivia y el Banco Internacional de Reconstrucción y Fomento - BIRF del Banco Mundial - BM, en fecha 2 de febrero de 2017, por la suma de hasta $us200.000.000.-(Doscientos Millones 00/100 Dólares Estadounidenses), para el financiamiento del Proyecto Carretero del Corredor de Conexión (San Ignacio - San José) en Santa Cruz.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación - TGN, asumir el repago de las obligaciones que sean contraídas en la ejecución del Convenio de Préstamo 8648-BO, aprobado por la presente Ley.
