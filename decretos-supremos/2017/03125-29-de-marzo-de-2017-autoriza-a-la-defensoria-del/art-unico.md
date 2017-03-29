@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Defensoría del Pueblo incrementar la subpartida 25220 “Consultores Individuales de Línea” en Bs1.053.000.- (UN MILLÓN CINCUENTA Y TRES mil 00/100 BOLIVIANOS), financiado con fuente 41 “Transferencias TGN” y organismo financiador 111 “Tesoro General de la Nación”, a través de un traspaso presupuestario intrainstitucional afectando la subpartida 26990 “Otros”, destinados al cumplimiento de sus objetivos institucionales.
