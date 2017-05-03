@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se dispone la vigencia administrativa del Vigésimo Octavo Protocolo Adicional al Acuerdo de Complementación Económica - ACE Nº 36 y su Anexo, suscrito el 25 de enero de 2017, que incorpora al ACE Nº 36 el “Convenio de Cooperación, Intercambio de Información, Consulta de Datos y Asistencia Mutua entre las Administraciones Aduaneras de los Estados Partes del MERCOSUR y del Estado Plurinacional de Bolivia”.
