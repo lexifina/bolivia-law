@@ -1,0 +1,12 @@
+# Estructura
+Capítulo I: Disposiciones generales  [Artículo 1]
+Capítulo II: Institucionalidad  [Artículo 6]
+Capítulo III: Desarrollo de la pesca y acuicultura  [Artículo 13]
+Capítulo IV: Desarrollo de la acuicultura  [Artículo 19]
+Capítulo V: Ordenamiento y fomento de la pesca y acuicultura  [Artículo 25]
+Capítulo VI: Autorizaciones y registro para ejercer las actividades de pesca y acuicultura  [Artículo 29]
+Capítulo VII: Procesamiento, industrialización, transporte y comercialización  [Artículo 35]
+Capítulo VIII: Coordinación y cooperación interinstitucional e internacional  [Artículo 38]
+Capítulo IX: Fomento para el desarrollo de la pesca y acuicultura  [Artículo 39]
+Capítulo X: Inspección, infracciones y sanciones  [Artículo 41]
+Disposición final  [fin]
