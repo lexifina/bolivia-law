@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Educación incrementar la subpartida 25210 “Consultorías por Producto” por el monto de Bs339.219.- (TRESCIENTOS TREINTA Y NUEVE mil DOSCIENTOS DIECINUEVE 00/100 BOLIVIANOS) financiada con fuente 11-000 “TGN Otros Ingresos”, a través de un traspaso presupuestario intrainstitucional afectando la subpartida 26990 “Otros”, destinado a fortalecer las actividades de la Universidad Pedagógica “Mariscal Sucre” con sede en la ciudad de Sucre.
