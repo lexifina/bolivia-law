@@ -1,0 +1,12 @@
+# Estructura
+Capítulo I: Disposiciones generales  [Artículo 1]
+Capítulo II: Características y clasificación de las micro y pequeñas empresas  [Artículo 4]
+Capítulo III: Instrumentos de registro e información para las micro y pequeñas empresas  [Artículo 7]
+Capítulo IV: Política de desarrollo para las micro y pequeñas empresas  [Artículo 9]
+  Sección I: Asociatividad  [Artículo 10]
+  Sección II: Acceso a mercados nacionales e internacionales  [Artículo 12]
+  Sección III: Innovación y acceso a servicios tecnológicos en armonía con la Madre Tierra  [Artículo 17]
+  Sección IV: Formación productiva  [Artículo 20]
+  Sección V: Fondo de Apoyo a la Producción para la Micro y Pequeña Empresa  [Artículo 23]
+  Sección VI: Acceso a infraestructura, materias primas y maquinarias  [Artículo 24]
+  Disposición final  [fin]
