@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de Planificación del Desarrollo; y de Desarrollo Rural y Tierras, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los diecisiete días del mes de mayo del año dos mil diecisiete.
+Fdo. EVO MORALES AYMA, Fernando Huanacuni Mamani, René Martínez Callahuanca, Carlos Gustavo Romero Bonifaz MINISTRO DE GOBIERNO E INTERINO DE DEFENSA, Mariana Prado Noya, Luis Alberto Arce Catacora, Luis Alberto Sanchez Fernandez, Rafael Alarcón Orihuela MINISTRO DE ENERGÍAS E INTERINO DE OBRAS PÚBLICAS, SERVICIOS Y VIVIENDA, Eugenio Rojas Apaza, Félix Cesar Navarro Miranda, Héctor Enrique Arce Zaconeta, Héctor Andrés Hinojosa Rodríguez, Ariana Campero Nava, Carlos Rene Ortuño Yañez, Roberto Iván Aguilar Gómez, Cesar Hugo Cocarico Yana, Wilma Alanoca Mamani, Gisela Karina López Rivas, Tito Rolando Montaño Rivera.
