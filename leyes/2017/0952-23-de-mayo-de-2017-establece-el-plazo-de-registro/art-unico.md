@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se establece el plazo de registro al Programa de Producción de Alimentos y Restitución de Bosques para las propiedades señaladas en los numerales 1, 3, 4 y 5 del Artículo 8 de la Ley Nº 337 de 11 de enero de 2013, de Apoyo a la Producción de Alimentos y Restitución de Bosques, modificados y ampliados por la Ley Nº 502 de 26 de febrero de 2014 y la Ley Nº 739 de 29 de septiembre de 2015, hasta el 31 de diciembre de 2017.
