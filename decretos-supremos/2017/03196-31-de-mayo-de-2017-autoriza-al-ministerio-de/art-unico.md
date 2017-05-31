@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Servicio Nacional de Patrimonio del Estado - SENAPE, transferir a título oneroso a favor de la Autoridad de Impugnación Tributaria, el inmueble ubicado entre calles Ayacucho y Junín de la ciudad de Sucre, con una superficie de 800 m2, de acuerdo al Testimonio de Derecho Propietario Nº 417/2016, de 18 de marzo de 2016, registrado bajo la Matrícula 1.01.1.99.0014118.
+II. La Autoridad de Impugnación Tributaria, por la transferencia del inmueble citado en el Parágrafo I del Artículo Único del presente Decreto Supremo, pagará el monto de Bs13.222.997,20 (TRECE MILLONES DOSCIENTOS VEINTIDÓS mil novecientos NOVENTA Y siete 20/100 BOLIVIANOS).
+III. La Directora o Director General Ejecutivo del SENAPE, estará a cargo de la suscripción de la minuta de transferencia y consiguiente entrega del inmueble, por cuenta del Ministro de Economía y Finanzas Públicas, a favor de la Autoridad de Impugnación Tributaria, una vez que se haya efectivizado el pago del monto establecido en el Parágrafo precedente.
