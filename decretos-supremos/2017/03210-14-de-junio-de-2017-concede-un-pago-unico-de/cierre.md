@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro Estado en el Despacho de Economía y Finanzas Públicas, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Municipio de Villamontes del Departamento de Tarija, a los catorce días del mes de junio del año dos mil diecisiete.
+Fdo. EVO MORALES AYMA, René Martínez Callahuanca MINISTRO DE LA PRESIDENCIA E INTERINO DE RELACIONES EXTERIORES, Carlos Gustavo Romero Bonifaz, Reymi Luis Ferreira Justiniano, Mariana Prado Noya, Luis Alberto Arce Catacora, Luis Alberto Sanchez Fernandez, Rafael Alarcón Orihuela, Eugenio Rojas Apaza, Milton Claros Hinojosa, Félix Cesar Navarro Miranda, Ariana Campero Nava MINISTRA DE SALUD E INTERINA DE TRABAJO, EMPLEO Y PREVISIÓN SOCIAL, Carlos Rene Ortuño Yañez, Roberto Iván Aguilar Gómez MINISTRO DE EDUCACIÓN E INTERINO DE JUSTICIA Y TRANSPARENCIA INSTITUCIONAL, Cesar Hugo Cocarico Yana, Wilma Alanoca Mamani, Gisela Karina López Rivas, Tito Rolando Montaño Rivera.
