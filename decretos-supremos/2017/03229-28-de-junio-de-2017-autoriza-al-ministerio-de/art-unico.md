@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Educación incrementar la subpartida 25210 “Consultorías por Producto”, por el monto de Bs289.000,00 (DOSCIENTOS OCHENTA Y NUEVE mil 00/100 BOLIVIANOS), a través de un Traspaso Presupuestario Intrainstitucional, Financiado con Fuentey Organismos Financiador 10-111 “Tesoro General de la Nación”, afectando la subpartida 26990 “Otros” en el mismo monto, para el fortalecimiento y continuidad de las actividades del Programa: “Profesionalización a Distancia”.
