@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Defensa, la transferencia a título gratuito del bien inmueble de su propiedad, ubicado en la Av. Víctor Paz Estenssoro de la zona Unidad Vecinal 36 Regimiento Ecológico de las Fuerzas Armadas del Municipio de Montero del Departamento de Santa Cruz, con una superficie de terreno de cuatro (4) hectáreas inscritas en Derechos Reales con el Folio Real Vigente Nº 7.10.0.0000251, a favor del Ministerio de Salud, destinado a la construcción de un establecimiento de salud hospitalario de tercer nivel.
