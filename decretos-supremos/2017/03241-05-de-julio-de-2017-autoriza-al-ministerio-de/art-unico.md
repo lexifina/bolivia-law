@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Economía y Finanzas Públicas la transferencia de Bs3.995.705,98 (TRES MILLONES novecientos NOVENTA Y CINCO mil novecientos CINCO 98/100 BOLIVIANOS) a favor del Ministerio de Obras Públicas, Servicios y Vivienda a través de un traspaso presupuestario interinstitucional, financiado con Fuentey Organismo 10 - 111 “Tesoro General de la Nación”, destinados a la conclusión del proyecto “Aeropuerto Tito Yupanqui de la localidad de Copacabana”.
