@@ -1,0 +1,14 @@
+# Artículo único
+Artículo Único.-
+I. El Ministerio de Obras Públicas, Servicios y Vivienda, a través del Viceministerio de Transportes, otorgará Autorizaciones Previas por medio electrónico, para la importación de vehículos automotores, que acrediten el cumplimiento de las condiciones medioambientales establecidas en el Parágrafo II del Artículo 191 de la Ley Nº 165, de 16 de agosto de 2011, General de Transporte, modificado por la Ley Nº 821, de 16 de agosto de 2016, identificados en el Anexo adjunto al presente Decreto Supremo, en un plazo de hasta diez (10) días hábiles a partir de la fecha de recepción de la solicitud.
+II. Para dar cumplimiento al Parágrafo precedente, el documento que acredite las condiciones medioambientales, emitido al fabricante por un laboratorio debidamente acreditado para el efecto, se constituirá en requisito indispensable para que el Ministerio de Obras Públicas, Servicios y Vivienda, otorgue la Autorización Previa. Disposiciones adicionales
+DISPOSICIÓN ADICIONAL ÚNICA.- Se excluyen de la aplicación del presente Decreto Supremo:
+a) Ingreso bajo el destino aduanero especial de Vehículos de Turismo;
+b) Vehículos donados al sector público;
+c) Vehículos bajo el régimen de admisión temporal para reexportación en el mismo estado. El cambio de régimen en estos casos solo aplica a los vehículos que cumplan con las condiciones medio ambientales establecidas en el Parágrafo II del Artículo 191 de la Ley Nº 165, de 16 de agosto de 2011, General de Transporte, modificado por la Ley Nº 821, de 16 de agosto de 2016. Disposiciones transitorias
+DISPOSICIÓN TRANSITORIA.- Para dar cumplimiento al presente Decreto Supremo, el Ministerio de Obras Públicas, Servicios y Vivienda aprobará mediante Resolución Ministerial:
+a) El Reglamento para la emisión de las Autorizaciones Previas para vehículos automotores nuevos, que será elaborado y consensuado con los Ministerios de Desarrollo Productivo y Economía Plural; y de Medio Ambiente y Agua, y aprobado en un plazo de hasta sesenta (60) días calendario, computables a partir de la publicación del presente Decreto Supremo;
+b) El Reglamento para la emisión de las Autorizaciones Previas para vehículos automotores antiguos y vehículos automotores para reacondicionamiento, que será elaborado y consensuado con los Ministerios de Desarrollo Productivo y Economía Plural; y de Medio Ambiente y Agua, y aprobado en un plazo de trescientos sesenta (360) días calendario, computables a partir de la publicación del presente Decreto Supremo.
+DISPOSICIÓN TRANSITORIA.- El presente Decreto Supremo, entrará en vigencia:
+a) A partir del 1 de enero de 2018 para todos aquellos vehículos automotores nuevos cuyo año del modelo corresponde a la gestión vigente o a la gestión siguiente;
+b) A partir del 1 de enero de 2019 para todos aquellos vehículos automotores antiguos y vehículos automotores para reacondicionamiento.
