@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Trabajo, Empleo y Previsión Social, incrementar la subpartida 25220 “Consultores Individuales de Línea”, en Bs237.570 (DOSCIENTOS TREINTA Y siete mil QUINIENTOS SETENTA 00/100 BOLIVIANOS), financiada con fuente 11 “T. G. N. Otros Ingresos”, a través de un traspaso presupuestario intrainstitucional, afectando la partida de gasto 57100 “Incremento de Caja y Bancos”, destinada a la contratación de inspectores de trabajo, en la presente gestión, para las ciudades de La Paz, Santa Cruz y Cochabamba.
