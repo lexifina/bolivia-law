@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Economía y Finanzas Públicas transferir recursos del Tesoro General de la Nación - TGN, por un monto de hasta Bs1.148.400.000.- (UN mil CIENTO CUARENTA Y OCHO MILLONES CUATROCIENTOS mil 00/100 BOLIVIANOS), a favor de la Agencia Boliviana de Energía Nuclear - ABEN, destinados a la construcción e implementación de la Red de Centros de Medicina Nuclear y Radioterapia, en las ciudades de Santa Cruz, El Alto y La Paz.
