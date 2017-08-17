@@ -1,0 +1,2 @@
+# Estructura
+Disposición transitoria  [fin]
