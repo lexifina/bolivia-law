@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación - TGN, realizar el traspaso presupuestario interinstitucional de forma anual al Ministerio de Salud, para cubrir el costo de la prestación de servicios de salud de la Señora Irma Lily Vélez de Villa Rojas y sus familiares, según lo determinado en la Sentencia de 30 de noviembre de 2016 sobre Excepciones Preliminares, Fondo, Reparaciones y Costas, emitida por la Corte Interamericana de Derechos Humanos, en el Caso V. Vs. Bolivia.
+II. Si la evaluación psicológica y/o psiquiátrica a los familiares de la Señora Irma Lily Vélez de Villa Rojas, concluyese que deben recibir terapia, la prestación de servicios de salud establecida en el Parágrafo anterior, deberá ampliarse a éstos, tal como establece el Párrafo 332 de la citada Sentencia.
+III. El Ministerio de Salud, tiene la responsabilidad de gestionar las evaluaciones psicológicas y/o psiquiátricas que se requieran, así como regular, coordinar, supervisar y controlar la aplicación de la presente Ley.
