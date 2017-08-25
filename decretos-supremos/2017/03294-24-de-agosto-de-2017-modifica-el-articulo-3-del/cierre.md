@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Hidrocarburos, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los vienticuatro días del mes de agosto del año dos mil diecisiete.
+Fdo. EVO MORALES AYMA, Fernando Huanacuni Mamani, René Martínez Callahuanca, Reymi Luis Ferreira Justiniano MINISTRO DE DEFENSA E INTERINO DE GOBIERNO, Mariana Prado Noya, Mario Alberto Guillén Suárez, Luis Alberto Sanchez Fernandez, Eugenio Rojas Apaza, Milton Claros Hinojosa MINISTRO DE OBRAS PÚBLICAS, SERVICIOS Y VIVIENDA E INTERINO DE ENERGÍAS, Félix Cesar Navarro Miranda, Héctor Enrique Arce Zaconeta, Héctor Andrés Hinojosa Rodríguez, Carlos Rene Ortuño Yañez MINISTRO DE MEDIO AMBIENTE Y AGUA E INTERINO DE SALUD, Roberto Iván Aguilar Gómez, Cesar Hugo Cocarico Yana, Wilma Alanoca Mamani, Gisela Karina López Rivas, Tito Rolando Montaño Rivera.
