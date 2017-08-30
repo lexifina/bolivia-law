@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de Planificación del Desarrollo; y de Economía y Finanzas Públicas, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los treinta días del mes de agosto del año dos mil diecisiete.
+FDO. EVO MORALES AYMA, Fernando Huanacuni Mamani, René Martínez Callahuanca, Reymi Luis Ferreira Justiniano MINISTRO DE DEFENSA E INTERINO DE GOBIERNO, Mariana Prado Noya, Mario Alberto Guillén Suárez, Rafael Alarcón Orihuela, Eugenio Rojas Apaza, Milton Claros Hinojosa, Félix Cesar Navarro Miranda MINISTRO DE MINERÍA Y METALURGIA E INTERINO DE HIDROCARBUROS, Héctor Enrique Arce Zaconeta, Héctor Andrés Hinojosa Rodríguez, Ariana Campero Nava MINISTRA DE SALUD E INTERINA DE EDUCACIÓN, Carlos Rene Ortuño Yañez, Cesar Hugo Cocarico Yana, Wilma Alanoca Mamani, Gisela Karina López Rivas, Tito Rolando Montaño Rivera.
