@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Desarrollo Rural y Tierras, incrementar la subpartida 25210 “Consultorías por Producto”, a favor del Fondo Nacional de Desarrollo Integral - FONADIN, en Bs860.000.-(OCHOCIENTOS SESENTA mil 00/100 BOLIVIANOS), a través de un traspaso presupuestario interinstitucional, financiado con Fuentey Organismo Financiador 10-111 “Tesoro General de la Nación”, bajo la modalidad Apoyo Presupuestario Sectorial, destinado a ejecutar lo establecido en el Convenio de Financiación Nº DCI-ALA/2015/038-430, de 5 de julio de 2016.
