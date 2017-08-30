@@ -1,0 +1,13 @@
+# Encabezado
+Decreto Supremo Nº 3306
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Parágrafo I del Artículo 77 de la Constitución Política del Estado, determina que la educación constituye una función suprema y primera responsabilidad financiera del Estado, que tiene la obligación indeclinable de sostenerla, garantizarla y gestionarla.
+- Que el numeral 13 del Parágrafo I del Artículo 298 del Texto Constitucional, señala como una de las competencias privativas del nivel central del Estado la administración del patrimonio del Estado Plurinacional y de las entidades públicas del nivel central del Estado.
+- Que el Decreto Supremo Nº 0156, de 6 junio de 2009, tiene por objeto crear el Sistema Plurinacional de Formación de Maestros, constituido por las Escuelas Superiores de Formación de Maestros, encargadas de la formación inicial, y la Universidad Pedagógica responsable de la formación continua y postgradual, para todo el personal Directivo Docente y Administrativo del Sistema Educativo Plurinacional, a objeto de formar profesionales con calidad y pertinencia pedagógica y científica, identidad cultural, reflexiva y contextualizada a la realidad sociocultural.
+- Que los Parágrafos II y III del Artículo 2 del Decreto Supremo Nº 0156, establecen que las Escuelas Superiores de Formación de Maestros son las responsables de desarrollar la formación de docente inicial a nivel de licenciatura de acuerdo a los principios constitucionales; y el Ministerio de Educación a través del Viceministerio de Educación Superior de Formación Profesional, tiene tuición directa sobre las Escuelas Superiores de Formación de Maestros, debiendo aprobar su estructura institucional y curricular mediante Resolución Ministerial.
+- Que por la naturaleza de la transferencia y las características del bien inmueble precitado, existe la imposibilidad técnica de justificar que el predio no será utilizado, razón por la cual y a fin de viabilizar la disposición del bien inmueble a título gratuito entre entidades públicas, es necesaria la aprobación de una norma de igual jerarquía al Decreto Supremo Nº 0181, de 28 de junio de 2009, Normas Básicas del Sistema de Administración de Bienes y Servicios.
+- Que la Escuela Superior de Formación de Maestras y Maestros Simón Bolívar - Unidad Académica Caranavi, dependiente del Ministerio de Educación, requiere contar con infraestructura propia a fin de lograr mejor aprovechamiento de oportunidades de proyección en el ámbito educativo y un ejercicio pleno del derecho propietario.
+EN CONSEJO DE MINISTROS,
+DECRETA:
