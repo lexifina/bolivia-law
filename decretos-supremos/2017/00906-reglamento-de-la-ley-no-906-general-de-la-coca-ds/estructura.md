@@ -1,0 +1,12 @@
+# Estructura
+Capítulo I: Disposiciones generales  [Artículo 1]
+Capítulo II: Producción  [Artículo 6]
+Capítulo III: Comercialización  [Artículo 14]
+Capítulo IV: Transporte  [Artículo 24]
+Capítulo V: Consumo de la hoja de coca  [Artículo 29]
+Capítulo VI: Retención de la hoja de coca  [Artículo 31]
+Capítulo VII: Destino de la hoja de coca decomisada e incautada  [Artículo 36]
+Capítulo VIII: Investigación e industrialización de la hoja de coca  [Artículo 39]
+Capítulo IX: Institucionalidad  [Artículo 49]
+Capítulo X: Infracciones y sanciones  [Artículo 56]
+Disposiciones transitorias  [fin]
