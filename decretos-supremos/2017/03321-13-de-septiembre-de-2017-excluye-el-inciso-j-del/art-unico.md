@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se excluye el inciso j) del Parágrafo I del Artículo 2 del Decreto Supremo Nº 2140, de 9 de octubre de 2014 y el inciso j) del Parágrafo I del Artículo 2 del Decreto Supremo Nº 2699, de 9 de marzo de 2016, referidos a la transferencia y mecanismos de conclusión de la transferencia respectivamente, del bien inmueble ubicado en la calle Oruro Nº 155, de la ciudad de La Paz, conforme a la Escritura Pública 121/2000, suscrita ante Notaría de Gobierno del Distrito.
