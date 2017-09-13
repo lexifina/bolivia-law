@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. En el marco del Decreto Supremo Nº 24511, de 26 de febrero de 1997, se autoriza al Ministerio de Educación realizar los trámites necesarios para el perfeccionamiento del derecho propietario ante las oficinas de Derechos Reales como Primer Registro a nombre de esta Cartera de Estado, con la creación de una nueva partida del bien inmueble ubicado en la calle Belisario Salinas, esquina Hermanos Manchego N° 1387, actual N° 290, de la ciudad de La Paz, con Código Catastral 022 0016 0007 0000 2 01, con una superficie de terreno de 614.14 m2, colindante al Norte con la Calle Belisario Salinas, al Este con la Calle Hermanos Manchego, al Oeste y al Sur con vecinos.
+II. El presente Decreto Supremo se constituye en instrumento legal suficiente, para la inscripción del derecho propietario del bien inmueble señalado en el Parágrafo precedente en Derechos Reales y demás registros ante otras instancias.
