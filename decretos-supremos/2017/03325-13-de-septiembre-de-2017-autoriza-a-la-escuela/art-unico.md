@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Escuela Boliviana Intercultural de Música incrementar la subpartida 25210 “Consultorías por Producto” en Bs7.000.- (SIETE mil 00/100 BOLIVIANOS), con fuente de financiamiento 41 “Transferencias TGN” y organismo financiador 111 “Tesoro General de la Nación”, a través de un traspaso presupuestario intrainstitucional, afectando la partida 21600 “Internet”, para la realización de la auditoría a los estados financieros.
