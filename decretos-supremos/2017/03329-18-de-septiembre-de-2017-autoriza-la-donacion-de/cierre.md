@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despacho de la Presidencia; de Defensa; y de Economía y Finanzas Públicas, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los dieciocho días del mes de septiembre del año dos mil diecisiete.
+Fdo. ÁLVARO MARCELO GARCÍA LINERA, Carlos Gustavo Romero Bonifaz MINISTRO DE GOBIERNO E INTERINO DE LA PRESIDENCIA, Reymi Luis Ferreira Justiniano MINISTRO DE DEFENSA E INTERINO DE RELACIONES EXTERIORES, Mariana Prado Noya, Mario Alberto Guillén Suárez, Luis Alberto Sanchez Fernandez, Rafael Alarcón Orihuela MINISTRO DE ENERGÍAS E INTERINO DE DEPORTES, Eugenio Rojas Apaza, Milton Claros Hinojosa, Félix Cesar Navarro Miranda, Héctor Enrique Arce Zaconeta, Héctor Andrés Hinojosa Rodríguez, Ariana Campero Nava, Carlos Rene Ortuño Yañez, Roberto Iván Aguilar Gómez, Cesar Hugo Cocarico Yana, Wilma Alanoca Mamani, Gisela Karina López Rivas.
