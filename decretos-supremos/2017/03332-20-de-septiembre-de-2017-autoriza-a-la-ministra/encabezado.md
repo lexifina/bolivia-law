@@ -1,0 +1,14 @@
+# Encabezado
+Decreto Supremo Nº 3332
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el numeral 32 del Parágrafo II del Artículo 298 de la Constitución Política del Estado, determina como competencia exclusiva del nivel central del Estado, el transporte, terrestre, aéreo, fluvial y otros cuando alcance a más de un departamento.
+- Que los numerales 1 y 2 del Parágrafo I del Artículo 96 de la Ley Nº 031, de 19 de julio de 2010, Marco de Autonomías y Descentralización “Andrés Ibáñez”, establecen como competencias exclusivas del nivel central del Estado, formular y aprobar las políticas estatales, incluyendo las referidas a la infraestructura en todas las modalidades de transporte; así como, proponer iniciativas normativas y ejercer y ejecutar mecanismos de financiamiento para proyectos en el sector.
+- Que el Parágrafo I del Artículo 8 de la Ley Nº 165, de 16 de agosto de 2011, General de Transporte, dispone que las políticas de Estado en materia de transporte, serán establecidas en una visión sistémica e integral, por el nivel central a través de la autoridad competente.
+- Que el numeral 2.4.“Transporte” del Pilar 2 del Plan de Desarrollo Económico y Social 2016-2020 en el marco del Desarrollo Integral para Vivir Bien, aprobado por Ley Nº 786, de 9 de marzo de 2016, señala como una de las prioridades del Plan, la integración del país a través de diferentes modalidades de transporte apropiadas a las características del territorio boliviano, mediante carreteras, navegación fluvial, aérea o ferroviaria.
+- Que el objeto del “Programa de Reforma de Políticas del Sector Transporte II”, es apoyar la ejecución de un programa de reforma de políticas consistente en contribuir a la mejora de la capacidad institucional del sector transporte en Bolivia, a través del desarrollo e implementación del marco reglamentario, regulatorio y técnico de la Ley Nº 165, cuya aplicación contribuirá a la mejora de la productividad nacional, la integración regional y la sostenibilidad ambiental.
+- Que en este marco se ha gestionado ante el Banco Interamericano de Desarrollo - BID, la suscripción del Contrato de Préstamo N° 4292/BL-BO “Programa de Reforma de Políticas del Sector Transporte II” por un monto de hasta $us120.000.000 (CIENTO VEINTE MILLONES 00/100 DÓLARES ESTADOUNIDENSES), destinados a cumplir lo establecido en el Contrato de Préstamo N° 4292/BL-BO para apoyo presupuestario.
+- Que es necesario autorizar la suscripción del Contrato de Préstamo N° 4292/BL-BO con el BID a objeto de materializar el financiamiento señalado en el párrafo precedente.
+EN CONSEJO DE MINISTROS,
+DECRETA:
