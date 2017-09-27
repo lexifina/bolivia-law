@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se amplía hasta el 28 de septiembre de 2019, el plazo establecido en el Parágrafo IV de la Disposición Adicional Segunda del Decreto Supremo Nº 2055, de 9 de julio de 2014, para la obtención de Licencia de Funcionamiento de las Instituciones Financieras de Desarrollo - IFD, que cuenten con Certificado de Adecuación otorgado por la Autoridad de Supervisión del Sistema Financiero - ASFI.
