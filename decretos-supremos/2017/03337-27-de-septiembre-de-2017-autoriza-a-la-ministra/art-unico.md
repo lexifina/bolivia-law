@@ -1,0 +1,6 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza a la Ministra de Planificación del Desarrollo, suscribir con la Agencia Francesa de Desarrollo - AFD, en nombre y representación del Estado Plurinacional de Bolivia, el Convenio de Crédito N° CBO 1011 02 C por un monto de hasta EUR41.642.375,28 (CUARENTA Y UN MILLONES SEISCIENTOS CUARENTA Y DOS mil TRESCIENTOS SETENTA Y CINCO 28/100 EUROS), destinados al financiamiento parcial del “Programa de Saneamiento del Río Rocha”.
+II. Suscrito el Convenio de Crédito N° CBO 1011 02 C deberá ser remitido a consideración y aprobación de la Asamblea Legislativa Plurinacional, en cumplimiento al numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado.
+III. Se autoriza al Ministerio de Economía y Finanzas Públicas la suscripción del respectivo Convenio Subsidiario con el Ministerio de Medio Ambiente y Agua, en su condición de Organismo Ejecutor, para la transferencia de recursos externos y ejecución del Convenio de Crédito N° CBO 1011 02 C, a solicitud del Ministerio de Planificación del Desarrollo, a través del Viceministerio de Inversión Pública y Financiamiento Externo.
+IV. El Ministerio de Medio Ambiente y Agua deberá gestionar ante los gobiernos autónomos municipales beneficiaros, la contraparte local establecida en el Convenio de Crédito N° CBO 1011 02 C.
