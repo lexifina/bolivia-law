@@ -1,0 +1,4 @@
+# Cierre
+La señora Ministra de Estado en el Despacho de Planificación del Desarrollo, queda encargada de la ejecución y cumplimiento del presente decreto supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los cuatro días del mes de octubre del año dos mil diecisiete.
+Fdo. EVO MORALES AYMA, Fernando Huanacuni Mamani, René Martínez Callahuanca, Carlos Gustavo Romero Bonifaz, Reymi Luis Ferreira Justiniano, Mariana Prado Noya MINISTRA DE PLANIFICACIÓN DEL DESARROLLO E INTERINA DE HIDROCARBUROS, Mario Alberto Guillén Suárez, Rafael Alarcón Orihuela, Eugenio Rojas Apaza, Milton Claros Hinojosa, Félix Cesar Navarro Miranda, Héctor Andrés Hinojosa Rodríguez, Ariana Campero Nava, Carlos Rene Ortuño Yañez, Roberto Iván Aguilar Gómez MINISTRO DE EDUCACIÓN E INTERINO DE JUSTICIA Y TRANSPARENCIA INSTITUCIONAL, Cesar Hugo Cocarico Yana, Wilma Alanoca Mamani, Gisela Karina López Rivas, Tito Rolando Montaño Rivera.
