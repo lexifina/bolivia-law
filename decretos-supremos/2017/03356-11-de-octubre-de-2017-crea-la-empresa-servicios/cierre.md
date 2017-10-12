@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Defensa, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los once días del mes de octubre del año dos mil diecisiete.
+Fdo. EVO MORALES AYMA, Fernando Huanacuni Mamani, René Martínez Callahuanca MINISTRO DE LA PRESIDENCIA E INTERINO DE DEFENSA, Carlos Gustavo Romero Bonifaz, Luis Alberto Sanchez Fernandez, Rafael Alarcón Orihuela MINISTRO DE ENERGIAS E INTERINO DE DEPORTES, Eugenio Rojas Apaza, Milton Claros Hinojosa, Félix Cesar Navarro Miranda, Héctor Enrique Arce Zaconeta, Héctor Andrés Hinojosa Rodríguez, Ariana Campero Nava, Carlos Rene Ortuño Yañez MINISTRO DE MEDIO AMBIENTE Y AGUA E INTERINO DE PLANIFICACION DEL DESARROLLO, Roberto Iván Aguilar Gómez, Cesar Hugo Cocarico Yana MINISTRO DE DESARROLLO RURAL Y TIERRAS E INTERINO DE ECONOMIA Y FINANZAS PÚBLICAS, Wilma Alanoca Mamani, Gisela Karina López Rivas.
