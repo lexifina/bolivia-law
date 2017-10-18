@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En el marco del Plan Nacional de Empleo, se autoriza al Ministerio de Economía y Finanzas Públicas, transferir recursos del Tesoro General de la Nación - TGN a favor del Ministerio de Medio Ambiente y Agua, por el monto de hasta Bs6.000.000.- (SEIS MILLONES 00/100 BOLIVIANOS) para la ejecución de proyectos de dinamización de la economía en el Municipio de Riberalta del Departamento del Beni, a través de la Unidad Desconcentrada SUSTENTAR, mediante la mejora del acopio de castaña y la producción de plantines agroforestales.
