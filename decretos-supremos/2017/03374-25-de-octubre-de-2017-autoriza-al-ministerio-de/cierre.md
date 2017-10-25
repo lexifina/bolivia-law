@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Desarrollo Rural y Tierras, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veinticinco días del mes de octubre del año dos mil diecisiete.
+Fdo. EVO MORALES AYMA, Fernando Huanacuni Mamani, René Martínez Callahuanca MINISTRO DE LA PRESIDENCIA E INTERINO DE DEFENSA, Carlos Gustavo Romero Bonifaz, Mariana Prado Noya, Mario Alberto Guillén Suárez, Rafael Alarcón Orihuela, Eugenio Rojas Apaza, Milton Claros Hinojosa, Félix Cesar Navarro Miranda, Héctor Enrique Arce Zaconeta, Héctor Andrés Hinojosa Rodríguez, Ariana Campero Nava, Roberto Iván Aguilar Gómez MINISTRO DE EDUCACIÓN E INTERINO DE MEDIO AMBIENTE Y AGUA, Cesar Hugo Cocarico Yana, Wilma Alanoca Mamani, Gisela Karina López Rivas, Tito Rolando Montaño Rivera MINISTRO DE DEPORTES E INTERINO DE HIDROCARBUROS.
