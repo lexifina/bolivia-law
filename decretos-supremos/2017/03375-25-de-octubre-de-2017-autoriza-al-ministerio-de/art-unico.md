@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Planificación del Desarrollo, la transferencia definitiva a título gratuito del bien inmueble ubicado en la calle 9, N° 104 de la zona de Obrajes de la ciudad de La Paz, con una superficie de 7.469,95 metros cuadrados (mts2) y sus construcciones, inscrito en oficinas de Derechos Reales con el Folio Real Vigente N° 2.01.0.99.0198641, a favor del Ministerio de Defensa, para el funcionamiento del Comando en Jefe de las Fuerzas Armadas de Bolivia.
