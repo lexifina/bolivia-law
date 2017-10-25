@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.- El presente Decreto Supremo tiene por objeto modificar el Artículo 42° del Decreto Supremo Nº 25235, de 30 de noviembre de 1998, con el siguiente texto:
+“ Artículo 42°.- Para la importación de medicamentos reconocidos por Ley, las empresas importadoras deberán presentar ante la Agencia Estatal de Medicamentos y Tecnologías en Salud - AGEMED, la representación legal otorgada por los Laboratorios Fabricantes de los países de origen, debiendo contener en su tenor la fecha de vigencia de la señalada representación en original y legalizado, cumpliendo el procedimiento establecido en normativa vigente, en las representaciones consulares y el Ministerio de Relaciones Exteriores del Estado Plurinacional de Bolivia.
+De manera excepcional se podrá presentar el Contrato Privado de Comercialización, para lo cual el Ministerio de Salud a través de la AGEMED emitirá un Reglamento Específico.”
