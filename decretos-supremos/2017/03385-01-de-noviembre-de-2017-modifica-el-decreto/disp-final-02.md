@@ -1,0 +1,2 @@
+# Artículo final 2
+Artículo final 2°.- Los informes de auditoría operacional, especial y financiera, realizados por la Autoridad de Fiscalización y Control de la Seguridad Social de Corto Plazo y los Subsectores Público y Privado de Salud, en el marco de sus atribuciones establecidas en el presente Decreto Supremo, serán remitidos a la Contraloría General del Estado para su evaluación y aprobación correspondiente.
