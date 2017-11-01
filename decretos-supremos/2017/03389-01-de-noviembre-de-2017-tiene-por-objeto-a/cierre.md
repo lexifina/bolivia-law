@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de Economía y Finanzas Publicas; y de Hidrocarburos, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, al primer día del mes de noviembre del año dos mil diecisiete.
+Fdo. EVO MORALES AYMA, Fernando Huanacuni Mamani, René Martínez Callahuanca MINISTRO DE LA PRESIDENCIA E INTERINO DE DEFENSA, Carlos Gustavo Romero Bonifaz, Mariana Prado Noya, Mario Alberto Guillén Suárez, Luis Alberto Sanchez Fernandez, Rafael Alarcón Orihuela, Eugenio Rojas Apaza, Milton Claros Hinojosa, Félix Cesar Navarro Miranda, Héctor Enrique Arce Zaconeta, Héctor Andrés Hinojosa Rodríguez, Ariana Campero Nava, MINISTRA DE SALUD E INTERINA DE EDUCACIÓN, Carlos Rene Ortuño Yañez, Cesar Hugo Cocarico Yana, Gisela Karina López Rivas MINISTRA DE COMUNICACIÓN E INTERINA DE CULTURAS Y TURISMO, Tito Rolando Montaño Rivera.
