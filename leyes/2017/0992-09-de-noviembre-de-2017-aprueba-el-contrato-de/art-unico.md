@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, se aprueba el Contrato de Préstamo N° 3725/BL-BO, suscrito entre el Estado Plurinacional de Bolivia y el Banco Interamericano de Desarrollo - BID, en fecha 4 de septiembre de 2017, por un monto de hasta $us100.000.000.- (Cien Millones 00/100 Dólares Estadounidenses), destinados a la financiación y ejecución del “Programa de Electrificación Rural II”.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación - TGN, y a la Empresa Nacional de Electricidad - ENDE, asumir el repago de las obligaciones que sean contraídas en la ejecución del Contrato de Préstamo N° 3725/BL-BO, aprobado por la presente Ley, y conforme a lo previsto en el Decreto Supremo Nº 3287 de 23 de agosto de 2017.
