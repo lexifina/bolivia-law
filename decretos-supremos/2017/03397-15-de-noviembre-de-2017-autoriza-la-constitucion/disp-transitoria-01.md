@@ -1,0 +1,5 @@
+# Artículo transitorio único
+Artículo transitorio Único.-
+I. De manera excepcional se autoriza a las Universidades Públicas Autónomas, el uso de los recursos del IDH, acumulados e inscritos en sus presupuestos institucionales, a objeto de cubrir sus obligaciones en becas, desconcentración académica, Seguro Social de Salud Estudiantil y gastos relacionados con el proceso enseñanza - aprendizaje.
+II. Los recursos señalados en el parágrafo precedente deberán ser reembolsados con cargo a los recursos de Coparticipación Tributaria y/o Recursos Específicos de cada Universidad Pública Autónoma en un plazo máximo de diez (10) años a partir de la gestión 2018, mismo que será establecido en el convenio correspondiente.
+III. El uso de los recursos señalados en el Parágrafo I de la presente Disposición, será reglamentado por el Honorable Consejo Universitario de cada Universidad Pública Autónoma, sin afectar los proyectos de inversión pública consignados en sus presupuestos vigentes. Disposiciones finales
