@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Desarrollo Rural y Tierras incrementar en la gestión 2017, la subpartida 46320 “Consultoría de Línea” por Bs87.102 (OCHENTA Y siete mil CIENTO DOS 00/100 BOLIVIANOS), financiado con Fuente42 “Transferencias de Recursos Específicos” y Organismo Financiador 220 “Regalías”, a través de un traspaso presupuestario intrainstitucional afectando la subpartida 25900 “Servicios Manuales” en el mismo monto, para el Proyecto “Control Serv. Nal. Sanidad Agrop. e Inociudad Alim.(SENASAG)”.
