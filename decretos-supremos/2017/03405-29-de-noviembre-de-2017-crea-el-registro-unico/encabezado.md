@@ -1,0 +1,13 @@
+# Encabezado
+Decreto Supremo Nº 3405
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Parágrafo II del Artículo 103 de la Constitución Política del Estado, determina que el Estado asumirá como política de implementación de estrategias para incorporar el conocimiento y aplicación de nuevas tecnologías de información y comunicación.
+- Que el Parágrafo II del Artículo 72 de la Ley Nº 164, de 8 de agosto de 2011, General de Telecomunicaciones, Tecnologías de Información y Comunicación, establece que las entidades públicas deberán adoptar todas las medidas necesarias para garantizar el máximo aprovechamiento de las tecnologías de información y comunicación en el desarrollo de sus funciones. Asimismo, el numeral 4 del Parágrafo III del citado Artículo, señala que el Estado promoverá de manera prioritaria el desarrollo de contenidos, aplicaciones y servicios de las tecnologías de información y comunicación en lo productivo, como mecanismo para optimizar, hacer eficiente y reducir los costos de la economía plural debiendo desarrollarse aplicaciones de tecnologías de la información y comunicación.
+- Que el Artículo 76 de la Ley Nº 164, dispone que el Estado fijará los mecanismos y condiciones que las entidades públicas aplicarán para garantizar el máximo aprovechamiento de las tecnologías de la información y comunicación, que permitan lograr la prestación de servicios eficientes.
+- Que el Decreto Supremo Nº 3251, de 12 de julio de 2017, aprueba el Plan de Implementación del Gobierno Electrónico, aplicables por todos los niveles de gobierno del Estado Plurinacional de Bolivia.
+- Que el Parágrafo I del Artículo 4 del Decreto Supremo Nº 3251, determina que el Comité Plurinacional de Tecnologías de Información y Comunicación - COPLUTIC, en coordinación con la Agencia de Gobierno Electrónico y Tecnologías de Información y Comunicación - AGETIC, podrá determinar la obligatoriedad por parte de las entidades públicas para compartir información mediante interoperabilidad, en el marco de las leyes y normas vigentes, así como disposiciones específicas de sectores estratégicos. Asimismo, el Parágrafo V del citado Artículo, establece que las entidades del sector público, en el marco de sus funciones y atribuciones, sin perjuicio de la aplicación de lo establecido en el citado Artículo, podrán suscribir convenios de interoperabilidad, para garantizar el intercambio de información.
+- Que es necesario que el sector minero metalúrgico cuente con un registro y sistemas informáticos orientados a la desburocratización de los trámites que desarrollan los operadores mineros en las entidades y empresas públicas bajo tuición del Ministerio de Minería y Metalurgia.
+EN CONSEJO DE MINISTROS,
+DECRETA:
