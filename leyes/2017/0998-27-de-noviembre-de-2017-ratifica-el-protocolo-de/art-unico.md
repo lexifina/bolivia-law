@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el numeral 14 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, y el Artículo 37 de la Ley Nº 401 de 18 de septiembre de 2013, de Celebración de Tratados, se ratifica el “Protocolo de Enmienda del Acuerdo de Marrakech por el que se establece la Organización Mundial del Comercio”, adoptado en Ginebra, Confederación Suiza, el 27 de noviembre de 2014.
