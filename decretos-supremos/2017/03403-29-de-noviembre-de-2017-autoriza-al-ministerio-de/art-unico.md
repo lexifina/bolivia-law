@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Servicio Nacional de Patrimonio del Estado - SENAPE, transferir a título oneroso a favor del Servicio de Impuestos Nacionales, 616,01 m2 del inmueble ubicado en la Plaza Principal de Sacaba “6 de Agosto”, de la localidad de Sacaba, Provincia Chapare, del Departamento de Cochabamba, cuya superficie total es de 927 m2 de acuerdo al Testimonio de Derecho Propietario Nº 424/2016, de fecha 18 de marzo de 2016, registrado bajo la Matrícula 3.10.1.01.0053141.
+II. El Servicio de Impuestos Nacionales por la transferencia del bien inmueble citado en el Parágrafo precedente, pagará el monto de Bs4.411.243 (CUATRO MILLONES CUATROCIENTOS ONCE mil DOSCIENTOS CUARENTA Y TRES 00/100 BOLIVIANOS).
+III. La Directora General Ejecutiva del SENAPE, estará a cargo de la suscripción de la minuta de transferencia y consiguiente entrega del bien inmueble, por cuenta del Ministro de Economía y Finanzas Públicas, a favor del Servicio de Impuestos Nacionales, una vez que se haya efectivizado el pago del monto establecido en el Parágrafo precedente.
