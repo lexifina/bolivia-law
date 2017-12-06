@@ -1,0 +1,2 @@
+# Artículo adicional 2
+Artículo adicional 2°.- Se autoriza al Ministerio Economía y Finanzas Públicas proceder con el débito automático o la retención de Bs. 14.926.860.- (CATORCE MILLONES novecientos VEINTISÉIS mil novecientos SESENTA 00/100 BOLIVIANOS) del monto señalado en el Parágrafo I del Artículo 2 del presente Decreto Supremo, dando cumplimiento a lo establecido en el Parágrafo I del Artículo 2 del Decreto Supremo Nº 3146.
