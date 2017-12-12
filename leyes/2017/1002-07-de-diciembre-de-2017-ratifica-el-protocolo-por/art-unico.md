@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el numeral 14 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, y el Artículo 37 de la Ley Nº 401 de 18 de septiembre de 2013, de Celebración de Tratados, se ratifica el “Protocolo por el que se enmienda el Acuerdo sobre los ADPIC”, adoptado por Decisión del Consejo General de la Organización Mundial del Comercio (OMC), el 6 de diciembre de 2005, en Ginebra, Confederación Suiza.
