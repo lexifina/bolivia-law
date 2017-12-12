@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el numeral 14 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, y el Artículo 37 de la Ley Nº 401 de 18 de septiembre de 2013, de Celebración de Tratados, se ratifica la “Convención de la Organización Internacional de Telecomunicaciones Móviles por Satélite” de 3 de septiembre de 1976, con sus enmiendas aprobadas el 2 de octubre de 2008, durante el Vigésimo Periodo de Sesiones de su Asamblea, aplicada provisionalmente desde el 6 de octubre de 2008.
