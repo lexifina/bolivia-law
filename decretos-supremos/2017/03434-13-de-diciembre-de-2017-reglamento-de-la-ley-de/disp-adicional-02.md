@@ -1,0 +1,3 @@
+# Artículo adicional 2
+Artículo adicional 2°.- Se modifica el Artículo 40 del Reglamento de la Unidad de Investigaciones Financieras aprobado por Decreto Supremo Nº 24771, de 31 de julio de 1997, con el siguiente texto:
+“ ARTÍCULO 40.- (REMISIÓN al MINISTERIO PÚBLICO). El Director o Directora remitirá a la autoridad correspondiente el Informe de Inteligencia Financiera y Patrimonial, cuando existan elementos necesarios que el permitan inferir que existan indicios vinculados a la legitimación de ganancias ilícitas y/o financiamiento del terrorismo; informe que deberá ser enviado con la debida codificación de seguridad respecto a los nombres del equipo técnico especializado encargado de su elaboración.”

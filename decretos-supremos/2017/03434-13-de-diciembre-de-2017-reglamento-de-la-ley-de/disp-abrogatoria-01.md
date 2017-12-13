@@ -1,0 +1,2 @@
+# Artículo abrogatorio único
+Artículo abrogatorio Único.- Se abrogan las siguientes disposiciones: - Decreto Supremo Nº 26143, de 6 de abril de 2001; - Decreto Supremo Nº 26921, de 18 de enero de 2003; - Decreto Supremo Nº 29305, de 10 de octubre de 2007; - Decreto Supremo Nº 29788, de 12 de noviembre de 2008; - Decreto Supremo Nº 1101, de 7 de diciembre de 2011; - Decreto Supremo Nº 1342, de 5 de septiembre de 2012; - Decreto Supremo Nº 1449, de 31 de diciembre de 2012; - Decreto Supremo Nº 1846, de 24 de diciembre de 2013.

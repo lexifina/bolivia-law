@@ -1,0 +1,2 @@
+# Artículo adicional 1
+Artículo adicional 1°.- En los Artículos 84 y 119 del Reglamento a la Ley General de Aduanas, aprobado por Decreto Supremo Nº 25870, de 11 de agosto de 2000, se modifican los textos “Ley Nº 1008” y “Ley Nº 1008, de 19 de julio de 1988”, respectivamente, por el siguiente texto: “Ley Nº 913, de 16 de marzo de 2017, de Lucha Contra el Tráfico Ilícito de Sustancias Controladas”.

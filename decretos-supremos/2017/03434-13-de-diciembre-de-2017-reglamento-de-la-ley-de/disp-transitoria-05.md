@@ -1,0 +1,2 @@
+# Artículo transitorio 5
+Artículo transitorio 5°.- En un plazo de noventa (90) días calendario, a partir de la publicación del presente Decreto Supremo, el Viceministerio de Defensa Social y Sustancias Controladas, a través de la DGSC, en coordinación con el Ministerio de Hidrocarburos y Yacimientos Petrolíferos Fiscales Bolivianos - YPFB, deberá aprobar mediante Reglamento específico, el procedimiento para el transporte de hidrocarburos líquidos.
