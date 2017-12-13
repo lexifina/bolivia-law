@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, se aprueba el Convenio de Crédito N° CBO 1014 01 E, “Apoyo Presupuestario a la Política Pública sobre la Gobernanza del Sector de Agua en Bolivia”, suscrito entre el Estado Plurinacional de Bolivia y la Agencia Francesa de Desarrollo - AFD, en fecha 6 de octubre de 2017, por un monto de hasta EUR 102.000.000.- (Ciento Dos Millones 00/100 Euros), destinados a cumplir lo establecido en el Convenio de Crédito N° CBO 1014 01 E.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación - TGN, asumir el repago de las obligaciones que sean contraídas en la ejecución del Convenio de Crédito N° CBO 101401 E, aprobado por la presente Ley.
