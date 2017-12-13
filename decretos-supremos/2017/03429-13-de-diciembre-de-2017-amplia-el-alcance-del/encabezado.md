@@ -1,0 +1,15 @@
+# Encabezado
+Decreto Supremo Nº 3429
+ÁLVARO MARCELO GARCÍA LINERA
+PRESIDENTE EN EJERCICIO DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Parágrafo I del Artículo 77 de la Constitución Política del Estado, determina que la educación constituye una función suprema y primera responsabilidad financiera del Estado, que tiene la obligación indeclinable de sostenerla, garantizarla y gestionarla.
+- Que el Parágrafo III del Artículo 82 del Texto Constitucional, establece que se estimulará con becas a estudiantes de excelente aprovechamiento en todos los niveles del sistema educativo. Por otro lado, el Artículo 97 de la Constitución Política del Estado, dispone que la formación post-gradual en sus diferentes niveles tendrá como misión fundamental la cualificación de profesionales en diferentes áreas, a través de procesos de investigación científica y generación de conocimientos vinculados con la realidad, para coadyuvar con el desarrollo integral de la sociedad.
+- Que el Parágrafo I del Artículo 379 del Texto Constitucional, señala que el Estado desarrollará y promoverá la investigación y el uso de nuevas formas de producción de energías alternativas, compatibles con la conservación del ambiente.
+- Que el Decreto Supremo Nº 3178, de 10 de mayo de 2017, tiene por objeto otorgar Becas de Estudio de post-grado a favor de profesionales con excelencia académica, en el marco de la Planificación del Desarrollo Económico y Social en las áreas Científica - Tecnológica y de Salud; y establecer la conformación del Consejo Interinstitucional.
+- Que por Decreto Supremo Nº 2697, de 9 de marzo de 2016, se crea la “Agencia Boliviana de Energía Nuclear” cuya sigla es “ABEN”, como institución pública descentralizada, con personalidad jurídica y patrimonio propio, con autonomía de gestión administrativa, técnica, legal, económica y financiera, de duración indefinida.
+- Que el Decreto Supremo Nº 2654, de 20 de enero de 2016, declara de carácter estratégico y de prioridad nacional la ejecución e implementación del Programa Nuclear Boliviano - PNB en todas sus etapas, componentes y aplicaciones, debiendo el nivel central del Estado, las entidades territoriales autónomas y las instituciones privadas, prestar el apoyo necesario para su desarrollo.
+- Que el Artículo 2 del Decreto Supremo Nº 19583, de 3 de junio de 1983, crea el Instituto Boliviano de Ciencia y Tecnología Nuclear, que concentrará las actividades de investigación y aplicación de técnicas nucleares, planificación y supervisión del desarrollo de la tecnología nuclear, y aplicación de la Ley de Protección Radiológica.
+- Que ante los nuevos emprendimientos en materia nuclear, se requiere promover la formación de personal altamente especializado y que a su vez pueda implementar sus conocimientos adquiridos en el Centro de Investigación y Desarrollo en Tecnología Nuclear en beneficio del país, fortaleciendo de esta manera el Programa Nuclear Boliviano, para la mejora de la aplicación técnico científica de las aplicaciones nucleares existentes y por desarrollarse.
+EN CONSEJO DE MINISTROS,
+DECRETA:
