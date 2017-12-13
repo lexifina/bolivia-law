@@ -1,0 +1,6 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza a la Ministra de Planificación del Desarrollo, suscribir con el Banco Interamericano de Desarrollo - BID, en nombre y representación del Estado Plurinacional de Bolivia, el Contrato de Préstamo N° 4413/BL-BO por un monto de hasta $us50.000.000.- (CINCUENTA MILLONES 00/100 DÓLARES ESTADOUNIDENSES), para contribuir a la financiación y ejecución del “Programa de Ampliación y Mejora para Abastecimiento Sostenible y Resiliente de Agua en Ciudades”.
+II. Suscrito el Contrato de Préstamo N° 4413/BL-BO deberá ser remitido a consideración y aprobación de la Asamblea Legislativa Plurinacional, en cumplimiento al numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado.
+III. Cumplida la formalidad prevista en el Parágrafo precedente, se otorga en calidad de transferencia al Ministerio de Medio Ambiente y Agua los recursos del Contrato de Préstamo N° 4413/BL-BO, destinados a financiar la ejecución del “Programa de Ampliación y Mejora para Abastecimiento Sostenible y Resiliente de Agua en Ciudades”.
+IV. El Ministerio de Medio Ambiente y Agua como Entidad Ejecutora, queda sujeta a lo establecido en el Decreto Supremo Nº 3364, de 18 de octubre de 2017, para la administración de los recursos transferidos.
