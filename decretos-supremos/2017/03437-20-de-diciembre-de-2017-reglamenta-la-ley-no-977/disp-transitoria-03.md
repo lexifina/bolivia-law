@@ -1,0 +1,2 @@
+# Artículo transitorio 3
+Artículo transitorio 3°.- Entre tanto se desarrollen los servicios de interoperabilidad de la plataforma “EUSTAQUIO - MOTO - MENDEZ” con el SIGEP, el Ministerio de Economía y Finanzas Públicas registrará como beneficiarios del SIGEP a las personas con discapacidad grave y muy grave señaladas en la lista referida en la Disposición Transitoria Primera del presente Decreto Supremo.

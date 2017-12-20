@@ -1,0 +1,2 @@
+# Artículo transitorio 6
+Artículo transitorio 6°.- Para la gestión 2018, excepcionalmente, las personas que estén a cargo de uno o más niñas, niños, adolescentes o personas mayores de edad con discapacidad intelectual, mental o psíquica que no cuenten con resolución judicial de nombramiento de tutora o tutor, guardadora o guardador, podrán efectuar el cobro del bono mensual previa presentación de la admisión de la demanda y un informe de la instancia de protección municipal correspondiente.
