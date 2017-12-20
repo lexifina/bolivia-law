@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, se aprueba el Convenio de Crédito N° CBO 1011 02 C, suscrito entre el Estado Plurinacional de Bolivia y la Agencia Francesa de Desarrollo - AFD, en fecha 6 de octubre de 2017, por un monto de hasta EUR41.642.375,28 (Cuarenta y Un Millones Seiscientos Cuarenta y Dos mil Trescientos Setenta y Cinco 28/100 Euros), destinados a la financiación y ejecución del “Programa de Saneamiento del Río Rocha”.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación - TGN, asumir el repago de las obligaciones que sean contraídas en la ejecución del Convenio de Crédito N° CBO 1011 02 C, aprobado por la presente Ley.
