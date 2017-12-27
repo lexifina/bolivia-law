@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con lo establecido en el Parágrafo II del Artículo 362 de la Constitución Política del Estado, se autoriza a Yacimientos Petrolíferos Fiscales Bolivianos - YPFB, suscribir el Contrato de Servicios Petroleros para la Exploración y Explotación en Áreas Reservadas a favor de YPFB, correspondiente al Área San Telmo Norte, ubicada en el Departamento de Tarija, con las empresas YPFB CHACO S. A. y PETROBRAS BOLIVIA S. A.
