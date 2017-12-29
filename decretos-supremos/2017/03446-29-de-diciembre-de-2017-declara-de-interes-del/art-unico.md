@@ -1,0 +1,7 @@
+# Artículo único
+Artículo Único.-
+I. Se declara de interés del nivel central del Estado la ejecución del “Programa de Construcción de Puentes para el Departamento de Cochabamba”, en el marco de lo establecido en el numeral 11 del Parágrafo II del Artículo 298 de la Constitución Política del Estado.
+II. Se autoriza a la Ministra de Planificación del Desarrollo, suscribir con el Fondo Financiero para el Desarrollo de la Cuenca del Plata - FONPLATA, en nombre y representación del Estado Plurinacional de Bolivia, el Contrato de Préstamo BOL-29/2017, por un monto de hasta $us 10.000.000.- (DIEZ MILLONES 00/100 DÓLARES ESTADOUNIDENSES), para financiar el “Programa de Construcción de Puentes para el Departamento de Cochabamba”.
+III. Suscrito el Contrato de Préstamo BOL-29/2017 deberá ser remitido a consideración y aprobación de la Asamblea Legislativa Plurinacional, en cumplimiento al numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado.
+IV. Cumplida la formalidad prevista en el Parágrafo precedente, se otorga en calidad de transferencia al Fondo Nacional de Inversión Productiva y Social - FPS los recursos del Contrato de Préstamo BOL-29/2017, destinados a financiar el “Programa de Construcción de Puentes para el Departamento de Cochabamba”.
+V. El FPS, como Organismo Ejecutor, queda sujeto a lo establecido en el Decreto Supremo Nº 3364, de 18 de octubre de 2017, para la administración de los recursos transferidos.
