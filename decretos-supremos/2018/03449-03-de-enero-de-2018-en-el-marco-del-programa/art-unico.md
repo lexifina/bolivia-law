@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. En el marco del Programa “Bolivia Cambia” la Unidad de Proyectos Especiales - UPRE dependiente del Ministerio de la Presidencia, efectuará la reasignación de recursos de los Programas de Inversión Sectoriales a proyectos de continuidad y proyectos nuevos, para lo cual se excluye de la aplicación del Decreto Supremo Nº 29881, de 7 de enero de 2009 a la UPRE, y a las entidades beneficiarias de dichos recursos.
+II. A efecto de dar cumplimiento al Parágrafo precedente, la UPRE deberá remitir su solicitud al Ministerio de Planificación del Desarrollo con la finalidad de que éste emita informe o nota de conformidad, en caso de proyectos de continuidad o proyectos nuevos, respectivamente; para su posterior envío al Ministerio de Economía y Finanzas Públicas, el cual queda autorizado a realizar los registros presupuestarios necesarios. Disposiciones abrogatorias y derogatorias
