@@ -1,0 +1,2 @@
+# Artículo final 4
+Artículo final 4°.- En el marco de los Convenios suscritos con las entidades territoriales autónomas, se autoriza al Fondo Nacional de Desarrollo Regional - FNDR y al Fondo Nacional de Inversión Productiva y Social - FPS, el registro de la ejecución de los proyectos de inversión inscritos en el presupuesto de las entidades territoriales autónomas, financiados a través de créditos y transferencias, con recursos de los programas específicos administrados por estas entidades.

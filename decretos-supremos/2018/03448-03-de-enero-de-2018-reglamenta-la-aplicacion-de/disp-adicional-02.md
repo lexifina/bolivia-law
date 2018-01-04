@@ -1,0 +1,3 @@
+# Artículo adicional 2
+Artículo adicional 2°.- Se modifica el Parágrafo IV del Artículo 3 del Decreto Supremo Nº 2830, de 6 de julio de 2016, con el siguiente texto:
+“IV. El incentivo a la producción de Petróleo Crudo de: nuevos reservorios descubiertos en áreas de explotación, acumulaciones descubiertas no comerciales y/o campos cerrados reactivados, y que se encontraban en etapa de evaluación a la fecha de publicación de la Ley Nº 767 , se beneficiarán de un incentivo de Treinta Dólares por Barril de Petróleo Crudo (30 $us/Bbl) otorgados mediante el Fondo de Promoción a la Inversión en Exploración y Explotación de Hidrocarburos - FPIEEH.”

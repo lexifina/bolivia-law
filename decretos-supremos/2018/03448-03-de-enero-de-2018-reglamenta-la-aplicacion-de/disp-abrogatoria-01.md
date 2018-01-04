@@ -1,0 +1,2 @@
+# Artículo abrogatorio único
+Artículo abrogatorio Único.- Se derogan las siguientes disposiciones: - Artículo 189 del Reglamento General a la Ley Nº 164, de 8 de agosto de 2011, General de Telecomunicaciones, Tecnologías de Información y Comunicación, para el Sector de Telecomunicaciones, aprobado por Decreto Supremo Nº 1391, de 24 de octubre de 2012. - Artículo 6 del Decreto Supremo Nº 2348, de 1 de mayo de 2015. Se abrogan y derogan todas las disposiciones contrarias al presente Decreto Supremo.
