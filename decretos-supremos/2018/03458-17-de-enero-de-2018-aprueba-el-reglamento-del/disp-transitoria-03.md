@@ -1,0 +1,2 @@
+# Artículo transitorio 3
+Artículo transitorio 3°.- Las peticiones que no cuenten con Informe de Admisibilidad por parte de la Comisión Interamericana de Derechos Humanos, en las que el Estado haya iniciado un proceso de Solución Amistosa con anterioridad a la vigencia del presente Decreto Supremo, excepcionalmente serán de conocimiento del CESADH y su trámite se sujetará al procedimiento establecido en su Reglamento.
