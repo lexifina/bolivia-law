@@ -1,0 +1,7 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza a la Ministra de Planificación del Desarrollo, suscribir con el Banco de Exportaciones e Importaciones de China - EXIMBANK, en nombre y representación del Estado Plurinacional de Bolivia, el Convenio de Crédito Preferencial al Comprador PBC No.2017(31) Total No.(457), por un monto de hasta $us 396.134.000.- (TRESCIENTOS NOVENTA Y SEIS MILLONES CIENTO TREINTA Y CUATRO mil 00/100 DÓLARES ESTADOUNIDENSES), para financiar parcialmente la ejecución del “Proyecto Planta Siderúrgica del Mutún”.
+II. Suscrito el Convenio de Crédito Preferencial al Comprador PBC No.2017(31) Total No.(457) deberá ser remitido a consideración y aprobación de la Asamblea Legislativa Plurinacional, en cumplimiento al numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado.
+III. La Empresa Siderúrgica del Mutún, asumirá el repago y el servicio de la deuda del Convenio de Crédito Preferencial al Comprador PBC No.2017(31) Total No.(457).
+IV. Cumplida la formalidad prevista en el Parágrafo II del presente Artículo, se otorga en calidad de transferencia a la Empresa Siderúrgica del Mutún los recursos del Convenio de Crédito Preferencial al Comprador PBC No.2017(31) Total No.(457), destinados a financiar parcialmente la ejecución del “Proyecto Planta Siderúrgica del Mutún”.
+V. La Empresa Siderúrgica del Mutún, como Organismo Ejecutor, queda sujeta a lo establecido en el Decreto Supremo Nº 3364, de 18 de octubre de 2017, para la administración de los recursos transferidos. Disposiciones adicionales
