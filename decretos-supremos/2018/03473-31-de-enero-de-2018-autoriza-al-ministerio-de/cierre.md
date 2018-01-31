@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de Economía y Finanzas Públicas; y de Obras Públicas, Servicios y Vivienda, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los treinta y uno días del mes de enero del año dos mil dieciocho.
+Fdo. EVO MORALES AYMA, Alfredo Octavio Rada Vélez, Carlos Gustavo Romero Bonifaz, Javier Eduardo Zavaleta López MINISTRO DE DEFENSA E INTERINO DE RELACIONES EXTERIORES, Mariana Prado Noya, Mario Alberto Guillén Suárez, Luis Alberto Sanchez Fernandez, Rafael Alarcón Orihuela, Eugenio Rojas Apaza, Milton Claros Hinojosa, Félix Cesar Navarro Miranda, Héctor Enrique Arce Zaconeta, Héctor Andrés Hinojosa Rodríguez, Ariana Campero Nava, Carlos Rene Ortuño Yañez, Roberto Iván Aguilar Gómez MINISTRO DE EDUCACIÓN E INTERINO DE CULTURAS Y TURISMO, Cesar Hugo Cocarico Yana, Gisela Karina López Rivas, Tito Rolando Montaño Rivera.

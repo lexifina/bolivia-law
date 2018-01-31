@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Obras Públicas, Servicios y Vivienda incrementar en la gestión 2018 la subpartida 25220 “Consultores Individuales de Línea” en Bs 1.200.848 (UN MILLÓN DOSCIENTOS mil novecientos CUARENTA Y OCHO 00/100 BOLIVIANOS), financiado con Fuente42 “Transferencia de Recursos Específicos” y Organismo Financiador 230 “Otros Recursos Específicos”, a través de un traspaso presupuestario intrainstitucional afectando la Subpartida 26990 “Otros”, para el Programa de Desarrollo Aeroportuario - PDA.
