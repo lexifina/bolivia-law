@@ -1,0 +1,2 @@
+# Artículo final único
+Artículo final Único.- Se autoriza al Ministerio de Economía y Finanzas Públicas asignar recursos del Tesoro General de la Nación - TGN, de acuerdo a disponibilidad financiera, a favor del Ministerio de la Presidencia, para la implementación del equipamiento y acondicionamiento de “La Casa Grande del Pueblo”; la asignación de recursos será aprobada a través de Resolución Bi-Ministerial suscrita por ambas Carteras de Estado.
