@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministerio de Educación, transferir a título gratuito a favor del Ministerio de Deportes, un bien inmueble con una superficie de terreno de 614.14 m2 y una superficie construida de 508,36 mts2, predio ubicado en la calle Belisario Salinas esquina Hermanos Manchego N° 1387, actual N° 290, de la ciudad de La Paz, registrado en Derechos Reales bajo Matrícula Computarizada N° 2.01.0.99.0224478, Asiento Número 1 a nombre del Ministerio de Educación, con Código Catastral 022 0016 0007 0000 2 01, colindante al Norte con la Calle Belisario Salinas, al Este con la Calle Hermanos Manchego, al Oeste y al Sur con Vecinos, para el funcionamiento de oficinas del Ministerio de Deportes.
+II. El inmueble señalado en el Parágrafo I del presente Artículo, no podrá ser transferido a terceros, ni utilizado para otros fines; caso contrario el derecho propietario del citado inmueble será revertido a nombre del Ministerio de Educación.
