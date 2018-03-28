@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Minería y Metalurgia, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veintiocho días del mes de marzo del año dos mil dieciocho.
+Fdo. EVO MORALES AYMA, Alfredo Rada Vélez, Carlos Gustavo Romero Bonifaz, Javier Eduardo Zavaleta López MINISTRO DE DEFENSA E INTERINO DE RELACIONES EXTERIORES, Mariana Prado Noya, Mario Alberto Guillén Suárez, Luis Alberto Sanchez Fernandez, Rafael Alarcón Orihuela, Eugenio Rojas Apaza, Milton Claros Hinojosa, Félix Cesar Navarro Miranda, Héctor Andrés Hinojosa Rodríguez MINISTRO DE TRABAJO, EMPLEO Y PREVISIÓN SOCIAL E INTERINO DE JUSTICIA Y TRANSPARENCIA INSTITUCIONAL, Ariana Campero Nava, Carlos Rene Ortuño Yañez, Roberto Iván Aguilar Gómez, Cesar Hugo Cocarico Yana, Wilma Alanoca Mamani, Tito Rolando Montaño Rivera MINISTRO DE DEPORTES E INTERINO DE COMUNICACIÓN.
