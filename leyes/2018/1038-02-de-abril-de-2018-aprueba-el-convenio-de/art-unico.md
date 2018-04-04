@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, se aprueba el Convenio de Crédito Preferencial al Comprador PBC No.2017 (31) Total No. (457), suscrito por el Banco de Exportaciones e Importaciones de China - EXIMBANK, en fecha 31 de diciembre de 2017, y por el Estado Plurinacional de Bolivia, en fecha 25 de enero de 2018, por un monto de hasta $us396.134.000.- (Trescientos Noventa y Seis Millones Ciento Treinta y Cuatro mil 00/100 Dólares Estadounidenses), para financiar parcialmente la ejecución del “Proyecto Planta Siderúrgica del Mutún”.
+II. Se autoriza a la Empresa Siderúrgica del Mutún, asumir el repago de las obligaciones, como el servicio de la deuda, que sean contraídas en la ejecución del Convenio de Crédito Preferencial al Comprador PBC No.2017 (31) Total No. (457), aprobado por la presente Ley.
