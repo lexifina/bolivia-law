@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Culturas y Turismo, incrementar en la gestión 2018, la subpartida 25210 “Consultorías por Producto” en Bs208.785.- (DOSCIENTOS OCHO mil novecientos OCHENTA Y CINCO 00/100 BOLIVIANOS), a través de un traspaso presupuestario intrainstitucional afectando la partida 23400 “Otros Alquileres” y la subpartida 26990 “Otros”, financiado con fuentes y organismo 10-111 “Tesoro General de la Nación” y 11 “T. G. N. Otros Ingresos”, para dar continuidad a los objetivos institucionales de esta Cartera de Estado.
