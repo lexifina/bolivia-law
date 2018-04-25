@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en sus respectivos Despachos, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los veinticinco días del mes de abril del año dos mil dieciocho.
+Fdo. EVO MORALES AYMA, Fernando Huanacuni Mamani, Alfredo Rada Vélez, Javier Eduardo Zavaleta López MINISTRO DE DEFENSA E INTERINO DE GOBIERNO, Mario Alberto Guillén Suárez, Luis Alberto Sanchez Fernandez, Rafael Alarcón Orihuela MINISTRO DE ENERGÍAS E INTERINO DE PLANIFICACIÓN DEL DESARROLLO Y DE OBRAS PÚBLICAS, SERVICIOS Y VIVIENDA, Eugenio Rojas Apaza, Félix Cesar Navarro Miranda, Héctor Enrique Arce Zaconeta, Héctor Andrés Hinojosa Rodríguez MINISTRO DE TRABAJO, EMPLEO Y PREVISIÓN SOCIAL E INTERINO DE SALUD, Carlos Rene Ortuño Yañez, Cesar Hugo Cocarico Yana, Wilma Alanoca Mamani MINISTRA DE CULTURAS Y TURISMO E INTERINA DE EDUCACIÓN, Gisela Karina López Rivas, Tito Rolando Montaño Rivera.
