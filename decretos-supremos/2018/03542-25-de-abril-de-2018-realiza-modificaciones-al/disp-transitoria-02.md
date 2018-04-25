@@ -1,0 +1,2 @@
+# Artículo transitorio 2
+Artículo transitorio 2°.- Los Despachantes de Aduana que con anterioridad a la publicación del presente Decreto Supremo, cuenten con licencia vigente emitida por autoridad competente, a efectos de renovar la misma deberán presentarse al examen de suficiencia convocado para tal efecto. El Despachante de Aduana que no se presente al examen de suficiencia para renovar su licencia o repruebe el mismo, perderá su licencia de manera automática.
