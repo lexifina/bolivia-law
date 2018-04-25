@@ -1,0 +1,3 @@
+# Artículo adicional 3
+Artículo adicional 3°.- Se modifica el Artículo 172 del Reglamento a la Ley General de Aduanas, aprobado por Decreto Supremo Nº 25870, de 11 de agosto de 2000, con el siguiente texto:
+“ ARTÍCULO 172 (PLAZO DE PERMANENCIA DE LAS MERCANCÍAS).- El plazo de permanencia de las mercancías admitidas temporalmente en territorio aduanero nacional para operaciones de transformación y elaboración, será de trescientos sesenta (360) días calendario y de ciento ochenta (180) días calendario para operaciones de reparación, computables a partir de la fecha de aceptación de la declaración de admisión temporal RITEX y prorrogables por única vez, hasta por un periodo de ciento ochenta (180) días calendario.”
