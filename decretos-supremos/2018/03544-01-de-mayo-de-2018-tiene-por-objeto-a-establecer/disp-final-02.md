@@ -1,0 +1,2 @@
+# Artículo final 2
+Artículo final 2°.- Las entidades territoriales autónomas y sus respectivas instituciones desconcentradas y descentralizadas, conforme establece la Constitución Política del Estado y el Artículo 113 de la Ley Nº 031, de 19 de julio de 2010, Marco de Autonomías y Descentralización “Andrés Ibáñez”, podrán fijar el incremento salarial de hasta el cinco punto cinco por ciento (5.5%), de acuerdo a su disponibilidad y sostenibilidad financiera.
