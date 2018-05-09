@@ -1,0 +1,13 @@
+# Encabezado
+Decreto Supremo Nº 3554
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el numeral 1 del Artículo 70 de la Constitución Política del Estado, establece que toda persona con discapacidad goza del derecho, entre otros, a ser protegido por su familia y por el Estado.
+- Que los Parágrafos II y III del Artículo 71 del Texto Constitucional, disponen que el Estado adoptará medidas de acción positiva para promover la efectiva integración de las personas con discapacidad en el ámbito productivo, económico, político, social y cultural, sin discriminación alguna; y el Estado generará las condiciones que permitan el desarrollo de las potencialidades individuales de las personas con discapacidad.
+- Que el Artículo 72 de la Constitución Política del Estado, determina que el Estado garantizará a las personas con discapacidad los servicios integrales de prevención y rehabilitación, así como otros beneficios que se establezcan en la ley.
+- Que el Parágrafo I del Artículo 11 de la Ley Nº 856, de 28 de noviembre de 2016, del Presupuesto General del Estado Gestión 2017, vigente por disposición del inciso r) de la Disposición Final Cuarta de la Ley Nº 1006, de 20 de diciembre de 2017, del Presupuesto General del Estado Gestión 2018, autoriza al Órgano Ejecutivo, transferir recursos públicos en efectivo y/o en especie e inversiones productivas, a organizaciones económico-productivas, organizaciones territoriales, organizaciones privadas sin fines de lucro nacional, organizaciones indígena originaria campesinas y a personas naturales, con el objetivo de estimular actividad de desarrollo, seguridad alimentaria, reconversión productiva, educación, salud y vivienda, en el marco del Plan de Desarrollo Económico y Social. Para realizar transferencias público - privadas, las entidades deberán estar autorizadas mediante Decreto Supremo y contar con reglamentación específica.
+- Que el Parágrafo IV del Artículo 2 del Decreto Supremo Nº 3448, de 3 de enero de 2018, que reglamenta la aplicación de la Ley Nº 1006, señala que cualquier otra entidad pública o unidad/programa del Órgano Ejecutivo del nivel central del Estado Plurinacional que requiera realizar transferencias público - privadas, deberá ser autorizada mediante Decreto Supremo.
+- Que es necesaria la emisión de un Decreto Supremo que autorice al Ministerio de Salud, realizar transferencias público - privadas en especie de dispositivos y tecnologías de apoyo en favor de las personas con discapacidad de escasos recursos económicos, para una efectiva inclusión en el ámbito social.
+EN CONSEJO DE MINISTROS,
+DECRETA:
