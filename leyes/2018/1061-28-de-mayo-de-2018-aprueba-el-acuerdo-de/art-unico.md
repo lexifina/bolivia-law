@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, se aprueba el Acuerdo de Financiamiento suscrito entre el Banco Danés “Danske Bank A/S” y el Estado Plurinacional de Bolivia, en fecha 26 de abril de 2018, por un monto de hasta EUR102.503.728,22 (Ciento Dos Millones Quinientos Tres mil novecientos Veintiocho 22/100 Euros), destinados a financiar la ejecución del “Proyecto para la Construcción de Tres Plantas de Energía Eólica en Santa Cruz (Parque Eólico Warnes, Parque Eólico San Julián y Parque Eólico El Dorado)”.
+II. La Empresa Nacional de Electricidad - ENDE asumirá el repago de la deuda, las comisiones y otros que demande el antes mencionado Acuerdo de Financiamiento, así como el respectivo aporte local.
