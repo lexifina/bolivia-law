@@ -1,0 +1,16 @@
+# Ley Nº 1068, 5 de junio de 2018
+
+Promulgación: 2018-06-05. En vigor (fecha del registro): 2018-06-05 (promulgation).
+
+28 DE MAYO DE 2018.- Modifica la Ley Nº 879 de 23 de diciembre de 2016, de la Comisión de la Verdad.
+
+Texto tal como fue promulgado, de LexiVox: https://www.lexivox.org/norms/BO-L-N1068.html
+
+Gaceta / origen según LexiVox: http://gacetaoficialdebolivia.gob.bo/normas/descargar/158064
+
+| Archivo | Disposición |
+| --- | --- |
+| [encabezado.md](encabezado.md) | Encabezado |
+| [art-0001.md](art-0001.md) | Artículo 1 |
+| [art-0002.md](art-0002.md) | Artículo 2 |
+| [cierre.md](cierre.md) | Cierre |
