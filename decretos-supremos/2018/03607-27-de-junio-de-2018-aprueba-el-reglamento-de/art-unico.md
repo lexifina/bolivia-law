@@ -1,0 +1,9 @@
+# Artículo único
+Artículo Único.-
+I. Se aprueba el Reglamento de Modificaciones Presupuestarias, que en Anexo forma parte del presente Decreto Supremo.
+II. Se faculta al Ministerio de Economía y Finanzas Públicas y al Ministerio de Planificación del Desarrollo, establecer los instrumentos operativos para el registro de las modificaciones presupuestarias, según corresponda. Disposiciones transitorias
+Disposición Transitoria Única.- Los trámites de modificaciones presupuestarias presentados ante el Ministerio de Economía y Finanzas Públicas o el Ministerio de Planificación del Desarrollo hasta la fecha de publicación del presente Decreto Supremo, serán concluidos en aplicación del Reglamento de Modificaciones Presupuestarias aprobado por Decreto Supremo Nº 29881, de 7 de enero de 2009.
+Disposiciones Abrogatorias.- .- Se abrogan las siguientes disposiciones: - Decreto Supremo Nº 29881, de 7 de enero de 2009; - Decreto Supremo Nº 0957, de 10 de agosto de 2011; y - Decreto Supremo Nº 2296, de 18 de marzo de 2015.
+Disposición Final Primera.- Se autoriza al Ministerio de Economía y Finanzas Públicas a suscribir con el Ministerio de Planificación del Desarrollo la respectiva Resolución Biministerial, para la transferencia de los recursos remanentes del Contrato de Préstamo CAF N° 3747 “Programa de Atención de Emergencias Naturales Bolivia 2006”, para su ejecución a través de la Unidad de Administración de Programas dependiente del Ministerio de Planificación del Desarrollo.
+Disposición Final Segunda.- Para la tramitación y agilización de las modificaciones presupuestarias, las entidades públicas podrán presentar, a las instancias correspondientes, la documentación de respaldo digitalmente firmada.
+Disposición Final Tercera.- Las entidades públicas que cuenten con una normativa específica que las exima de la aplicación del Decreto Supremo Nº 29881, mantendrán esta condición con la presente norma.
