@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En cumplimiento del Parágrafo I del Artículo 92 y numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, se autoriza a las Universidades Públicas Autónomas a contratar créditos en las condiciones establecidas en el Decreto Supremo Nº 3397 de 15 de noviembre de 2017, por un monto total de hasta Bs.48.000.000.- (Cuarenta y Ocho Millones 00/100 Bolivianos), previo cumplimiento a lo dispuesto en el Artículo 33 y el Artículo 35 de la Ley Nº 2042 de 21 de diciembre de 1999, de Administración Presupuestaria.
