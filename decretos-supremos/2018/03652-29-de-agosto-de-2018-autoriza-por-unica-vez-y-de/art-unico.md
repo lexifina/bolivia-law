@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza, por única vez y de manera excepcional, a la Autoridad de Fiscalización y Control Social de Electricidad - AE fijar los Factores de Estabilización para la Distribuidora de Electricidad ENDE DELBENI S. A. M., que estarán vigentes hasta la siguiente aprobación de Factores de Estabilización, conforme lo establecido en el Decreto Supremo Nº 27492, de 14 de mayo de 2004.
