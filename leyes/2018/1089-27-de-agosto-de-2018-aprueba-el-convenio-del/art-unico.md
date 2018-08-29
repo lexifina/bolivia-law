@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, se aprueba el Convenio del Crédito Concesional GCL N° 2017 (02) TOTAL N° (607), suscrito por el Banco de Exportaciones e Importaciones de China - EXIMBANK y el Estado Plurinacional de Bolivia, en fecha 19 de junio de 2018, por un monto de hasta ¥350.000.000.- (Trescientos Cincuenta Millones 00/100 Yuanes Renminbi), destinado a financiar el Proyecto “Sistema Integrado de Comando y Control para Seguridad Ciudadanía Sub-Nacional”.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General del Nación - TGN, asumir el repago de las obligaciones, como el servicio de la deuda, que sean contraídas en la ejecución del mencionado Convenio de Crédito Concesional GCL N° 2017 (02) TOTAL N° (607), aprobado por la presente Ley.
