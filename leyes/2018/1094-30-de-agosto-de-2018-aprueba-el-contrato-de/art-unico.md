@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, se aprueba el Contrato de Préstamo y de Ejecución del Programa, suscrito entre el Kreditanstalt für Wiederaufbau - KfW, Frankfurt am Main, y el Estado Plurinacional de Bolivia, en fecha 28 de junio de 2018, por un monto de hasta EUR15.902.710,05 (Quince Millones novecientos Dos mil novecientos Diez 05/100 Euros), destinados al financiamiento del “Programa Agua Potable y Alcantarillado en Áreas Periurbanas, Fase II - BMZ - Nr.: 2013 67 234”, a ejecutarse en la ciudad de Santa Cruz de la Sierra.
+II. Se autoriza al Gobierno Autónomo Municipal de Santa Cruz de la Sierra, asumir el repago de las obligaciones, así como el servicio de la deuda, que sean contraídas en la ejecución del mencionado Contrato de Préstamo y Ejecución del Programa, aprobado por la presente Ley.
