@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Justicia y Transparencia Institucional, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en la Casa Grande del Pueblo de la ciudad de La Paz, a los diecinueve días del mes de septiembre del año dos mil dieciocho.
+FDO. EVO MORALES AYMA, Diego Pary Rodríguez, Alfredo Rada Vélez, Carlos Gustavo Romero Bonifaz, Javier Eduardo Zavaleta López, Mariana Prado Noya, Mario Alberto Guillén Suárez, Luis Alberto Sanchez Fernandez, Rafael Alarcón Orihuela, Eugenio Rojas Apaza, Félix Cesar Navarro Miranda, Héctor Enrique Arce Zaconeta, Héctor Andrés Hinojosa Rodríguez, Rodolfo Edmundo Rocabado Benavides, Carlos Rene Ortuño Yañez MINISTRO DE MEDIO AMBIENTE Y AGUA E INTERINO DE OBRAS PÚBLICAS, SERVICIOS Y VIVIENDA, Roberto Iván Aguilar Gómez, Cesar Hugo Cocarico Yana, Wilma Alanoca Mamani, Gisela Karina López Rivas, Tito Rolando Montaño Rivera.
