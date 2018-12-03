@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Desarrollo Productivo y Economía Plural, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en la Casa Grande del Pueblo de la ciudad de La Paz, al primer día del mes de diciembre del año dos mil dieciocho.
+FDO. ALVARO MARCELO GARCÍA LINERA, Alfredo Rada Vélez, Carlos Gustavo Romero Bonifaz, Javier Eduardo Zavaleta López MINISTRO DE DEFENSA E INTERINO DE RELACIONES EXTERIORES, Mariana Prado Noya, Mario Alberto Guillén Suárez, Luis Alberto Sanchez Fernandez, Rafael Alarcón Orihuela, Eugenio Rojas Apaza, Milton Claros Hinojosa, Félix Cesar Navarro Miranda, Héctor Enrique Arce Zaconeta, Héctor Andrés Hinojosa Rodríguez, Rodolfo Edmundo Rocabado Benavides, Carlos Rene Ortuño Yañez, Roberto Iván Aguilar Gómez, Cesar Hugo Cocarico Yana, Wilma Alanoca Mamani, Gisela Karina López Rivas, Tito Rolando Montaño Rivera.
