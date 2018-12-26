@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se califica la concordancia con los fines y funciones esenciales del Estado establecidos en la Constitución Política del Estado, a los Proyectos: “INTERCONEXIÓN PANDO al SIN”, “PLANTA SOLAR GUAYARAMERIN” y “NUEVA PLANTA TERMOELÉCTRICA Y SUBESTACIONES ASOCIADAS GUAYARAMERIN”, a fin de proseguir con el reconocimiento del Derecho Propietario sobre Tierras Fiscales Rurales solicitado por la Empresa Nacional de Electricidad - ENDE, en el marco de la Ley Nº 866, de 12 de diciembre de 2016.
