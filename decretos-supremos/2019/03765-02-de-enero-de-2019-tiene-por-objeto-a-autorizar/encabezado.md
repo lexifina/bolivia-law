@@ -1,0 +1,15 @@
+# Encabezado
+Decreto Supremo Nº 3765
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Parágrafo II del Artículo 16 de la Constitución Política del Estado, determina que el Estado tiene la obligación de garantizar la seguridad alimentaria, a través de una alimentación sana, adecuada y suficiente para toda la población.
+- Que el Artículo 405 del Texto Constitucional, establece que el desarrollo rural integral sustentable es parte fundamental de las políticas económicas del Estado, que priorizará sus acciones para el fomento de todos los emprendimientos económicos comunitarios y del conjunto de los actores rurales, con énfasis en la seguridad y en la soberanía alimentaria.
+- Que el Parágrafo I del Artículo 406 de la Constitución Política del Estado, dispone que el Estado garantizará el desarrollo rural integral sustentable por medio de políticas, planes, programas y proyectos integrales de fomento a la producción agropecuaria, artesanal, forestal y al turismo, con el objetivo de obtener el mejor aprovechamiento, transformación, industrialización y comercialización de los recursos naturales renovables.
+- Que el Artículo 1 de la Ley Nº 098, de 22 de marzo de 2011, declara de prioridad nacional la producción, industrialización y comercialización de la quinua en las regiones que posean esta vocación productiva en el país.
+- Que el Parágrafo I de la Disposición Transitoria Segunda de la Ley Nº 144, de 26 de junio de 2011, de la Revolución Productiva Comunitaria Agropecuaria, dispone como producto estratégico a la quinua, en tanto se apruebe el Plan de Producción Alimentaria.
+- Que la Ley Nº 866, de 12 de diciembre de 2016, tiene por objeto regular el derecho propietario rural sobre tierras fiscales disponibles a favor de entidades públicas para el desarrollo de fines y funciones esenciales del Estado; asimismo, el Artículo 4 de la citada Ley, señala que con la solicitud de trámite admitida por el Instituto Nacional de Reforma Agraria - INRA, la entidad solicitante gestionará a través del Ministerio cabeza de sector, la emisión del Decreto Supremo que califique la concordancia del proyecto o programa con los fines o funciones esenciales del Estado.
+- Que el Artículo 4 del Decreto Supremo Nº 3592, de 13 de junio de 2018, dispone que la Empresa Boliviana de Alimentos y Derivados - EBA, tiene como giro y principal actividad económica la extracción, recolección, acopio, producción, industrialización, comercialización y distribución de alimentos y productos derivados agropecuarios, agroindustriales, forestales no maderables y apícolas, así como fomentar el desarrollo de los complejos productivos donde interviene.
+- Que con la construcción de la planta procesadora se incentivará y fomentará la producción de la quinua, además, de posicionarla a nivel internacional como producto acabado, por lo que es necesario realizar la asignación de recursos para la construcción, equipamiento y puesta en marcha de la Planta Procesadora de Quinua.
+EN CONSEJO DE MINISTROS,
+DECRETA:
