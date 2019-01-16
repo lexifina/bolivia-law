@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.- Aprobar la subvención a la producción y comercialización de productos agropecuarios y sus derivados a precio justo en el mercado interno, que será implementada a través de la Empresa de Apoyo a la Producción de Alimentos - EMAPA, para la Gestión 2019, en el marco de la Ley Nº 1135, de 20 de diciembre de 2018, del Presupuesto General del Estado Gestión 2019.
+Disposición Final Primera.- En cumplimiento al Artículo Único del presente Decreto Supremo, se regirá por lo establecido en el Decreto Supremo Nº 0255, de 19 de agosto de 2009, modificado por los Decretos Supremos Nº 0326, de 9 de octubre de 2009 y Nº 1694, de 14 de agosto de 2013.
+Disposición Final Segunda.- Para el cumplimiento del presente Decreto Supremo, el Ministerio de Economía y Finanzas Públicas, repondrá el monto de la subvención efectuada por EMAPA, con recursos provenientes del Tesoro General de la Nación - TGN, de acuerdo a disponibilidad.
