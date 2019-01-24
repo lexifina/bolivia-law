@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el numeral 10 del Parágrafo I del artículo 158 de la Constitución Política del Estado, se aprueba el Convenio de Financiamiento N° 6248-BO, suscrito entre el Estado Plurinacional de Bolivia y la Asociación Internacional de Fomento (AIF) del Banco Mundial, en fecha 21 de diciembre de 2018, por un monto de hasta $us48.000.000.- (Cuarenta y Ocho Millones 00/100 Dólares Estadounidenses), destinados a financiar parte del Componente 1 del “Proyecto de Redes de Servicios de Salud”.
+II. Se autoriza al Ministerio de Economía y Finanzas públicas, a través del Tesoro General de la Nación – TGN, asumir el repago de las obligaciones, así como el servicio de la deuda, que sean contraídas en la ejecución del Convenio de Financiamiento 6248-BO, aprobado por la presente Ley.
