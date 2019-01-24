@@ -1,0 +1,7 @@
+# Encabezado
+Ley Nº 1148
+LEY DE 18 DE FEBRERO DE 2019
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+Por cuanto, la Asamblea Legislativa Plurinacional, ha sancionado la siguiente Ley:
+LA ASAMBLEA LEGISLATIVA PLURINACIONAL,
+DECRETA:
