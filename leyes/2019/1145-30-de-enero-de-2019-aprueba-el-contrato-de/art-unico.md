@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, se aprueba el Contrato de Préstamo N° 4643/BL-BO, suscrito entre el Estado Plurinacional de Bolivia y el Banco Interamericano de Desarrollo - BID, en fecha 17 de diciembre de 2018, por un monto de hasta $us26.000.000.- (Veintiséis Millones 00/100 Dólares Estadounidenses), destinados a financiar la ejecución del “Programa de Gestión Turística del Patrimonio Cultural”.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación - TGN, asumir el repago de las obligaciones, así como el servicio de la deuda, que sean contraídas en la ejecución del Contrato de Préstamo N° 4643/BL-BO, aprobado por la presente Ley.
