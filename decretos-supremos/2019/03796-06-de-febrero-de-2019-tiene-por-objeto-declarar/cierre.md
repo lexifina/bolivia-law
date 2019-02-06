@@ -1,0 +1,4 @@
+# Cierre
+La señora Ministra de Estado en el Despacho de Salud, queda encargada de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en la Casa Grande del Pueblo de la ciudad de La Paz, a los seis días del mes de febrero del año dos mil diecinueve.
+FDO. EVO MORALES AYMA, Diego Pary Rodríguez, Carlos Gustavo Romero Bonifaz, Javier Eduardo Zavaleta López, Mariana Prado Noya, Luis Alberto Arce Catacora, Luis Alberto Sánchez Fernández, Rafael Alarcón Orihuela, Nélida Sifuentes Cueto, Oscar Coca Antezana, Félix Cesar Navarro Miranda, Héctor Enrique Arce Zaconeta, Milton Gómez Mamani, Lilly Gabriela Montaño Viaña, Carlos Rene Ortuño Yañez, Roberto Iván Aguilar Gómez, Cesar Hugo Cocarico Yana, Wilma Alanoca Mamani MINISTRA DE CULTURAS Y TURISMO E INTERINA DE LA PRESIDENCIA, José Manuel Canelas Jaime , Tito Rolando Montaño Rivera.
