@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. El Gobierno del Estado Plurinacional de Bolivia, en solidaridad con la hermana República de Cuba, autoriza la donación de cuarenta coma cinco (40,5) toneladas de calamina ondulada galvanizada; cero coma cincuenta y cuatro (0,54) toneladas de clavos de calaminas y tres coma seis (3,6) toneladas de colchonetas de una plaza.
+II. Para dar cumplimiento a lo establecido en el Parágrafo I del presente Decreto Supremo, se autoriza al Ministerio de Economía y Finanzas Públicas, realizar las transferencias presupuestarias al Ministerio de Defensa para cubrir los costos de calaminas, clavos y colchonetas, así como también los costos de transporte de la ayuda humanitaria a la República de Cuba, con recursos del Tesoro General de la Nación - TGN, de acuerdo a su disponibilidad financiera, previa presentación de los descargos correspondientes.
