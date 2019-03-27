@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, se aprueba el Contrato de Financiación FI N° 88662, suscrito entre el Estado Plurinacional de Bolivia y el Banco Europeo de Inversiones - BEI, en fecha 20 de diciembre de 2018, por un monto de hasta $us63.500.000.- (Sesenta y Tres Millones Quinientos mil 00/100 Dólares Estadounidenses), destinados a financiar parcialmente el “Programa Más Inversión para el Agua - Fase V (MIAGUA V)”.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación - TGN, asumir el repago de las obligaciones, como el servicio de la deuda, que sean contraídas en la ejecución del mencionado Contrato de Financiación FI N° 88662, aprobado por la presente Ley.
