@@ -1,0 +1,6 @@
+# Artículo único
+Artículo Único.- La presente Ley tiene por objeto modificar el Parágrafo I del Artículo 94 de la Ley Nº 026 de 30 de junio de 2010, del Régimen Electoral, modificado por la Ley Nº 575 de 2 de octubre de 2014 y la Ley Nº 929 de 27 de abril de 2017, quedando redactado de la siguiente manera:
+“ Artículo 94.(CONVOCATORIAS).
+I. Los procesos electorales de mandato fijo establecidos en la Constitución Política del Estado , serán convocados por el Tribunal Supremo Electoral mediante Resolución de Sala Plena, con una anticipación de por lo menos ciento veinte (120) días a la fecha de la realización de la votación para elecciones de autoridades nacionales del Estado Plurinacional, de autoridades políticas departamentales, regionales y municipales. Para la elección de autoridades del Órgano Judicial y del Tribunal Constitucional Plurinacional, la convocatoria será emitida con una anticipación mínima de noventa (90) días. La convocatoria deberá garantizar que la elección de nuevas autoridades y representantes, se realice antes de la conclusión del mandato de las autoridades y representantes salientes.”
+Única .- El Órgano Electoral Plurinacional deberá adecuar el Calendario Electoral para las “Elecciones Generales 2019”, conforme a la presente Ley.
+Única .- Quedan derogadas todas las disposiciones contrarias a la presente Ley.
