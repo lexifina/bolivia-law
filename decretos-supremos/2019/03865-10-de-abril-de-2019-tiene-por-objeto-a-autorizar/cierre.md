@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de Planificación del Desarrollo; de Economía y Finanzas Públicas; y de Medio Ambiente y Agua, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en la Casa Grande del Pueblo de la Ciudad de La Paz, a los diez días de mes de abril del año dos mil diecinueve.
+FDO. EVO MORALES AYMA, Diego Pary Rodríguez, Juan Ramón Quintana Taborga, Carlos Gustavo Romero Bonifaz MINISTRO DE GOBIERNO E INTERINO DE DEFENSA, Mariana Prado Noya, Luis Alberto Arce Catacora, Luis Alberto Sánchez Fernández, Nélida Sifuentes Cueto, Oscar Coca Antezana, Félix Cesar Navarro Miranda MINISTRO DE MINERÍA Y METALURGIA E INTERINO DE ENERGÍAS, Héctor Enrique Arce Zaconeta, Milton Gómez Mamani, Carlos Rene Ortuño Yañez, Roberto Iván Aguilar Gómez MINISTRO DE EDUCACIÓN E INTERINO DE SALUD, Cesar Hugo Cocarico Yana, Wilma Alanoca Mamani, José Manuel Canelas Jaime, Tito Rolando Montaño Rivera.
