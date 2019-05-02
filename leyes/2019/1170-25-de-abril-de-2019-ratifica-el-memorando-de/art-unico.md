@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el numeral 14 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, y los Artículos 33, Parágrafo I inciso b), y 37 de la Ley Nº 401 de 18 de septiembre de 2013, de Celebración de Tratados, se ratifica el “Memorando de Entendimiento entre el Gobierno del Estado Plurinacional de Bolivia y el Gobierno de la República Popular China sobre la Franja Económica de la Ruta de la Seda y la Ruta Marítima de la Seda del Siglo XXI”, suscrito el 19 de junio de 2018, en Beijing - República Popular China.
