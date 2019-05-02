@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- La presente Ley tiene por objeto establecer un nuevo periodo de regularización en el pago de deudas y multas de dominio tributario nacional, desde el 1 de mayo hasta 28 de junio de 2019, bajo las mismas condiciones establecidas en el párrafo segundo del Parágrafo I, Parágrafos II, III, IV, V, VI, VII y VIII del Artículo 2 de la Ley Nº 1105 de 28 de septiembre de 2018, modificada por la Ley Nº 1154 de 27 febrero de 2019.
