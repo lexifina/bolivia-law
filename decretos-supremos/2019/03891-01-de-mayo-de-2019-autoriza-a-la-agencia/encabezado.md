@@ -1,0 +1,14 @@
+# Encabezado
+Decreto Supremo Nº 3891
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Parágrafo I del Artículo 378 de la Constitución Política del Estado, determina que las diferentes formas de energía y sus fuentes constituyen un recurso estratégico, su acceso es un derecho fundamental y esencial para el desarrollo integral y social del país, y se regirá por los principios de eficiencia, continuidad, adaptabilidad y preservación del medio ambiente.
+- Que el Artículo 5 de la Ley Nº 2042, de 21 de diciembre de 1999, de Administración Presupuestaria, establece que las entidades públicas no podrán comprometer ni ejecutar gasto alguno con cargo a recursos no declarados en sus presupuestos aprobados.
+- Que el Artículo 3 de la Ley Nº 1003, de 12 de diciembre de 2017, declara de prioridad e interés nacional, la construcción e implementación del Centro de Investigación y Desarrollo en Tecnología Nuclear - CIDTN, por su carácter estratégico, para el desarrollo de las aplicaciones de la tecnología nuclear con fines pacíficos, en beneficio de la población boliviana. A este efecto, todas las instituciones y entidades públicas deberán prestar el apoyo necesario en el marco de sus competencias.
+- Que el Artículo Primero de la Ley Municipal N° 537, de 15 de marzo de 2019, aprueba el Convenio Intergubernativo de delegación parcial de competencia entre el Gobierno Autónomo Municipal de El Alto y la Agencia Boliviana de Energía Nuclear, para el Proyecto “Construcción Pavimento Rígido Avenida Arica desde la Av.6 de Marzo hasta el Centro de Investigación y Desarrollo en Tecnología Nuclear - Urbanización Parcopata El Alto”.
+- Que el Artículo 2 del Decreto Supremo Nº 2697, de 9 de marzo de 2016, crea la Agencia Boliviana de Energía Nuclear cuya sigla es “ABEN”, como institución pública descentralizada, con personalidad jurídica y patrimonio propio, con autonomía de gestión administrativa, técnica, legal, económica y financiera, de duración indefinida y bajo tuición del Ministerio de Hidrocarburos y Energía, actual Ministerio de Energías.
+- Que el Decreto Supremo Nº 3257, de 19 de julio de 2017, autoriza al Ministerio de Economía y Finanzas Públicas transferir recursos del Tesoro General de la Nación - TGN, por un monto de hasta Bs1.148.400.000.- (UN mil CIENTO CUARENTA Y OCHO MILLONES CUATROCIENTOS mil 00/100 BOLIVIANOS) a favor de la Agencia Boliviana de Energía Nuclear - ABEN, destinados a la construcción e implementación de la Red de Centros de Medicina Nuclear y Radioterapia, en las ciudades de Santa Cruz, El Alto y La Paz.
+- Que es necesaria la ejecución del Proyecto “Construcción Pavimento Rígido Avenida Arica desde la Av.6 de Marzo hasta el Centro de Investigación y Desarrollo en Tecnología Nuclear - Urbanización Parcopata El Alto”, para facilitar el acceso a las instalaciones del CIDTN.
+EN CONSEJO DE MINISTROS,
+DECRETA:
