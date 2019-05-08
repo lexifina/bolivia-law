@@ -1,0 +1,16 @@
+# Decreto Supremo Nº 3896, 8 de mayo de 2019
+
+Promulgación: 2019-05-08. En vigor (fecha del registro): 2019-05-08 (promulgation).
+
+08 DE MAYO DE 2019.- Modifica el Plan de Implementación de Televisión Digital Terrestre, aprobado en el Anexo del Decreto Supremo N° 3152, de 19 de abril de 2017.
+
+Texto tal como fue promulgado, de LexiVox: https://www.lexivox.org/norms/BO-DS-N3896.html
+
+Gaceta / origen según LexiVox: http://gacetaoficialdebolivia.gob.bo/normas/descargar/161935
+
+| Archivo | Disposición |
+| --- | --- |
+| [encabezado.md](encabezado.md) | Encabezado |
+| [art-0001.md](art-0001.md) | Artículo 1 |
+| [art-0002.md](art-0002.md) | Artículo 2 |
+| [cierre.md](cierre.md) | Cierre |
