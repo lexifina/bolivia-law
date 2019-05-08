@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, se aprueba el Convenio de Crédito CBO 1020 01 B, suscrito entre el Estado Plurinacional de Bolivia y la Agencia Francesa de Desarrollo - AFD, en fecha 15 de marzo de 2019, por un monto de hasta €44.150.110,38 (Cuarenta y Cuatro Millones Ciento Cincuenta mil Ciento Diez 38/100 Euros), destinados a financiar el Programa “Aducción N° 1 Misicuni - Sacaba”.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación - TGN, asumir el repago de las obligaciones, como el servicio de la deuda, que sean contraídas en la ejecución del mencionado Convenio de Crédito CBO 1020 01 B, aprobado por la presente Ley.
