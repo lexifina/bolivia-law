@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en sus respectivos despachos quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en la Casa Grande del Pueblo de la ciudad de La Paz, a los veintidós días del mes de mayo del año dos mil diecinueve.
+FDO. EVO MORALES AYMA, Juan Ramón Quintana Taborga, Javier Eduardo Zavaleta López MINISTRO DE DEFENSA E INTERINO DE RELACIONES EXTERIORES Y DE GOBIERNO, Luis Alberto Arce Catacora MINISTRO DE ECONOMÍA Y FINANZAS PÚBLICAS E INTERINO DE PLANIFICACIÓN DEL DESARROLLO, Luis Alberto Sánchez Fernández, Rafael Alarcón Orihuela MINISTRO DE ENERGÍAS E INTERINO DE MINERÍA Y METALURGIA, Nélida Sifuentes Cueto, Oscar Coca Antezana, Héctor Enrique Arce Zaconeta, Milton Gómez Mamani, Carlos Rene Ortuño Yañez, Roberto Iván Aguilar Gómez MINISTRO DE EDUCACIÓN E INTERINO DE SALUD, Cesar Hugo Cocarico Yana, Wilma Alanoca Mamani, José Manuel Canelas Jaime, Tito Rolando Montaño Rivera.
