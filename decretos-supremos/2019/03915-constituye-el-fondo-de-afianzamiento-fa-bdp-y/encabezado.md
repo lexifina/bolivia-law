@@ -1,0 +1,14 @@
+# Encabezado
+Decreto Supremo Nº 3915
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Parágrafo I del Artículo 330 de la Constitución Política del Estado, determina que el Estado regulará el sistema financiero con criterios de igualdad de oportunidades, solidaridad, distribución y redistribución equitativa.
+- Que el Parágrafo II del Artículo 330 del Texto Constitucional, establece que el Estado, a través de su política financiera, priorizará la demanda de servicios financieros de los sectores de la micro y pequeña empresa, artesanía, comercio, servicios, organizaciones comunitarias y cooperativas de producción.
+- Que el Parágrafo I del Artículo 4 de la Ley Nº 393, de 21 de agosto de 2013, de Servicios Financieros, dispone que los servicios financieros deben cumplir la función social de contribuir al logro de los objetivos de desarrollo integral para el vivir bien, eliminar la pobreza y la exclusión social y económica de la población.
+- Que los incisos a) y b) del Parágrafo II del Artículo 4 de la Ley Nº 393, señalan que el Estado Plurinacional de Bolivia y las entidades financieras comprendidas en la citada Ley, deben velar porque los servicios financieros que presten, cumplan entre otros, promover el desarrollo integral para el vivir bien; y facilitar el acceso universal a todos sus servicios.
+- Que el Parágrafo I del Artículo 94 de la Ley Nº 393, establece que el Estado participará directa y activamente en el diseño e implementación de medidas para mejorar y promover el financiamiento al sector productivo de la economía, a través de las entidades financieras, a fin de lograr una eficiente asignación de recursos para apoyar la transformación productiva, la generación de empleo y la distribución equitativa del ingreso.
+- Que la Agencia de Cooperación Danesa en Bolivia DANIDA y la Agencia Suiza para el Desarrollo y la Cooperación COSUDE, en su condición de fideicomitentes, mediante nota s/n de 8 de abril de 2019, remitida al Ministerio de Economía y Finanzas Públicas, comunicaron su decisión de que el patrimonio del “Fideicomiso Fondo de Garantías” administrado por el Banco de Desarrollo Productivo - Sociedad Anónima Mixta - BDP - S. A. M., sea transferido de manera definitiva e irrevocable a un patrimonio autónomo a ser constituido mediante Decreto Supremo, que tendrá la finalidad de otorgar garantías a operaciones de Microcrédito y de Crédito PyME destinadas al sector productivo, turismo y producción intelectual.
+- Que es necesario fortalecer la política pública de fomento al sector productivo a través de la creación de un fondo de afianzamiento destinado a la otorgación de coberturas de riesgo crediticio a operaciones de Microcrédito y de Crédito PyME, para el sector productivo, turismo y producción intelectual.
+EN CONSEJO DE MINISTROS,
+DECRETA:
