@@ -1,0 +1,10 @@
+# Estructura
+Disposiciones adicionales  [fin]
+Anexo: Anexo I  [fin]
+Presupuesto  [fin]
+Anexo: Anexo II  [fin]
+Aporte de capital  [fin]
+Anexo: Anexo III  [fin]
+Subvención  [fin]
+Anexo: Anexo IV  [fin]
+Transferencia público privada  [fin]
