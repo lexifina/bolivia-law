@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se dispone la internalización del “Acuerdo de Alcance Parcial entre el Gobierno del Estado Plurinacional de Bolivia y el Gobierno de la República de El Salvador - Tratado de Comercio de los Pueblos”, suscrito en la ciudad de la Antigua Guatemala, República de Guatemala, en ocasión de la XXVI Cumbre Iberoamericana de Jefes de Estado y de Gobierno, el 16 de noviembre de 2018, el mismo que en Anexo forma parte del presente Decreto Supremo.
