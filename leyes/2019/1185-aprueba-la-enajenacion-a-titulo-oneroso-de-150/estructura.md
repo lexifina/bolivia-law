@@ -1,0 +1,11 @@
+# Estructura
+Anexo: Lista de beneficiarios  [fin]
+1. folio real con matrícula computarizada n° 7.10.1.01.0034010;  [fin]
+2. folio real con matrícula computarizada n° 7.10.1.01.0034011;  [fin]
+3. folio real con matrícula computarizada n° 7.10.1.01.0034012;  [fin]
+4. folio real con matrícula computarizada n° 7.10.1.01.0034027;  [fin]
+5. folio real con matrícula computarizada n° 7.10.1.01.0034013;  [fin]
+6. folio real con matrícula computarizada n° 7.10.1.01.0034015;  [fin]
+7. folio real con matrícula computarizada n° 7.10.1.01.0034048;  [fin]
+8. folio real con matrícula computarizada n° 7.10.1.01.0034016;  [fin]
+9. folio real con matrícula computarizada n° 7.10.1.01.0034014;  [fin]
