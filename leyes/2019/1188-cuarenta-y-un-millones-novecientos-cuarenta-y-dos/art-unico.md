@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, se aprueba el Contrato de Préstamo BOL-33/2019, suscrito entre el Estado Plurinacional de Bolivia y el Fondo Financiero para el Desarrollo de la Cuenca del Plata - FONPLATA, en fecha 23 de abril de 2019, por un monto de hasta $us41.942.761.- (Cuarenta y Un Millones novecientos Cuarenta y Dos mil novecientos Sesenta y Un 00/100 Dólares Estadounidenses), destinados a financiar el “Proyecto de Construcción Tramo Acheral - Choere”.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación - TGN, asumir el repago de las obligaciones, así como el servicio de la deuda, que sean contraídas en la ejecución del Contrato de Préstamo BOL-33/2019, aprobado por la presente Ley.
