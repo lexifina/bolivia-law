@@ -1,0 +1,12 @@
+# Encabezado
+Decreto Supremo Nº 3935
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que los numerales 4 y 6 del Artículo 316 de la Constitución Política del Estado, determinan las funciones del Estado en la economía, entre las que se encuentran, participar directamente en la economía mediante el incentivo y la producción de bienes y servicios económicos y sociales para promover la equidad económica y social, e impulsar el desarrollo; y promover prioritariamente la industrialización de los recursos naturales renovables y no renovables, en el marco del respeto y protección del medio ambiente, para garantizar la generación de empleo y de insumos económicos y sociales para la población.
+- Que el Parágrafo I del Artículo 77 del Decreto Supremo Nº 0181, de 28 de junio de 2009, Normas Básicas del Sistema de Administración de Bienes y Servicios, establece que las contrataciones de bienes y servicios especializados que las entidades públicas realicen en el extranjero, se sujetarán a lo dispuesto en el Decreto Supremo Nº 26688, de 5 de julio de 2002, y a los principios establecidos en las Normas Básicas del Sistema de Administración de Bienes y Servicios - NB-SABS.
+- Que el Decreto Supremo Nº 29318, de 24 de octubre de 2007, crea la Empresa Pública Nacional Estratégica denominada Boliviana de Aviación - BoA, que tiene por objeto la explotación de servicios de transporte aéreo regular y no regular, interno e internacional, de pasajeros, carga y correo, así como la explotación de cualquier servicio colateral.
+- Que los Parágrafos II y III del Artículo 4 del Decreto Supremo Nº 26688, de 5 de julio de 2002, complementado y modificado, autoriza a entidades públicas realizar contrataciones directas o por comparación de ofertas en territorio extranjero de bienes, obras y servicios especializados cuando éstos no estén disponibles en el mercado nacional o no se puedan recibir ofertas en el país o la contratación de éstos sea de mayor beneficio económico para la entidad; pudiendo adherirse a los contratos elaborados por los proveedores y contratistas.
+- Que es necesario autorizar a BoA, la contratación directa en el extranjero de bienes, obras y servicios especializados, que sean provistos por empresas de reconocida trayectoria y experiencia en la provisión de aeronaves, repuestos, accesorios y otros, legalmente constituidas en el extranjero, en condiciones técnicas o económicas favorables y de mayor beneficio para la empresa.
+EN CONSEJO DE MINISTROS,
+DECRETA:
