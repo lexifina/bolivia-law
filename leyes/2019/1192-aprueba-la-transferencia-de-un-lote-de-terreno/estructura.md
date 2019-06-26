@@ -1,0 +1,2 @@
+# Estructura
+Anexo: Nómina  [fin]
