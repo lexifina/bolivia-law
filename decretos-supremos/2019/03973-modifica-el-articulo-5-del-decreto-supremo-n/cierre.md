@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Medio Ambiente y Agua, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Departamento del Beni, a los nueve días del mes de julio del año dos mil diecinueve.
+FDO. EVO MORALES AYMA, Juan Ramón Quintana Taborga, Carlos Gustavo Romero Bonifaz , Javier Eduardo Zavaleta López MINISTRO DE DEFENSA E INTERINO DE RELACIONES EXTERIORES, Rafael Alarcón Orihuela, Nélida Sifuentes Cueto, Oscar Coca Antezana, Félix Cesar Navarro Miranda, Héctor Enrique Arce Zaconeta, Milton Gómez Mamani, Lilly Gabriela Montaño Viaña, Carlos Rene Ortuño Yañez MINISTRO DE MEDIO AMBIENTE Y AGUA E INTERINO DE PLANIFICACIÓN DEL DESARROLLO, Roberto Iván Aguilar Gómez, Cesar Hugo Cocarico Yana MINISTRO DE DESARROLLO RURAL Y TIERRAS E INTERINO DE ECONOMÍA Y FINANZAS PÚBLICAS, Wilma Alanoca Mamani, José Manuel Canelas Jaime, Tito Rolando Montaño Rivera MINISTRO DE DEPORTES E INTERINO DE HIDROCARBUROS.

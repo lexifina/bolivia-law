@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- Se modifica el Artículo 5 del Decreto Supremo Nº 26075, de 16 de febrero de 2001, con el siguiente texto:
+“ ARTICULO 5.- En los departamentos de Santa Cruz y Beni, se autoriza el desmonte para actividades agropecuarias en tierras privadas y comunitarias, que se enmarque en el Manejo Integral y Sustentable de Bosques y Tierra, conforme a los instrumentos de gestión específicos aprobados por la Autoridad de Fiscalización y Control Social de Bosques y Tierra - ABT, y sus Planes de Uso de Suelo vigentes. En ambos departamentos se permite las quemas controladas de acuerdo a reglamentación vigente, en las áreas clasificadas por el PLUS que así lo permitan.”
