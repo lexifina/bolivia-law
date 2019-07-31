@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Economía y Finanzas Publicas a través del Tesoro General de la Nación - TGN, realizar en la gestión 2019, la asignación presupuestaria de recursos adicionales a favor del Ministerio de Defensa, por un monto de Bs2.500.000.- (DOS MILLONES QUINIENTOS mil 00/100 BOLIVIANOS), para la ejecución de las tareas de los actos conmemorativos al CXCIV Aniversario de las FF. AA. del Estado y Gran Parada Militar.
