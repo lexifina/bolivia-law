@@ -1,0 +1,12 @@
+# Encabezado
+Decreto Supremo Nº 4000
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el numeral 9 del Parágrafo II del Artículo 298 de la Constitución Política del Estado, determina que es competencia exclusiva del nivel central del Estado, la planificación, diseño, construcción, conservación y administración de carreteras de la Red Fundamental.
+- Que la Ley Nº 3507, de 27 de octubre de 2006, crea la Administradora Boliviana de Carreteras, encargada de la planificación y gestión de la Red Vial Fundamental; en el marco del fortalecimiento del proceso de descentralización.
+- Que el Artículo 6 de la Ley Nº 786, de 9 de marzo de 2016, establece que el Plan de Desarrollo Económico Social 2016-2020 en el Marco del Desarrollo Integral para Vivir Bien, podrá ser ajustado por el Órgano Ejecutivo del nivel central del Estado, mediante Decreto Supremo, por motivos debidamente justificados.
+- Que el Artículo 3 del Decreto Supremo Nº 28946, de 25 de noviembre de 2006, que reglamenta parcialmente la Ley Nº 3507, señala que la Administradora Boliviana de Carreteras - ABC tiene como misión institucional la integración nacional, mediante la planificación y la gestión de la Red Vial Fundamental, las cuales comprenden actividades de: planificación, administración, estudios y diseños, construcción, mantenimiento, conservación y operación de la Red Vial Fundamental y sus accesos, en el marco del Plan Nacional de Desarrollo y de la gestión pública nacional, con el fin de contribuir al logro de servicios de transporte terrestre eficientes, seguros y económicos.
+- Que el inciso v) del Artículo 5 del Decreto Supremo Nº 28946, dispone que la ABC tiene entre sus atribuciones y funciones ejecutar obras en los caminos municipales de acceso a la Red Vial Fundamental que se declaren de prioridad nacional y/o de emergencia, a objeto de elevar el nivel de servicio de esas vías, como parte del desarrollo integral del país.
+- Que se ha identificado la necesidad de ejecutar el tramo carretero doble vía “Yacuiba - Campo Pajoso”, toda vez que el mismo permitirá: posibilitar el tránsito seguro de vehículos durante toda la época del año, reducir los costos de operación y mantenimiento de los vehículos, reducir costos y tempos del transporte, impulsar la actividad productiva, desarrollar los departamentos de Chuquisaca y Tarija. EN CONSEJOS DE MINISTROS
+DECRETA:
