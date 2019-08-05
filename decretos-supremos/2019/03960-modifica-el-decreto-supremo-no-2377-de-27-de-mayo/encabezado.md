@@ -1,0 +1,15 @@
+# Encabezado
+Decreto Supremo Nº 3960
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Artículo 58 de la Constitución Política del Estado, determina que las niñas, niños y adolescentes son titulares de los derechos reconocidos en la Constitución, con los límites establecidos en ésta, y de los derechos específicos inherentes a su proceso de desarrollo; a su identidad étnica, socio cultural, de género y generacional; y a la satisfacción de sus necesidades, intereses y aspiraciones.
+- Que el Parágrafo II del Artículo 59 del Texto Constitucional, establece que toda niña, niño y adolescente tiene derecho a vivir y a crecer en el seno de su familia de origen o adoptiva. Cuando ello no sea posible, o sea contrario a su interés superior, tendrá derecho a una familia sustituta, de conformidad con la ley.
+- Que el Artículo 60 de la Constitución Política del Estado, dispone que es deber del Estado, la sociedad y la familia garantizar la prioridad del interés superior de la niña, niño y adolescente, que comprende la preeminencia de sus derechos, la primacía en recibir protección y socorro en cualquier circunstancia, la prioridad en la atención de los servicios públicos y privados, y el acceso a una administración de justicia pronta, oportuna y con asistencia de personal especializado.
+- Que el Parágrafo II del Artículo 410 del Texto Constitucional, señala que el bloque de constitucionalidad está integrado por los Tratados y Convenios internacionales en materia de Derechos Humanos y las normas de Derecho Comunitario, ratificados por el país.
+- Que el Parágrafo I del Artículo 35 de la Ley Nº 548, de 17 de julio de 2014, Código Niña, Niño y Adolescente, establece que las niñas, niños y adolescentes tienen derecho a vivir, desarrollarse y educarse en un ambiente de afecto y seguridad en su familia de origen o excepcionalmente, cuando ello no sea posible o contrario a su interés superior, en una familia sustituta que el asegure la convivencia familiar y comunitaria.
+- Que el Artículo 80 de la Ley Nº 548, dispone que la adopción, es una institución jurídica, mediante la cual la niña, niño o adolescente, en situación de adoptabilidad, adquiere la calidad de hija o hijo de la o el adoptante, en forma estable, permanente y definitiva. Podrá ser nacional o internacional; y se realiza en función del interés superior de la adoptada o adoptado.
+- Que la Ley Nº 1168, de 12 de abril de 2019, de Abreviación Procesal para Garantizar la Restitución del Derecho Humano a la Familia de las Niñas, Niños y Adolescentes, tiene por objeto modificar la Ley Nº 548, para facilitar y agilizar los procedimientos de acogimiento circunstancial, filiación judicial, extinción de autoridad materna o paterna, adopción nacional e internacional, para garantizar la restitución del derecho humano a la familia de las niñas, niños y adolescentes sin ciudado parental y que se encuentren bajo tutela extraordinaria del Estado.
+- Que la Disposición Transitoria Primera de la Ley Nº 1168, establece que el Órgano Ejecutivo aprobará las modificaciones al Reglamento a la Ley Nº 548.
+EN CONSEJO DE MINISTROS,
+DECRETA:
