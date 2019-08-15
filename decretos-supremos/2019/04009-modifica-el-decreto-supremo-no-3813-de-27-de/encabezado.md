@@ -1,0 +1,14 @@
+# Encabezado
+Decreto Supremo Nº 4009
+EVO MORALES AYMA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que los Parágrafos I, II y III del Artículo 18 de la Constitución Política del Estado, determinan que todas las personas tienen derecho a la salud; el Estado garantiza la inclusión y el acceso a la salud de todas las personas, sin exclusión ni discriminación alguna; y el sistema único de salud será universal, gratuito, equitativo, intracultural, intercultural, participativo, con calidad, calidez y control social. El sistema se basa en los principios de solidaridad, eficiencia y corresponsabilidad y se desarrolla mediante políticas públicas en todos los niveles de gobierno.
+- Que el Parágrafo I del Artículo 35 del Texto Constitucional, establece que el Estado, en todos sus niveles, protegerá el derecho a la salud, promoviendo políticas públicas orientadas a mejorar la calidad de vida, el bienestar colectivo y el acceso gratuito de la población a los servicios de salud.
+- Que el Artículo 37 de la Constitución Política del Estado, dispone que el Estado tiene la obligación indeclinable de garantizar y sostener el derecho a la salud, que se constituye en una función suprema y primera responsabilidad financiera. Se priorizará la promoción de la salud y la prevención de las enfermedades.
+- Que la Ley Nº 1152, de 20 de febrero de 2019, tiene por objeto modificar la Ley Nº 475, de 30 de diciembre de 2013, de Prestaciones de Servicios de Salud Integral del Estado Plurinacional de Bolivia, modificada por Ley Nº 1069, de 28 de mayo de 2018, para ampliar la población beneficiaria que no se encuentra cubierta por la Seguridad Social de Corto Plazo, con atención gratuita de salud, en avance hacia un Sistema Único de Salud, Universal y Gratuito.
+- Que la Disposición Final Primera de la Ley Nº 1152, señala que el nivel central del Estado podrá otorgar recursos financieros para garantizar la universalidad y gratuidad de los servicios de salud para la población beneficiaria de la citada ley en establecimientos de salud de Tercer Nivel, Segundo Nivel y Primer Nivel, en sujeción a Reglamentación emitida por el Ministerio de Salud y a la suscripción de convenios intergubernativos entre el Ministerio de Salud y las Entidades Territoriales Autónomas correspondientes.
+- Que el Decreto Supremo Nº 3813, de 27 de febrero de 2019, tiene por objeto reglamentar parcialmente la Ley Nº 1152, modificatoria a la Ley Nº 475, modificada por Ley Nº 1069 “Hacia el Sistema Único de Salud, Universal y Gratuito”.
+- Que es necesario contar con una norma que permita establecer el financiamiento de los costos directos e indirectos de los Productos en Salud correspondientes a los Establecimientos de Salud de Tercer Nivel de atención, para fortalecer la implementación del Sistema Único de Salud, Universal y Gratuito.
+EN CONSEJO DE MINISTROS,
+DECRETA:
