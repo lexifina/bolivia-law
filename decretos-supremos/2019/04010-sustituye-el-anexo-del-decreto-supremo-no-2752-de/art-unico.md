@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.- Se sustituye el Anexo del Decreto Supremo Nº 2752, de 1 de mayo de 2016, para la otorgación de Autorizaciones Previas de Importación, que en Anexo 1 forma parte integrante del Decreto Supremo.
+Disposición Transitoria Única.- Las mercancías comprendidas en el Anexo 2 de presente Decreto Supremo, que hayan iniciado el proceso de importación con el embarque en el país de origen o de procedencia, acreditada mediante el correspondiente documento de transporte, con anterioridad a la vigencia del presente Decreto Supremo, concluirá conforme a las disposiciones establecidas al momento de su iniciación.
+Disposición Final Única.- El presente Decreto Supremo entrará en vigencia al vencimiento de los cinco (5) días hábiles posteriores a su publicación, a efectos de que Aduana Nacional realice la adecuación de su sistema informático.
