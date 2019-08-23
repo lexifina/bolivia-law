@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con lo establecido en el Parágrafo II del Artículo 362 de la Constitución Política del Estado, se aprueba el Contrato de Servicios Petroleros para la Exploración y Explotación en Áreas Reservadas a favor de Yacimientos Petrolíferos Fiscales Bolivianos - YPFB, correspondientes al Área Abapó, ubicada en el Departamento de Santa Cruz, suscrito en fecha 28 de agosto de 2018, entre YPFB y la Empresa YPF Exploración & Producción de Hidrocarburos de Bolivia S. A.
