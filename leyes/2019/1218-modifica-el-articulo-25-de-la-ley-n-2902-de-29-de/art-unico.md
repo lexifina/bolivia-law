@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- Se modifica el Artículo 25 de la Ley Nº 2902 de 29 de octubre de 2004, Aeronáutica Civil de Bolivia, incorporándose el párrafo sexto, con el siguiente texto:
+“Los servicios a la navegación aérea y protección al vuelo, deberán adoptar las medidas necesarias para proveer instalaciones, servicios y sistemas normalizados para la navegación aérea, servicio meteorológico, servicios de tránsito aéreo, sistemas de comunicaciones, diseño y publicación de mapas y cartas aeronáuticas, con ajuste a las Normas y Métodos Recomendados (SARPS) de la Organización de Aviación Civil Internacional - OACI o los que oportunamente se establezcan con arreglo al Convenio de Chicago.”
