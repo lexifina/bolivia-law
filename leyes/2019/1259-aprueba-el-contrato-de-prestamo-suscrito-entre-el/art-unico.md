@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, se aprueba el Contrato de Préstamo suscrito entre el Estado Plurinacional de Bolivia y la Corporación Andina de Fomento - CAF, para el “Programa de Apoyo a la Mejora de la Gestión de las Finanzas Públicas”, por un monto de hasta $us100.000.000.- (Cien Millones 00/100 Dólares Estadounidenses), destinados a cumplir con lo establecido en el mencionado Contrato de Préstamo, para apoyo presupuestario.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación - TGN, asumir el repago de las obligaciones, como el servicio de la deuda, que sean contraídas en la ejecución del Contrato de Préstamo, aprobado por la presente Ley.
