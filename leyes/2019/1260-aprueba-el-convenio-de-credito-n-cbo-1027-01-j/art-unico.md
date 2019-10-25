@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, se aprueba el Convenio de Crédito N° CBO 1027 01 J “Fortalecimiento de la Política de Transición Energética en Bolivia”, suscrito en fecha 5 de septiembre de 2019, entre el Estado Plurinacional de Bolivia y la Agencia Francesa de Desarrollo - AFD, por un monto de hasta EUR90.000.000.- (Noventa Millones 00/100 Euros), destinados a cumplir con lo establecido en el mencionado Convenio de Crédito, para apoyo presupuestario.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación - TGN, asumir el repago de las obligaciones, como el servicio de la deuda, que sean contraídas en la ejecución del mencionado Convenio de Crédito, aprobado por la presente Ley.
