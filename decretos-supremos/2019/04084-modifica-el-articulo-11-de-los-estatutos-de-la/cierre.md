@@ -1,0 +1,3 @@
+# Cierre
+Es dado en Palacio de Gobierno de la ciudad de La Paz a los veintiún días del mes de noviembre de dos mil diecinueve.
+FDO. JEANINE ÁÑEZ CHÁVEZ, Karen Longaric Rodríguez, Jerjes Enrique Justiniano Atalá, Arturo Carlos Murillo Prijic, Luis Fernando López Julio, Carlos Melchor Díaz Villavicencio, José Luis Parada Rivero, Víctor Hugo Zamora Castedo, Álvaro Rodrigo Guzmán Collao, Wilfredo Rojo Parada, Yerko Núñez Negrete, Carlos Fernando Huallpa Sunagua, Álvaro Eduardo Coímbra Cornejo, Aníbal Cruz Senzano, María Elva Pinckert de Paz, Virginia Patty Torres, Mauricio Samuel Ordoñez Castillo, Martha Yujra Apaza, Roxana Lizarraga Vera, Milton Navarro Mamani.
