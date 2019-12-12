@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Defensa, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los doce días del mes de diciembre del año dos mil diecinueve.
+FDO. JEANINE ÁÑEZ CHÁVEZ, Karen Longaric Rodríguez, Yerko Martin Núñez Negrette, Arturo Carlos Murillo Prijic, Luis Fernando López Julio, Carlos Melchor Díaz Villavicencio, José Luis Parada Rivero, Álvaro Rodrigo Guzmán Collao, Wilfredo Rojo Parada, Iván Arias Durán, Carlos Fernando Huallpa Sanagua, Álvaro Eduardo Coímbra Cornejo MINISTRO DE ENERGIAS E INTERINO DE HIDROCARBUROS, Oscar Bruno Mercado Céspedes, Aníbal Cruz Senzano, María Elva Pinckert de Paz, Virginia Patty Torres, Mauricio Samuel Ordoñez Castillo, Roxana Lizarraga Vera, Milton Navarro Mamani MINISTRO DE DEPORTES E INTERINO DE CULTURAS Y TURISMO.
