@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de Planificación del Desarrollo; de Economía y Finanzas Públicas; y de Medio Ambiente y Agua, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los doce días del mes de diciembre del año dos mil diecinueve.
+FDO. JEANINE ÁÑEZ CHÁVEZ, Karen Longaric Rodríguez, Yerko Martin Núñez Negrette, Arturo Carlos Murillo Prijic, Luis Fernando López Julio, Carlos Melchor Díaz Villavicencio, José Luis Parada Rivero, Álvaro Rodrigo Guzmán Collao, Wilfredo Rojo Parada, Iván Arias Durán, Carlos Fernando Huallpa Sanagua, Álvaro Eduardo Coímbra Cornejo MINISTRO DE ENERGÍAS E INTERINO DE HIDROCARBUROS, Oscar Bruno Mercado Céspedes, Aníbal Cruz Senzano, María Elva Pinckert de Paz, Virginia Patty Torres, Mauricio Samuel Ordoñez Castillo, Roxana Lizárraga Vera, Milton Navarro Mamani MINISTRO DE DEPORTES E INTERINO DE CULTURAS Y TURISMO.
