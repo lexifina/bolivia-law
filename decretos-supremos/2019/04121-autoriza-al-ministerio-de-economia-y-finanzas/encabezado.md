@@ -1,0 +1,12 @@
+# Encabezado
+Decreto Supremo Nº 4121
+JEANINE ÁÑEZ CHÁVEZ
+PRESIDENTA CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el numeral 13 del Parágrafo I del Artículo 298 de la Constitución Política del Estado, determina que es competencia privativa del nivel central del Estado, la administración del patrimonio del Estado Plurinacional y de las entidades públicas del nivel central del Estado.
+- Que el Artículo 24 de la Ley Nº 211, de 23 de diciembre de 2011, del Presupuesto General del Estado - Gestión 2012, vigente por el inciso g) de la Disposición Final Cuarta de la Ley Nº 1135, de 20 de diciembre de 2018, del Presupuesto General del Estado Gestión 2019, establece que los ex Entes Gestores de la Seguridad Social que administraban los seguros de Invalidez, Vejez, Jubilación, Muerte y Riesgos Profesionales a largo plazo del antiguo Sistema de Reparto, que actualmente se encuentran bajo administración del Estado Plurinacional, mantendrán su personalidad jurídica sólo a efectos de su cierre y liquidación; asimismo, dispone que el proceso de cierre y liquidación de los ex Entes Gestores de la Seguridad Social se encontrará a cargo del Liquidador designado por la Máxima Autoridad Ejecutiva del Ministerio de Economía y Finanzas Públicas.
+- Que el numeral 9 del Artículo 7 del Decreto Supremo Nº 28565, de 22 de diciembre de 2005, señala que el Servicio Nacional de Patrimonio del Estado - SENAPE ejerce la competencia básica de concluir los procesos de liquidación de los ex entes gestores de la seguridad social, a través del o de los liquidadores nombrados por el Ministro de Hacienda, actual Ministro de Economía y Finanzas Públicas.
+- Que el Artículo 29 del Decreto Supremo Nº 28565, establece que la Dirección de Liquidación de Entes Gestores de Seguridad Social se constituye en un área organizacional del Servicio Nacional de Patrimonio del Estado, que tendrá vigencia hasta la conclusión de su liquidación. Dentro de esta competencia transitoria, administrará, supervisará y controlará los procesos de liquidación de los ex Entes Gestores de Seguridad Social dispuesta por la Ley Nº 1732, de 29 de noviembre de 1996.
+- Que el Ministerio de Trabajo, Empleo y Previsión Social requiere contar con infraestructura adecuada para el desarrollo de sus actividades institucionales, para lo cual es necesario que adquiera, a título oneroso, bienes inmuebles en las ciudades de Trinidad, La Paz y Tarija.
+EN CONSEJO DE MINISTROS,
+DECRETA:
