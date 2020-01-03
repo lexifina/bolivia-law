@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- A partir de enero de la presente gestión, se establece un plazo de seis (6) meses para el funcionamiento de la Unidad de Liquidación de ECOBOL, en el marco del Decreto Supremo Nº 3495, de 28 de febrero de 2018.
+Disposición Adicional Única.- Se autoriza al Ministerio de Economía y Finanzas Públicas a través del Tesoro General de la Nación - TGN para la gestión 2020, asignar a la Unidad de Liquidación de ECOBOL institución pública desconcentrada, bajo dependencia del Ministerio de Obras Públicas, Servicios y Vivienda, para su funcionamiento un monto de Bs1.340.268 (UN MILLÓN TRESCIENTOS CUARENTA mil DOSCIENTOS SESENTA Y OCHO 00/100 BOLIVIANOS).
