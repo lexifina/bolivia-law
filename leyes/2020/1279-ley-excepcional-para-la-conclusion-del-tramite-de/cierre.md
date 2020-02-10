@@ -1,0 +1,7 @@
+# Cierre
+Remítase al Órgano Ejecutivo para fines constitucionales.
+Es dado en la Sala de Sesiones de la Asamblea Legislativa Plurinacional, a los treinta días del mes de enero del año dos mil veinte.
+FDO. Mónica Eva Copa Murga, Simón Sergio Choque Siñani, Noemi Natividad Díaz Taborga, Eliana Mercier Herrera, Sandra Cartagena López, Ginna María Torrez Saracho.
+Por tanto, la promulgo para que se tenga y cumpla como Ley del Estado Plurinacional de Bolivia.
+Palacio de Gobierno de la ciudad de La Paz, a los diez días del mes de febrero del año dos mil veinte.
+FDO. JEANINE AÑEZ CHAVEZ, Yerko M. Núñez Negrette, Iván Arias Durán.
