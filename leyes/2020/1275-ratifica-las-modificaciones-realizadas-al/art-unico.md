@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el numeral 14 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, y el Artículo 37 de la Ley Nº 401 de 18 de septiembre de 2013, de Celebración de Tratados, se ratifica las modificaciones realizadas al “Convenio Constitutivo del Fondo Financiero para el Desarrollo de la Cuenca del Plata”, aprobada por la Asamblea de Gobernadores mediante Resolución Nº 169 de 9 de noviembre de 2018.
