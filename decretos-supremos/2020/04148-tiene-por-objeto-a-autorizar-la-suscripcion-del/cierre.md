@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de Planificación del Desarrollo; de Economía y Finanzas Públicas; y de Medio Ambiente y Agua, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los trece días del mes de febrero del año dos mil veinte.
+FDO. JEANINE ÁÑEZ CHÁVEZ, Yerko M. Núñez Negrette MINISTRO DE LA PRESIDENCIA E INTERINO DE RELACIONES EXTERIORES, Arturo Carlos Murillo Prijic, Luis Fernando López Julio, Carlos Melchor Díaz Villavicencio, José Luis Parada Rivero, Víctor Hugo Zamora Castedo, Álvaro Rodrigo Guzmán Collao, Wilfredo Rojo Parada, Iván Arias Durán, Carlos Fernando Huallpa Sunagua, Álvaro Eduardo Coímbra Cornejo, Oscar Bruno Mercado Céspedes, Aníbal Cruz Senzano, María Elva Pinckert de Paz, Víctor Hugo Cárdenas Conde , Beatriz Eliane Capobianco Sandoval, Martha Yujra Apaza, María Isabel Fernández Suarez, Milton Navarro Mamani.
