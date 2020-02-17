@@ -1,0 +1,10 @@
+# Estructura
+Capítulo I: Disposiciones generales  [Artículo 1]
+Capítulo II: Principios y definiciones  [Artículo 6]
+Capítulo III: Políticas y medidas para la prevención y protección al consumo de productos de tabaco  [Artículo 8]
+Capítulo IV: Cooperación técnica y científica  [Artículo 18]
+Capítulo V: Asignación de responsabilidades para la prevención y control al consumo de los productos de tabaco  [Artículo 20]
+Capítulo VI: Fuente de financiamiento  [Artículo 25]
+Capítulo VII: Comisión Técnica Interinstitucional para el seguimiento al cumplimiento de los objetivos establecidos en el convenio marco para el control del tabaco  [Artículo 26]
+Capítulo VIII: Infracciones y sanciones  [Artículo 27]
+Disposiciones transitorias  [fin]
