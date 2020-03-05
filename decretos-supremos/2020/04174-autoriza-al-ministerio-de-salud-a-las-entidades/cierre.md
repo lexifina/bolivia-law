@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Salud, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en Palacio de Gobierno de la ciudad de La Paz a los cuatro días del mes de marzo del año dos mil veinte.
+FDO. JEANINE ÁÑEZ CHÁVEZ, Karen Longaric Rodríguez, Yerko M. Núñez Negrette, Arturo Carlos Murillo Prijic, Luis Fernando López Julio, José Luis Parada Rivero, Víctor Hugo Zamora Castedo, Álvaro Rodrigo Guzmán Collao, Wilfredo Rojo Parada MINISTRO DE DESARROLLO PRODUCTIVO Y ECONOMIA PLURAL E INTERINO DE PLANIFICACION DEL DESARROLLO, Iván Arias Durán, Carlos Fernando Huallpa Sunagua, Oscar Bruno Mercado Céspedes, Aníbal Cruz Senzano, María Elva Pinckert de Paz, Víctor Hugo Cárdenas Conde, Beatriz Eliane Capobianco Sandoval MINISTRA DE DESARROLLO RURAL Y TIERRAS E INTERINA DE JUSTICIA Y TRANSPARENCIA INSTITUCIONAL, Martha Yujra Apaza, María Isabel Fernández Suarez, Milton Navarro Mamani.
