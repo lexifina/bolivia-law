@@ -1,0 +1,16 @@
+# Encabezado
+Decreto Supremo Nº 4187
+JEANINE ÁÑEZ CHÁVEZ
+PRESIDENTA CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Parágrafo I del Artículo 35 de la Constitución Política del Estado, determina que el Estado, en todos sus niveles, protegerá el derecho a la salud, promoviendo políticas públicas orientadas a mejorar la calidad de vida, el bienestar colectivo y el acceso gratuito de la población a los servicios de salud.
+- Que el Artículo 37 del Texto Constitucional, establece que el Estado tiene la obligación indeclinable de garantizar y sostener el derecho a la salud, que se constituye en una función suprema y primera responsabilidad financiera. Se priorizará la promoción de la salud y la prevención de las enfermedades.
+- Que el numeral 2 del Parágrafo II del Artículo 299 de la Constitución Política del Estado, señala como competencia que se ejerce de forma concurrente por el nivel central del Estado y las entidades territoriales autónomas, la gestión del sistema de salud y educación.
+- Que el numeral 3.1 “Salud” del Pilar 3 “Salud, Educación y Deporte” del Plan de Desarrollo Económico y Social 2016-2020, aprobado por Ley Nº 786, de 9 de marzo de 2016, dispone que para el Plan es una preocupación central el derecho a la salud de las y los bolivianos, por lo que se tiene previsto en este período avanzar significativamente hacia la universalización del acceso a los servicios de salud, la prevención de las enfermedades, así como la ampliación y mejora de la capacidad de atención de los establecimientos de salud con mejor infraestructura, equipamiento y recursos humanos de calidad con enfoque intercultural.
+- Que la Ley Nº 766, de 11 de diciembre de 2015, ratifica el Acuerdo entre el Gobierno de la República Italiana y el Gobierno del Estado Plurinacional de Bolivia para la realización del Programa denominado “Colaboración al Proceso de Mejoramiento de los Esquemas y de las Condiciones de Ejercicio del Derecho a la Salud en Bolivia”, suscrito el 15 de mayo de 2015.
+- Que el inciso l) del Artículo 46 del Decreto Supremo Nº 29894, de 7 de febrero de 2009, de Organización del Órgano Ejecutivo, establece que es atribución de la Ministra(o) de Planificación del Desarrollo, el gestionar, negociar y suscribir convenios de financiamiento externo, de Cooperación Económica y Financiera Internacional, en el marco del Plan de Desarrollo Económico y Social, en coordinación con los Ministerios de Relaciones Exteriores y Economía y Finanzas Públicas.
+- Que el Decreto Supremo Nº 3364, de 18 de octubre de 2017, señala las obligaciones de las Entidades que intervengan en el proceso de transferencia de recursos externos de crédito o donación oficial.
+- Que en este marco se ha gestionado ante Cassa Depositi e Prestiti S. p. A., la suscripción del Convenio Financiero F. ROT./AID 12/006/00 para el “Programa de Colaboración al Proceso de Mejoramiento de los Esquemas y de las Condiciones de Ejercicio del Derecho a la Salud en Bolivia”.
+- Que es necesario autorizar la suscripción del Convenio Financiero F. ROT./AID 12/006/00 con Cassa Depositi e Prestiti S. p. A., a objeto de materializar el financiamiento para el “Programa de Colaboración al Proceso de Mejoramiento de los Esquemas y de las Condiciones de Ejercicio del Derecho a la Salud en Bolivia”.
+EN CONSEJO DE MINISTROS,
+DECRETA:
