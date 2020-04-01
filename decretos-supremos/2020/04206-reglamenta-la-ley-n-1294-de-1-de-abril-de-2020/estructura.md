@@ -1,0 +1,10 @@
+# Estructura
+Capítulo I: Diferimiento de créditos y cobertura de seguros  [Artículo 2]
+Capítulo II: Sistema integral de pensiones y seguridad social de corto plazo  [Artículo 7]
+Capítulo III: Electricidad  [Artículo 24]
+Capítulo IV: Agua potable  [Artículo 30]
+Capítulo V: Gas natural domiciliario  [Artículo 32]
+Capítulo VI: Telecomunicaciones y tecnologías de información  [Artículo 35]
+Disposiciones transitorias  [fin]
+Disposiciones abrogatorias y derogatorias  [fin]
+Disposiciones finales  [fin]
