@@ -1,0 +1,7 @@
+# Artículo único
+Artículo Único.- Se modifica el Parágrafo I del Artículo 2 del Decreto Supremo Nº 3704, de 31 de octubre de 2018, con el siguiente texto:
+“I. Se autoriza al Ministerio de Salud cubrir los gastos por el tratamiento de radioterapia básica convencional (externa) y/o braquiterapia de alta tasa (interna), hasta el uno (1) de octubre de 2020, en los establecimientos de salud del Subsector Público, Privado y de la Seguridad Social a Corto Plazo, a favor de los pacientes con cáncer de escasos recursos económicos y que no cuenten con ningún seguro de salud.”
+Disposición Adicional Única.- Se modifican el Parágrafo II del Artículo 7 del Decreto Supremo Nº 4199, de 21 de marzo de 2020; y el Parágrafo II del Artículo 13 del Decreto Supremo Nº 4200, de 25 de marzo de 2020, con el siguiente texto:
+“II. Las personas que inciten el incumplimiento del presente Decreto Supremo o difundan información de cualquier índole, sea en forma escrita, impresa, artística y/o por cualquier otro procedimiento que pongan en riesgo o afecten a la salud pública, generando incertidumbre en la población, serán pasibles a denuncias por la comisión de delitos tipificados en el Código Penal.”
+Disposiciones Abrogatorias.- Se abroga el Decreto Supremo Nº 4059, de 16 de octubre de 2019.
+Disposición Final Única.- La implementación de la modificación efectuada por el presente Decreto Supremo, no representa recursos adicionales del Tesoro General de la Nación - TGN.
