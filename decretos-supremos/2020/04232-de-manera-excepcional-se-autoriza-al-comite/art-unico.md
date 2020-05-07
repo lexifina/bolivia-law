@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.- De manera excepcional se autoriza al Comité Nacional de Bioseguridad establecer procedimientos abreviados para la evaluación del maíz, caña de azúcar, algodón, trigo y soya, genéticamente modificados en sus diferentes eventos, destinados al abastecimiento del consumo interno y comercialización externa.
+Disposición Adicional Única.- Se deberá tomar en cuenta las acciones y medidas adoptadas por los países vecinos, referentes a los productos agrícolas y alimenticios producidos por técnicas de ingeniería genética; para lo cual el Ministerio de Medio Ambiente y Agua en coordinación con el Ministerio de Desarrollo Rural y Tierras realizarán las evaluaciones correspondientes.
+Disposición Transitoria Única.- Para dar cumplimiento al presente Decreto Supremo, en un plazo de hasta diez (10) días calendario computables a partir de la publicación del mismo, el Comité Nacional de Bioseguridad, deberá aprobar los procedimientos abreviados.
