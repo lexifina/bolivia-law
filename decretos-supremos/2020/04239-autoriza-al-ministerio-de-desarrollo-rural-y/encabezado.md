@@ -1,0 +1,13 @@
+# Encabezado
+Decreto Supremo Nº 4239
+JEANINE ÁÑEZ CHÁVEZ
+PRESIDENTA CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Parágrafo I del Artículo 321 de la Constitución Política del Estado, determina que la administración económica y financiera del Estado y de todas las entidades públicas se rige por su presupuesto.
+- Que el Artículo 5 de la Ley Nº 2042, de 21 de diciembre de 1999, de Administración Presupuestaria, establece que las entidades públicas no podrán comprometer ni ejecutar gasto alguno con cargo a recursos no declarados en sus presupuestos aprobados.
+- Que el Artículo 1 de la Ley Nº 2061, de 16 de marzo de 2000, Servicio Nacional de Sanidad Agropecuaria e Inociudad Alimentaria “SENASAG”, crea el Servicio Nacional de Sanidad Agropecuaria e Inociudad Alimentaria - SENASAG como estructura operativa del Ministerio de Agricultura, Ganadería y Desarrollo Rural, actual Ministerio de Desarrollo Rural y Tierras, encargada de administrar el Régimen de Sanidad Agropecuaria e Inociudad Alimentaria.
+- Que el Artículo 13 de la Ley Nº 830, de 6 de septiembre de 2016, de Sanidad Agropecuaria e Inociudad Alimentaria, señala que el SENASAG, es una institución pública desconcentrada del Ministerio de Desarrollo Rural y Tierras, con independencia de gestión técnica, legal, financiera y administrativa.
+- Que los Parágrafos I y II del Artículo 15 de la Ley Nº 614, de 13 de diciembre de 2014, vigente por el inciso n) de la Disposición Final Quinta de la Ley Nº 1267, de 20 de diciembre de 2019, del Presupuesto General del Estado Gestión 2020, autorizan al Ministerio de Economía y Finanzas Públicas, y al Viceministerio de Inversión Pública y Financiamiento Externo, dependiente del Ministerio de Planificación del Desarrollo, en el marco de sus competencias, inscribir y/o incrementar el gasto en las partidas 25200 “Estudios, Investigaciones, Auditorías Externas y Revalorizaciones”, 25800 “Estudios e Investigaciones para Proyectos de Inversión No Capitalizables”, y Subgrupo 46000 “Estudios y Proyectos para Inversión”, cuyo financiamiento provenga de recursos de donación externa, crédito externo y/o contraparte nacional, según lo establecido en los convenios respectivos, los cuales no ameritarán la emisión de Decreto Supremo; para las demás fuentes de financiamiento y los casos que no correspondan a contraparte nacional, deberá aprobarse mediante Decreto Supremo específico.
+- Que el SENASAG requiere contratar los servicios de una consultora que pueda realizar el revalúo técnico de bienes de uso a nivel nacional de esta institución.
+EN CONSEJO DE MINISTROS,
+DECRETA:
