@@ -1,0 +1,4 @@
+# Cierre
+La señora Ministra de Estado en el Despacho de Relaciones Exteriores, queda encargada de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en el Palacio de Gobierno de la ciudad de La Paz, a los diecinueve días del mes de mayo del año dos mil veinte.
+FDO. JEANINE ÁÑEZ CHÁVEZ, Karen Longaric Rodríguez, Yerko M. Núñez Negrette, Arturo Carlos Murillo Prijic, Luis Fernando López Julio, Carlos Melchor Díaz Villavicencio, José Luis Parada Rivero, Víctor Hugo Zamora Castedo, Álvaro Rodrigo Guzmán Collao, Oscar Miguel Ortiz Antelo, Iván Arias Durán, Fernando Ivan Vásquez Arnez, Álvaro Eduardo Coímbra Cornejo, Oscar Bruno Mercado Céspedes, Marcelo Navajas Salinas, María Elva Pinckert de Paz, Víctor Hugo Cárdenas Conde, Beatriz Eliane Capobianco Sandoval, Martha Yujra Apaza, María Isabel Fernández Suarez, Milton Navarro Mamani.
