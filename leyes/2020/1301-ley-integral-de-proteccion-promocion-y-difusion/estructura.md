@@ -1,0 +1,10 @@
+# Estructura
+Capítulo I: Disposiciones generales  [Artículo 1]
+Capítulo II: Disposiciones legales constitucionales  [Artículo 3]
+Capítulo III: Definiciones  [Artículo 5]
+Capítulo IV: Marco de coordinación institucional para la protección, promoción y difusión del charango patrimonio cultural de Bolivia  [Artículo 6]
+Capítulo V: Promoción en la construcción, comercialización y exportación del charango patrimonio cultural de Bolivia  [Artículo 8]
+Capítulo VI: Difusión festivales, talleres y seminarios nacionales e internacionales del charango patrimonio cultural de Bolivia  [Artículo 11]
+Capítulo VII: Revalorización en la enseñanza educativa del charango patrimonio cultural de Bolivia  [Artículo 12]
+Disposición final  [fin]
+Disposición derogatoria  [fin]
