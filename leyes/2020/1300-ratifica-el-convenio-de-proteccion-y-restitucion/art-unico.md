@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el numeral 14 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, y los Artículos 33, Parágrafo I inciso a), y 37 de la Ley Nº 401 de 18 de septiembre de 2013, de Celebración de Tratados, se ratifica el “Convenio de Protección y Restitución de Bienes del Patrimonio Natural y Cultural entre el Gobierno del Estado Plurinacional de Bolivia y el Gobierno de la República de Costa Rica”, suscrito el 16 de abril de 2018, en la ciudad de San José, República de Costa Rica.
