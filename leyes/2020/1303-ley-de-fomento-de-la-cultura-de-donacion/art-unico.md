@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, se aprueba el Contrato de Ampliación del Contrato de Préstamo para el “Proyecto de Abastecimiento de Agua Potable Sucre III - 2009 65 608”, suscrito en fecha 8 de octubre de 2019, entre el Estado Plurinacional de Bolivia y el Kreditanstalt für Wiederaufbau - KfW, Frankfurt am Main, por un monto de hasta EUR17.500.000.- (Diecisiete Millones Quinientos mil 00/100 Euros), destinados a financiar el mencionado Proyecto.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación - TGN, asumir el repago de las obligaciones, como el servicio de la deuda, que sean contraídas en la ejecución del Contrato de Ampliación del Contrato de Préstamo, aprobado por la presente Ley.
