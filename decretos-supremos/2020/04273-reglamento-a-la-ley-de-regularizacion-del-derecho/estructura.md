@@ -1,0 +1,12 @@
+# Estructura
+Capítulo I: Disposiciones generales  [Artículo 1]
+Capítulo II: Regularización del derecho propietario en la vía administrativa  [Artículo 4]
+Capítulo III: Regularización del derecho propietario en la vía judicial  [Artículo 10]
+Capítulo IV: Transferencia de bienes inmuebles de propiedad del nivel central del Estado y de propiedad de entidades territoriales autónomas  [Artículo 13]
+  Sección I: Transferencia de bienes inmuebles de propiedad del nivel central del Estado  [Artículo 14]
+  Sección II: Transferencia de bienes inmuebles de propiedad de entidades territoriales autónomas  [Artículo 22]
+  Sección III: Disposiciones comunes para transferencias de bienes inmuebles de propiedad del nivel central del Estado y de las entidades territoriales autónomas  [Artículo 24]
+Capítulo V: Áreas de riesgo  [Artículo 25]
+Capítulo VI: Programa de regularización del derecho propietario  [Artículo 28]
+  Disposiciones finales  [fin]
+  Disposiciones abrogatorias y derogatorias  [fin]
