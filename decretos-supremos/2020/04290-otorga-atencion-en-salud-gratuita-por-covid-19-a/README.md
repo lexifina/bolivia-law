@@ -1,0 +1,17 @@
+# Decreto Supremo Nº 4290, 15 de julio de 2020
+
+Promulgación: 2020-07-15. En vigor (fecha del registro): 2020-07-15 (promulgation).
+
+Otorga atención en salud gratuita por COVID-19, a personas en situación de calle y población en situación de riesgo social que no se adscribieron al Sistema Único de Salud o no cuentan con Cédula de Identidad – C.I.
+
+Texto tal como fue promulgado, de LexiVox: https://www.lexivox.org/norms/BO-DS-N4290.html
+
+Gaceta / origen según LexiVox: http://gacetaoficialdebolivia.gob.bo/normas/descargar/168156
+
+| Archivo | Disposición |
+| --- | --- |
+| [encabezado.md](encabezado.md) | Encabezado |
+| [art-0001.md](art-0001.md) | Artículo 1 |
+| [art-0002.md](art-0002.md) | Artículo 2 |
+| [cierre.md](cierre.md) | Cierre |
+| [estructura.md](estructura.md) | Estructura |
