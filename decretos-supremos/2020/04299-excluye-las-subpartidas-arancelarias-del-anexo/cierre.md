@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Desarrollo Productivo y Economía Plural, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en la Casa Grande del Pueblo de la ciudad de La Paz, a los vienticuatro días del mes de julio del año dos mil veinte.
+FDO. JEANINE ÁÑEZ CHÁVEZ, Karen Longaric Rodríguez, Yerko M. Núñez Negrete, Arturo Murillo Prijic, Luis Fernando López Julio MINISTRO DE DEFENSA E INTERINO DE SALUD, Víctor Hugo Zamora Castedo, Álvaro Rodrigo Guzmán Collao, José Abel Martínez Mrden MINISTRO DE DESARROLLO PRODUCTIVO Y ECONOMÍA PLURAL E INTERINO DE ECONOMÍA Y FINANZAS PÚBLICAS, Iván Arias Durán MINISTRO DE OBRAS PUBLICAS SERVICIOS Y VIVIENDA E INTERINO DE PLANIFICACION DEL DESARROLLO, Jorge Fernando Oropeza Teran, Álvaro Eduardo Coímbra Cornejo, Oscar Bruno Mercado Céspedes, María Elva Pinckert de Paz, Víctor Hugo Cárdenas Conde, Beatriz Eliane Capobianco Sandoval.
