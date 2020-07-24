@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- Se establece nuevos plazos para la implementación del Sistema Informático del Notariado Plurinacional en las Notarías de Fe Pública, de acuerdo con lo siguiente: En las capitales de departamento, será de hasta un (1) año y seis (6) meses, computables a partir de la publicación del presente Decreto Supremo; En el resto del territorio del Estado, será de un (1) año, adicional al plazo señalado en el inciso a) del presente Artículo.
+Disposición Final Única.- La implementación del presente Decreto Supremo no representará recursos adicionales del Tesoro General de la Nación – TGN.
