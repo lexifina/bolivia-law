@@ -1,0 +1,19 @@
+# Encabezado
+Decreto Supremo Nº 4303 JEANINE ÁÑEZ CHÁVEZ
+PRESIDENTA CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Parágrafo II del Artículo 45 de la Constitución Política del Estado, determina que la seguridad social se presta bajo los principios de universalidad, integralidad, equidad, solidaridad, unidad de gestión, economía, oportunidad, interculturalidad y eficacia. Su dirección y administración corresponde al Estado, con control y participación social.
+- Que el Artículo 62 del Texto Constitucional, establece que el Estado reconoce y protege a las familias como el núcleo fundamental de la sociedad, y garantizará las condiciones sociales y económicas necesarias para su desarrollo integral. Todos sus integrantes tienen igualdad de derechos, obligaciones y oportunidades.
+- Que el Parágrafo II del Artículo 67 de la Constitución Política del Estado, dispone que el Estado proveerá una renta vitalicia de vejez, en el marco del sistema de seguridad social integral, de acuerdo con la ley.
+- Que el Articulo 2 de la Ley Nº 3791, de 28 de noviembre de 2007, establece la Renta Universal de Vejez (Renta Dignidad), dentro del régimen de Seguridad Social no Contributivo.
+- Que la Ley Nº 562, de 27 de agosto de 2014, tiene por objeto otorgar el pago del Aguinaldo a los Beneficiarios de la Renta Universal de Vejez (Renta Dignidad).
+- Que el Artículo 2 de la Ley Nº 562, modifica el Artículo 5 de la Ley Nº 3791, disponiendo que el Órgano Ejecutivo mediante Decreto Supremo determinará la forma de cancelación y periodicidad en el Pago de la Renta Universal de Vejez y del Aguinaldo.
+- Que el Artículo 2 de la Ley Nº 1196, de 27 de junio de 2019, modifica el Artículo 5 de la Ley Nº 3791, incrementando el monto anual de dicho beneficio a Bs4.550.- (CUATRO mil QUINIENTOS CINCUENTA 00/100 BOLIVIANOS) para los Beneficiarios contemplados en el inciso a) del Artículo Tercero de la Ley Nº 3791, y un total anual de Bs3.900.- (TRES mil novecientos 00/100 BOLIVIANOS) para los Beneficiarios contemplados en el inciso b) del Artículo Tercero de la mencionada Ley, considerando en ambos casos el aguinaldo.
+- Que el Parágrafo I del Artículo 2 del Decreto Supremo Nº 3333, de 20 de septiembre de 2017, dispone que a partir del 2 de enero de 2018, la Gestora Pública de la Seguridad Social de Largo Plazo, se hará cargo de la administración y pago de la Renta Universal de Vejez y Gastos Funerales.
+- Que el Decreto Supremo Nº 4200, de 25 de marzo de 2020, refuerza y fortalece las medidas en contra del contagio y propagación del Coronavirus (COVID-19) en todo el territorio del Estado Plurinacional de Bolivia.
+- Que el inciso b) del Artículo 1 del Decreto Supremo Nº 4229, de 29 de abril de 2020, establece la Cuarentena Condicionada y Dinámica, en base a las condiciones de riesgo determinadas por el Ministerio de Salud, en su calidad de Órgano Rector, para la aplicación de las medidas correspondientes que deberán cumplir los municipios y/o departamentos.
+- Que el inciso a) del Artículo 1 del Decreto Supremo Nº 4245, de 28 de mayo de 2020, dispone continuar con la cuarentena nacional, condicionada y dinámica hasta el 30 de junio de 2020, según las condiciones de riesgo en las jurisdicciones de las Entidades Territoriales Autónomas  ETA’s.
+- Que el Parágrafo I del Artículo 2 del Decreto Supremo Nº 4276, de 26 de junio de 2020, amplía el plazo de la cuarentena nacional, condicionada y dinámica dispuesto por el Decreto Supremo Nº 4245, hasta el 31 de julio de 2020.
+- Que la población adulto mayor boliviana se encuentra entre los sectores más vulnerables y afectados por la Pandemia del Coronavirus (COVID-19), por lo que es necesario autorizar y definir que la Gestora Pública de la Seguridad Social de Largo Plazo realice la gestión del pago anticipado del Aguinaldo de la Renta Dignidad, a objeto de otorgar dicho beneficio.
+EN CONSEJO DE MINISTROS,
+DECRETA:
