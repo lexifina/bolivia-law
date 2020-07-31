@@ -1,0 +1,15 @@
+# Artículo único
+Artículo Único.- Se amplía el plazo de la cuarentena nacional, condicionada y dinámica dispuesto por el Parágrafo I del Artículo 2 del Decreto Supremo Nº 4276, de 26 de junio de 2020, hasta el 31 de agosto de 2020.
+Disposición Adicional Única.-
+I. Se modifica el Parágrafo I del Artículo 9 del Decreto Supremo Nº 4276, de 26 de junio de 2020, con el siguiente texto:
+“I. La jornada laboral del sector público y privado será en horario continuo de acuerdo a la naturaleza de sus funciones, durante la vigencia de la cuarentena nacional, condicionada y dinámica.”
+II. Se modifica el Artículo 11 del Decreto Supremo Nº 4276, de 26 de junio de 2020, con el siguiente texto:
+“ ARTÍCULO 11.- (MEDIDAS REGULADORAS PARA LAS ETA’s).
+I. Las ETA’s en coordinación con el nivel central del Estado, deberán adoptar las medidas reguladoras de la cuarentena en su jurisdicción e informarán a la población a través de los medios de comunicación masiva, en función de los indicadores epidemiológicos definidos por el órgano rector de salud, los parámetros municipales y según su capacidad de respuesta para la atención de las personas contagiadas con la enfermedad del Coronavirus (COVID-19).
+II. Los Gobiernos Autónomos Municipales encapsularán su jurisdicción, barrios, zonas, comunidades y distritos, cuando así lo determinen, en el marco de sus atribuciones y competencias, con el fin de precautelar la vida y la salud de los habitantes y mitigar el contagio y la propagación del Coronavirus (COVID-19) en coordinación con del órgano rector de salud.
+III. Las ETA’s en el marco de sus atribuciones y competencias y en coordinación con el órgano rector de salud, podrán efectuar la búsqueda activa de personas contagiadas con el Coronavirus (COVID-19) en su jurisdicción, para evitar su contagio y propagación.
+IV. Las ETA’s en su jurisdicción respectivamente, deberán actualizar y ejecutar sus “Planes de Contingencia”
+III. Se modifica el Artículo 12 del Decreto Supremo Nº 4276, de 26 de junio de 2020, con el siguiente texto:
+“ ARTÍCULO 12.- (CUARENTENA TOTAL Y ENCAPSULAMIENTO). El nivel central del Estado a través del órgano rector de salud, sin perjuicio de lo establecido por el Artículo precedente, podrá declarar cuarentena total y encapsular departamentos, provincias y municipios, ante el incremento del contagio comunitario y aumento de casos positivos del Coronavirus (COVID-19), con aplicación simultánea de la Estrategia de Vigilancia Comunitaria implantada por el Ministerio de Salud en todos los municipios del país, a fin de precautelar la salud de los habitantes y mitigar su contagio y propagación.”
+IV. Se modifica la Disposición Transitoria Primera del Decreto Supremo Nº 4276, de 26 de junio de 2020, con el siguiente texto:
+“ DISPOSICIÓN TRANSITORIA PRIMERA.- Los permisos de circulación para vehículos particulares emitidos por el Ministerio de Gobierno con anterioridad a la publicación del presente Decreto Supremo quedan válidos y vigentes hasta el 31 de agosto de 2020.”
