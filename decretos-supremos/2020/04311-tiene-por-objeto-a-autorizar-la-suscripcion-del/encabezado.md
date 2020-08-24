@@ -1,0 +1,16 @@
+# Encabezado
+Decreto Supremo Nº 4311 JEANINE ÁÑEZ CHÁVEZ
+PRESIDENTA CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Parágrafo I del Artículo 35 de la Constitución Política del Estado, determina que el Estado, en todos sus niveles, protegerá el derecho a la salud, promoviendo políticas públicas orientadas a mejorar la calidad de vida, el bienestar colectivo y el acceso gratuito de la población a los servicios de salud.
+- Que el Artículo 37 del Texto Constitucional, establece que el Estado tiene la obligación indeclinable de garantizar y sostener el derecho a la salud, que se constituye en una función suprema y primera responsabilidad financiera. Se priorizará la promoción de la salud y la prevención de las enfermedades.
+- Que el Artículo 62 de la Constitución Política del Estado, señala que el Estado reconoce y protege a las familias como el núcleo fundamental de la sociedad, y garantizará las condiciones sociales y económicas necesarias para su desarrollo integral. Todos sus integrantes tienen igualdad de derechos, obligaciones y oportunidades.
+- Que la Meta 1 “Acceso Universal al Servicio de Salud”, del numeral 3.1.“Salud” del Pilar 3 “Salud, Educación y Deporte” del Plan de Desarrollo Económico y Social 2016-2020 en el Marco del Desarrollo Integral para Vivir Bien, aprobado por Ley Nº 786, de 9 de marzo de 2016, dispone como resultado 10 que se ha reducido la incidencia de casos y defunciones de enfermedades transmisibles.
+- Que el Artículo 1 de la Ley Nº 1293, de 1 de abril de 2020, para la Prevención, Contención y Tratamiento de la Infección por el Coronavirus (COVID-19), declara de interés y prioridad nacional, las actividades, acciones y medidas necesarias para la prevención, contención y tratamiento de la infección por el Coronavirus (COVID-19).
+- Que el inciso l) del Artículo 46 del Decreto Supremo Nº 29894, de 7 de febrero de 2009, Organización del Órgano Ejecutivo, señala que es atribución de la Ministra(o) de Planificación del Desarrollo, el gestionar, negociar y suscribir convenios de financiamiento externo, de Cooperación Económica y Financiera Internacional, en el marco del Plan de Desarrollo Económico y Social, en coordinación con los Ministerios de Relaciones Exteriores y Economía y Finanzas Públicas.
+- Que el Decreto Supremo Nº 3364, de 18 de octubre de 2017, establece las obligaciones de las Entidades que intervengan en el proceso de transferencia de recursos externos de crédito o donación oficial.
+- Que la Disposición Adicional Segunda del Decreto Supremo Nº 4179, de 12 de marzo de 2020, autoriza a las y los Ministros de Estado en sus respectivas Carteras, para que en el marco de sus atribuciones y competencias puedan adoptar las medidas necesarias de prevención y atención para evitar la expansión del Coronavirus (COVID-19).
+- Que en este marco se ha gestionado ante la Agencia Francesa de Desarrollo – AFD, un préstamo, para el Proyecto “Apoyo a Familias más Vulnerables por COVID -19”, con el objetivo de ayudar al gobierno de Bolivia a enfrentar los choques exógenos que afectan el bienestar de las poblaciones y la estabilidad económica y social del país.
+- Que es necesario autorizar la suscripción del Convenio de Crédito N° CBO 1036 02 K, con la AFD a objeto de materializar el financiamiento señalado en el párrafo precedente.
+EN CONSEJO DE MINISTROS,
+DECRETA:
