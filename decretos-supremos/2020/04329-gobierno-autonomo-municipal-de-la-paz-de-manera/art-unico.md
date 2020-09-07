@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.- El Gobierno Autónomo Municipal de La Paz, de manera excepcional y por única vez, podrá otorgar un anticipo de hasta el cincuenta por ciento (50%) del monto total del contrato, previa presentación de una garantía de correcta inversión de anticipo por el cien por ciento (100%) del monto del anticipo otorgado, para la adquisición de una nueva flota vehicular de buses del Servicio de Transporte Municipal – SETRAM destinada a la reposición por los ataques sufridos en el mes de noviembre de la gestión 2019.
+Disposición Adicional Única.-
+I. Para el cumplimiento del presente Decreto Supremo el Gobierno Autónomo Municipal de La Paz, previa a la publicación de la convocatoria, modificará el Modelo de Documento Base de Contratación para la Adquisición de Bienes en la modalidad de Licitación Pública, respecto al porcentaje del anticipo.
+II. La modificación señalada en el Parágrafo precedente no requiere de la autorización del Órgano Rector del Sistema de Administración de Bienes y Servicios.
