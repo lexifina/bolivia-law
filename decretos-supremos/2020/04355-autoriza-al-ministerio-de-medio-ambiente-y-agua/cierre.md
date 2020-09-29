@@ -1,0 +1,4 @@
+# Cierre
+La señora Ministra de Estado en el Despacho de Medio Ambiente y Agua, queda encargada de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en la Casa Grande del Pueblo de la ciudad de La Paz, a los veinte y nueve días del mes de septiembre del año dos mil veinte.
+FDO. JEANINE ÁÑEZ CHÁVEZ, Yerko M. Núñez Negrette MINISTRO DE LA PRESIDENCIA E INTERINO DE RELACIONES EXTERIORES, Luis Fernando López Julio MINISTRO DE DEFENSA E INTERINO DE GOBIERNO, Gonzalo Silvestre Quiroga Soria, Branko Goran Marinkovic Jovicevic, Víctor Hugo Zamora Castedo, Álvaro Rodrigo Guzmán Collao, Adhemar Guzman Ballivian, Iván Arias Durán, Jorge Fernando Oropeza Teran, Álvaro Eduardo Coímbra Cornejo, Álvaro Tejerina Olivera, María Eidy Roca de Sangüesa, María Elva Pinckert de Paz, Víctor Hugo Cárdenas Conde, Beatriz Eliane Capobianco Sandoval.
