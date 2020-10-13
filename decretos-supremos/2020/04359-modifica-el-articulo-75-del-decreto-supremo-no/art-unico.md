@@ -1,0 +1,7 @@
+# Artículo único
+Artículo Único.- Se modifica el Artículo 75 del Decreto Supremo Nº 24453, de 21 de diciembre de 1996, Reglamento General de la Ley Forestal, con el siguiente texto:
+“ Artículo 75º.-
+I. En ningún caso está permitido el uso de motosierras para el escuadrado y tableado con fines comerciales, bajo sanción de decomiso y multa conforme al presente reglamento.
+II. Excepcionalmente en comunidades indígenas, campesinas, interculturales, afro bolivianas y la pequeña propiedad en todo el territorio nacional, se permite el uso de tecnologías de bajo costo y de bajo impacto, en procesos de transformación primaria, según reglamento específico y cuenten con Planes Generales de Manejo Forestal - PGMF, Planes de Gestión Integral de Bosques y Tierra - PGIBT y Planes de Manejo Integral de Bosques - PMIB, previamente aprobados y autorizados por la autoridad competente, de acuerdo a normativa vigente.”
+Disposición Transitoria Única.- El Ministerio de Medio Ambiente y Agua en coordinación con la Autoridad de Fiscalización y Control Social de Bosques y Tierra - ABT, elaborará la reglamentación específica a la presente modificación, en un plazo máximo de cuarenta y cinco (45) días calendario y será aprobada mediante Resolución Ministerial.
+Disposición Final Única.- El presente Decreto Supremo entrará en vigencia una vez aprobada la reglamentación específica, establecida en la Disposición Transitoria Única del presente Decreto Supremo.
