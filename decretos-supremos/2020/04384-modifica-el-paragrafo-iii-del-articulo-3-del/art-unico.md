@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.- Se modifica el Parágrafo III del Artículo 3 del Decreto Supremo Nº 2377, de 27 de mayo de 2015, Reglamento a la Ley Nº 548, Código Niña, Niño y Adolescente, modificado por el Parágrafo I del Artículo 2 del Decreto Supremo Nº 3960, de 26 de junio de 2019, con el siguiente texto:
+“III. El Viceministerio de Justicia y Derechos Fundamentales del Ministerio de Justicia y Transparencia Institucional, se constituye en la instancia técnica del Sistema Penal para Adolescentes y se rige por los principios de especialidad, coordinación y cooperación en el marco del Sistema Plurinacional Integral de la Niña, Niño y Adolescente”
+Disposición Final Única.- La aplicación del presente Decreto Supremo no representará recursos adicionales del Tesoro General de la Nación - TGN.
