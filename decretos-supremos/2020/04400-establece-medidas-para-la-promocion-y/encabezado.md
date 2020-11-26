@@ -1,0 +1,12 @@
+# Encabezado
+Decreto Supremo Nº 4400
+LUIS ALBERTO ARCE CATACORA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el numeral 7 del Artículo 316 de la Constitución Política del Estado, determina que es función del Estado en la economía promover políticas de distribución equitativa de la riqueza y de los recursos económicos del país, con el objeto de evitar la desigualdad, la exclusión social y económica, y erradicar la pobreza en sus múltiples dimensiones.
+- Que el Parágrafo I del Artículo 337 del Texto Constitucional, establece que el turismo es una actividad económica estratégica que deberá desarrollarse de manera sustentable para lo que tomará en cuenta la riqueza de las culturas y el respeto al medio ambiente.
+- Que el Artículo 1 de la Ley Nº 292, de 25 de septiembre de 2012, General de Turismo “Bolivia Te Espera”, dispone que las políticas generales y el régimen del turismo del Estado Plurinacional de Bolivia, a fin de desarrollar, difundir, promover, incentivar y fomentar la actividad productiva de los sectores turísticos público, privado y comunitario, a través de la adecuación a los modelos de gestión existentes, fortaleciendo el modelo de turismo de base comunitaria, en el marco de las competencias exclusivas asignadas al nivel central del Estado por la Constitución Política del Estado.
+- Que los numerales 1, 7 y 8 del Parágrafo I del Artículo 95 de la Ley Nº 031, de 19 de julio de 2010, Marco de Autonomías y Descentralización “Andrés Ibáñez”, señala que de acuerdo a la competencia del Numeral 37 del Parágrafo II, Artículo 298, de la Constitución Política del Estado, el nivel central del Estado tendrá entre otras las siguientes competencias exclusivas: Elaborar las políticas generales y el régimen de turismo; velar por la defensa de los derechos de los usuarios de servicios turísticos y de los prestadores de servicios legalmente establecidos; autorizar y supervisar a las operadoras de servicios turísticos.
+- Que es necesario establecer medidas para apoyar la promoción y recuperación del sector turismo, a través de políticas de incentivo al turismo interno mediante la participación de las servidoras y servidores, así como de las trabajadoras y trabajadores del sector público de las Instituciones, Entidades y Empresas Públicas del nivel central del Estado, con la finalidad de reactivar este sector.
+EN CONSEJO DE MINISTROS,
+DECRETA:
