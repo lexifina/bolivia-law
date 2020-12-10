@@ -1,0 +1,15 @@
+# Artículo único
+Artículo Único.- Se abrogan los Decretos Supremos Nº 4272, de 23 de junio de 2020; Nº 4198, de 18 de marzo de 2020; Nº 4211, de 8 abril de 2020; y Nº 4298, de 24 de julio de 2020.
+Disposición Adicional Primera.- Se incorpora el Artículo 16 en el Decreto Supremo Nº 0986, de 21 de septiembre de 2011 y sus modificaciones, con el siguiente texto:
+“ ARTÍCULO 16.- (INVERSIONES DEL FIDEICOMISO AEVIVIENDA). Los recursos del Fideicomiso AEVIVIENDA podrán ser canalizados a operaciones de inversión por el Fideicomiso, previa priorización de la otorgación, dotación y/o transferencia de soluciones habitacionales a la población del Estado Plurinacional de Bolivia.”
+Disposición Adicional Segunda.- A partir de la vigencia del presente Decreto Supremo se dispone:
+a) El cambio de Titularidad de los Títulos Valores constituidos a nombre del Fideicomiso del Fondo de Garantía de Vivienda Social y Solidaria - FOGAVISS a nombre del Fideicomiso AEVIVIENDA constituido en el Banco Unión S. A., para cuyo efecto las partes deberán realizar las acciones que correspondan.
+b) La transferencia del patrimonio constituido en el Fideicomiso del FOGAVISS al Fideicomiso AEVIVIENDA constituido en el Banco Unión S. A. Disposiciones transitorias
+Disposición Transitoria Única.-
+I. Las convocatorias públicas de contratación, iniciadas con anterioridad a la vigencia del presente Decreto Supremo, deberán concluir conforme a la normativa vigente al momento de su inicio.
+II. Todas las convocatorias públicas a partir de la vigencia del presente Decreto Supremo, incluyendo segundas o siguientes convocatorias de procesos declarados desiertos y nuevas convocatorias de procesos de contratación, se realizarán conforme los modelos de Documento Base de Contratación en las modalidades de Apoyo Nacional a la Producción y Empleo; y Licitación Pública, vigentes previa a la aprobación del Decreto Supremo Nº 4272. Disposiciones abrogatorias y derogatorias
+Disposiciones Derogatorias.- Se derogan los Parágrafos I y II del Artículo 2 y la Disposición Final Segunda del Decreto Supremo Nº 4296, de 24 de julio de 2020.
+Disposición Final Única.-
+I. A partir de la vigencia del presente Decreto Supremo, las entidades involucradas no deberán comprometer recursos del Programa previsto en los Artículos 3 al 8 y del Fondo establecido en los Artículos 38 al 49 del Decreto Supremo Nº 4272; debiendo realizar el cierre correspondiente, en un plazo no mayor a noventa (90) días calendario.
+II. Los convenios y contratos suscritos por el Fondo Nacional de Inversión Productiva y Social - FPS, en el marco de los Artículos 3 al 8 del Decreto Supremo Nº 4272, quedan sujetos en su vigencia a la evaluación del FPS.
+III. Se autoriza en la gestión 2021, al Ministerio de Economía y Finanzas Públicas a través del Tesoro General de la Nación - TGN, la asignación de recursos adicionales a favor del FPS, que correspondan a la reprogramación de los saldos comprometidos y no ejecutados en la gestión 2020, en el marco del programa previsto en los Artículos 3 al 8 del Decreto Supremo Nº 4272.
