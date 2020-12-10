@@ -1,0 +1,6 @@
+# Artículo único
+Artículo Único.- Se abroga el Decreto Supremo Nº 4167, de 27 de febrero de 2020, que modifica los Decretos Supremos Nº 21637, de 25 de junio de 1987 y Nº 3319, de 6 de septiembre de 2017.
+Disposición Transitoria Primera.- De manera excepcional y por única vez en la presente gestión, se autoriza al Ministerio de Salud y Deportes, según los parámetros técnicos nutricionales requeridos, actualizar y aprobar la lista de productos para los Subsidios Prenatal, de Lactancia y Universal Prenatal por la Vida, mediante Resolución Ministerial expresa en un plazo no mayor a cinco (5) días hábiles, a partir de la publicación del presente Decreto Supremo.
+Disposición Transitoria Segunda.-
+I. El Servicio de Desarrollo de las Empresas Públicas Productivas - SEDEM, adecuará su reglamentación en el ámbito de sus atribuciones respecto a los Subsidios Prenatal, de Lactancia y Universal Prenatal por la Vida, en un plazo de hasta cinco (5) días hábiles, a partir de la entrega oficial del Ministerio de Salud y Deportes al SEDEM de la Resolución establecida en la Disposición precedente.
+II. El SEDEM continuará realizando la distribución de los productos para la protección e higiene de la madre y el lactante, adquiridos con anterioridad a la vigencia del presente Decreto Supremo hasta agotar stock.
