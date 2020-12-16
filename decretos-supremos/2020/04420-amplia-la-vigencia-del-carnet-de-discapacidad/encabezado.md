@@ -1,0 +1,17 @@
+# Encabezado
+Decreto Supremo Nº 4420
+LUIS ALBERTO ARCE CATACORA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el numeral 1 del Artículo 70 de la Constitución Política del Estado, determina que toda persona con discapacidad goza del derecho a ser protegido por su familia y por el Estado.
+- Que el Parágrafo II del Artículo 71 del Texto Constitucional, establece que el Estado adoptará medidas de acción positiva para promover la efectiva integración de las personas con discapacidad en el ámbito productivo, económico, político, social y cultural sin discriminación alguna.
+- Que la Ley Nº 223, de 2 de marzo de 2012, General para Personas con Discapacidad, tiene por objeto garantizar a las personas con discapacidad, el ejercicio pleno de sus derechos y deberes en igualdad de condiciones y equiparación de oportunidades, trato preferente bajo un sistema de protección integral.
+- Que el Parágrafo I del Artículo 9 de la Ley Nº 223, señala que el Estado Plurinacional de Bolivia adoptará e implementará políticas públicas destinadas a la protección y el desarrollo integral de la persona con discapacidad, de su familia y/o tutores.
+- Que el inciso b) del Artículo 1 de la Ley Nº 977, de 26 de septiembre de 2017, de Inserción Laboral y de Ayuda Económica para Personas con Discapacidad, dispone la creación de un Bono mensual para las Personas con Discapacidad grave y muy grave.
+- Que el Parágrafo IV del Artículo 3 de la Ley Nº 977, establece que los Gobiernos Autónomos Municipales financiarán el pago del Bono mensual para Personas con Discapacidad grave y muy grave, con recursos de cualquiera de sus fuentes de ingresos.
+- Que el Parágrafo VI del Artículo 3 de la Ley Nº 977, señala que las y los beneficiarios del Bono mensual para las Personas con Discapacidad grave y muy grave, deberán estar registrados en el Sistema de Información del Programa de Registro Único Nacional de Personas con Discapacidad - SIPRUN. PCD del Ministerio de Salud actual Ministerio de Salud y Deportes y contar con el carnet de discapacidad vigente, de acuerdo a reglamento.
+- Que el Artículo 12 del Decreto Supremo Nº 3437, de 20 de diciembre de 2017, modificado por el Artículo 2 del Decreto Supremo Nº 3610, de 4 de julio de 2018, establece que para el cobro del bono mensual para las personas con discapacidad grave y muy grave, los gobiernos autónomos municipales verificarán que la beneficiaria o beneficiario se encuentre habilitada en la plataforma “EUSTAQUIO - MOTO - MENDEZ” hasta el día 20 del mes anterior. La beneficiaria o beneficiario presentará los siguientes documentos: a) Carnet de discapacidad vigente hasta el último día hábil del mes precedente a cumplir los sesenta (60) años; b) Cédula de identidad vigente.
+- Que el inciso a) del Parágrafo I del Artículo 5 del Decreto Supremo Nº 24807, de 4 de agosto de 1997, dispone que el Carnet de Discapacidad, será renovado cada cuatro (4) años.
+- Que el Gobierno de facto al ampliar la vigencia de Carnet de Discapacidad, ha realizado discriminación, diferenciando a las personas con grado de discapacidad moderada frente a las personas con grado de discapacidad grave y muy grave, por lo que el Gobierno electo democráticamente, comprometido con el trato igualitario y en resguardo de los derechos de las personas con discapacidad, emite el presente Decreto Supremo en beneficio de esta población vulnerable.
+EN CONSEJO DE MINISTROS,
+DECRETA:
