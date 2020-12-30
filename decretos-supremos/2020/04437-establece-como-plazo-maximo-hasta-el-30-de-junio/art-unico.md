@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- Se establece como plazo máximo, hasta el 30 de junio de 2021, para que la Agencia Nacional de Hidrocarburos - ANH apruebe las tarifas base de mercado externo para el gasoducto GTB, diferenciando entre firmes e interrumpibles, mismas que serán aplicadas a partir del día siguiente de su publicación, conforme a normativa vigente.
+Disposiciones Derogatorias.- Se deroga el Parágrafo II de la Disposición Adicional Única del Decreto Supremo Nº 4120, de 19 de diciembre de 2019, modificado por el Parágrafo II del Artículo 2 del Decreto Supremo Nº 4162, de 27 de febrero de 2020. Se abrogan y derogan todas las disposiciones contrarias al presente Decreto Supremo.
