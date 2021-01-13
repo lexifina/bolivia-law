@@ -1,0 +1,15 @@
+# Encabezado
+Decreto Supremo Nº 4447
+LUIS ALBERTO ARCE CATACORA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Artículo 229 de la Constitución Política del Estado, establece que la Procuraduría General del Estado es la institución de representación jurídica pública que tiene como atribución promover, defender y precautelar los intereses del Estado. Su organización y estructura serán determinadas por la ley.
+- Que el numeral 1 del Artículo 231 del Texto Constitucional, señala entre las funciones de la Procuraduría General del Estado, defender judicial y extrajudicialmente los intereses del Estado, asumiendo su representación jurídica e interviniendo como sujeto procesal de pleno derecho en todas las acciones judiciales y administrativas, en el marco de la Constitución y la ley.
+- Que la Ley Nº 064, de 5 de diciembre de 2010, de la Procuraduría General del Estado, modificada por la Ley Nº 768, de 15 de diciembre de 2015, regula su organización y estructura.
+- Que el numeral 8 del Artículo 8 de la Ley Nº 064, dispone como una de las funciones de la Procuraduría General del Estado, formular iniciativas legislativas de proyectos de ley y proponer al Órgano Ejecutivo proyectos de decretos supremos, en el ámbito de su competencia.
+- Que el Decreto Supremo Nº 0788, de 5 de febrero de 2011, modificado por el Decreto Supremo Nº 2023, de 4 de junio de 2014, reglamenta la organización, estructura y funciones de la Procuraduría General del Estado.
+- Que la Disposición Adicional Primera del Decreto Supremo Nº 4156, de 13 de febrero de 2020, autoriza a la Procuraduría General del Estado la Contratación por Comparación de Ofertas, en Territorio Nacional o extranjero, de servicios especializados para la defensa legal del Estado, provistos por nacionales o extranjeros, ya sea de consorcios jurídicos, abogados y otros, dejando en desventaja la defensa legal del Estado Plurinacional y los intereses de su población, toda vez que este procedimiento obliga a la Procuraduría General del Estado a develar los antecedentes e información confidencial, permitiendo a actores externos al proceso obtener información del caso y utilizarla indebidamente.
+- Que la dinámica de los procedimientos arbitrales en relación a sus plazos y fases incidentales y el actual proceso de contratación por comparación no es expedito, sobre todo por los tiempos que se requieren para recabar las propuestas, situación que pone en desventaja al Estado para efectivizar de manera inmediata y oportuna su defensa legal.
+- Que de la aplicación de las disposiciones normativas antes citadas, la Procuraduría General del Estado, ha evidenciado que se requiere reglamentar la contratación directa de Servicios Especializados de Consorcios Jurídicos, Abogados, y otros Servicios Especializados, sean nacionales o extranjeros, para la defensa legal del Estado, con el fin de proveer al Estado Plurinacional de Bolivia una mejor defensa de sus intereses en cumplimiento del mandato constitucional y legal que dicha institución ejerce.
+EN CONSEJO DE MINISTROS,
+DECRETA:
