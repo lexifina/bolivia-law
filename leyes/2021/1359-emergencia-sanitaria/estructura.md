@@ -1,0 +1,12 @@
+# Estructura
+Capítulo I: Disposiciones generales  [Artículo 1]
+Capítulo II: Consejo Nacional Estratégico para Emergencias Sanitarias  [Artículo 7]
+Capítulo III: Medidas de inmunización  [Artículo 13]
+Capítulo IV: Medidas extraordinarias durante la emergencia sanitaria  [Artículo 17]
+  Sección I: Medidas en salud  [Artículo 17]
+  Sección II: Medidas en servicios  [Artículo 24]
+  Sección III: Medidas en contrataciones  [Artículo 27]
+Capítulo V: Régimen sancionatorio  [Artículo 34]
+  Disposiciones transitorias  [fin]
+  Disposiciones finales  [fin]
+  Disposición abrogatoria y derogatoria  [fin]
