@@ -1,0 +1,7 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministerio de Economía y Finanzas Públicas a diferir de manera excepcional, en cumplimiento de la normativa vigente, el pago de las cuotas de la Empresa Local de Agua Potable y Alcantarillado Sucre - ELAPAS y la Administración Autónoma para Obras Sanitarias - AAPOS, emergentes de contratos de préstamo externo, comprendidos en el Programa de Alivio de Deuda Externa denominado "Más Allá del HIPC II", hasta un plazo máximo de seis (6) años a partir de la presente gestión.
+II. Con carácter previo a la aplicación del diferimiento previsto en el Parágrafo I del presente Artículo, la ELAPAS y la AAPOS deberán:
+  1. Solicitar al Ministerio de Economía y Finanzas Públicas su adscripción al Convenio de Desempeño Institucional y Financiero en un plazo de treinta (30) días calendario computables a partir de la publicación del presente Decreto Supremo;
+  2. Suscribir el Convenio de Desempeño Institucional y Financiero con el Ministerio de Economía y Finanzas Públicas, el cual además de establecer las medidas de disciplina financiera preverá que los recursos disponibles por las cuotas diferidas sean destinados a la inversión en la ampliación de redes del sistema de alcantarillado sanitario y de agua potable en coordinación con las juntas vecinales.
+III. Para hacer efectivo el diferimiento, la ELAPAS y la AAPOS suscribirán con el Ministerio de Economía y Finanzas Públicas las adendas a los convenios subsidiarios, hasta el 30 de junio de 2021.

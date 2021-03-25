@@ -1,0 +1,15 @@
+# Encabezado
+Decreto Supremo Nº 4479
+DAVID CHOQUEHUANCA CÉSPEDES
+PRESIDENTE EN EJERCICIO DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el numeral 1 del Artículo 174 de la Constitución Política del Estado, determina como atribución de la Vicepresidenta o del Vicepresidente del Estado, asumir la Presidencia del Estado, en los casos establecidos en la Constitución.
+- Que el Parágrafo I del Artículo 16 del Texto Constitucional, establece que toda persona tiene derecho al agua y a la alimentación.
+- Que el Parágrafo I del Artículo 20 de la Constitución Política del Estado, señala que toda persona tiene derecho al acceso universal y equitativo a los servicios básicos de agua potable, alcantarillado, electricidad, gas domiciliario, postal y telecomunicaciones.
+- Que el Parágrafo I del Artículo 373 del Texto Constitucional, dispone que el agua constituye un derecho fundamentalísimo para la vida, en el marco de la soberanía del pueblo. El Estado promoverá el uso y acceso al agua sobre la base de principios de solidaridad, complementariedad, reciprocidad, equidad, diversidad y sustentabilidad.
+- Que el Parágrafo II del Artículo Único de la Ley Nº 695, de 24 de mayo de 2015, para la Conversión de UFV a Moneda Nacional de las Obligaciones Destinadas al Sector Agua Potable Comprendidas en la Iniciativa "Más Allá del HIPC II", establece que los recursos emergentes del pago del servicio de la deuda de los créditos convertidos a bolivianos, relativos a los créditos externos KFW 8866105 - 9266214, KFW 9665035 y KFW 8866352, serán depositados en una cuenta denominada "Más Allá del HIPC II", cuyo mantenimiento de valor seguirá a cargo del Banco Central de Bolivia - BCB.
+- Que la Disposición Final Tercera de la Ley Nº 1103, de 25 de septiembre de 2018, vigente por el inciso u) de la Disposición Final Novena de la Ley Nº 1356, de 28 de diciembre de 2020, del Presupuesto General del Estado Gestión 2021, dispone que las obligaciones establecidas en convenios subsidiarios emergentes de contratos de préstamo externo, que estén comprendidas en los Programas de Alivio de Deuda Externa denominados HIPC I, HIPC II, Más Allá del HIPC II y MDRI, se mantienen vigentes en el marco de sus respectivos convenios.
+- Que la crisis ocasionada por el brote del Coronavirus (COVID-19), declarada como Pandemia por la Organización Mundial de la Salud, derivaron en medidas de cuarentena aplicadas por el Gobierno de facto, que han generado efectos negativos directos e indirectos en la economía boliviana.
+- Que es necesario viabilizar el diferimiento de manera excepcional de las obligaciones de la Empresa Local de Agua Potable y Alcantarillado Sucre - ELAPAS y la Administración Autónoma para Obras Sanitarias - AAPOS emergentes de contratos de préstamo externo, comprendidos en el Programa de Alivio de Deuda Externa denominado "Más Allá del HIPC II", toda vez que por los efectos producidos por la Pandemia del Coronavirus (COVID-19) redujeron sus ingresos y que adicionalmente requieren recursos para garantizar la inversión en la ampliación de redes del sistema de alcantarillado sanitario y de agua potable.
+EN CONSEJO DE MINISTROS,
+DECRETA:
