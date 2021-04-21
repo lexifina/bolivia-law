@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- Las empresas públicas y sociedades comerciales donde el nivel central del Estado tiene participación mayoritaria, sus filiales y subsidiarias, deben remitir la información requerida por la Oficina Técnica para el Fortalecimiento de la Empresa Pública - OFEP, en los plazos, formatos, sistemas informáticos u otros canales habilitados para tal efecto; esta información será sistematizada por la OFEP, y puesta a disposición de los miembros del Consejo Superior Estratégico de la Empresa Pública - COSEEP y los Ministerios cabeza de sector que tengan empresas bajo su tuición, sujeción o dependencia.
+Disposiciones Abrogatorias.- Se abroga el Decreto Supremo Nº 4251, de 28 de mayo de 2020.
