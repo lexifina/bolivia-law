@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación - TGN, realizar en la gestión 2021, la asignación presupuestaria de recursos adicionales por un monto total de Bs747.567.- (SETECIENTOS CUARENTA Y siete mil QUINIENTOS SESENTA Y siete 00/100 BOLIVIANOS), a favor de la Asamblea Legislativa Plurinacional de Bolivia, destinados al funcionamiento de la Comisión Especial Mixta de Investigación Sobre la Retardación en la Atención y Resolución de Casos de Feminicidios.
