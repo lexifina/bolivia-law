@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- Se modifican las alícuotas del Gravamen Arancelario para la importación de: a) Carne de pollo, leche en polvo y cacao, que en Anexo 1 forma parte indivisible del presente Decreto Supremo; b) Papa, tomate, cebolla, manzana y frutilla, que en Anexo 2 forma parte indivisible del presente Decreto Supremo.
+Disposicion Transitoria Unica.- El presente Decreto Supremo entrará en vigencia con posterioridad al vencimiento de los dos (2) días hábiles administrativos siguientes a su publicación hasta: a) El 31 de diciembre de 2021, para el Anexo 1; b) El 31 de agosto de 2021, para el Anexo 2.
