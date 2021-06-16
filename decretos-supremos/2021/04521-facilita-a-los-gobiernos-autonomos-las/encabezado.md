@@ -1,0 +1,17 @@
+# Encabezado
+Decreto Supremo Nº 4521
+LUIS ALBERTO ARCE CATACORA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Artículo 18 de la Constitución Política del Estado, determina que todas las personas tienen derecho a la salud; el Estado garantiza la inclusión y el acceso a la salud de todas las personas, sin exclusión ni discriminación alguna; el sistema único de salud será universal, gratuito, equitativo, intracultural, intercultural, participativo, con calidad, calidez y control social. El sistema se basa en los principios de solidaridad, eficiencia y corresponsabilidad y se desarrolla mediante políticas públicas en todos los niveles de gobierno.
+- Que el Parágrafo I del Artículo 35 del Texto Constitucional, establece que el Estado, en todos sus niveles, protegerá el derecho a la salud, promoviendo políticas públicas orientadas a mejorar la calidad de vida, el bienestar colectivo y el acceso gratuito de la población a los servicios de salud.
+- Que el Artículo 36 de la Constitución Política del Estado, dispone que el Estado garantizará el acceso al seguro universal de salud; controlará el ejercicio de los servicios públicos y privados de salud, y lo regulará mediante la ley.
+- Que el Artículo 37 del Texto Constitucional, señala que el Estado tiene la obligación indeclinable de garantizar y sostener el derecho a la salud, que se constituye en una función suprema y primera responsabilidad financiera. Se priorizará la promoción de la salud y la prevención de las enfermedades.
+- Que el Parágrafo I del Artículo 41 de la Constitución Política del Estado, establece que el Estado garantizará el acceso de la población a los medicamentos.
+- Que el numeral 2 del Parágrafo II del Artículo 299 de la Constitución Política del Estado, señala entre otras, que la gestión del sistema de salud y educación es una competencia que se ejercerá de forma concurrente por el nivel central del Estado y las entidades territoriales autónomas.
+- Que la Ley Nº 1293, de 1 de abril de 2020, para la Prevención, Contención y Tratamiento de la Infección por el Coronavirus (COVID-19), declara de interés y prioridad nacional, las actividades, acciones y medidas necesarias para la prevención, contención y tratamiento de la infección por el Coronavirus (COVID-19).
+- Que el Artículo 2 del Decreto Supremo Nº 4432, de 29 de diciembre de 2020, autoriza al Ministerio de Salud y Deportes, a las Entidades Territoriales Autónomas, a las entidades de la Seguridad Social de Corto Plazo, a la Central de Abastecimiento y Suministros de Salud - CEASS y a la Agencia de Infraestructura en Salud y Equipamiento Médico - AISEM, efectuar la contratación directa, bajo los principios de transparencia y legalidad, de vacunas contra la COVID-19, entre otros.
+- Que el Gobierno Nacional democráticamente electo, en el marco del Plan Nacional de Vacunación, busca impulsar y promover la vacunación de la población contra la COVID-19, bajo los principios de universalidad, gratuidad y voluntariedad, adquiriendo vacunas que cuenten con las garantías correspondientes, a fin de precautelar la salud del pueblo boliviano.
+- Que para facilitar aún más la compra de vacunas por parte de los Gobiernos Autónomos y que éstos coadyuven de manera más efectiva en la lucha contra la pandemia, el Gobierno Nacional ve por conveniente emitir el presente Decreto Supremo.
+EN CONSEJO DE MINISTROS,
+DECRETA:
