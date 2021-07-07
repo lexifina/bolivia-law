@@ -1,0 +1,14 @@
+# Encabezado
+Decreto Supremo Nº 4539 LUIS ALBERTO ARCE CATACORA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que los numerales 4 y 5 del Parágrafo I del Artículo 298 de la Constitución Política del Estado, determinan que es competencia privativa del nivel central del Estado, el régimen aduanero y el comercio exterior.
+- Que el Parágrafo I Artículo 378 de la Constitución Política del Estado del Texto Constitucional, establece que las diferentes formas de energía y sus fuentes constituyen un recurso estratégico, su acceso es un derecho fundamental y esencial para el desarrollo integral y social del país, y se regirá por los principios de eficiencia, continuidad, adaptabilidad y preservación del medio ambiente.
+- Que el inciso e) del Artículo 3 de la Ley Nº 1604, de 21 de diciembre de 1994, señala que las actividades relacionadas con la Industria Eléctrica se regirán entre otros por el principio de adaptabilidad que promueve la incorporación de tecnología y sistemas de administración modernos, que aporten mayor calidad y eficiencia en la prestación del servicio.
+- Que el Artículo 26 de la Ley Nº 1990, de 28 de julio de 1999, General de Aduanas, y el Artículo 7 de la Ley Nº 2492, de 2 de agosto de 2003, Código Tributario Boliviano, disponen que el Poder Ejecutivo, actual Órgano Ejecutivo podrá establecer mediante Decreto Supremo la alícuota del Gravamen Arancelario, aplicable a la importación de mercancías.
+- Que la Ley Nº 3467, de 12 de septiembre de 2006, que modifica la Ley Nº 843 (Texto Ordenado vigente), estableciendo la Política de Incentivos y Desincentivos, mediante la aplicación del Impuesto a los Consumos Específicos - ICE a los vehículos automotores.
+- Que la Disposición Adicional Primera de la Ley N°; 455, de 11 diciembre de 2013, del Presupuesto General del Estado Gestión 2014, modifica el numeral 2 del Parágrafo I del Anexo del Artículo 79 de la Ley Nº 843 (Texto Ordenado vigente), señalando nuevas tasas porcentuales para la importación de vehículos.
+- Que el Decreto Supremo Nº 29349, de 21 de noviembre de 2007 y sus modificaciones, establecen una nueva estructura arancelaria con alícuotas de cero por ciento (0%), cinco por ciento (5%), diez por ciento (10%), quince por ciento (15%), veinte por ciento (20%), treinta por ciento (30%) y cuarenta por ciento (40%) para el pago del Gravamen Arancelario.
+- Que el Decreto Supremo N°; 4477, de 24 de marzo de 2021, establece condiciones generales para normar la actividad de Generación Distribuida en los sistemas de distribución de energía eléctrica. Que de conformidad a la dinámica del comercio exterior, se ha visto por necesario implementar incentivos tributarios y financieros, para fomentar de manera integral el uso eficiente de la energía eléctrica, que permita mejorar las condiciones medioambientales, el ahorro y la eficiencia energética.
+EN CONSEJO DE MINISTROS,
+DECRETA:
