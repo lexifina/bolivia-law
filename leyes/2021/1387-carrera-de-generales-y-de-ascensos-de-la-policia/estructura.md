@@ -1,0 +1,11 @@
+# Estructura
+Capítulo I: Disposiciones generales  [Artículo 1]
+Capítulo II: Escalafón Policial  [Artículo 5]
+Capítulo III: Dependencia, mando policial y escala jerárquica  [Artículo 11]
+Capítulo IV: Ascensos al grado de General  [Artículo 13]
+Capítulo V: Ascensos de Jefes y Oficiales de Carrera  [Artículo 16]
+Capítulo VI: Ascensos de Suboficiales y Sargentos de Carrera  [Artículo 22]
+Capítulo VII: Ascensos de servidoras y servidores pÚblicos de servicios y ascensos excepcionales  [Artículo 30]
+Capítulo VIII: Cargos de Generales  [Artículo 32]
+Capítulo IX: Disponibilidades  [Artículo 34]
+Disposiciones transitorias  [fin]
