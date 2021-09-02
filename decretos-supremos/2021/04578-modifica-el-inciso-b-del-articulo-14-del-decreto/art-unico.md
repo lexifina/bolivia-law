@@ -1,0 +1,6 @@
+# Artículo único
+Artículo Único.- Se modifica el inciso b) del Artículo 14 del Decreto Supremo Nº 3495, de 28 de febrero de 2018, con el siguiente texto:
+“b) Los recursos de la Tarifa Adicional de Terminación Internacional recaudados con posterioridad a la publicación del presente Decreto Supremo, serán transferidos por la ATT a favor de la Agencia Boliviana de Correos, a una cuenta especial que sea exclusivamente destinada al pago de pasivos de la ex ECOBOL.”
+Disposición Transitoria Primera.- Los recursos de la Tarifa Adicional de Terminación Internacional que a la fecha de la publicación del presente Decreto Supremo se encuentren en la Cuenta Única del Tesoro, serán transferidos a la Agencia Boliviana de Correos, a una cuenta especial que sea exclusivamente destinada al pago de pasivos de la ex ECOBOL.
+Disposición Transitoria Segunda.- Se autoriza al Ministerio de Economía y Finanzas Públicas y a la Agencia Boliviana de Correos, realizar las inscripciones presupuestarias necesarias para el cumplimiento del presente Decreto Supremo.
+Disposición Final Única.- Los pasivos determinados por la ex Unidad de Liquidación de ECOBOL de la ex ECOBOL serán asumidos por la Agencia Boliviana de Correos; para lo cual el Ministerio de Obras Públicas, Servicios y Vivienda, deberá entregar la información correspondiente.
