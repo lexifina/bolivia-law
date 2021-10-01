@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.- El Registro de Comercio estará bajo tuición del Ministerio de Desarrollo Productivo y Economía Plural.
+Primera .- La creación, organización, funcionamiento y financiamiento de la nueva institución pública a cargo del Registro de Comercio, serán reglamentados mediante Decreto Supremo propuesto por el Ministerio de Desarrollo Productivo y Economía Plural, en un plazo de hasta quince (15) días calendario a partir de la vigencia de la presente Ley.
+Segunda .- La Concesionaria del Servicio de Registro de Comercio, prestará el servicio con normalidad, en las mismas condiciones y obligaciones previstas en el contrato de concesión, hasta la conclusión de la transición del Registro de Comercio a la administración del Estado, en el plazo establecido en el Decreto Supremo reglamentario.
+Única .- Se deroga el Artículo 18 de la Ley Nº 2196 de 4 de mayo de 2001, del Fondo Especial de Reactivación Económica y de Fortalecimiento de Entidades de Intermediación Financiera.
