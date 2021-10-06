@@ -1,0 +1,16 @@
+# Encabezado
+Decreto Supremo Nº 4595
+LUIS ALBERTO ARCE CATACORA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que los numerales 4 y 5 del Parágrafo I del Artículo 298 de la Constitución Política del Estado, determinan que es competencia privativa del nivel central del Estado el régimen aduanero y comercio exterior.
+- Que el Artículo 26 de la Ley Nº 1990, de 28 de julio de 1999, General de Aduanas y el Artículo 7 de la Ley Nº 2492, de 2 de agosto de 2003, Código Tributario Boliviano, establecen que el Poder Ejecutivo actual Órgano Ejecutivo podrá establecer mediante Decreto Supremo la alícuota del Gravamen Arancelario, aplicable a la importación de mercancías.
+- Que el Artículo 85 de la Ley Nº 1990, señala que el Estado no permitirá la importación o ingreso a territorio aduanero nacional de mercancías nocivas para el medio ambiente, la salud y vida humana, animal o contra la preservación vegetal, así como las que atenten contra la seguridad del Estado y el sistema económico financiero de la Nación y otras determinadas por Ley expresa.
+- Que el inciso n) del Artículo 133 de la Ley Nº 1990, dispone que entre los destinos aduaneros especiales o de excepción, se encuentra el de vehículos de turismo, por lo que el ingreso, permanencia y salida de vehículos para turismo, se rigen por disposiciones del Convenio Internacional del Carnet de Paso por Aduanas y lo que señale el Reglamento.
+- Que la Ley Nº 1637, de 5 de julio de 1995, aprueba y ratifica el Acta Final de la Ronda Uruguay que crea la Organización Mundial de Comercio - OMC e incorpora los resultados de las Negociaciones Comerciales Multilaterales del Acuerdo General sobre Aranceles Aduaneros y Comercio - GATT, el mismo que establece el principio de Reciprocidad, disponiendo que cualquier trato especial concedido a un país, ha de ser tratado de forma recíproca por el país beneficiario.
+- Que el Artículo 231 del Reglamento a la Ley General de Aduanas, aprobado por Decreto Supremo Nº 25870, de 11 de agosto de 2000, determina los plazos de permanencia y salida de vehículos turísticos.
+- Que el Artículo 9 del Decreto Supremo Nº 1923, de 12 de marzo de 2014, que reglamenta la Ley Nº 370, de 8 de mayo de 2013, de Migración, señala que la visa es la autorización de ingreso a territorio boliviano a personas extranjeras, determinando su plazo y fijando las condiciones y limitaciones de su otorgación.
+- Que el Decreto Supremo Nº 29349, de 21 de noviembre de 2007 y sus modificaciones, establecen una nueva estructura arancelaria con alícuotas de cero por ciento (0%), cinco por ciento (5%), diez por ciento (10%), quince por ciento (15%), veinte por ciento (20%), treinta por ciento (30%) y cuarenta por ciento (40%) para el pago del Gravamen Arancelario.
+- Que es necesario adoptar políticas destinadas a normar el ingreso e importación de aeronaves, estableciendo medidas específicas que permitan su renovación, el ahorro de combustibles y preservación del medio ambiente. Asimismo, es necesario adoptar políticas arancelarias a través de la modificación de las alícuotas del Gravamen Arancelario, en el marco de la política de sustitución de importaciones, reconstrucción económica y protección de la industria nacional.
+EN CONSEJO DE MINISTROS,
+DECRETA:
