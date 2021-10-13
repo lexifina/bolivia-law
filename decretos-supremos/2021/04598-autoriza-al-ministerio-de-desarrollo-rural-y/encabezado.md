@@ -1,0 +1,13 @@
+# Encabezado
+Decreto Supremo Nº 4598
+LUIS ALBERTO ARCE CATACORA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Parágrafo I del Artículo 321 de la Constitución Política del Estado, determina que la administración económica y financiera del Estado y de todas las entidades públicas se rige por su presupuesto.
+- Que el numeral 5 del Artículo 405 del Texto Constitucional, establece que el desarrollo rural integral sustentable es parte fundamental de las políticas económicas del Estado, que priorizará sus acciones para el fomento de todos los emprendimientos económicos comunitarios y del conjunto de los actores rurales, con énfasis en la seguridad y en la soberanía alimentaria, a través del fortalecimiento de la economía de los pequeños productores agropecuarios y de la economía familiar y comunitaria.
+- Que el Artículo 5 de la Ley Nº 2042, de 21 de diciembre de 1999, de Administración Presupuestaria, señala que las entidades públicas no podrán comprometer ni ejecutar gasto alguno con cargo a recursos no declarados en sus presupuestos aprobados.
+- Que los Parágrafos I y II del Artículo 15 de la Ley Nº 614, de 13 de diciembre de 2014, del Presupuesto General del Estado Gestión 2015, vigente por el inciso n) de la Disposición Final Novena de la Ley Nº 1356, de 28 de diciembre de 2020, del Presupuesto General del Estado Gestión 2021, autorizan al Ministerio de Economía y Finanzas Públicas, y al Viceministerio de Inversión Pública y Financiamiento Externo, dependiente del Ministerio de Planificación del Desarrollo, en el marco de sus competencias, inscribir y/o incrementar el gasto en las partidas 25200 "Estudios, Investigaciones, Auditorías Externas y Revalorizaciones", 25800 "Estudios e Investigaciones para Proyectos de Inversión No Capitalizables", y Subgrupo 46000 "Estudios y Proyectos para Inversión", cuyo financiamiento provenga de recursos de donación externa, crédito externo y/o contraparte nacional, según lo establecido en los convenios respectivos, los cuales no ameritarán la emisión de Decreto Supremo; para las demás fuentes de financiamiento y los casos que no correspondan a contraparte nacional, deberá aprobarse mediante Decreto Supremo específico.
+- Que el Decreto Supremo Nº 3204, de 7 de junio de 2017, establece la naturaleza jurídica, finalidades y funciones del Fondo Nacional de Desarrollo Integral - FONADIN, en el marco de la Disposición Transitoria Primera de la Ley Nº 906, de 8 de marzo de 2017, General de la Coca.
+- Que el FONADIN, requiere contratar Consultores Individuales de Línea, para el cumplimiento de la gestión de cierre de proyectos.
+EN CONSEJO DE MINISTROS,
+DECRETA:
