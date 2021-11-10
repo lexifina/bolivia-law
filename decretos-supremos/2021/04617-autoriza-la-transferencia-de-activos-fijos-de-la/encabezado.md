@@ -1,0 +1,16 @@
+# Encabezado
+Decreto Supremo Nº 4617
+LUIS ALBERTO ARCE CATACORA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Artículo 232 de la Constitución Política del Estado, determina que la Administración Pública se rige por los principios de legitimidad, legalidad, imparcialidad, publicidad, compromiso e interés social, ética, trasparencia, igualdad, competencia, eficiencia, calidad, calidez, honestidad, responsabilidad y resultados.
+- Que los numerales 13 y 16 del Parágrafo I del Artículo 298 del Texto Constitucional, establecen como competencias privativas del nivel central del Estado la administración del patrimonio del Estado Plurinacional y de las entidades públicas del nivel central del Estado y los censos oficiales.
+- Que el numeral 9 del Parágrafo II del Artículo 298 de la Constitución Política del Estado, dispone que es competencia exclusiva del nivel central del Estado la planificación, diseño, construcción, conservación y administración de carreteras de la Red Fundamental.
+- Que el Parágrafo I del Artículo 6 de la Ley Nº 1405, de 1 de noviembre de 2021, de Estadísticas Oficiales del Estado Plurinacional de Bolivia, señala que el Instituto Nacional de Estadística - INE es una institución pública descentralizada, técnica-especializada, con autonomía de gestión administrativa, financiera, legal y técnica, con patrimonio propio, bajo tuición del Ministerio de Planificación del Desarrollo, con sede principal en la ciudad de La Paz y con oficinas en el territorio del Estado Plurinacional de Bolivia.
+- Que el Decreto Supremo Nº 0538, de 3 de junio de 2010, crea la Agencia para el Desarrollo de las Macroregiones y Zonas Fronterizas - ADEMAF.
+- Que el Parágrafo I del Artículo 3 del Decreto Supremo Nº 0538, crea la ADEMAF como institución pública descentralizada, de derecho público, con personalidad jurídica, autonomía de gestión administrativa, financiera, legal, técnica y patrimonio propio, bajo tuición del Ministerio de Planificación del Desarrollo.
+- Que el Decreto Supremo Nº 4338, de 16 de septiembre de 2020, establece el proceso de transición de la ADEMAF hasta su cierre.
+- Que el Artículo 2 del Decreto Supremo Nº 4546, de 21 de julio de 2021, declara prioridad nacional la realización del Censo de Población y Vivienda - 2022 en todas sus etapas, debiendo las autoridades públicas y privadas, instituciones, organizaciones y población en general, prestar su apoyo y participar en su realización, en el marco de la competencia privativa de censos oficiales establecida en el numeral 16 del Parágrafo I del Artículo 298 de la Constitución Política del Estado.
+- Que a fin de coadyuvar con la realización del Censo de Población y Vivienda - 2022, así como con la reconstrucción de la economía nacional, optimizando la administración de los recursos públicos, e incrementando la transparencia y participación de las entidades descentralizadas y empresas públicas estratégicas, es necesario adoptar medidas que viabilicen técnica y jurídicamente el fortalecimiento de las mismas, a través de la transferencia a título gratuito de los activos fijos necesarios en favor de la Empresa Estratégica Boliviana de Construcción y Conservación de Infraestructura Civil - EBC y del INE.
+EN CONSEJO DE MINISTROS,
+DECRETA:
