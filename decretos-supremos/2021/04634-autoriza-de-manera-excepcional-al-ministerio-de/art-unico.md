@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- Se autoriza de manera excepcional al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación - TGN, transferir el monto de Bs287.463.863.- (DOSCIENTOS OCHENTA Y siete MILLONES CUATROCIENTOS SESENTA Y TRES mil novecientos SESENTA Y TRES 00/100 BOLIVIANOS) de los saldos no ejecutados de los Bonos Sociales Universal, Familia, Canasta Familiar y Contra el Hambre, a favor del Fondo de Renta Universal de Vejez - FRUV para el pago de la Renta Universal de Vejez y los Gastos Funerales.
+Disposición Final Única.- Se autoriza al Ministerio de Economía y Finanzas Públicas efectuar las modificaciones presupuestarias correspondientes para el cumplimiento del presente Decreto Supremo.
