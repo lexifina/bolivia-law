@@ -1,0 +1,3 @@
+# Artículo único
+Artículo Único.- Se amplía la vigencia hasta el 31 de diciembre de 2022 del diferimiento a cero por ciento (0%) del Gravamen Arancelario, para la importación de vacunas, pruebas diagnósticas, medicamentos, dispositivos médicos, insumos, reactivos, equipamiento médico, para la contención, diagnóstico y atención de la COVID-19, establecido en el Artículo 3 del Decreto Supremo Nº 4438, de 30 de diciembre de 2020.
+Disposición Final Única.- Cuando existan modificaciones a la nomenclatura arancelaria, la nómina de mercancías comprendidas en el Anexo del Decreto Supremo Nº 4438, será actualizada de forma automática, de acuerdo a dicha modificación.
