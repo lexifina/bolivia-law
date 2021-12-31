@@ -1,0 +1,13 @@
+# Estructura
+Título I: Disposiciones generales  [Artículo 1]
+  Capítulo ÚNICO: Objeto, finalidad y ámbito de aplicación  [Artículo 1]
+Título II: Principios y definiciones  [Artículo 4]
+  Capítulo ÚNICO: Principios y definiciones  [Artículo 4]
+Título III: Términos de referencia  [Artículo 6]
+  Capítulo ÚNICO: Escalafones  [Artículo 6]
+Título IV: Del ascenso  [Artículo 9]
+  Capítulo I: Ascenso  [Artículo 9]
+  Capítulo II: Proceso de ascenso  [Artículo 11]
+Título V: Del procedimiento de ratificación de los ascensos de Oficiales Generales  [Artículo 19]
+  Capítulo ÚNICO: Ratificación de los ascensos  [Artículo 19]
+  Disposición final  [fin]
