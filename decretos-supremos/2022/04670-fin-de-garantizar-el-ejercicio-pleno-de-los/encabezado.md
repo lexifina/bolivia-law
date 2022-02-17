@@ -1,0 +1,14 @@
+# Encabezado
+Decreto Supremo Nº 4670 LUIS ALBERTO ARCE CATACORA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Parágrafo II del Artículo 8 de la Constitución Política del Estado, determina que el Estado se sustenta en los valores de unidad, igualdad, inclusión, dignidad, libertad, solidaridad, reciprocidad, respeto, complementariedad, armonía, transparencia, equilibrio, igualdad de oportunidades, equidad social y de género en la participación, bienestar común, responsabilidad, justicia social, distribución y redistribución de los productos y bienes sociales, para vivir bien.
+- Que el numeral 1 del Artículo 70 del Texto Constitucional, establece que toda persona con discapacidad goza del derecho a ser protegido por su familia y por el Estado.
+- Que el Artículo 2 de la Ley Nº 3925, de 21 de agosto de 2008, crea el Fondo Nacional de Solidaridad y Equidad a favor de las personas con discapacidad con recursos provenientes del Tesoro General de la Nación.
+- Que el inciso a) del Artículo 2 de la Ley Nº 223, de 2 de marzo de 2012, General para Personas con Discapacidad, señala como fin promover, proteger y asegurar el goce pleno, en condiciones de igualdad, de todos los derechos humanos y libertades fundamentales por todas las personas con discapacidad y promover el respeto de su dignidad.
+- Que el Parágrafo I del Artículo 2 del Decreto Supremo Nº 0839, de 6 de abril de 2011, crea la Unidad Ejecutora como institución pública desconcentrada, dependiente del Ministerio de la Presidencia, con la finalidad de ejecutar los Recursos del Fondo Nacional de Solidaridad y Equidad - FNSE a favor de las personas con discapacidad.
+- Que el Decreto Supremo Nº 4622, de 17 de noviembre de 2021, autoriza de manera excepcional y por única vez, la entrega de un Paquete Alimentario con productos hechos en Bolivia, a favor de las personas con discapacidad.
+- Que el Artículo 2 del Decreto Supremo Nº 4645, de 29 de diciembre de 2021, amplía la vigencia del Carnet de Discapacidad hasta el 31 de diciembre de 2022, de aquellos que se encuentren vencidos desde el 1 de octubre de 2019, para el ejercicio de los derechos y obligaciones de las Personas con Discapacidad, con grado de discapacidad moderada, grave y muy grave registradas en el Sistema de Información del Programa de Registro Único Nacional de Personas con Discapacidad - SIPRUN. PCD, del Ministerio de Salud y Deportes.
+- Que con finalidad de garantizar el ejercicio pleno de los derechos constitucionales reconocidos a las personas con discapacidad, es necesario ampliar el universo de los beneficiarios y apoyar a las personas con discapacidad con la dotación de un Paquete Alimentario con productos hechos en Bolivia a través de la modificación del Decreto Supremo Nº 4622.
+EN CONSEJO DE MINISTROS,
+DECRETA:
