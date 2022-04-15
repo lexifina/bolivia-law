@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- De conformidad con el numeral 14, Parágrafo I del Artículo 158 de la Constitución Política del Estado, inciso a) del Parágrafo I del Artículo 33 y el Artículo 37 de la Ley Nº 401, de 18 de septiembre de 2013, de Celebración de Tratados, se ratifica el “Acuerdo entre el Estado Plurinacional de Bolivia y la República del Paraguay, para Fortalecer la Lucha Contra la Trata de Personas y Delitos Conexos”, suscrito el 12 de junio de 2019 en la ciudad de La Paz, Estado Plurinacional de Bolivia y cuyo texto forma parte de la presente Ley.
