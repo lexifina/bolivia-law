@@ -1,0 +1,12 @@
+# Encabezado
+Decreto Supremo Nº 4714
+LUIS ALBERTO ARCE CATACORA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Parágrafo I del Artículo 321 de la Constitución Política del Estado, determina que la administración económica y financiera del Estado y de todas las entidades públicas se rige por su presupuesto.
+- Que el Parágrafo I del Artículo 373 del Texto Constitucional, establece que el agua constituye un derecho fundamentalísimo para la vida, en el marco de la soberanía del pueblo. El Estado promoverá el uso y acceso al agua sobre la base de principios de solidaridad, complementariedad, reciprocidad, equidad, diversidad y sustentabilidad.
+- Que el Artículo 5 de la Ley Nº 2042, de 21 de diciembre de 1999, de Administración Presupuestaria, dispone que las entidades públicas no podrán comprometer ni ejecutar gasto alguno con cargo a recursos no declarados en sus presupuestos aprobados.
+- Que los Parágrafos I y II del Artículo 15 de la Ley Nº 614, de 13 de diciembre de 2014, del Presupuesto General del Estado Gestión 2015, vigentes por el inciso n) de la Disposición Final Segunda de la Ley Nº 1413, de 17 de diciembre de 2021, del Presupuesto General del Estado Gestión 2022, autorizan al Ministerio de Economía y Finanzas Públicas, y al Viceministerio de Inversión Pública y Financiamiento Externo, dependiente del Ministerio de Planificación del Desarrollo, en el marco de sus competencias, inscribir y/o incrementar el gasto en las partidas 25200 “Estudios, Investigaciones, Auditorías Externas y Revalorizaciones”, 25800 “Estudios e Investigaciones para Proyectos de Inversión No Capitalizables”, y Subgrupo 46000 “Estudios y Proyectos para Inversión”, cuyo financiamiento provenga de recursos de donación externa, crédito externo y/o contraparte nacional, según lo establecido en los convenios respectivos, los cuales no ameritarán la emisión de Decreto Supremo; para las demás fuentes de financiamiento y los casos que no correspondan a contraparte nacional, deberá aprobarse mediante Decreto Supremo específico.
+- Que con la finalidad de contribuir a la mejora de la calidad de vida y la salud de los habitantes de la zona sur de la ciudad de Cochabamba, el Ministerio de Medio Ambiente y Agua, en el marco de sus competencias, requiere continuar con la ejecución del componente Desarrollo Comunitario - DESCOM del Proyecto “Aducción 2 PTAP Jove Rancho, Colcapirhua, Zona Sur Cochabamba - Tramo 2”, con el objeto de garantizar el abastecimiento continuo de agua potable.
+EN CONSEJO DE MINISTROS,
+DECRETA:
