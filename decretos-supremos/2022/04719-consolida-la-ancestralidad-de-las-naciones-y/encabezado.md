@@ -1,0 +1,14 @@
+# Encabezado
+Decreto Supremo Nº 4719
+LUIS ALBERTO ARCE CATACORA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Artículo 2 de la Constitución Política del Estado, determina que dada la existencia precolonial de las naciones y pueblos indígena originario campesinos y su dominio ancestral sobre sus territorios, se garantiza su libre determinación en el marco de la unidad del Estado, que consiste en su derecho a la autonomía, al autogobierno, a su cultura, al reconocimiento de sus instituciones y a la consolidación de sus entidades territoriales, conforme a la Constitución y la Ley.
+- Que el numeral 4 del Parágrafo II del Artículo 30 del Texto Constitucional, establece que las naciones y pueblos indígena originario campesinos, gozan del derecho a la libre determinación y territorialidad.
+- Que el numeral 17 del Parágrafo I del Artículo 298 de la Constitución Política del Estado, dispone como competencia privativa del nivel central del Estado, la política general sobre tierras y territorio, y su titulación.
+- Que el Parágrafo III del Artículo 394 de la Constitución Política del Estado, señala que el Estado reconoce, protege y garantiza la propiedad comunitaria o colectiva, que comprende el territorio indígena originario campesino, las comunidades interculturales originarias y de las comunidades campesinas. La propiedad colectiva se declara indivisible, imprescriptible, inembargable, inalienable e irreversible y no está sujeta al pago de impuestos a la propiedad agraria. Las comunidades podrán ser tituladas reconociendo la complementariedad entre derechos colectivos e individuales respetando la unidad territorial con identidad.
+- Que el inciso c) del Artículo 4 del Decreto Supremo Nº 29215, de 2 de agosto de 2007, Reglamento de la Ley Nº 1715 del Servicio Nacional de Reforma Agraria, modificada por la Ley Nº 3545 de Reconducción Comunitaria de la Reforma Agraria, tiene como finalidad entre otras, la de efectivizar la expedita ejecución de los procedimientos de saneamiento, reversión, expropiación y distribución de tierras, con el debido resguardo de los derechos constitucionales, la plena participación de las personas interesadas y el ejercicio del control social.
+- Que el inciso c) del Artículo 110 del Decreto Supremo Nº 29894, de 7 de febrero de 2009, Organización del Órgano Ejecutivo, dispone que es atribución del Viceministerio de Tierras, el formular propuestas legales y reglamentarias a la legislación agraria, supervisando su aplicación.
+- Que la Constitución Política del Estado reconoce la ancestralidad de las Naciones y Pueblos Indígena Originario Campesinos sobre sus tierras, sus sistemas económicos, sociales y culturales, en ese sentido, se requiere garantizar su ejercicio a través de la consolidación de sus tierras, incorporando el término de consolidación en el contenido de sus títulos ejecutoriales emergentes del saneamiento de tierras.
+EN CONSEJO DE MINISTROS,
+DECRETA:
