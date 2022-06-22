@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, se aprueba el Contrato de Préstamo para el financiamiento del "Programa para el Apoyo al Plan de Vacunación Contra la COVID-19 y Fortalecimiento del Sistema de Salud del Estado Plurinacional de Bolivia", suscrito en fecha 1 de abril de 2022, entre el Estado Plurinacional de Bolivia y la Corporación Andina de Fomento - CAF, por un monto de hasta USD130.000.000,00 (CIENTO TREINTA MILLONES 00/100 DÓLARES ESTADOUNIDENSES).
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación - TGN, asumir el repago de las obligaciones que sean contraídas en la ejecución del Contrato de Préstamo, aprobado por la presente Ley.
