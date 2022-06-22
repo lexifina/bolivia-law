@@ -1,0 +1,5 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad con el numeral 14 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, el inciso b) del Parágrafo I del Artículo 33 y el Artículo 37 de la Ley Nº 401, de 18 de septiembre de 2013, de Celebración de Tratados, se ratifica el “Protocolo relativo al Convenio sobre el Trabajo Forzoso, 1930”, adoptado durante la 103ª Conferencia Internacional de la Organización Internacional del Trabajo en Ginebra - Suiza, el 11 de junio de 2014, y cuyo texto forma parte de la presente Ley.
+II. El Órgano Ejecutivo queda encargado de formalizar el Depósito del Instrumento de Ratificación del "Protocolo relativo al Convenio sobre el Trabajo Forzoso, 1930". Disposición final
+Única .- Los Ministerios de Trabajo, Empleo y Previsión Social; de Justicia y Transparencia Institucional; de Gobierno; Entidades Territoriales Autónomas y otras instancias involucradas, coordinarán en el marco de sus competencias, las gestiones y acciones necesarias para la implementación del "Protocolo relativo al Convenio sobre el Trabajo Forzoso, 1930".
