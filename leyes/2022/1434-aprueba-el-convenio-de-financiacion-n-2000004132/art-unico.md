@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, se aprueba el Convenio de Financiación N° 2000004132, suscrito entre el Estado Plurinacional de Bolivia y el Fondo Internacional de Desarrollo Agrícola - FIDA, en fecha 16 de marzo de 2022, por un monto de hasta USD23.600.000,00 (VEINTITRÉS MILLONES SEISCIENTOS mil 00/100 DÓLARES ESTADOUNIDENSES), destinado a cumplir lo establecido en el mencionado Convenio de Financiación.
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación - TGN, asumir el repago de las obligaciones, como el servicio de la deuda, que sean contraídas en la ejecución del mencionado Convenio de Financiación, aprobado por la presente Ley.
