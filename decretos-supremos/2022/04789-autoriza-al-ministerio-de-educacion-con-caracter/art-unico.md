@@ -1,0 +1,7 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministerio de Educación, con carácter excepcional, administrar los saldos de los recursos no segregados provenientes de los descuentos por paros, huelgas e inasistencias injustificadas del personal docente y administrativo del Magisterio Fiscal, generados a partir de la gestión 2016 hasta la gestión 2021, en beneficio de las instituciones educativas del Servicio de Educación Pública del Estado Plurinacional de Bolivia.
+II. Para el cumplimiento del Parágrafo precedente, el Ministerio de Educación definirá en el marco de la política educativa vigente, el uso y destino de dichos recursos, coordinando con las juntas de madres y padres de familia, cuando corresponda, la identificación de las necesidades y demandas de las instituciones educativas del Servicio de Educación Pública del Estado Plurinacional de Bolivia.
+III. Una vez definido el uso de los recursos, el Ministerio de Educación debe coordinar con las instancias competentes, de acuerdo a la temática y cuando corresponda, el contenido y/o aspectos técnicos de los productos a ser obtenidos. Disposiciones transitorias
+Disposición Transitoria Única.- El Ministerio de Educación, en un plazo no mayor a diez (10) días calendarios, computables a partir de la publicación del presente Decreto Supremo, elaborará y aprobará la reglamentación necesaria para su implementación, velando los principios de transparencia.
+Disposición Final Única.-
