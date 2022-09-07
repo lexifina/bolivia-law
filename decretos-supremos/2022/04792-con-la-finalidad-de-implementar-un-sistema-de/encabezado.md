@@ -1,0 +1,13 @@
+# Encabezado
+Decreto Supremo Nº 4792
+LUIS ALBERTO ARCE CATACORA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Parágrafo I del Artículo 76 de la Constitución Política del Estado, establece que el Estado garantiza el acceso a un sistema de transporte integral en sus diversas modalidades. La ley determinará que el sistema de transporte sea eficiente y eficaz, y que genere beneficios a los usuarios y a los proveedores.
+- Que los numerales 10 y 11 del Parágrafo II del Artículo 298 del Texto Constitucional, disponen que son competencias exclusivas del nivel central del Estado, la construcción, mantenimiento y administración de líneas férreas y ferrocarriles de la Red Fundamental; y las obras públicas de infraestructura de interés del nivel central del Estado.
+- Que la Ley Nº 165, de 16 de agosto de 2011, General de Transporte, tiene por objeto establecer los lineamientos normativos generales técnicos, económicos, sociales y organizacionales del transporte, considerado como un Sistema de Transporte Integral - STI, en sus modalidades aérea, terrestre, ferroviaria y acuática (marítima, fluvial y lacustre) que regirán en todo el territorio del Estado Plurinacional de Bolivia a fin de contribuir al vivir bien.
+- Que el Artículo 67 de la Ley Nº 165, declara de necesidad y utilidad pública toda obra de infraestructura vial, instalaciones de terminales terrestres, aeroportuarias, puertos, instalaciones, estaciones, vías férreas y derechos de vía, destinada al servicio público, debiendo gozar prioritariamente de todos los privilegios que las leyes conceden para ese caso; contando con preferencias para la adquisición y el acceso a los componentes y materiales necesarios para la construcción y mantenimiento de la infraestructura.
+- Que el resultado 3.3.5 de la Meta 3.3 “Impulsar la Integración Nacional e Internacional para Fortalecer los Centros Productivos con Sistemas de Transporte Carretero, Aéreo, Férreo, Fluvial y Urbano”, del Eje 3 “Seguridad Alimentaria con Soberanía, Promoción de Exportaciones con Valor Agregado y Desarrollo Turístico”, del Plan de Desarrollo Económico y Social 2021-2025 “Reconstruyendo la Economía para Vivir Bien, hacia la Industrialización con Sustitución de Importaciones”, aprobado por Ley Nº 1407, de 9 de noviembre de 2021, establece que al 2025 se han construido proyectos alternativos de transporte urbano en armonía con la madre tierra.
+- Que con la finalidad de implementar un sistema de transporte integral que genere beneficios a la población, es necesario aprobar un Decreto Supremo que permita el inicio de las operaciones del Tren Metropolitano de Cochabamba.
+EN CONSEJO DE MINISTROS,
+DECRETA:
