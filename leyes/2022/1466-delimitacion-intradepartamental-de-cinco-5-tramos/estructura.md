@@ -1,0 +1,13 @@
+# Estructura
+Tramo nº 1  [Artículo 4]
+Tramo nº 2  [Artículo 4]
+Tramo nº 3  [Artículo 4]
+Tramo nº 4  [Artículo 4]
+Tramo nº 5  [Artículo 4]
+Comunidades - límites y/o tramo conciliado n° 1  [Artículo 5]
+Comunidades - límites y/o tramo conciliado n° 2  [Artículo 5]
+Comunidades - límites y/o tramo conciliado n° 3  [Artículo 5]
+Comunidades - límites y/o tramo conciliado n° 4  [Artículo 5]
+Comunidades - límites y/o tramo conciliado n° 5  [Artículo 5]
+Disposición abrogatoria y derogatoria  [fin]
+Anexo: Mapa  [fin]
