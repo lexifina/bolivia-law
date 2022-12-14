@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se aprueba la modificación de los Estatutos Sociales del Banco de Desarrollo Productivo - Sociedad Anónima Mixta - BDP - S.A.M., acordada en la Segunda Junta General Extraordinaria de Accionistas del BDP - S.A.M., reunida el 8 de abril de 2022, que consta de XI Títulos y un Anexo, debiendo protocolizarse la nueva versión de los Estatutos Sociales ante la Notaría de Gobierno.
