@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- En el marco de lo establecido en el Parágrafo II del Anexo del Artículo 79 de la Ley Nº 843 (Texto Ordenado vigente), modificado por la Disposición Adicional Segunda de la Ley Nº 1462, de 9 de septiembre de 2022, se sustituye la tabla establecida en el primer párrafo del Artículo 1 del Decreto Supremo Nº 24053, de 29 de junio de 1995, referente a las bebidas alcohólicas y no alcohólicas, por la siguiente:
