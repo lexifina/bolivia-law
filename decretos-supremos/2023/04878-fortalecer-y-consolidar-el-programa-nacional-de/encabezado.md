@@ -1,0 +1,15 @@
+# Encabezado
+Decreto Supremo Nº 4878
+LUIS ALBERTO ARCE CATACORA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el numeral 1 del Artículo 405 de la Constitución Política del Estado, determina que el desarrollo rural integral sustentable es parte fundamental de las políticas económicas del Estado, que priorizará sus acciones para el fomento de todos los emprendimientos económicos comunitarios y del conjunto de los actores rurales, con énfasis en la seguridad y en la soberanía alimentaria, a través del incremento sostenido y sustentable de la productividad agrícola, pecuaria, manufacturera, agroindustrial y turística, así como su capacidad de competencia comercial.
+- Que el Parágrafo I del Artículo 406 del Texto Constitucional, establece que el Estado garantizará el desarrollo rural integral sustentable por medio de políticas, planes, programas y proyectos integrales de fomento a la producción agropecuaria, artesanal, forestal y al turismo, con el objetivo de obtener el mejor aprovechamiento, transformación, industrialización y comercialización de los recursos naturales renovables.
+- Que el numeral 4 del Artículo 12 de la Ley Nº 144, de 26 de junio de 2011, de la Revolución Productiva Comunitaria Agropecuaria, dispone que el fomento a la producción es una de las políticas del Estado en el marco del desarrollo rural integral sustentable y de la seguridad con soberanía alimentaria para la implementación del proceso de la Revolución Productiva Comunitaria Agropecuaria.
+- Que el Artículo 16 de la Ley Nº 144, señala que se fomentará un mejor y mayor rendimiento de la producción en el marco de la economía plural, a la producción tradicional, orgánica, ecológica, agropecuaria y forestal con destino al consumo interno que permita alcanzar la soberanía alimentaria así como la generación de excedentes, en el marco de los saberes, prácticas locales e innovación tecnológica en base a las formas de producción familiar, comunitaria, asociativa y cooperativa.
+- Que el Decreto Supremo Nº 3592, de 13 de junio de 2018, autoriza la fusión de las Empresas Públicas Productivas: Empresa Boliviana de Almendra y Derivados - EBA, Lácteos de Bolivia - LACTEOSBOL y la Empresa Pública Productiva Apícola - PROMIEL, para constituir la Empresa Boliviana de Alimentos y Derivados denominada "EBA" de tipología Estatal.
+- Que el Decreto Supremo Nº 4632, de 1 de diciembre de 2021, crea los Programas de tubérculos y raíces, algodón, granos andinos, agricultura urbana y periurbana, pesca y acuicultura, y de apoyo a la producción apícola; en el marco de las políticas de reconstrucción productiva y seguridad alimentaria con soberanía.
+- Que la Disposición Primera de la Resolución Ministerial N° 204, de 3 de agosto de 2022, crea la Unidad Ejecutora "Apoyo a la Producción Agropecuaria Ante el Cambio Climático - APROCAM", dependiente del Ministerio de Desarrollo Rural y Tierras.
+- Que para fortalecer y consolidar la producción apícola es necesaria la emisión de una norma que autorice el Aporte de Capital a favor de la EBA, con recursos del Decreto Supremo Nº 4632.
+EN CONSEJO DE MINISTROS,
+DECRETA:
