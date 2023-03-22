@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Justicia y Transparencia Institucional, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en la Casa Grande del Pueblo de la ciudad de La Paz, a los veintidós días del mes de marzo del año dos mil veintitrés.
+FDO. DAVID CHOQUEHUANCA CÉSPEDES, Rogelio Mayta Mayta, Maria Nela Prada Tejada, Carlos Eduardo Del Castillo Del Carpio, Edmundo Novillo Aguilar, Marcelo Alejandro Montenegro Gómez García MINISTRO DE ECONOMÍA Y FINANZAS PÚBLICAS E INTERINO DE PLANIFICACIÓN DEL DESARROLLO, Franklin Molina Ortiz, Néstor Huanca Chura, Edgar Montaño Rojas, Ramiro Félix Villavicencio Niño De Guzmán, Iván Manolo Lima Magne, Verónica Patricia Navia Tejada, Jeyson Marcos Auza Pinto, Edgar Pary Chambi, Remmy Rubén Gonzales Atila MINISTRO DE DESARROLLO RURAL Y TIERRAS E INTERINO DE MEDIO AMBIENTE Y AGUA, Sabina Orellana Cruz.
