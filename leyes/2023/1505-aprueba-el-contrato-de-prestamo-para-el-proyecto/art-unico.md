@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, se aprueba el Contrato de Préstamo para el «Proyecto de Construcción y Asfaltado de La Joya - Chuquichambi, Huayllamarca - Totora y los puentes vehiculares La Joya y Crucero en la RVF 031», suscrito el 27 de enero de 2023, entre el Estado Plurinacional de Bolivia y la Corporación Andina de Fomento - CAF, por un monto de hasta USD80.925.650,00 (OCHENTA MILLONES novecientos VEINTICINCO mil SEISCIENTOS CINCUENTA 00/100 DÓLARES ESTADOUNIDENSES).
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación - TGN, asumir el repago de las obligaciones que sean contraídas en la ejecución del Contrato de Préstamo, aprobado por la presente Ley.
