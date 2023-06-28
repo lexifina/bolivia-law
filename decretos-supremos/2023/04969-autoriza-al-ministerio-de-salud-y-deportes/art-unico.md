@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se autoriza al Ministerio de Salud y Deportes realizar la transferencia a título gratuito de un lote de terreno con una superficie de 46.063,80 metros cuadrados (m2), de la superficie total de 329.864,51 metros cuadrados (m2), de acuerdo a Folio Real con Matrícula Computarizada N° 1.01.1.99.0077765, registrado ante las oficinas de Derechos Reales de la ciudad de Sucre, ubicados en el Ex - Fundo Ura-Lajastambo, Cantón San Sebastián, Provincia Oropeza del Departamento de Chuquisaca, a favor del Gobierno Autónomo Departamental de Chuquisaca, en el marco del Proyecto «Construcción de Establecimiento Hospitalario para el Hospital de Tercer Nivel del Departamento de Chuquisaca».
+II. Para el cumplimiento del Parágrafo precedente, el Ministerio de Salud y Deportes reglamentará el procedimiento mediante Resolución Expresa.
