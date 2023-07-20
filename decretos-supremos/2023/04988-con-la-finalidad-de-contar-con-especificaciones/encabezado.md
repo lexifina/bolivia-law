@@ -1,0 +1,14 @@
+# Encabezado
+Decreto Supremo Nº 4988
+LUIS ALBERTO ARCE CATACORA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Artículo 75 de la Constitución Política del Estado determina que las usuarias y los usuarios y las consumidoras y los consumidores gozan de los derechos al suministro de alimentos, fármacos y productos en general, en condiciones de inociudad, calidad, y cantidad disponible adecuada y suficiente, con prestación eficiente y oportuna del suministro; y a la información fidedigna sobre las características y contenidos de los productos que consuman y servicios que utilicen.
+- Que el numeral 2 del Artículo 316 del Texto Constitucional establece como una función del Estado en la economía consiste en dirigir la economía y regular, conforme con los principios establecidos en la Constitución, los procesos de producción, distribución, y comercialización de bienes y servicios.
+- Que el Artículo 365 de la Constitución Política del Estado dispone que una institución autárquica de derecho público, con autonomía de gestión administrativa, técnica y económica, bajo la tuición del Ministerio del ramo, será responsable de regular, controlar, supervisar y fiscalizar las actividades de toda la cadena productiva hasta la industrialización, en el marco de la política estatal de hidrocarburos conforme con la ley.
+- Que los incisos c) y g) del Artículo 10 de la Ley Nº 3058, de 17 de mayo de 2005, de Hidrocarburos, señalan que las actividades petroleras se regirán por los principios, entre otros, de calidad que obliga a cumplir los requisitos técnicos y de seguridad establecidos; y de adaptabilidad que promueve la incorporación de tecnología y sistemas de administración modernos, que aporten mayor calidad, eficiencia, oportunidad y menor costo en la prestación de los servicios.
+- Que el inciso b) del Artículo 11 de la Ley Nº 3058, determina como objetivo general de la Política Nacional de Hidrocarburos el de ejercer el control y la dirección efectiva, por parte del Estado, de la actividad hidrocarburífera en resguardo de su soberanía política y económica.
+- Que el inciso k) del Artículo 25 de la Ley Nº 3058, establece que entre otras atribuciones del Ente Regulador, se encuentra la de aplicar sanciones económicas y técnicas administrativas de acuerdo a normas y reglamentos.
+- Que el Decreto Supremo Nº 1499, de 20 de febrero de 2013, aprueba el Reglamento de Calidad de Carburantes y el Reglamento de Calidad de Lubricantes.
+- Que el Decreto Supremo Nº 2741, de 27 de abril de 2016, modifica y complementa el Reglamento de Calidad de Carburantes y el Reglamento de Calidad de Lubricantes, aprobados por Decreto Supremo Nº 1499.Que a objeto de dar cumplimiento a los requisitos técnicos, legales y regulatorios se requiere actualizar el Reglamento de Calidad de Lubricantes Terminados con el propósito de contar con nuevas especificaciones técnicas. EL CONSEJO DE MINISTROS,
+DECRETA:
