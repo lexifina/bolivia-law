@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Hidrocarburos y Energías, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en la Casa Grande del Pueblo de la Ciudad de La Paz, a los dos días del mes de agosto del año dos mil veintitrés.
+FDO. LUIS ALBERTO ARCE CATACORA, Rogelio Mayta Mayta, Maria Nela Prada Tejada, Carlos Eduardo Del Castillo Del Carpio, Edmundo Novillo Aguilar, Marcelo Alejandro Montenegro Gómez García MINISTRO DE ECONOMÍA Y FINANZAS PÚBLICAS E INTERINO DE PLANIFICACIÓN DEL DESARROLLO, Franklin Molina Ortiz, Néstor Huanca Chura, Edgar Montaño Rojas, Marcelino Quispe López, Iván Manolo Lima Magne, Verónica Patricia Navia Tejada, María Renee Castro Cusicanqui, Rubén Alejandro Méndez Estrada, Edgar Pary Chambi, Remmy Rubén Gonzales Atila, Sabina Orellana Cruz.
