@@ -1,0 +1,13 @@
+# Estructura
+Anexo: Tasa de regulación de autorizaciones  [fin]
+Autorizaciones a instalaciones y actividades clase i  [fin]
+Autorizaciones a instalaciones y actividades clase ii  [fin]
+Autorizaciones a instalaciones y actividades clase iii  [fin]
+Autorizaciones a instalaciones y actividades clase iv  [fin]
+Ampliación de las autorizaciones clase i, ii, iii y iv  [fin]
+Autorizaciones a prestadores de servicios  [fin]
+Autorizaciones individuales específicas  [fin]
+Autorizaciones para la importación y exportación de equipos generadores de radiación ionizante  [fin]
+Autorizaciones para la importación y exportación de material nuclear y radiactivo  [fin]
+Registros de fuentes de radiación ionizante  [fin]
+Otras autorizaciones  [fin]
