@@ -1,0 +1,4 @@
+# Cierre
+La señora Ministra de Estado en el Despacho de la Presidencia, queda encargada de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en la Casa Grande del Pueblo de la ciudad de La Paz, a los veinte días del mes de septiembre del año dos mil veintitrés.
+FDO. DAVID CHOQUEHUANCA CÉSPEDES, Maria Nela Prada Tejada MINISTRA DE LA PRESIDENCIA E INTERINA DE RELACIONES EXTERIORES, Carlos Eduardo Del Castillo Del Carpio, Edmundo Novillo Aguilar, Sergio Armando Cusicanqui Loayza, Marcelo Alejandro Montenegro Gómez García, Franklin Molina Ortiz, Néstor Huanca Chura, Edgar Montaño Rojas, Marcelino Quispe López, Iván Manolo Lima Magne, María Renee Castro Cusicanqui MINISTRA DE SALUD Y DEPORTES E INTERINA DE TRABAJO, EMPLEO Y PREVISIÓN SOCIAL, Rubén Alejandro Méndez Estrada, Edgar Pary Chambi, Remmy Rubén Gonzales Atila, Sabina Orellana Cruz.
