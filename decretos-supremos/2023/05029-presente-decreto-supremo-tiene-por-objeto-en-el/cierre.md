@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de Economía y Finanzas Públicas; de Hidrocarburos y Energías; de Obras Públicas, Servicios y Vivienda; y de Minería y Metalurgia, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en la Casa Grande del Pueblo de la ciudad de La Paz, a los veintisiete días del mes de septiembre del año dos mil veintitrés.
+FDO. LUIS ALBERTO ARCE CATACORA, Rogelio Mayta Mayta, Maria Nela Prada Tejada, Edmundo Novillo Aguilar MINISTRO DE DEFENSA E INTERINO DE GOBIERNO, Sergio Armando Cusicanqui Loayza MINISTRO DE PLANIFICACIÓN DEL DESARROLLO E INTERINO DE HIDROCARBUROS Y ENERGÍAS, Marcelo Alejandro Montenegro Gómez García, Néstor Huanca Chura, Edgar Montaño Rojas, Marcelino Quispe López, Iván Manolo Lima Magne, Verónica Patricia Navia Tejada, María Renee Castro Cusicanqui, Rubén Alejandro Méndez Estrada, Edgar Pary Chambi, Remmy Rubén Gonzales Atila, Sabina Orellana Cruz.
