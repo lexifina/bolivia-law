@@ -1,0 +1,4 @@
+# Cierre
+Las señoras Ministras y los señores Ministros de Estado en sus respectivos Despachos, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en la Casa Grande del Pueblo de la ciudad de La Paz, a los veintidós días del mes de noviembre del año dos mil veintitrés.
+FDO. LUIS ALBERTO ARCE CATACORA, Carlos Eduardo Del Castillo Del Carpio MINISTRO DE GOBIERNO E INTERINO DE DEFENSA, Sergio Armando Cusicanqui Loayza MINISTRO DE PLANIFICACIÓN DEL DESARROLLO E INTERINO DE LA PRESIDENCIA, Marcelo Alejandro Montenegro Gómez García, Franklin Molina Ortiz, Néstor Huanca Chura, Edgar Montaño Rojas, Marcelino Quispe López, Iván Manolo Lima Magne, Verónica Patricia Navia Tejada MINISTRA DE TRABAJO, EMPLEO Y PREVISIÓN SOCIAL; INTERINA DE CULTURAS, DESCOLONIZACIÓN Y DESPATRIARCALIZACIÓN; E INTERINA DE RELACIONES EXTERIORES, María Renee Castro Cusicanqui, Rubén Alejandro Méndez Estrada, Edgar Pary Chambi, Remmy Rubén Gonzales Atila.
