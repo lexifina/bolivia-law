@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Habiéndose levantado la declaratoria de emergencia sanitaria nacional contra la COVID-19 en todo el territorio del Estado Plurinacional de Bolivia, el presente Decreto Supremo tiene por objeto abrogar los Decretos Supremos Nº 4295, de 24 de julio de 2020; Nº 4452, de 13 de enero de 2021; Nº 4481, de 31 de marzo de 2021; Nº 4537, de 30 de junio de 2021 y Nº 4605, de 27 de octubre de 2021.
