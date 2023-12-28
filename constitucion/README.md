@@ -430,3 +430,5 @@ CPE · 4 versions, from 2009-02-07 (latest in force: 2023-12-28) · <http://www.
 | Estructura | [estructura.md](estructura.md) | 0 |  |
 | Preámbulo | [preambulo.md](preambulo.md) | 0 |  |
 | Promulgación | [promulgacion.md](promulgacion.md) | 0 |  |
+
+Notas: [notes.json](notes.json) - SCP 0084/2017 (aplicación preferente del art. 23 de la Convención Americana sobre los arts. 156, 168, 285.II y 288) y SCP 1010/2023-S4; el texto no cambió.
