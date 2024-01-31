@@ -1,0 +1,8 @@
+# Artículo único
+Artículo Único.- Se aprueba el Reglamento de Normas Técnicas y de Seguridad para las Actividades de Exploración y/o Explotación de Hidrocarburos - RNTS que en Anexo forma parte indivisible del presente Decreto Supremo.
+Disposición Adicional Primera.- Los planes y programas presentados por el Titular que se encuentren en etapa de evaluación por Yacimientos Petrolíferos Fiscales Bolivianos - YPFB al momento de la publicación del presente Decreto Supremo, deben ser concluidos conforme al procedimiento con el que se inició su trámite.
+Disposición Adicional Segunda.- Los reportes e informes periódicos que elaboran el Titular y YPFB cuando opera por sí mismo, resultado de las actividades de Exploración y/o Explotación de Hidrocarburos, mantendrán el formato y contenido de los manuales de recepción de información del Centro Nacional de Información Hidrocarburífera-CNIH, hasta la aprobación del reglamento de recepción de información del CNIH, a través de Resolución de Directorio de YPFB.
+Disposición Transitoria Única.-
+I. En un plazo de hasta sesenta (60) días calendario a partir de la publicación del presente Decreto Supremo, YPFB debe aprobar el reglamento de recepción de información del CNIH.
+II. El reglamento de recepción de información del CNIH aprobado, será remitido al Ministerio de Hidrocarburos y Energías, a los Titulares y a la Agencia Nacional de Hidrocarburos - ANH. Disposiciones abrogatorias y derogatorias
+Disposiciones Abrogatorias.- Se abrogan los Decretos Supremos Nº 28397, de 6 de octubre de 2005 y Nº 29219, de 8 de agosto de 2007 que, aprueba y modifica el Reglamento de Normas Técnicas y de Seguridad para las Actividades de Exploración y Explotación de Hidrocarburos.
