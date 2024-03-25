@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, se aprueba el Contrato de Préstamo BOL-37/2023 para el «Proyecto Construcción con Pavimento Camino Faja Norte (Yapacani)», suscrito el 7 de diciembre de 2023, entre el Estado Plurinacional de Bolivia y el Fondo Financiero para el Desarrollo de la Cuenca del Plata - FONPLATA, por un monto de hasta $us56.050.000,00 (CINCUENTA Y SEIS MILLONES CINCUENTA mil 00/100 DÓLARES ESTADOUNIDENSES).
+II. Se autoriza al Gobierno Autónomo Departamental de Santa Cruz, en el marco de sus competencias, asumir el repago de las obligaciones, así como el servicio de la deuda, que sean contraídas en la ejecución del Contrato de Préstamo BOL-37/2023, aprobado por la presente Ley.
