@@ -1,0 +1,11 @@
+# Estructura
+Capítulo I: Disposiciones generales  [Artículo 1]
+Capítulo II: Bases y organización funcional del Registro de Derechos Reales  [Artículo 4]
+Capítulo III: Herramientas de Gobierno Electrónico  [Artículo 16]
+Capítulo IV: Títulos sujetos a inscripción  [Artículo 18]
+Capítulo V: Forma y efectos de la inscripción  [Artículo 26]
+Capítulo VI: Anotación preventiva  [Artículo 68]
+Capítulo VII: Extinción y cancelación de las inscripciones y de las anotaciones preventivas  [Artículo 74]
+Capítulo VIII: Registros y el modo de llevarlos  [Artículo 83]
+Disposiciones abrogatorias y derogatorias  [fin]
+Disposiciones finales  [fin]
