@@ -1,0 +1,7 @@
+# Artículo único
+Artículo Único.-
+I. De conformidad a lo establecido en el numeral 10 del Parágrafo I del Artículo 158 de la Constitución Política del Estado, se aprueban:
+  a) El Contrato de Préstamo Nos.5801/OC-BO y 5802/Kl-BO para el «Programa de Electrificación Rural III», suscrito el 6 de diciembre de 2023, entre el Estado Plurinacional de Bolivia y el Banco Interamericano de Desarrollo - BID, por un monto de hasta $us200.000.000,00 (DOSCIENTOS MILLONES 00/100 DÓLARES ESTADOUNIDENSES).
+  b) El Convenio de Préstamo 9611-BO para el Proyecto «Mejora del Acceso Sostenible a la Electricidad en Bolivia - IDTR III», suscrito el 7 de diciembre de 2023, entre el Estado Plurinacional de Bolivia y el Banco Internacional de Reconstrucción y Fomento - BIRF del Banco Mundial - BM, por un monto de hasta $us125.000.000,00 (CIENTO VEINTICINCO MILLONES 00/100 DÓLARES ESTADOUNIDENSES).
+II. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación - TGN, asumir el repago de las obligaciones que sean contraídas en la ejecución del Contrato de Préstamo Nos.5801/OC-BO y 5802/Kl-BO, aprobado por la presente Ley.
+III. Se autoriza al Ministerio de Economía y Finanzas Públicas, a través del Tesoro General de la Nación - TGN, asumir el repago de las obligaciones que sean contraídas en la ejecución del Convenio de Préstamo 9611-BO, aprobado por la presente Ley.
