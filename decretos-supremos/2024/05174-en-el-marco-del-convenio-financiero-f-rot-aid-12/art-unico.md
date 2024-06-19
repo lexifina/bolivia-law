@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.- En el marco del Convenio Financiero F. ROT./AID 12/006/00 para el "Programa de Colaboración al Proceso de Mejoramiento de los Esquemas y de las Condiciones de Ejercicio del Derecho a la Salud en Bolivia", el repago de las obligaciones, como el servicio de la deuda están a cargo de los Gobiernos Autónomos Municipales beneficiarios, de acuerdo al monto de los recursos asignados a cada uno por el Ministerio de Salud y Deportes, a través de Convenios Intergubernativos.
+Disposiciones Derogatorias.- Se derogan el inciso c) del Artículo 1 y el Artículo 4 del Decreto Supremo Nº 4187, de 12 de marzo de 2020.
+Disposición Final Única.- Los Convenios Intergubernativos suscritos con anterioridad a la fecha de publicación del presente Decreto Supremo, que estén en el marco del Convenio Financiero F. ROT./AID 12/006/00, aprobado por la Ley Nº 1296, de 28 de abril de 2020, se mantienen vigentes.
