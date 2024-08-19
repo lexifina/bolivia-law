@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- (Objeto) La presente Ley tiene por objeto disponer, de forma excepcional, que para las Elecciones Generales 2025, no se llevarán a cabo las Elecciones primarias de candidaturas del binomio presidencial, en consecuencia, no se aplicará el artículo 29 (Elecciones primarias de candidaturas del binomio presidencial) y parágrafos I y II del artículo 51 (Solicitud de la alianza) de la Ley Nº 1096, de 1 de septiembre de 2018, de Organizaciones Políticas.
