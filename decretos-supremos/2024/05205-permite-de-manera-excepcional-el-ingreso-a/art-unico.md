@@ -1,0 +1,4 @@
+# Artículo único
+Artículo Único.-
+I. Se permite de manera excepcional el ingreso a territorio aduanero nacional y posterior despacho aduanero de dos (2) vehículos con equipos para la inspección móvil de contenedores, marca VOLVO, tipo CAMIÓN, modelo FM400HP, año 2018, con números de motor 823904 y 823655 y números de chasis YV2XSG0C3JA833045 y YV2XSG0C7JA833002, respectivamente, donados por el Gobierno de la República Popular de China, a favor del Ministerio de Defensa.
+II. Los vehículos señalados en el Parágrafo precedente quedan excluidos de las restricciones establecidas en el Artículo 9 del Reglamento para la Importación de Vehículos Automotores, Aplicación del Arrepentimiento Eficaz y la Política de Incentivos y Desincentivos mediante la Aplicación del Impuesto a los Consumos Específicos ICE, aprobado por Decreto Supremo Nº 28963, de 6 de diciembre de 2006 y sus modificaciones.
