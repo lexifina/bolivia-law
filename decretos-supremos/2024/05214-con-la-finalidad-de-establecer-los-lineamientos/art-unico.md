@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Con la finalidad de establecer los lineamientos conceptuales, estratégicos e institucionales para que las niñas, niños y adolescentes tengan la oportunidad de crecer bajo el ciudado y protección de una familia, se aprueba la Política Pública Plurinacional de Prevención del Abandono y Derecho a Vivir en Familia de Niñas, Niños y Adolescentes, que en Anexo forma parte indisoluble del presente Decreto Supremo.
