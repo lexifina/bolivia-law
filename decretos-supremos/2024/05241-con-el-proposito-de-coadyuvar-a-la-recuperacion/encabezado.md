@@ -1,0 +1,15 @@
+# Encabezado
+Decreto Supremo Nº 5241
+LUIS ALBERTO ARCE CATACORA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el Artículo 62 de la Constitución Política del Estado determina que el Estado reconoce y protege a las familias como el núcleo fundamental de la sociedad, y garantizará las condiciones sociales y económicas necesarias para su desarrollo integral. Todos sus integrantes tienen igualdad de derechos, obligaciones y oportunidades.
+- Que el numeral 1 del Parágrafo I del Artículo 298 del Texto Constitucional establece como competencia privativa del nivel central del Estado, el sistema financiero.
+- Que el Parágrafo I del Artículo 330 de la Constitución Política del Estado dispone que el Estado regulará el sistema financiero con criterios de igualdad de oportunidades, solidaridad, distribución y redistribución equitativa.
+- Que el Artículo 331 del Texto Constitucional señala que las actividades de intermediación financiera, la prestación de servicios financieros y cualquier otra actividad relacionada con el manejo, aprovechamiento e inversión del ahorro, son de interés público y sólo pueden ser ejercidas previa autorización del Estado, conforme con la ley.
+- Que el Parágrafo I del Artículo 4 de la Ley Nº 393, de 21 de agosto de 2013, de Servicios Financieros, establece que los servicios financieros deben cumplir la función social de contribuir al logro de los objetivos de desarrollo integral para el vivir bien, eliminar la pobreza y la exclusión social y económica de la población.
+- Que el Artículo 7 de la Ley Nº 393 dispone que el Estado en ejercicio de sus competencias privativas sobre el sistema financiero, atribuidas por la Constitución Política del Estado, es el rector del sistema financiero que, a través de instancias del Órgano Ejecutivo del nivel central del Estado, definirá y ejecutará políticas financieras destinadas a orientar y promover el funcionamiento del sistema financiero en apoyo principalmente, a las actividades productivas del país, y al crecimiento de la economía nacional con equidad social; promoverá la inclusión financiera y preservará la estabilidad del sistema financiero.
+- Que el Parágrafo II del Artículo 8 de la Ley Nº 393 señala que la Autoridad de Supervisión del Sistema Financiero - ASFI, es la institución encargada de ejercer las funciones de regulación, supervisión y control de las entidades financieras.
+- Que para acompañar y fortalecer los esfuerzos del Gobierno Nacional en la protección de la población boliviana y con el propósito de coadyuvar a la recuperación económica de los prestatarios del sistema financiero afectados por eventos climatológicos adversos, conflictos sociales, el entorno económico u otros que afecten su capacidad de pago, es necesario contar con una disposición normativa para que los prestatarios afectados puedan apersonarse a las Entidades de Intermediación Financiera y las Empresas de Arrendamiento Financiero y solicitar el refinanciamiento y/o reprogramación de sus operaciones de crédito.
+EN CONSEJO DE MINISTROS,
+DECRETA:
