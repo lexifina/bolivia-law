@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a Yacimientos Petrolíferos Fiscales Bolivianos – YPFB, suscribir el Contrato de Servicios Petroleros para la Exploración y Explotación en Áreas Reservadas a favor de YPFB, correspondiente al Área «Tita Techi», ubicada en el Departamento de Santa Cruz, con la empresa CANACOL ENERGY COLOMBIA S. A. S.(SUCURSAL BOLIVIA), de conformidad con lo establecido en el Parágrafo II del Artículo 362 de la Constitución Política del Estado.
