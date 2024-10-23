@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Defensa, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en la Casa Grande del Pueblo de la ciudad de La Paz, a los veintitrés días del mes de octubre del año dos mil veinticuatro.
+FDO. DAVID CHOQUEHUANCA CÉSPEDES, Maria Nela Prada Tejada MINISTRA DE LA PRESIDENCIA E INTERINA DE RELACIONES EXTERIORES, Carlos Eduardo Del Castillo Del Carpio, Edmundo Novillo Aguilar, Sergio Armando Cusicanqui Loayza, Marcelo Alejandro Montenegro Gómez García, Alejandro Gallardo Baldiviezo, Néstor Huanca Chura, Edgar Montaño Rojas, Alejandro Santos Laura, César Adalid Siles Bazán MINISTRO DE JUSTICIA Y TRANSPARENCIA INSTITUCIONAL E INTERINO DE TRABAJO, EMPLEO Y PREVISIÓN SOCIAL, María Renee Castro Cusicanqui, Humberto Alan Lisperguer Rosales, Omar Veliz Ramos, Juan Yamil Flores Lazo, Esperanza Guevara.
