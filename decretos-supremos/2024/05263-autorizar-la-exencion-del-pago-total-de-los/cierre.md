@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en sus respectivos Despachos, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en la Casa Grande del Pueblo de la ciudad de La Paz, a los treinta días del mes de octubre del año dos mil veinticuatro.
+FDO. LUIS ALBERTO ARCE CATACORA, Maria Nela Prada Tejada MINISTRA DE LA PRESIDENCIA E INTERINA DE RELACIONES EXTERIORES, Carlos Eduardo Del Castillo Del Carpio, Edmundo Novillo Aguilar, Sergio Armando Cusicanqui Loayza MINISTRO DE PLANIFICACIÓN DEL DESARROLLO E INTERINO DE HIDROCARBUROS Y ENERGÍAS, Néstor Huanca Chura MINISTRO DE DESARROLLO PRODUCTIVO Y ECONOMÍA PLURAL E INTERINO DE ECONOMÍA Y FINANZAS PÚBLICAS, Edgar Montaño Rojas, Alejandro Santos Laura, César Adalid Siles Bazán, Erland Julio Rodríguez Lafuente, María Renee Castro Cusicanqui, Omar Veliz Ramos, Juan Yamil Flores Lazo MINISTRO DE DESARROLLO RURAL Y TIERRAS E INTERINO DE MEDIO AMBIENTE Y AGUA, Esperanza Guevara.
