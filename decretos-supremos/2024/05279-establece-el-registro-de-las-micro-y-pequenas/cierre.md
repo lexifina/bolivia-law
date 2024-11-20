@@ -1,0 +1,4 @@
+# Cierre
+La señora Ministra de Estado en el Despacho de Salud y Deportes, queda encargada de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en la Casa Grande del Pueblo, de la ciudad de La Paz, a los veinte días del mes de noviembre del año dos mil veinticuatro.
+FDO. DAVID CHOQUEHUANCA CÉSPEDES, Maria Nela Prada Tejada MINISTRA DE LA PRESIDENCIA E INTERINA DE RELACIONES EXTERIORES, Carlos Eduardo Del Castillo Del Carpio, Edmundo Novillo Aguilar, Sergio Armando Cusicanqui Loayza, Marcelo Alejandro Montenegro Gómez García, Néstor Huanca Chura, Edgar Montaño Rojas MINISTRO DE OBRAS PÚBLICAS, SERVICIOS Y VIVIENDA E INTERINO DE MEDIO AMBIENTE Y AGUA, Alejandro Santos Laura MINISTRO DE MINERÍA Y METALURGIA E INTERINO DE HIDROCARBUROS Y ENERGÍAS, César Adalid Siles Bazán, Erland Julio Rodríguez Lafuente, María Renee Castro Cusicanqui, Omar Veliz Ramos, Juan Yamil Flores Lazo, Esperanza Guevara.
