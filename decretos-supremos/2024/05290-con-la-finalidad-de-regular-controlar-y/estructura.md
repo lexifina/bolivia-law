@@ -1,0 +1,10 @@
+# Estructura
+Anexo Reglamento N° 1: De seguridad y protección radiológica  [fin]
+Anexo Reglamento N° 2: De seguridad en actividades o instalaciones radiológicas  [fin]
+Anexo Reglamento N° 3: De seguridad en instalaciones nucleares  [fin]
+Anexo Reglamento N° 4: De gestión de desechos radiactivos, combustible nuclear gastado y fuentes radiactivas en desuso  [fin]
+Anexo Reglamento N° 5: De transporte de material radiactivo  [fin]
+Anexo Reglamento N° 6: De inspecciones  [fin]
+Anexo Reglamento N° 7: De preparación y respuesta a emergencias radiológicas y nucleares  [fin]
+Anexo Reglamento N° 8: De seguridad física para los materiales nucleares y radiactivos y sus actividades o instalaciones  [fin]
+Anexo Reglamento N° 9: De infracciones y sanciones  [fin]
