@@ -1,0 +1,2 @@
+# Artículo único
+Artículo Único.- Se autoriza a la Agencia Boliviana de Energía Nuclear – ABEN, a utilizar parte de los recursos asignados mediante Decreto Supremo Nº 3257, de 19 de julio de 2017, para los proyectos «Const. Implem. del Centro de Invest. y Desarrollo en Tecn. Nuclear y Lab. Asociados Nivel Nacional» e «Implem. Programa Nuclear Boliviano para Uso de Tecnología Nuclear a Nivel Nacional». El señor Ministro de Estado en el Despacho de Hidrocarburos y Energías, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
