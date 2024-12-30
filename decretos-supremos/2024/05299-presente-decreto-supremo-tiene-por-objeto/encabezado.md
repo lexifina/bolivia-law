@@ -1,0 +1,16 @@
+# Encabezado
+Decreto Supremo Nº 5299
+LUIS ALBERTO ARCE CATACORA
+PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
+CONSIDERANDO:
+- Que el numeral 4 del Parágrafo II del Artículo 298 de la Constitución Política del Estado determina como competencia exclusiva del nivel central del Estado, los recursos naturales estratégicos, que comprenden minerales, espectro electromagnético, recursos genéticos y biogenéticos y las fuentes de agua.
+- Que el Parágrafo III del Artículo 369 del Texto Constitucional establece que será responsabilidad del Estado la dirección de la política minera y metalúrgica, así como el fomento, promoción y control de la actividad minera.
+- Que el Resultado 4.2.1 de la Meta 4.2 «Fortalecer, Diversificar y Ampliar la Industrialización con Valor Agregado de Recursos Naturales, Maximizando los Excedentes Económicos Generados» del Eje 4 «Profundización del Proceso de Industrialización de los Recursos Naturales» del Plan de Desarrollo Económico y Social 2021-2025 «Reconstruyendo la Economía para Vivir Bien, hacia la Industrialización con Sustitución de Importaciones», aprobado por Ley Nº 1407, de 9 de noviembre de 2021, dispone que al 2025 se cuenta con industria minera que agrega valor a la exportación de minerales mediante procesos de fundición y recuperación de minerales valiosos y asociados.
+- Que el Parágrafo I del Artículo Único del Decreto Supremo Nº 29026, de 7 de febrero de 2007, revierte al dominio del Estado boliviano el Complejo Metalúrgico Vinto, con todos sus activos actuales, disponiendo que la Empresa Metalúrgica Vinto asuma de inmediato el control administrativo, técnico, jurídico y financiero.
+- Que el Decreto Supremo Nº 3364, de 18 de octubre de 2017, tiene por objeto determinar las obligaciones de las Entidades que intervengan en el proceso de transferencia de recursos externos de crédito o donación oficial.
+- Que el Parágrafo I del Artículo 3 del Decreto Supremo Nº 3364 señala que la transferencia de recursos externos de crédito será establecida mediante el Decreto Supremo que autorice la suscripción del Documento de Crédito. En el caso de recursos de donación, dicha transferencia operará con la suscripción del Documento de Donación.
+- Que el inciso l) del Artículo 38 del Decreto Supremo Nº 4857, de 6 de enero de 2023, Organización del Órgano Ejecutivo, establece que es atribución de la Ministra(o) de Planificación del Desarrollo, gestionar, negociar y suscribir convenios de financiamiento externo, de cooperación económica y financiera internacional, en el marco del Plan de Desarrollo Económico y Social – PDES, en coordinación con los Ministerios de Relaciones Exteriores y de Economía y Finanzas Públicas.
+- Que se ha gestionado ante el Banco de Exportaciones e Importaciones de China – EXIMBANK, la suscripción del Contrato de Préstamo Concesional GCL No.(2024) 25 TOTAL No.(805) para el financiamiento del «Proyecto de Desarrollo, Ingeniería, Procura, Construcción y Puesta en Marcha de una Planta Refinadora de Zinc Oruro».
+- Que es necesario autorizar la suscripción del Contrato de Préstamo Concesional GCL No.(2024) 25 TOTAL No.(805) con el EXIMBANK, a objeto de materializar el financiamiento para la ejecución del «Proyecto de Desarrollo, Ingeniería, Procura, Construcción y Puesta en Marcha de una Planta Refinadora de Zinc Oruro».
+EN CONSEJO DE MINISTROS,
+DECRETA:

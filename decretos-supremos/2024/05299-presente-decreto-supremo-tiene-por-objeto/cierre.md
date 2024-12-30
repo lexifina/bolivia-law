@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en los Despachos de Planificación del Desarrollo; de Economía y Finanzas Públicas; y de Minería y Metalurgia, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en la Casa Grande del Pueblo de la ciudad de La Paz, a los treinta días del mes de diciembre del año dos mil veinticuatro.
+FDO. LUIS ALBERTO ARCE CATACORA, Celinda Sosa Lunda, Maria Nela Prada Tejada, Carlos Eduardo Del Castillo Del Carpio, Edmundo Novillo Aguilar, Sergio Armando Cusicanqui Loayza MINISTRO DE PLANIFICACIÓN DEL DESARROLLO E INTERINO DE ECONOMÍA Y FINANZAS PÚBLICAS, Alejandro Gallardo Baldiviezo, Néstor Huanca Chura, Edgar Montaño Rojas, Alejandro Santos Laura, César Adalid Siles Bazán, Erland Julio Rodríguez Lafuente, María Renee Castro Cusicanqui, Humberto Alan Lisperguer Rosales, Omar Veliz Ramos, Juan Yamil Flores Lazo, Esperanza Guevara.
