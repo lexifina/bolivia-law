@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado, en sus respectivos Despachos, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en la Casa Grande del Pueblo de la ciudad de La Paz, a los veintitrés días del mes de enero del año dos mil veinticinco.
+FDO. LUIS ALBERTO ARCE CATACORA, Celinda Sosa Lunda, Maria Nela Prada Tejada, Carlos Eduardo Del Castillo Del Carpio, Edmundo Novillo Aguilar, Sergio Armando Cusicanqui Loayza MINISTRO DE PLANIFICACIÓN DEL DESARROLLO E INTERINO DE SALUD Y DEPORTES, Marcelo Alejandro Montenegro Gómez García, Alejandro Gallardo Baldiviezo, Néstor Huanca Chura MINISTRO DE DESARROLLO PRODUCTIVO Y ECONOMÍA PLURAL E INTERINO DE TRABAJO, EMPLEO Y PREVISIÓN SOCIAL, Edgar Montaño Rojas, Alejandro Santos Laura, César Adalid Siles Bazán, Álvaro Horacio Ruiz García, Omar Veliz Ramos, Juan Yamil Flores Lazo, Esperanza Guevara.
