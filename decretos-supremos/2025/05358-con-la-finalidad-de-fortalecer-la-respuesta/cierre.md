@@ -1,0 +1,4 @@
+# Cierre
+Los señores Ministros de Estado en sus respectivos Despachos, quedan encargados de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en la Casa Grande del Pueblo de la ciudad de La Paz, a los veintiséis días del mes de marzo del año dos mil veinticinco.
+FDO. LUIS ALBERTO ARCE CATACORA, Celinda Sosa Lunda, Maria Nela Prada Tejada, Carlos Eduardo Del Castillo Del Carpio, Edmundo Novillo Aguilar, Zenón Pedro Mamani Ticona MINISTRO DE DESARROLLO PRODUCTIVO Y ECONOMÍA PLURAL E INTERINO DE PLANIFICACIÓN DEL DESARROLLO, Edgar Montaño Rojas Fdo. Alejandro Santos Laura MINISTRO DE MINERÍA Y METALURGIA E INTERINO DE HIDROCARBUROS Y ENERGÍAS, César Adalid Siles Bazán, Erland Julio Rodríguez Lafuente, María Renee Castro Cusicanqui, Álvaro Horacio Ruiz García, Omar Veliz Ramos, Juan Yamil Flores Lazo MINISTRO DE DESARROLLO RURAL Y TIERRAS E INTERINO DE ECONOMÍA Y FINANZAS PÚBLICAS, Esperanza Guevara.
