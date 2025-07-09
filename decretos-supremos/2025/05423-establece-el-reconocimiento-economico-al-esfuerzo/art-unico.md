@@ -1,0 +1,7 @@
+# Artículo único
+Artículo Único.-
+I. Se establece el «Reconocimiento Económico al Esfuerzo», que será entregado por única vez en la gestión 2025, a favor de las servidoras y servidores públicos de la Policía Boliviana que ejerzan su misión constitucional en situaciones que ponen en riesgo su vida e integridad física, de acuerdo a reglamentación.
+II. El Ministerio de Gobierno realizará las gestiones correspondientes para dar cumplimiento a lo establecido en el Parágrafo precedente. Disposiciones adicionales
+Disposición Adicional Única.- Se modifica el inciso m) del Artículo 65 del Decreto Supremo Nº 0181, de 28 de junio de 2009, Normas Básicas del Sistema de Administración de Bienes y Servicios, con el siguiente texto:
+“m) Adquisición de harina, arroz, fideo, azúcar y aceite para la tropa policial, por la Policía Boliviana, cuando la primera convocatoria para la adquisición de estos bienes hubiera sido declarada desierta, en cualquier modalidad de contratación. Para la aplicación de esta excepción, la Policía Boliviana convocará públicamente a empresas nacionales productoras establecidas en el país, otorgando prioridad al pequeño productor siempre y cuando estos bienes sean producidos en el país;”
+Disposición Transitoria Única.- El Ministerio de Gobierno, en el plazo de sesenta (60) días calendario, computables a partir de la publicación del presente Decreto Supremo, aprobará mediante Resolución Ministerial su reglamentación.
