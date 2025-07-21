@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Minería y Metalurgia, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en la Casa Grande del Pueblo de la ciudad de La Paz, a los veintiún días del mes de julio del año dos mil veinticinco.
+FDO. LUIS ALBERTO ARCE CATACORA, Celinda Sosa Lunda, Maria Nela Prada Tejada, Roberto Ignacio Rios Sanjines, Edmundo Novillo Aguilar, Sergio Armando Cusicanqui Loayza MINISTRO DE PLANIFICACIÓN DEL DESARROLLO E INTERINO DE HIDROCARBUROS Y ENERGÍAS, Marcelo Alejandro Montenegro Gómez García, Zenón Pedro Mamani Ticona, Edgar Montaño Rojas, Alejandro Santos Laura, Jessica Paola Saravia Atristain MINISTRA DE JUSTICIA Y TRANSPARENCIA INSTITUCIONAL E INTERINA DE TRABAJO, EMPLEO Y PREVISIÓN SOCIAL, María Renee Castro Cusicanqui, Álvaro Horacio Ruiz García, Omar Veliz Ramos, Juan Yamil Flores Lazo, Esperanza Guevara.
