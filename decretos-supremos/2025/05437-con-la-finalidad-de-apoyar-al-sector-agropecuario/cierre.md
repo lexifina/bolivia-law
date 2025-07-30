@@ -1,0 +1,4 @@
+# Cierre
+El señor Ministro de Estado en el Despacho de Desarrollo Rural y Tierras, queda encargado de la ejecución y cumplimiento del presente Decreto Supremo.
+Es dado en la Casa Grande del Pueblo de la ciudad de La Paz, a los treinta días del mes de julio del año dos mil veinticinco.
+FDO. LUIS ALBERTO ARCE CATACORA, Maria Nela Prada Tejada MINISTRA DE LA PRESIDENCIA E INTERINA DE RELACIONES EXTERIORES, Roberto Ignacio Rios Sanjines, Edmundo Novillo Aguilar, Sergio Armando Cusicanqui Loayza, Marcelo Alejandro Montenegro Gómez García, Alejandro Gallardo Baldiviezo, Zenón Pedro Mamani Ticona, Edgar Montaño Rojas, Alejandro Santos Laura, Jessica Paola Saravia Atristain, Víctor Pedro Quispe Ticona, María Renee Castro Cusicanqui, Álvaro Horacio Ruiz García, Omar Veliz Ramos, Juan Yamil Flores Lazo, Esperanza Guevara.
