@@ -1,0 +1,10 @@
+# Estructura
+Título I  [Artículo 1]
+  Capítulo I: Disposiciones generales  [Artículo 1]
+  Capítulo II: Derechos y deberes  [Artículo 9]
+  Capítulo III: Servicios profesionales  [Artículo 12]
+  Capítulo IV: Registro, matriculación y colegio profesional  [Artículo 16]
+    Sección I: Registro y matriculación  [Artículo 16]
+    Sección II: Colegio profesional de trabajadores sociales  [Artículo 17]
+Título II: Procesamiento de las infracciones a la ética  [Artículo 21]
+  Capítulo Único: Normas generales y autoridades competentes  [Artículo 21]
