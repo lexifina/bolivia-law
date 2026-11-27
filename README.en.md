@@ -11,11 +11,11 @@ The national law of Bolivia as a git history: one file per article, one commit p
 
 Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is Bolivia's national law, which global-law reads at `bolivia/national/acts/`.
 
-**What is in it now:** the Constitution of 2009 and 35 national codes and laws, among them the Código Civil, the Código de Comercio, the Estatuto del Funcionario Público and the Ley de Medio Ambiente, with 39 versions. The Constitution's words have never been amended: the 2016 referendum on art. 168 and two rulings of the Tribunal Constitucional Plurinacional (2017, 2023) that left them as they were are commits of their own that change no file (`Words-changed: no`). The 35 codes and laws are one text each, as SILEP consolidated them, because SILEP never shows earlier wording. [`data/versions.json`](data/versions.json) lists every act with its versions; [`data/laws.csv`](data/laws.csv) lists the 66 laws, decrees, votes and rulings the record names.
+**What is in it now:** the Constitution of 2009 and the earlier ones (1826-2004); the codes (Civil, Penal, Criminal Procedure, Civil Procedure, Commercial, Family, Children and Adolescents, Tax, Labour Procedure) and the Ley General del Trabajo; the laws, decretos leyes and decretos supremos LexiVox publishes, each as promulgated. [`STRUCTURE.md`](STRUCTURE.md) explains the layout and the dates. The Constitution's words have never been amended: the 2016 referendum on art. 168 and two rulings of the Tribunal Constitucional Plurinacional (2017, 2023) that left them as they were are commits of their own that change no file (`Words-changed: no`). The Código Civil, the Código de Comercio and 33 laws are SILEP's consolidated text, one per act, because SILEP never shows earlier wording; the other acts are the text as promulgated, and each law that amends another is a folder of its own.
 
-Each act is a folder named after it (`constitucion/`, `codigo-civil/`, `ley-2027-estatuto-funcionario/`), with one file per article: `constitucion/art-168.md` is art. 168 of the Constitución Política del Estado. Headings are in each folder's `estructura.md`, and its `README.md` lists the provisions.
+Each act is a folder (`constitucion/`, `codigos/codigo-penal/`, `leyes/1999/2027-estatuto-funcionario/`, `decretos-supremos/<año>/<número>-<objeto>/`), with one file per article: `constitucion/art-168.md` is art. 168 of the Constitución Política del Estado. Headings are in each folder's `estructura.md`, and its `README.md` lists the provisions.
 
-The text is in Spanish, as the Gaceta Oficial (the Constitution) and SILEP (the codes and laws) print it. An English translation is not part of this record.
+The text is in Spanish, as the Gaceta Oficial (the Constitution), SILEP (the consolidated texts) and LexiVox (the texts as promulgated) print it. An English translation is not part of this record.
 
 ## Questions as git commands
 
@@ -51,24 +51,25 @@ Each commit is dated at noon, America/La_Paz, and carries its day in its `In-for
 
 - a law binds from the day it is published in the Gaceta Oficial unless it sets another term (Constitución art. 164.II); the Constitution took effect on its publication, 7 February 2009, as its disposición final provides;
 - SILEP does not give the Gaceta day of a text's last change, so each code and law is dated by the earliest archived copy of SILEP's page (or of its PDF) with the same words, the first day the source shows that text, and is not back-dated (the Código Civil is dated 2024-02-24, though in force since 2 April 1976);
-- the referendum and the two rulings are dated by the vote (21 February 2016) and the decisions (28 November 2017, 28 December 2023).
+- the referendum and the two rulings are dated by the vote (21 February 2016) and the decisions (28 November 2017, 28 December 2023);
+- the LexiVox acts are dated by the day of the Gaceta edition that published them, or by the day their own text sets ("entrará en vigencia plena el ..."), or, failing both, by their promulgation (`In-force-basis:`); those before 1970 carry 1 January 1970 and their real day in the subject.
 
-The Constitution is credited to its approval and promulgation (`CPE 2009`), and the referendum and each ruling to themselves, at addresses that cannot exist (`scp-0084-2017@gacetaoficialdebolivia.invalid`), so `git blame` and `git log --author` name them. The 35 codes and laws are credited to their publisher, SILEP (Vicepresidencia del Estado), as the "oldest version available", and each commit message names the laws SILEP lists as having changed its provisions, where it lists any; the committer is Lexifina.
+The LexiVox acts are credited to themselves (`Ley Nº 1970 (1999)`). The Constitution is credited to its approval and promulgation (`CPE 2009`), and the referendum and each ruling to themselves, at addresses that cannot exist (`scp-0084-2017@gacetaoficialdebolivia.invalid`), so `git blame` and `git log --author` name them. The 35 codes and laws are credited to their publisher, SILEP (Vicepresidencia del Estado), as the "oldest version available", and each commit message names the laws SILEP lists as having changed its provisions, where it lists any; the committer is Lexifina.
 
 ## How it is checked
 
 - The Constitution is the Gaceta Oficial's *texto de consulta*, compared unit by unit (412 units) with the official editions of the Tribunal Constitucional Plurinacional (2023) and the Cámara de Diputados (2025): its wording agrees with at least one of them everywhere, and every difference is listed in `REPRODUCE.md`. The preamble, which the Gaceta's text lacks, is the TCP's and must equal the Diputados one.
 - The codes and laws are SILEP's text as printed, without its lists of links; the parser checks that every article appears once and in order, and where an archived copy of SILEP's PDF of the same law exists, its words are the same.
 - `tools/check_repo.py` reads every version back from git on the day it took effect and on the day before; both must match the corpus: 39 versions of 36 acts, 0 mismatches, and a second build gave identical hashes ([`REPRODUCE.md`](REPRODUCE.md)).
+- The LexiVox acts are its text as LexiVox marks it up, one paragraph per line, with the list numbering its page draws; every such commit carries `Source-status: secondary copy (LexiVox, ...)` and, where LexiVox gives it, the Gaceta page it was taken from (`Official-source:`).
 - History is append-only (`tools/append.py`): no merge commits on `main`, no commit dates that go backwards, nothing dated in the future, and every commit's trailers parse.
 - [vulnerabilities/](vulnerabilities/README.en.md): possible drafting mistakes in this law, found by global-law's detectors and checked by hand. Not run yet.
 
 ## What it does not show
 
-- **Earlier wordings.** Each code and law is one text: how the Código Civil read between 1976 and 2010, for example, is not here, only which laws SILEP says last changed which articles.
+- **Consolidated wordings.** The SILEP texts are one text each, and the LexiVox ones the text as promulgated: a law amending the Código Penal is in its own folder, but the Código Penal is not rewritten with it (the Código Penal is the 2010 texto ordenado).
 - **Amendments SILEP did not record.** SILEP stopped applying amendments around 2019-2020, and the newest copy of its Código de Comercio page is from May 2020, so the Code is shown as it stood then.
-- **Most national law.** The Gaceta Oficial's index lists 5,617 leyes; 36 acts are here. The Código Penal, the Código de Procedimiento Penal, the Código Procesal Civil, Ley 1178 (SAFCO) and others are left out because SILEP's pages lack later amendments or are incomplete; `REPRODUCE.md` gives each reason.
-- **The Constitutions before 2009** (that of 1967 and its reforms), supreme decrees, and rulings other than the two above.
+- **Acts LexiVox does not hold or that cannot be dated,** resolutions, decretos presidenciales (appointments), departmental and municipal norms, and rulings other than the two above.
 
 ## Sources
 
@@ -79,10 +80,11 @@ The Constitution is credited to its approval and promulgation (`CPE 2009`), and 
 | [Tribunal Constitucional Plurinacional](https://tcpbolivia.bo) | Official edition of the Constitution | no | 2023 edition: the preamble and the cross-check |
 | [Cámara de Diputados](https://diputados.gob.bo) | Official edition of the Constitution | no | 2025 edition: the cross-check |
 | [Procuraduría General del Estado](https://www.procuraduria.gob.bo) | State's counsel | n/a | Hosts SCP 1010/2023-S4 and CIDH Informe 121/24, the sources for the referendum and the two rulings |
+| [LexiVox](https://www.lexivox.org) (Portal Jurídico Libre de Bolivia, DeveNet SRL) | Free legal database (secondary copy, GFDL) | yes: each act as promulgated | The codes, laws, decretos leyes, decretos supremos and earlier Constitutions; it leaves the legal reference to the Gaceta |
 
 ## Licence
 
-See [`LICENSE`](LICENSE). The legal texts are official texts of the Estado Plurinacional de Bolivia, reproduced with attribution to their sources; the Gaceta marks its text "TEXTO DE CONSULTA" and "Derechos Reservados © Gaceta Oficial de Bolivia", no source publishes a licence, and their copyright status is not confirmed. Lexifina's own contributions (the arrangement, commit messages, tables and tools) are CC0 1.0.
+See [`LICENSE`](LICENSE). The legal texts are official texts of the Estado Plurinacional de Bolivia, reproduced with attribution to their sources; the Gaceta marks its text "TEXTO DE CONSULTA" and "Derechos Reservados © Gaceta Oficial de Bolivia", SILEP publishes no licence, and LexiVox publishes its texts under the GFDL. Lexifina's own contributions (the arrangement, commit messages, tables and tools) are CC0 1.0.
 
 No AI model wrote, translated or corrected legal text, and none runs at build time; the scripts were written by Claude Code running Claude Opus 5.5 (see [`REPRODUCE.md`](REPRODUCE.md)).
 

@@ -142,3 +142,23 @@ Model use at data-build time:
 - Lexifina's code was written with a model's help (Claude); the legal text is copied from the SILEP pages by the parser, never written or edited by a model.
 - Lexifina's code (60-batch1) was written with a model's help (Claude); the legal text is copied from the SILEP pages by the parser, never written or edited by a model.
 - Lexifina's code (61-batch2) was written with a model's help (Claude); the legal text is copied from the SILEP pages by the parser, never written or edited by a model.
+
+## From 2026-11-27: the new layout and the LexiVox acts
+
+The Gaceta Oficial (gacetaoficialdebolivia.gob.bo) and SILEP (silep.gob.bo) did not answer from here on
+2026-11-27 (connection failures), so the acts added from that day come from LexiVox (https://www.lexivox.org), a
+free Bolivian legal database whose norm pages give the text as promulgated, the Gaceta edition and publication day,
+and the Gaceta page it was taken from. LexiVox marks its texts GFDL and asks no permission for any use.
+
+1. `bo_fetch.py` lists LexiVox's search results by type (Constitución, Códigos, Ley, Decreto Ley, Decreto Supremo;
+   not Decretos Presidenciales, resoluciones or municipal norms) and fetches each norm page, one request in flight
+   about 1 s apart, stepping up to at most 5 only after ten clean minutes, back to 1 at the first error.
+2. `bo_parse.py` reads each page's norm text (one unit per "Artículo N°.-", disposición, header and closing, list
+   numbering written out as the page draws it) and its DCMI record (title, Gaceta edition and day, origin).
+3. `bo_build.py` makes one pure-rename commit moving the earlier flat folders into `codigos/` and
+   `leyes/<año>/<NNNN>-<objeto>/`, then one commit per norm in date order (STRUCTURE.md gives the dating rules),
+   appended to `main` and pushed fast-forward. Norms the repository already holds from SILEP or the Gaceta are not
+   added again. Held, with the reason: a term counted from an unknown publication day or in working days; two
+   doubtful code copies (the OAS copy of the 1972 Código Penal, a second Código de Familia).
+
+The older `tools/` scripts and `data/` tables describe the build before this date and are not updated by it.

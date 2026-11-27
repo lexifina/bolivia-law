@@ -1,0 +1,31 @@
+{
+  "corpus": "bo/national/acts",
+  "name": "Bolivia: la Constitución Política del Estado, los códigos, las leyes, los decretos leyes y los decretos supremos del Estado Plurinacional de Bolivia",
+  "label": "Bolivia",
+  "language": "es",
+  "dates": {
+    "commit": "in-force",
+    "other_trailers": [
+      "In-force-basis",
+      "Promulgated",
+      "Gaceta",
+      "Source",
+      "Source-status",
+      "Official-source",
+      "Kind"
+    ],
+    "time": "12:00 America/La_Paz (UTC-4)"
+  },
+  "in_force_trailer": "In-force",
+  "has_future_branch": false,
+  "author": "the enacting norm (Ley / Decreto Supremo / Decreto Ley Nº N (year)); SILEP or the Gaceta Oficial for the consolidated texts built before 2026-11-27",
+  "citation": {
+    "file": "((?:codigos|constituciones-historicas)/[^/]+|(?:leyes|decretos-leyes|decretos-supremos)/[0-9]{4}/[^/]+|constitucion)/(?:parte-[0-9]+/)?art-0*([0-9]+[a-z-]*)\\.md",
+    "cites": "(^|[^0-9])(art[íi]culo|art\\.) ?{n}\\b"
+  },
+  "sources": [
+    "http://www.gacetaoficialdebolivia.gob.bo",
+    "http://www.silep.gob.bo",
+    "https://www.lexivox.org"
+  ]
+}

@@ -10,6 +10,13 @@ The Gaceta marks its text "TEXTO DE CONSULTA" and "Derechos Reservados © Gaceta
 source publishes a licence. They are official legal texts; their copyright status is not confirmed here, and they
 are reproduced with the attribution above.
 
+The codes, laws, decretos leyes, decretos supremos and earlier constitutions added from 2026-11-27 (each commit
+carrying "Source-status: secondary copy (LexiVox, ...)") come from LexiVox, Portal Jurídico Libre de Bolivia
+(https://www.lexivox.org, DeveNet SRL, La Paz). LexiVox marks each norm "Derechos: GFDL" (GNU Free Documentation
+License, https://www.gnu.org/licenses/fdl-1.3.html) and states that its use needs no permission and is not limited
+to educational or non-commercial use (https://www.lexivox.org/informacion_libre.html). Those texts are reproduced
+under the GFDL with that attribution; LexiVox notes that the Gaceta Oficial, not LexiVox, is the legal reference.
+
 Changes made by Lexifina: the text was converted to one Markdown file per provision, one paragraph per line;
 spacing, quotes, dashes and ligature glyphs were normalised; page numbers and running headers were removed; headings
 were gathered in one structure file; and the text was arranged as git commits credited to the norms and rulings

@@ -11,11 +11,11 @@ El derecho nacional de Bolivia como historia de git: un archivo por artículo, u
 
 Forma parte de [lexifina/global-law](https://github.com/lexifina/global-law), una única historia de git para el derecho de todos los países: este es el derecho nacional de Bolivia, que global-law lee en `bolivia/national/acts/`.
 
-**Qué contiene ahora:** la Constitución de 2009 y 35 códigos y leyes nacionales, entre ellos el Código Civil, el Código de Comercio, el Estatuto del Funcionario Público y la Ley de Medio Ambiente, con 39 versiones. El texto de la Constitución nunca ha sido modificado: el referendo de 2016 sobre el art. 168 y dos sentencias del Tribunal Constitucional Plurinacional (2017, 2023) que lo dejaron como estaba son commits propios que no cambian ningún archivo (`Words-changed: no`). Los 35 códigos y leyes son un único texto cada uno, tal como el SILEP los actualizó, porque el SILEP nunca muestra redacciones anteriores. [`data/versions.json`](data/versions.json) enumera cada norma con sus versiones; [`data/laws.csv`](data/laws.csv) enumera las 66 leyes, decretos, votaciones y sentencias que el registro menciona.
+**Qué contiene ahora:** la Constitución de 2009 y las anteriores (1826-2004); los códigos (Civil, Penal, de Procedimiento Penal, Procesal Civil, de Comercio, de las Familias, Niña, Niño y Adolescente, Tributario, Procesal del Trabajo) y la Ley General del Trabajo; las leyes, los decretos leyes y los decretos supremos que publica LexiVox, cada uno tal como se promulgó. [`STRUCTURE.md`](STRUCTURE.md) explica la organización y las fechas. El texto de la Constitución nunca ha sido modificado: el referendo de 2016 sobre el art. 168 y dos sentencias del Tribunal Constitucional Plurinacional (2017, 2023) que lo dejaron como estaba son commits propios que no cambian ningún archivo (`Words-changed: no`). El Código Civil, el Código de Comercio y 33 leyes son el texto consolidado del SILEP, uno por norma, porque el SILEP nunca muestra redacciones anteriores; las demás normas son el texto promulgado, y cada ley que modifica otra es su propia carpeta.
 
-Cada norma es una carpeta con su nombre (`constitucion/`, `codigo-civil/`, `ley-2027-estatuto-funcionario/`), con un archivo por artículo: `constitucion/art-168.md` es el art. 168 de la Constitución Política del Estado. Los encabezados están en el `estructura.md` de cada carpeta, y su `README.md` enumera las disposiciones.
+Cada norma es una carpeta (`constitucion/`, `codigos/codigo-penal/`, `leyes/1999/2027-estatuto-funcionario/`, `decretos-supremos/<año>/<número>-<objeto>/`), con un archivo por artículo: `constitucion/art-168.md` es el art. 168 de la Constitución Política del Estado. Los encabezados están en el `estructura.md` de cada carpeta, y su `README.md` enumera las disposiciones.
 
-El texto está en español, tal como lo publican la Gaceta Oficial (la Constitución) y el SILEP (los códigos y leyes). Este registro no incluye una traducción al inglés.
+El texto está en español, tal como lo publican la Gaceta Oficial (la Constitución), el SILEP (los textos consolidados) y LexiVox (los textos promulgados). Este registro no incluye una traducción al inglés.
 
 ## Preguntas como comandos de git
 
@@ -51,24 +51,25 @@ Cada commit está fechado a las doce del mediodía, hora de America/La_Paz, y ll
 
 - una ley es de cumplimiento obligatorio desde el día de su publicación en la Gaceta Oficial, salvo que establezca otro plazo (art. 164.II de la Constitución); la Constitución entró en vigor con su publicación, el 7 de febrero de 2009, como dispone su disposición final;
 - el SILEP no indica el día de la Gaceta en que se publicó el último cambio de un texto, por lo que cada código y ley se fecha por la copia archivada más antigua de la página del SILEP (o de su PDF) con las mismas palabras, el primer día en que la fuente muestra ese texto, y no se le asigna una fecha retroactiva (el Código Civil está fechado el 2024-02-24, aunque está vigente desde el 2 de abril de 1976);
-- el referendo y las dos sentencias se fechan por la votación (21 de febrero de 2016) y por las decisiones (28 de noviembre de 2017, 28 de diciembre de 2023).
+- el referendo y las dos sentencias se fechan por la votación (21 de febrero de 2016) y por las decisiones (28 de noviembre de 2017, 28 de diciembre de 2023);
+- las normas de LexiVox se fechan por el día de la edición de la Gaceta que las publicó, o por el día que fija su propio texto ("entrará en vigencia plena el ..."), o, si no hay ninguno, por su promulgación (`In-force-basis:`); las anteriores a 1970 llevan el 1 de enero de 1970 y su día real en el asunto.
 
-La Constitución se atribuye a su aprobación y promulgación (`CPE 2009`), y el referendo y cada sentencia a sí mismos, con direcciones que no pueden existir (`scp-0084-2017@gacetaoficialdebolivia.invalid`), de modo que `git blame` y `git log --author` los indican. Los 35 códigos y leyes se atribuyen a quien los publica, el SILEP (Vicepresidencia del Estado), como "versión más antigua disponible", y el mensaje de cada commit indica las leyes que, según el SILEP, modificaron sus disposiciones, cuando el SILEP enumera alguna; el committer es Lexifina.
+Las normas de LexiVox se atribuyen a sí mismas (`Ley Nº 1970 (1999)`). La Constitución se atribuye a su aprobación y promulgación (`CPE 2009`), y el referendo y cada sentencia a sí mismos, con direcciones que no pueden existir (`scp-0084-2017@gacetaoficialdebolivia.invalid`), de modo que `git blame` y `git log --author` los indican. Los 35 códigos y leyes se atribuyen a quien los publica, el SILEP (Vicepresidencia del Estado), como "versión más antigua disponible", y el mensaje de cada commit indica las leyes que, según el SILEP, modificaron sus disposiciones, cuando el SILEP enumera alguna; el committer es Lexifina.
 
 ## Cómo se verifica
 
 - La Constitución es el *texto de consulta* de la Gaceta Oficial, cotejado unidad por unidad (412 unidades) con las ediciones oficiales del Tribunal Constitucional Plurinacional (2023) y de la Cámara de Diputados (2025): su redacción coincide en todo con al menos una de ellas, y cada diferencia se enumera en `REPRODUCE.md`. El preámbulo, que falta en el texto de la Gaceta, es el del TCP y debe ser idéntico al de Diputados.
 - Los códigos y leyes son el texto del SILEP tal como se publica, sin sus listas de enlaces; el analizador verifica que cada artículo aparezca una sola vez y en orden, y, donde existe una copia archivada del PDF del SILEP de la misma ley, sus palabras son las mismas.
 - `tools/check_repo.py` vuelve a leer desde git cada versión el día en que entró en vigor y el día anterior; ambas lecturas deben coincidir con el corpus: 39 versiones de 36 normas, 0 discrepancias, y una segunda compilación dio hashes idénticos ([`REPRODUCE.md`](REPRODUCE.md)).
+- Las normas de LexiVox son su texto tal como lo marca LexiVox, un párrafo por línea, con la numeración de listas que su página dibuja; cada commit lleva `Source-status: secondary copy (LexiVox, ...)` y, cuando LexiVox la indica, la página de la Gaceta de la que se tomó (`Official-source:`).
 - La historia solo admite agregados (`tools/append.py`): no hay commits de fusión (merge) en `main`, ni fechas de commit que retrocedan, ni nada fechado en el futuro, y los trailers de todos los commits se analizan sin errores.
 - [vulnerabilities/](vulnerabilities/): posibles errores de redacción en este derecho, hallados por los detectores de global-law y revisados a mano. Aún no se ha ejecutado.
 
 ## Qué no muestra
 
-- **Las redacciones anteriores.** Cada código y ley es un único texto: por ejemplo, no está aquí cómo se leía el Código Civil entre 1976 y 2010, sino solo qué leyes, según el SILEP, modificaron por última vez qué artículos.
+- **Las redacciones consolidadas.** Los textos del SILEP son un único texto cada uno, y los de LexiVox el texto promulgado: una ley que modifica el Código Penal está en su propia carpeta, pero el Código Penal no se reescribe con ella (el Código Penal es el texto ordenado de 2010).
 - **Las modificaciones que el SILEP no registró.** El SILEP dejó de incorporar modificaciones hacia 2019-2020, y la copia más reciente de su página del Código de Comercio es de mayo de 2020, por lo que el Código se muestra tal como estaba entonces.
-- **La mayor parte del derecho nacional.** El índice de la Gaceta Oficial enumera 5.617 leyes; aquí hay 36 normas. El Código Penal, el Código de Procedimiento Penal, el Código Procesal Civil, la Ley 1178 (SAFCO) y otras quedan fuera porque las páginas del SILEP no incluyen modificaciones posteriores o están incompletas; `REPRODUCE.md` indica el motivo de cada una.
-- **Las Constituciones anteriores a 2009** (la de 1967 y sus reformas), los decretos supremos y las sentencias distintas de las dos mencionadas.
+- **Las normas que LexiVox no tiene o que no se pueden fechar,** las resoluciones, los decretos presidenciales (designaciones), las normas departamentales y municipales, y las sentencias distintas de las dos mencionadas.
 
 ## Fuentes
 
@@ -79,10 +80,11 @@ La Constitución se atribuye a su aprobación y promulgación (`CPE 2009`), y el
 | [Tribunal Constitucional Plurinacional](https://tcpbolivia.bo) | Edición oficial de la Constitución | no | Edición de 2023: el preámbulo y el cotejo |
 | [Cámara de Diputados](https://diputados.gob.bo) | Edición oficial de la Constitución | no | Edición de 2025: el cotejo |
 | [Procuraduría General del Estado](https://www.procuraduria.gob.bo) | Abogacía del Estado | no corresponde | Aloja la SCP 1010/2023-S4 y el Informe 121/24 de la CIDH, las fuentes del referendo y de las dos sentencias |
+| [LexiVox](https://www.lexivox.org) (Portal Jurídico Libre de Bolivia, DeveNet SRL) | Base de datos jurídica libre (copia secundaria, GFDL) | sí: cada norma tal como se promulgó | Los códigos, las leyes, los decretos leyes, los decretos supremos y las Constituciones anteriores; remite a la Gaceta como referencia legal |
 
 ## Licencia
 
-Véase [`LICENSE`](LICENSE). Los textos normativos son textos oficiales del Estado Plurinacional de Bolivia, reproducidos con atribución a sus fuentes; la Gaceta marca su texto como "TEXTO DE CONSULTA" y "Derechos Reservados © Gaceta Oficial de Bolivia", ninguna fuente publica una licencia y la situación de los textos en materia de derecho de autor no está confirmada. Las contribuciones propias de Lexifina (la organización, los mensajes de commit, las tablas y las herramientas) son CC0 1.0.
+Véase [`LICENSE`](LICENSE). Los textos normativos son textos oficiales del Estado Plurinacional de Bolivia, reproducidos con atribución a sus fuentes; la Gaceta marca su texto como "TEXTO DE CONSULTA" y "Derechos Reservados © Gaceta Oficial de Bolivia", el SILEP no publica una licencia, y LexiVox publica sus textos bajo la GFDL. Las contribuciones propias de Lexifina (la organización, los mensajes de commit, las tablas y las herramientas) son CC0 1.0.
 
 Ningún modelo de IA escribió, tradujo ni corrigió texto normativo, y ninguno se ejecuta durante la compilación; los scripts los escribió Claude Code con Claude Opus 5.5 (véase [`REPRODUCE.md`](REPRODUCE.md)).
 
