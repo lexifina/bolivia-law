@@ -1,8 +1,9 @@
 # Encabezado
-Ley Nº 539
-LEY DE 20 DE JUNIO DE 2014
+Ley Nº 439
+LEY DE 19 DE NOVIEMBRE DE 2013
 EVO MORALES AYMA
 PRESIDENTE CONSTITUCIONAL DEL ESTADO PLURINACIONAL DE BOLIVIA
-Por cuanto, la Asamblea Legislativa Plurinacional, ha sancionado la siguiente Ley:
+Por cuanto, la Asamblea Legislativa Plurinacional, ha sancionado la siguiente Ley
 LA ASAMBLEA LEGISLATIVA PLURINACIONAL,
-DECRETA:
+DECRETA
+CÓDIGO PROCESAL CIVIL

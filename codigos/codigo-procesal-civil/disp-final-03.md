@@ -1,0 +1,2 @@
+# Artículo final 3
+Artículo final 3°.- De conformidad a lo previsto por la Disposición Transitoria Décima de la Ley Nº 025 de 24 de junio de 2010, Ley del Órgano Judicial, quedan vigentes los Artículos 775 al 781 del Código de Procedimiento Civil, sobre Procesos: Contencioso y Resultante de los Contratos, Negociaciones y Concesiones del Poder Ejecutivo y Contencioso Administrativo a que dieren lugar las resoluciones del Poder Ejecutivo, hasta que sean regulados por Ley como jurisdicción especializada.
