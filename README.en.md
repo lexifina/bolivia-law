@@ -86,7 +86,7 @@ The LexiVox acts are credited to themselves (`Ley Nº 1970 (1999)`). The Constit
 
 See [`LICENSE`](LICENSE). The legal texts are official texts of the Estado Plurinacional de Bolivia, reproduced with attribution to their sources; the Gaceta marks its text "TEXTO DE CONSULTA" and "Derechos Reservados © Gaceta Oficial de Bolivia", SILEP publishes no licence, and LexiVox publishes its texts under the GFDL. Lexifina's own contributions (the arrangement, commit messages, tables and tools) are CC0 1.0.
 
-No AI model wrote, translated or corrected legal text, and none runs at build time; the scripts were written by Claude Code running Claude Opus 5.5 (see [`REPRODUCE.md`](REPRODUCE.md)).
+No AI model wrote, translated or corrected legal text, and none runs at build time; the scripts were written by an AI model (see [`REPRODUCE.md`](REPRODUCE.md)).
 
 ## Visualisations
 

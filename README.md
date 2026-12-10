@@ -86,7 +86,7 @@ Las normas de LexiVox se atribuyen a sí mismas (`Ley Nº 1970 (1999)`). La Cons
 
 Véase [`LICENSE`](LICENSE). Los textos normativos son textos oficiales del Estado Plurinacional de Bolivia, reproducidos con atribución a sus fuentes; la Gaceta marca su texto como "TEXTO DE CONSULTA" y "Derechos Reservados © Gaceta Oficial de Bolivia", el SILEP no publica una licencia, y LexiVox publica sus textos bajo la GFDL. Las contribuciones propias de Lexifina (la organización, los mensajes de commit, las tablas y las herramientas) son CC0 1.0.
 
-Ningún modelo de IA escribió, tradujo ni corrigió texto normativo, y ninguno se ejecuta durante la compilación; los scripts los escribió Claude Code con Claude Opus 5.5 (véase [`REPRODUCE.md`](REPRODUCE.md)).
+Ningún modelo de IA escribió, tradujo ni corrigió texto normativo, y ninguno se ejecuta durante la compilación; los scripts los escribió an AI model con an AI model (véase [`REPRODUCE.md`](REPRODUCE.md)).
 
 Esta es una traducción de la versión inglesa ([README.en.md](README.en.md)); si difieren, prevalece la versión inglesa.
 
