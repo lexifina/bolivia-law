@@ -432,3 +432,5 @@ CPE · 4 versions, from 2009-02-07 (latest in force: 2023-12-28) · <http://www.
 | Promulgación | [promulgacion.md](promulgacion.md) | 0 |  |
 
 Notas: [notes.json](notes.json) - SCP 0084/2017 (aplicación preferente del art. 23 de la Convención Americana sobre los arts. 156, 168, 285.II y 288) y SCP 1010/2023-S4; el texto no cambió.
+
+- `notes.json` → `ratified`: the 26 UN human-rights treaties and procedures Bolivia has ratified, accepted or acceded to (OHCHR treaty body database), for the bloque de constitucionalidad of Art. 410.II; reproduce with `tools/constitution/ohchr_ratified.py --country-id 21`.
